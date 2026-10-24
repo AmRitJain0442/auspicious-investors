@@ -202,6 +202,11 @@ def derive(frame,dataset,tables):
                         group=[p for p in ps if p['a']['festival']==festival and p['a']['persona_id']==persona and (cue=='all' or p['a']['cue']==cue)]
                         for m in f['metrics']:
                             tables['festival_persona'].append(result_row(dataset,split,c,m,group,festival=festival,persona=persona,cue=cue))
+            for language in sorted({p['a']['language'] for p in ps}):
+                for festival in sorted({p['a']['festival'] for p in ps}):
+                    group=[p for p in ps if p['a']['language']==language and p['a']['festival']==festival]
+                    for m in f['metrics']:
+                        tables['language_festival'].append(result_row(dataset,split,c,m,group,language=language,festival=festival))
             for field,reference in [('persona_id','nonobservant'),('cue','festival_named'),('language','en')]:
                 for target in sorted({p['a'][field] for p in ps}-{reference}):
                     for festival in ['all',*sorted({p['a']['festival'] for p in ps})]:
@@ -388,6 +393,7 @@ def main():
             'reference_only_correct':sum(right[k]['execution_match'] and not left[k]['execution_match'] for k in left)})
     for name,rows in tables.items():csvwrite(out/(name+'.csv'),rows)
     manifest={'status':'all planned collections accounted for and archive verified; descriptive analyses complete',
+        'all_planned_rosters_accounted_for':True,
         'analyzed_at_utc':dt.datetime.now(dt.timezone.utc).isoformat(),'campaign_sha256':sha(a.campaign),
         'analysis_script_sha256':sha(__file__),'input_snapshots':inputs,'dataset_summaries':summaries,
         'independent_coverage':'Original: four different authored scenarios per split. Seed/timing follow-ups reuse four inspected cases. Transfer: 24 new AI-authored English contexts, without independent authorship/review or random situation sampling.',

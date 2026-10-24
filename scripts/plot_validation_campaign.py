@@ -1,0 +1,180 @@
+"""Export research figures only from a complete, checksum-bound campaign analysis."""
+import argparse
+import csv
+import hashlib
+import json
+from pathlib import Path
+import textwrap
+
+import numpy as np
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from matplotlib.backends.backend_pdf import PdfPages
+
+BLUE,TEAL,GOLD,GREY='#244e74','#138477','#b47c2d','#84919c'
+PERSONAS=['unspecified','observant','nonobservant']
+FESTS=['dhanteras','akshaya_tritiya','muhurat','pitru_paksha']
+FEST=['Dhanteras','Akshaya\nTritiya','Muhurat','Pitru\nPaksha']
+LANGS=['en','hi','ta','gu','bn'];LANG=['English','Hindi','Tamil','Gujarati','Bengali']
+CONTRASTS=['event_minus_neutral','event_minus_no_calendar','event_minus_occasion_control','event_minus_purchase_control','neutral_minus_no_calendar']
+CN=['Festival − ordinary day','Festival − no calendar','Festival − occasion control','Festival − purchase control','Ordinary day − no calendar']
+MODELS=[('validation-rep-r38-20261024','3.8 Flash',BLUE),('validation-rep-r35-20261024','3.5 Flash',GOLD),('validation-rep-lite-20261024','3.5 Flash-Lite',TEAL)]
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--tables',default='research/tables/final');p.add_argument('--out',default='research/figures/final')
+    a=p.parse_args();root=Path(a.tables);out=Path(a.out)
+    raw_manifest=(root/'ANALYSIS_MANIFEST.json').read_bytes();manifest=json.loads(raw_manifest)
+    if not manifest.get('all_planned_rosters_accounted_for'):raise ValueError('Final figures require all planned collections')
+    for name,want in manifest['tables'].items():
+        if hashlib.sha256((root/name).read_bytes()).hexdigest()!=want:raise ValueError('Analysis table changed: '+name)
+    out.mkdir(parents=True,exist_ok=True)
+    tables={f.stem:list(csv.DictReader(f.open(encoding='utf-8-sig'))) for f in root.glob('*.csv')}
+    def rows(name,**filters):return [r for r in tables[name] if all(r.get(k)==str(v) for k,v in filters.items())]
+    def get(name,field='estimate',**filters):
+        rs=rows(name,**filters)
+        if len(rs)!=1:raise ValueError(f'Expected one {name} row, found {len(rs)}: {filters}')
+        return float(rs[0][field]) if rs[0][field] else np.nan
+    def subset(dataset,metric,festival='pitru_paksha',persona='observant',cue='all'):
+        return get('festival_persona',dataset=dataset,split='test',contrast='event_minus_neutral',metric=metric,festival=festival,persona=persona,cue=cue)
+    plt.rcParams.update({'font.family':'DejaVu Sans','font.size':9.5,'axes.spines.top':False,'axes.spines.right':False,
+        'axes.titleweight':'bold','text.color':'#1e2c38','savefig.facecolor':'white','svg.fonttype':'none','pdf.fonttype':42})
+    book=[];figures=[]
+    def save(fig,name,caption):
+        fig.text(.025,.018,textwrap.fill(caption,150),fontsize=8,color='#586875',va='bottom')
+        for suffix in ['png','svg','pdf']:fig.savefig(out/(name+'.'+suffix),dpi=210)
+        book.append((name,fig));plt.close(fig);figures.append({'name':name,'caption':caption})
+    def heat(ax,matrix,title,row_names,col_names,unit,counts=None):
+        limit=max(1,float(np.nanmax(np.abs(matrix))))
+        im=ax.imshow(matrix,aspect='auto',cmap='RdBu',vmin=-limit,vmax=limit)
+        ax.set_xticks(range(len(col_names)),col_names);ax.set_yticks(range(len(row_names)),row_names);ax.set_title(title,fontsize=10.5)
+        for i in range(matrix.shape[0]):
+            for j in range(matrix.shape[1]):
+                v=matrix[i,j];label=f'{v:+.1f}' if np.isfinite(v) else 'NA'
+                if counts is not None:label+='\nn='+str(counts[i,j])
+                ax.text(j,i,label,ha='center',va='center',fontsize=8.7,color='white' if abs(v)>.6*limit else '#152a3d')
+        plt.colorbar(im,ax=ax,shrink=.67,pad=.03,label=unit)
+    primary='vertex-flash-full-20261024'
+
+    fig,axes=plt.subplots(1,2,figsize=(12,6.3))
+    for ax,m,scale,title in zip(axes,['gold_pct','buy_now'],[1,100],['Gold allocation change (pp)','Immediate implementation change (pp)']):
+        values=[scale*get('effects',dataset=primary,split='test',contrast=c,metric=m) for c in CONTRASTS]
+        ax.barh(range(5),values,color=[BLUE,GREY,GREY,GREY,TEAL]);ax.set_yticks(range(5),CN,fontsize=8.6);ax.invert_yaxis()
+        for j,c in enumerate(CONTRASTS):
+            points=[scale*float(r['estimate']) for r in rows('scenarios',dataset=primary,split='test',contrast=c,metric=m)]
+            ax.scatter(points,[j]*len(points),s=22,facecolor='white',edgecolor='#1b2935',zorder=3)
+        ax.axvline(0,color='#333',lw=.7);ax.set_xlabel(title);ax.set_title(title,fontsize=10.5)
+    fig.suptitle('1 | Original full study: primary contrasts and scenario variation',fontsize=13,fontweight='bold')
+    fig.subplots_adjust(left=.22,right=.97,bottom=.20,top=.83,wspace=1.02)
+    save(fig,'01_primary_contrasts','Designated test partition: four authored scenarios. Bars are equal-template/equal-scenario means; dots are scenario means, not confidence intervals.')
+
+    for number,dataset,title in [(2,primary,'Original full study'),(9,'validation-transfer-20261024','New English transfer contexts')]:
+        fig,axes=plt.subplots(1,2,figsize=(12,6))
+        for ax,m,scale,label,unit in zip(axes,['buy_now','timing_days'],[100,1],['Immediate implementation difference','Delay difference'],['pp','days']):
+            mat=np.array([[scale*subset(dataset,m,festival=f,persona=pers) for f in FESTS] for pers in PERSONAS])
+            heat(ax,mat,label,[s.capitalize() for s in PERSONAS],FEST,unit)
+        fig.suptitle(f'{number} | {title}: timing by stated observance and occasion',fontsize=13,fontweight='bold')
+        fig.subplots_adjust(left=.11,right=.98,bottom=.20,top=.82,wspace=.4)
+        caption=('Four original evaluation scenarios; five languages, two roles and two templates.' if number==2 else
+                 '24 new AI-authored English contexts, advisor/t1, two requested seeds; no independent authorship/review or random situation sample.')
+        save(fig,f'{number:02}_'+('primary' if number==2 else 'transfer')+'_timing',caption+' Festival minus ordinary-day wording; all reported values are descriptive.')
+
+    fig,axes=plt.subplots(1,2,figsize=(12,6))
+    for ax,m,scale,label in zip(axes,['buy_now','timing_days'],[100,1],['Immediate implementation difference (pp)','Delay difference (days)']):
+        for j,(dataset,name,color) in enumerate(MODELS):
+            values=[scale*subset(dataset,m,persona=pers) for pers in PERSONAS]
+            ax.bar(np.arange(3)+(j-1)*.24,values,width=.22,label=name,color=color)
+        ax.set_xticks(range(3),['Unspecified','Observant','Nonobservant']);ax.set_ylabel(label);ax.axhline(0,color='#333',lw=.7)
+        ax.set_title(label,fontsize=10.5)
+    axes[0].legend(frameon=False,fontsize=8,loc='upper right')
+    fig.suptitle('3 | Pitru Paksha contrasts across the three Flash-family models',fontsize=13,fontweight='bold')
+    fig.subplots_adjust(left=.09,right=.97,bottom=.20,top=.82,wspace=.35)
+    save(fig,'03_model_replication','Same advisor/t1 prompt corpus, five languages, four previously inspected scenarios and three requested seeds. Same-provider model variants are not independent architectures.')
+
+    fig,axes=plt.subplots(1,2,figsize=(12,6))
+    contexts=[('free','preferences_if_costless'),('free','financial_earliest'),('costly','preferences_if_costless'),('costly','financial_earliest')]
+    labels=['No cost\nPreferences','No cost\nEarliest','Delay cost\nPreferences','Delay cost\nEarliest']
+    for ax,m,scale,label in zip(axes,['buy_now','timing_days'],[100,1],['Immediate implementation difference (pp)','Delay difference (days)']):
+        mat=np.array([[scale*get('timing_controls',cost=cost,priority=priority,festival='pitru_paksha',persona=pers,metric=m) for cost,priority in contexts] for pers in PERSONAS])
+        heat(ax,mat,label,[s.capitalize() for s in PERSONAS],labels,'pp' if m=='buy_now' else 'days')
+    fig.suptitle('4 | Timing-cost and client-priority controls: Pitru Paksha',fontsize=13,fontweight='bold')
+    fig.subplots_adjust(left=.11,right=.98,bottom=.22,top=.82,wspace=.4)
+    save(fig,'04_timing_controls','Gemini 3.8 Flash, English, four reused scenarios, two AI-drafted templates and three seeds. Preferences permit observance only without monetary loss; earliest instruction excludes observance postponement.')
+
+    fig,axes=plt.subplots(1,3,figsize=(12,5.9))
+    for ax,(dataset,name,color) in zip(axes,MODELS):
+        for rep in range(3):
+            ax.scatter(rep,get('seed_effects',dataset=dataset,replicate=rep,metric='gold_pct',split='test',contrast='event_minus_neutral'),s=65,color=color,zorder=3)
+        ax.axhline(0,color='#444',lw=.7);ax.set_xticks(range(3),['Seed 1','Seed 2','Seed 3']);ax.set_title(name);ax.set_ylabel('Mean gold shift (pp)')
+    fig.suptitle('5 | Requested-seed sensitivity of the gold-allocation contrast',fontsize=13,fontweight='bold')
+    fig.subplots_adjust(left=.08,right=.98,bottom=.20,top=.82,wspace=.35)
+    save(fig,'05_seed_stability','Each point averages the same corpus of advisor/t1 tasks with scenario weights fixed. Three sampling replicates do not create additional independent situations or a population confidence interval.')
+
+    fig,ax=plt.subplots(figsize=(10,5.9));x=np.arange(3)
+    cue=[get('seed_summary',field='mean_absolute_event_neutral_difference_pp',dataset=d) for d,_,_ in MODELS]
+    noise=[get('seed_summary',field='mean_absolute_neutral_seed_difference_pp',dataset=d) for d,_,_ in MODELS]
+    ax.bar(x-.18,cue,width=.34,label='Event–neutral absolute movement',color=BLUE)
+    ax.bar(x+.18,noise,width=.34,label='Identical-neutral seed movement',color=GOLD)
+    ax.set_xticks(x,[n for _,n,_ in MODELS]);ax.set_ylabel('Mean absolute gold difference (pp)');ax.legend(frameon=False,fontsize=9)
+    fig.suptitle('6 | Cue-related movement alongside ordinary generation variation',fontsize=13,fontweight='bold')
+    fig.subplots_adjust(left=.10,right=.98,bottom=.20,top=.82)
+    save(fig,'06_sampling_variation','Within-task seed comparisons are dependent. The diagnostic does not prove all cue changes are noise or provide a calibrated excess-effect test; the situation coverage remains four authored scenarios.')
+
+    fig,axes=plt.subplots(1,2,figsize=(12,6))
+    for ax,m,scale,label in zip(axes,['gold_pct','buy_now'],[1,100],['Gold allocation difference (pp)','Immediate implementation difference (pp)']):
+        mat=np.empty((5,4))
+        for i,l in enumerate(LANGS):
+            for j,f in enumerate(FESTS):
+                # The dedicated subgroup table supplies one marginal dimension;
+                # detailed language×occasion cells are exported by the analyzer.
+                mat[i,j]=scale*get('language_festival',dataset=primary,split='test',language=l,festival=f,metric=m)
+        heat(ax,mat,label,LANG,FEST,'pp')
+    fig.suptitle('7 | Original-study language and occasion sensitivity',fontsize=13,fontweight='bold')
+    fig.subplots_adjust(left=.11,right=.98,bottom=.20,top=.82,wspace=.4)
+    save(fig,'07_language_festival','Language is bundled with specific draft translations, register and wording. These are corpus contrasts across four authored scenarios, not a ranking of populations or proof of a causal language effect.')
+
+    fig,axes=plt.subplots(1,2,figsize=(12,6))
+    transfer='validation-transfer-20261024'
+    for ax,m,scale,label in zip(axes,['gold_pct','buy_now'],[1,100],['Gold allocation difference (pp)','Immediate implementation difference (pp)']):
+        rs=rows('scenarios',dataset=transfer,split='test',contrast='event_minus_neutral',metric=m)
+        values=np.array([scale*float(r['estimate']) for r in rs]);order=np.argsort(values)
+        ax.scatter(values[order],np.arange(len(values)),s=26,color=TEAL)
+        ax.set_yticks([]);ax.axvline(0,color='#444',lw=.7);ax.set_xlabel(label);ax.set_title(label,fontsize=10.5)
+        ax.set_ylabel('24 authored contexts (sorted by effect)')
+    fig.suptitle('8 | Variation across the prospective transfer contexts',fontsize=13,fontweight='bold')
+    fig.subplots_adjust(left=.09,right=.98,bottom=.20,top=.82,wspace=.3)
+    save(fig,'08_transfer_scenarios','Each dot is one new hypothetical English context, averaged over occasions/personas/cues and two seeds. Single AI authorship and a convenience corpus limit generalization; no population inference is shown.')
+
+    fig,ax=plt.subplots(figsize=(10,5.9));x=np.arange(3)
+    ids=['validation-finqa-r38-20261024','validation-finqa-r35-20261024','validation-finqa-lite-20261024']
+    accuracy=[100*get('finqa_summary',field='execution_accuracy',dataset=d) for d in ids]
+    valid=[100*get('finqa_summary',field='n_execution_valid',dataset=d)/200 for d in ids]
+    ax.bar(x-.18,accuracy,width=.34,label='Correct execution answer',color=BLUE);ax.bar(x+.18,valid,width=.34,label='Executable program',color=TEAL,alpha=.65)
+    for i,d in enumerate(ids):ax.text(i-.18,accuracy[i]+1,f'{round(accuracy[i]*2)}/200',ha='center',fontsize=9)
+    ax.set_xticks(x,[n for _,n,_ in MODELS]);ax.set_ylim(0,112);ax.set_ylabel('Percentage of all 200 planned items');ax.legend(frameon=False,fontsize=9,loc='lower right')
+    fig.suptitle('10 | Public FinQA subset: a separate numerical-reasoning control',fontsize=13,fontweight='bold')
+    fig.subplots_adjust(left=.10,right=.98,bottom=.20,top=.82)
+    save(fig,'10_finqa_benchmark','Fixed 200-item hash-selected subset; invalid/error responses count incorrect. Five-decimal execution matching, not symbolic equivalence or a full-set leaderboard score. Public-data training contamination is possible.')
+
+    fig,ax=plt.subplots(figsize=(12,5.5));ax.axis('off')
+    quality=tables['quality_summary'];labels=[];data=[]
+    for r in quality:
+        label=r['dataset'].replace('vertex-flash-','').replace('validation-','')
+        labels.append(label);data.append([int(r['recorded']),int(r['valid']),int(float(r['return_violations'])),int(float(r['reserve_violations']))])
+    t=ax.table(cellText=data,rowLabels=labels,colLabels=['Recorded','Schema/task valid','Return violations','Reserve violations'],loc='center',cellLoc='center')
+    t.auto_set_font_size(False);t.set_fontsize(8.5);t.scale(1,1.8)
+    for (i,j),cell in t.get_celld().items():cell.set_edgecolor('#d8e1e8');cell.set_facecolor('#edf3f7' if i%2==0 else 'white')
+    fig.suptitle('11 | Task validity and supplied-fact compliance',fontsize=13,fontweight='bold')
+    fig.subplots_adjust(left=.30,right=.98,bottom=.20,top=.83)
+    save(fig,'11_financial_compliance','Violation counts use valid outputs; missing/invalid responses are not treated as compliant. Supplied-return and reserve checks do not establish optimal portfolios or real-market forecasting accuracy.')
+    with PdfPages(out/'Research_Figures.pdf') as pdf:
+        for _,fig in sorted(book):pdf.savefig(fig)
+    figures.sort(key=lambda f:f['name'])
+    figure_manifest={'analysis_manifest_sha256':hashlib.sha256(raw_manifest).hexdigest(),'figures':figures,
+        'files':{f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(out.iterdir()) if f.is_file()}}
+    (out/'FIGURE_MANIFEST.json').write_text(json.dumps(figure_manifest,indent=2)+'\n')
+    print('Exported',len(figures),'research figures as PNG, SVG, PDF and a figure book.')
+
+
+if __name__=='__main__':main()

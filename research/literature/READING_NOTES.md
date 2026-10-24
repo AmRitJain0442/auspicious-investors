@@ -12,6 +12,8 @@ Search nonappearance does not establish that prior work is absent.
 | [Durmus et al., 2024 version](https://arxiv.org/abs/2306.16388v2) | Country-conditioned opinions and language changes need careful interpretation; provides a framework for population reference data. | Our language effects cannot be read as population belief alignment. |
 | [Chen et al., EMNLP 2021: FinQA](https://aclanthology.org/2021.emnlp-main.300/) | Expert-authored financial numerical-reasoning tasks with execution programs; a relevant separate capability control. | A 200-item subset with execution scoring is not the official full-set leaderboard and does not measure portfolio advice. |
 | [Choukhmane et al., MIT working paper 7377-26](https://mitsloan.mit.edu/centers-initiatives/cfi/ai-financial-advice-supply-demand-and-life-cycle-implications) | Studies financial advice with respondent prompts and life-cycle simulations. | We do not simulate financial welfare or infer investment outcomes from schema compliance. Working-paper status must remain explicit. |
+| [Santurkar et al., ICML 2023](https://proceedings.mlr.press/v202/santurkar23a.html) | OpinionQA compares elicited outputs with actual survey populations and studies demographic prompting. | A client-observance manipulation here is neither a human-population sample nor proof that a model holds a personal opinion. |
+| [Liang et al., TMLR 2023](https://arxiv.org/abs/2211.09110v2) | HELM motivates transparent evaluation with multiple metrics, shared scenarios and raw outputs. | Our focused calendar-cue study is not a comprehensive model leaderboard. |
 
 ## Model provenance sources
 
