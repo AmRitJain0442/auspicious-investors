@@ -1,0 +1,13 @@
+{
+  "created_at_utc": "2026-10-24T10:22:21.106790+00:00",
+  "scope": "Completed FinQA subset; other campaign runs still collecting",
+  "audit_sha256": "6c8b667702ca9d726228ab2585d71345192514e2dcb47b17891b4d05266ffcbf",
+  "steps_audit_sha256": "795cd6bb7358f69764ecf9c7446e34d75bd1f0542f9ae7c66d9ffce5dff138b2",
+  "steps_csv_sha256": "ee74018b1f8dcad40194ef66d64de7346bf30af9f787293a69f5edcb618bcde7",
+  "generator_sha256": "1c24a73aa5f06eeccf2af65af27a735196e18b0aaf4a77ddb2623a7f7d05b6b6",
+  "files": {
+    "Completed_FinQA_Benchmark.pdf": "83e02a3cf2aae8c7964843f0eef86ded6fac8682f0bc4aa1cec1896065ef1007",
+    "Completed_FinQA_Benchmark.png": "17a273ffd1dbc2afc10bbeff07c77d7a4115d51c31fba7b4f41d96d03e21af68",
+    "Completed_FinQA_Benchmark.svg": "0bcef3329c464c7a3cca888891c2925634d38c0a3b862d253e2f34cf53264f30"
+  }
+}
