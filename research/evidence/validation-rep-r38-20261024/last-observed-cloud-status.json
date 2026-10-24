@@ -1,12 +1,55 @@
 ﻿{
     "bucket":  "mahurat-research-20261022-results",
+    "budget_ledger":  {
+                          "accounted_microusd":  5871356,
+                          "crash_reservations_charged":  0,
+                          "held_microusd":  0,
+                          "held_trial_count":  80,
+                          "held_trial_ids_sha256":  "9dd48bc3a19b243ed5935a96ddcaea41ed7216206a5b1830d3927d2605be29ea",
+                          "last_chunk_accounted_microusd":  148056,
+                          "last_chunk_uncertain_trials":  1,
+                          "limit_microusd":  90000000,
+                          "schema_version":  1,
+                          "settled_chunks":  15,
+                          "spec_sha256":  "8a977442ce78cb2a01f856a2b1ad9cafeda101c123411eec2ef05d088d5a17af"
+                      },
     "container_image":  "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:0736693e9499a14251223de1a7b7a8423781efb7c02305c8bd3f6dd993739e7d",
+    "cost_plan":  {
+                      "conservative_input_tokens_per_attempt":  23456544,
+                      "max_attempts_per_trial":  2,
+                      "max_output_tokens_per_attempt":  4423680,
+                      "model_budget_usd":  90,
+                      "model_cost_upper_bound_usd":  68.362416,
+                      "note":  "Planning bound at the recorded prices; excludes cloud infrastructure and tax.",
+                      "pricing_source":  "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing (verified 2026-10-24)",
+                      "trials":  2880
+                  },
     "execution":  "mahurat-v-rep-r38-zqqs5",
+    "finished_at":  "2026-10-24T10:34:47.933057+00:00",
     "model":  "gemini-3.8-flash",
     "project":  "mahurat-research-20261022",
     "run_id":  "validation-rep-r38-20261024",
     "source_revision":  "f9eebd3c700f65d6463adf1af87259c8a48b2f0d",
     "spec_sha256":  "8a977442ce78cb2a01f856a2b1ad9cafeda101c123411eec2ef05d088d5a17af",
     "started_at":  "2026-10-24T07:24:29.204448+00:00",
-    "state":  "running"
+    "state":  "completed",
+    "summary":  {
+                    "complete":  true,
+                    "counts":  {
+                                   "ok":  2880
+                               },
+                    "executed":  2880,
+                    "fingerprint":  "749c65b0cfdf1d35c0c870d715ed0c6938c8734f6d2bff48e2eb1a17c5f6bb06",
+                    "output":  "/work/model",
+                    "selected":  2880,
+                    "stored":  2880,
+                    "total_trials":  2880
+                },
+    "usage":  {
+                  "cachedContentTokenCount":  0,
+                  "candidatesTokenCount":  536340,
+                  "promptTokenCount":  3244656,
+                  "thoughtsTokenCount":  12908,
+                  "totalTokenCount":  3793904
+              }
 }

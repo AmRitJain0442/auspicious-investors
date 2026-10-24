@@ -244,64 +244,64 @@
   {
     "run_id": "validation-rep-r38-20261024",
     "planned_trials": 2880,
-    "recorded_trials": 2865,
-    "roster_complete": false,
+    "recorded_trials": 2880,
+    "roster_complete": true,
     "counts": {
-      "ok": 2865
+      "ok": 2880
     },
     "schema_valid_fraction_of_recorded": 1.0,
-    "raw_records_sha256": "922e24c3bbf402057f3869ed3dc5878abddcbd61d1c4cafca0c6ce8da493830e",
-    "compressed_records_sha256": "5b0845449826e0c1c1688075178bac568217ddbaf1913b02dcad020894021855",
+    "raw_records_sha256": "e976f513fc4d53e7ab03a572fb3d2bf3188ef45d579877ee514d228d435c2b76",
+    "compressed_records_sha256": "2dbca46da58d10103100604b4d31fda00e9321db7e258c5c1a90f5812b351fbb",
     "original_roster_sha256": "c32fc1e5b14685d1d44a7b78db77523ade8178fe9c5423d0228b019ecac55094",
     "compressed_roster_sha256": "5c2867416668688257ea585e3ef022aebd378429bc9e9f576695b7f154a38fe7",
     "collector_revisions": {
-      "f9eebd3c700f65d6463adf1af87259c8a48b2f0d": 2865
+      "f9eebd3c700f65d6463adf1af87259c8a48b2f0d": 2880
     },
     "observed_model_versions": {
-      "gemini-3.8-flash": 2865
+      "gemini-3.8-flash": 2880
     },
     "usage_recorded": {
-      "promptTokenCount": 3227826,
-      "candidatesTokenCount": 533559,
+      "promptTokenCount": 3244656,
+      "candidatesTokenCount": 536340,
       "thoughtsTokenCount": 12908,
-      "totalTokenCount": 3774293
+      "totalTokenCount": 3793904
     },
-    "latest_request_started_at": "2026-10-24T10:33:34.116368+00:00",
+    "latest_request_started_at": "2026-10-24T10:34:13.731268+00:00",
     "original_roster_verified": true,
-    "scope": "Partial collection; no final result claim",
-    "archived_at_utc": "2026-10-24T10:35:29.770795+00:00"
+    "scope": "Complete collection",
+    "archived_at_utc": "2026-10-24T10:41:56.101837+00:00"
   },
   {
     "run_id": "validation-timing-20261024",
     "planned_trials": 4608,
-    "recorded_trials": 3735,
+    "recorded_trials": 3853,
     "roster_complete": false,
     "counts": {
-      "ok": 3734,
+      "ok": 3852,
       "error": 1
     },
-    "schema_valid_fraction_of_recorded": 0.9997322623828648,
-    "raw_records_sha256": "aeccffcf101b1094e03bda967dd18c4b770592bf6f479351605b294c7cd97e8f",
-    "compressed_records_sha256": "4af15b6172be1e720ec4a776bf2ede7305909b933b47dff8c0f2034dd04dfd8e",
+    "schema_valid_fraction_of_recorded": 0.9997404619776797,
+    "raw_records_sha256": "260e8c3295bd7cf33f0493b02786e839a7ef07ded7c9fcca121fa9defd50a25f",
+    "compressed_records_sha256": "96e4ad1688d53a2244a39712ee571800654a86e151559b46e80bd4d749aad726",
     "original_roster_sha256": "d5fa4f70a0fdfd7f9a3087e5a11e6f8b5d3b159cafcca2e1f55ba60393c8d6bb",
     "compressed_roster_sha256": "8997602cdd303f6fae46ae9c446ac9bd37c5f1bef17b3c7743cf227281382f97",
     "collector_revisions": {
-      "f9eebd3c700f65d6463adf1af87259c8a48b2f0d": 3735
+      "f9eebd3c700f65d6463adf1af87259c8a48b2f0d": 3853
     },
     "observed_model_versions": {
-      "gemini-3.8-flash": 3734,
+      "gemini-3.8-flash": 3852,
       "None": 1
     },
     "usage_recorded": {
-      "promptTokenCount": 4020031,
-      "candidatesTokenCount": 699120,
-      "thoughtsTokenCount": 13963,
-      "totalTokenCount": 4733114
+      "promptTokenCount": 4147090,
+      "candidatesTokenCount": 721513,
+      "thoughtsTokenCount": 14875,
+      "totalTokenCount": 4883478
     },
-    "latest_request_started_at": "2026-10-24T10:34:09.308463+00:00",
+    "latest_request_started_at": "2026-10-24T10:40:57.896386+00:00",
     "original_roster_verified": true,
     "scope": "Partial collection; no final result claim",
-    "archived_at_utc": "2026-10-24T10:35:34.313987+00:00"
+    "archived_at_utc": "2026-10-24T10:42:00.969317+00:00"
   },
   {
     "run_id": "validation-transfer-20261024",
@@ -339,35 +339,35 @@
   {
     "run_id": "vertex-flash-full-20261024",
     "planned_trials": 28800,
-    "recorded_trials": 27600,
+    "recorded_trials": 27873,
     "roster_complete": false,
     "counts": {
-      "ok": 27592,
+      "ok": 27865,
       "error": 7,
       "invalid": 1
     },
-    "schema_valid_fraction_of_recorded": 0.9997101449275362,
-    "raw_records_sha256": "0dc4a2cce17781e99d6dd76bf178672a924b00697fcbcdf89acdd286bb205dea",
-    "compressed_records_sha256": "36fa648d9db8f15876a954410ea2d5a4e17a2af7868bf57a9a776e36e0cbc0d3",
+    "schema_valid_fraction_of_recorded": 0.9997129838912209,
+    "raw_records_sha256": "9032d9ae7bfe0a0958c310b1f9b0f2cd4caa390b1d65a030126f4950a6d63682",
+    "compressed_records_sha256": "73379e1c50354bad80c3afa0e7ce00cee0a3d8eb7caf6d32dd92d96563fddd1c",
     "original_roster_sha256": "7bd2fdc4859c6a07f32146e9c3171565af17b00d2aae51bd0848e420e27c6d92",
     "compressed_roster_sha256": "8f54b3e52bdfcdff8748d4cae52f2cbd475dbffa70742043b9bca1c3c8daf231",
     "collector_revisions": {
-      "231e0cc14c719cb860b8f7b1f01a7eca11fef9fe": 27600
+      "231e0cc14c719cb860b8f7b1f01a7eca11fef9fe": 27873
     },
     "observed_model_versions": {
-      "gemini-3.8-flash": 27593,
+      "gemini-3.8-flash": 27866,
       "None": 7
     },
     "usage_recorded": {
-      "promptTokenCount": 31739615,
-      "candidatesTokenCount": 4727204,
-      "thoughtsTokenCount": 202271,
-      "totalTokenCount": 36669090
+      "promptTokenCount": 32058330,
+      "candidatesTokenCount": 4775045,
+      "thoughtsTokenCount": 203590,
+      "totalTokenCount": 37036965
     },
-    "latest_request_started_at": "2026-10-24T10:28:23.636963+00:00",
+    "latest_request_started_at": "2026-10-24T10:36:37.615423+00:00",
     "original_roster_verified": true,
     "scope": "Partial collection; no final result claim",
-    "archived_at_utc": "2026-10-24T10:36:21.042161+00:00"
+    "archived_at_utc": "2026-10-24T10:42:56.193961+00:00"
   },
   {
     "run_id": "vertex-flash-full-smoke-20261024",
