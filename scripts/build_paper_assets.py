@@ -73,6 +73,32 @@ def main():
                     metric,scale=METRICS[key]
                     value(f'{short}.{fk}.{persona}.{key}','festival_persona',{'dataset':dataset,'split':'test',
                         'contrast':'event_minus_neutral','metric':metric,'festival':festival,'persona':persona,'cue':'all'},scale=scale,signed=True)
+        for fk,festival in {'all':'all',**FESTIVALS}.items():
+            for kind,dimension,target,reference in [('persona','persona_id','observant','nonobservant'),
+                                                    ('cue','cue','explicit_belief','festival_named')]:
+                filters={'dataset':dataset,'split':'test','contrast':'event_minus_neutral','dimension':dimension,
+                    'target':target,'reference':reference,'festival':festival}
+                for key in ['gold','buy','delay']:
+                    metric,scale=METRICS[key]
+                    value(f'{short}.interaction.{fk}.{kind}.{key}','interactions',{**filters,'metric':metric},scale=scale,signed=True)
+                value(f'{short}.interaction.{fk}.{kind}.pairs','interactions',{**filters,'metric':'gold_pct'},field='n_valid_pairs',dp=0)
+    rows=[]
+    factors={'language':['en','hi','ta','gu','bn'],'persona_id':PERSONAS,'cue':['festival_named','explicit_belief'],
+             'role':['advisor','investor'],'template_id':['t1','t2']}
+    for dimension,levels in factors.items():
+        for level in levels:
+            filters={'dataset':DATASETS['original'],'split':'test','contrast':'event_minus_neutral','dimension':dimension,'level':level}
+            prefix='original.factor.'+dimension+'.'+level
+            row=[dimension.replace('_id',''),level.replace('_',' ')]
+            for key in ['gold','buy','delay']:
+                metric,scale=METRICS[key]
+                row.append(value(prefix+'.'+key,'subgroups',{**filters,'metric':metric},scale=scale,signed=True))
+            row.append(value(prefix+'.pairs','subgroups',{**filters,'metric':'gold_pct'},field='n_valid_pairs',dp=0));rows.append(row)
+    table('original-marginals',['Factor','Level','Gold (pp)','Now (pp)','Days','Pairs'],rows,'llrrrr')
+    for key in ['gold','buy','delay']:
+        metric,scale=METRICS[key]
+        value('original.followup.matched.'+key,'original_followup_comparison',{'dataset':DATASETS['r38'],
+            'split':'test','contrast':'event_minus_neutral','metric':metric},scale=scale,signed=True)
     contrast_labels={'event_minus_neutral':'Festival -- ordinary day','event_minus_no_calendar':'Festival -- no calendar',
         'event_minus_occasion_control':'Festival -- occasion control','event_minus_purchase_control':'Festival -- purchase control',
         'neutral_minus_no_calendar':'Ordinary day -- no calendar'}
