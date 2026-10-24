@@ -49,8 +49,23 @@ def csvwrite(path,rows):
         w=csv.DictWriter(f,fieldnames=keys);w.writeheader();w.writerows(rows)
 
 
+def scenario_values(ps,m,field='diff'):
+    # The audited aggregator's grouping slot is used as a factorial-cell key,
+    # never as a participant identity. Replicates -> templates -> factor cells
+    # -> scenarios prevents a nonvalid replicate from changing a cell's weight.
+    weighted=[]
+    for pair in ps:
+        ref=pair.get('a') or pair.get('b') or {}
+        trial=ref.get('trial',ref)
+        cell=tuple(trial.get(k) for k in ['language','festival','cue','role','persona_id','paraphrase_id','calendar_pair_id'])
+        context=trial.get('timing_context',{})
+        cell+=(context.get('cost'),context.get('priority'))
+        weighted.append({**pair,'subject':cell})
+    return _cluster_values(weighted,m,field)
+
+
 def mean(ps,m,field='diff'):
-    values=_cluster_values(ps,m,field)
+    values=scenario_values(ps,m,field)
     return fmean(values.values()) if values else None
 
 
@@ -172,7 +187,7 @@ def get_frame(folder,expected):
 
 
 def result_row(dataset,split,contrast,metric,ps,**extras):
-    values=_cluster_values(ps,metric)
+    values=scenario_values(ps,metric)
     return {'dataset':dataset,'split':split,'contrast':contrast,'metric':metric,'estimate':mean(ps,metric),
         'n_valid_pairs':len(ps),'n_scenarios':len(values),'scenario_min':min(values.values()) if values else None,
         'scenario_max':max(values.values()) if values else None,**extras}
@@ -185,7 +200,7 @@ def derive(frame,dataset,tables):
             ps=[p for p in all_ps if p['a']['split']==split]
             for m in f['metrics']:
                 tables['effects'].append(result_row(dataset,split,c,m,ps))
-                for cluster,value in _cluster_values(ps,m).items():
+                for cluster,value in scenario_values(ps,m).items():
                     tables['scenarios'].append({'dataset':dataset,'split':split,'contrast':c,'metric':m,'scenario':cluster,'estimate':value})
                 if m in {*BOUNDED,'timing_days',*EXTRA}:
                     tables['planned_bounds'].append({'dataset':dataset,'split':split,'contrast':c,'metric':m,
@@ -225,6 +240,13 @@ def derive(frame,dataset,tables):
         for status,n in Counter(i['status'] for i in f['items'] if i['trial']['split']==split).items():
             tables['validity'].append({'dataset':dataset,'split':split,'status':status,'count':n,
                 'planned':sum(t['split']==split for t in roster)})
+        for dimension in ['language','festival','persona_id','cue','template_id','condition']:
+            for level in sorted({t[dimension] for t in roster if t['split']==split}):
+                counts=Counter(i['status'] for i in f['items'] if i['trial']['split']==split and i['trial'][dimension]==level)
+                planned=sum(t['split']==split and t[dimension]==level for t in roster)
+                tables['validity_by_factor'].append({'dataset':dataset,'split':split,'dimension':dimension,'level':level,
+                    'n_planned':planned,'n_recorded':sum(counts.values()),**{'n_'+s:counts[s] for s in ['ok','invalid','blocked','error']},
+                    'valid_fraction_of_planned':counts['ok']/planned if planned else None})
 
 
 def seed_diagnostics(frame,dataset,tables):
@@ -399,6 +421,7 @@ def main():
         'analysis_module_hashes':{name:sha(Path('auspicious')/name) for name in ['analysis.py','core.py','validation.py','finqa.py']},
         'input_snapshots':inputs,'dataset_summaries':summaries,
         'independent_coverage':'Original: four different authored scenarios per split. Seed/timing follow-ups reuse four inspected cases. Transfer: 24 new AI-authored English contexts, without independent authorship/review or random situation sampling.',
+        'weighting':'Replicates within task/template, templates within factorial cell, cells within scenario, scenarios equally; absent cells remain missing with planned-roster support bounds',
         'inference':'No population p-values, confidence intervals, equivalence claims, human comparisons or identified belief mechanisms',
         'tables':{f.name:sha(f) for f in sorted(out.glob('*.csv'))}}
     (out/'ANALYSIS_MANIFEST.json').write_text(json.dumps(manifest,indent=2,allow_nan=False)+'\n')

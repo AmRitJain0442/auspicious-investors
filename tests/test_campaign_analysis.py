@@ -5,10 +5,19 @@ import sys
 import unittest
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
-from analyze_validation_campaign import planned_bounds,matched_difference,TASK
+from analyze_validation_campaign import planned_bounds,matched_difference,TASK,mean
 
 
 class CampaignAnalysisTests(unittest.TestCase):
+    def test_missing_replicates_do_not_downweight_a_surviving_factorial_cell(self):
+        pairs=[]
+        for language,template,values in [('en','t1',[0,0,0]),('hi','t1',[10]),('en','t2',[20]),('hi','t2',[40])]:
+            for rep,value in enumerate(values):
+                pairs.append({'a':{'language':language,'template_id':template,'replicate':rep},
+                    'cluster':'A','subject':None,'diff':{'gold_pct':value}})
+        # English: (0 + 20)/2 = 10; Hindi: (10 + 40)/2 = 25.
+        self.assertEqual(mean(pairs,'gold_pct'),17.5)
+
     def test_bounds_cover_an_entirely_absent_pair_with_equal_template_scenario_weights(self):
         roster=[];observed={}
         for cluster in ['A','B']:
