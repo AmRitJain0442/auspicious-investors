@@ -109,6 +109,18 @@ def main():
         rows.append(row)
     table('finqa',['Model','Schema valid','Executable','Correct',r'Accuracy (\%)'],rows,'lrrrr')
     rows=[]
+    for short,label in [('r38','3.8 Flash'),('r35','3.5 Flash'),('lite','3.5 Flash-Lite')]:
+        row=[label]
+        for step_bin,key in [('1','one'),('2','two'),('3+','threeplus')]:
+            filters={'dataset':'validation-finqa-'+short+'-20261024','reference_program_steps':step_bin}
+            prefix='finqa.'+short+'.steps.'+key
+            correct=value(prefix+'.correct','finqa_by_steps',filters,field='n_correct',dp=0)
+            count=value(prefix+'.count','finqa_by_steps',filters,field='n_items',dp=0)
+            accuracy=value(prefix+'.accuracy','finqa_by_steps',filters,field='execution_accuracy',scale=100,dp=1)
+            row.append(correct+'/'+count+' ('+accuracy+r'\%)')
+        rows.append(row)
+    table('finqa-steps',['Model','1 operation','2 operations','3+ operations'],rows,'lrrr')
+    rows=[]
     for cost in ['free','costly']:
         for priority in ['preferences_if_costless','financial_earliest']:
             for persona in PERSONAS:

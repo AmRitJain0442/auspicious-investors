@@ -168,6 +168,22 @@ def main():
     fig.suptitle('11 | Task validity and supplied-fact compliance',fontsize=13,fontweight='bold')
     fig.subplots_adjust(left=.30,right=.98,bottom=.20,top=.83)
     save(fig,'11_financial_compliance','Violation counts use valid outputs; missing/invalid responses are not treated as compliant. Supplied-return and reserve checks do not establish optimal portfolios or real-market forecasting accuracy.')
+    fig,ax=plt.subplots(figsize=(10,5.9));bins=['1','2','3+'];x=np.arange(3)
+    benchmark_ids=['validation-finqa-r38-20261024','validation-finqa-r35-20261024','validation-finqa-lite-20261024']
+    counts=[int(get('finqa_by_steps',field='n_items',dataset=benchmark_ids[0],reference_program_steps=b)) for b in bins]
+    for j,(dataset,(_,label,color)) in enumerate(zip(benchmark_ids,MODELS)):
+        ns=[int(get('finqa_by_steps',field='n_items',dataset=dataset,reference_program_steps=b)) for b in bins]
+        if ns!=counts:raise ValueError('Reference-length strata differ between model benchmark rosters')
+        values=[100*get('finqa_by_steps',field='execution_accuracy',dataset=dataset,reference_program_steps=b) for b in bins]
+        positions=x+(j-1)*.25;ax.bar(positions,values,width=.23,label=label,color=color)
+        for pos,v,b,n in zip(positions,values,bins,ns):
+            correct=int(get('finqa_by_steps',field='n_correct',dataset=dataset,reference_program_steps=b))
+            ax.text(pos,v+1.1,f'{correct}/{n}',ha='center',fontsize=8)
+    ax.set_xticks(x,[f'{b} operation'+('' if b=='1' else 's')+f'\n{n} items' for b,n in zip(bins,counts)])
+    ax.set_ylabel('Correct execution answers (%)');ax.set_ylim(0,110);ax.legend(frameon=False,fontsize=8,loc='upper right')
+    fig.suptitle('12 | FinQA by reference program length: exploratory breakdown',fontsize=13,fontweight='bold')
+    fig.subplots_adjust(left=.10,right=.98,bottom=.22,top=.82)
+    save(fig,'12_finqa_reference_length','Explicitly post-hoc description of the same public 200-item subset. Reference operation count is a coarse task descriptor, not validated cognitive difficulty; the 3+ group is small. Errors/invalid programs remain incorrect.')
     with PdfPages(out/'Research_Figures.pdf') as pdf:
         for _,fig in sorted(book):pdf.savefig(fig)
     figures.sort(key=lambda f:f['name'])
