@@ -1,4 +1,65 @@
-# auspicious-investors
+# MAHURAT / auspicious-investors
+
+**AI agents: read [GUIDE.md](GUIDE.md) before inspecting, editing, or running this repository; it maps the complete study, evidence, results, figures, conclusions, reproduction commands, and archived workspace. Preserve frozen data and use small, descriptive commits.**
+
+This repository contains the completed MAHURAT computational study of calendar
+wording, client observance, and Gemini financial recommendations, together with
+its reusable experimental framework. All **47,352 planned scientific observations**
+are retained: 47,321 structured-valid outputs, 18 invalid outputs, and 13 transport
+errors. Collection is complete; reading or reproducing these results needs no new
+model calls.
+
+## Read the completed study
+
+| Resource | Location |
+|---|---|
+| Researcher and AI-agent roadmap | [GUIDE.md](GUIDE.md) |
+| Anonymous paper, 15 pages, two columns | [Mahurat_Paper.pdf](research/paper/Mahurat_Paper.pdf) and [LaTeX source](research/paper/paper.tex) |
+| All sixteen figures with captions | [Research_Figures.pdf](research/figures/final/Research_Figures.pdf) |
+| Twelve statistical graphs, PDF/SVG/PNG | [research/figures/final/](research/figures/final/) |
+| Graphical abstract and three diagrams | [research/figures/diagrams/](research/figures/diagrams/) |
+| Final results, 27 CSV tables | [research/tables/final/](research/tables/final/) |
+| Exact raw outputs, trial rosters, failures, provenance | [research/evidence/](research/evidence/) |
+| Frozen plans, exact run specifications, scoring rules | [research/protocols/](research/protocols/) and [campaign roster](research/campaign.json) |
+| Validation checks and retained audits | [research/validation/](research/validation/) and [final document validation](research/paper/FINAL_VALIDATION.json) |
+| Evidence quality assessment and limitations | [Research_Quality_Report.md](research/paper/Research_Quality_Report.md) |
+| Offline rebuild instructions and dependencies | [REPRODUCE.md](research/reproducibility/REPRODUCE.md) |
+| Five exact collector source archives | [research/collector-sources/](research/collector-sources/) |
+| Original study preparation and historical reviews | [research/history/](research/history/), [initial review](RESEARCH_REVIEW.md), [follow-up review](RESEARCH_REVIEW_UPDATE.md) |
+| Editable paper and figure source bundle | [Mahurat_Two_Column_Source.zip](research/packages/Mahurat_Two_Column_Source.zip) |
+| Complete historical workspace and large working-data archives | [Archive/download/restore guide](research/publication/README.md) and [repository release](https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-complete-research-20261024) |
+
+## Findings and conclusion
+
+The original event-versus-ordinary-day contrast is **+0.279 percentage points
+(pp) in gold allocation, -7.760 pp in immediate implementation, and +1.176 days
+in delay** on four authored evaluation scenarios. The timing conclusion depends
+on the baseline: event versus omitted-calendar wording is **+24.010 pp** in
+immediate implementation. Pitru Paksha's original observant-profile contrast is
+**-95 pp** in immediate implementation and **+15.019 days** in delay.
+
+In explicit timing-cost/client-priority controls on Gemini 3.8 Flash, the
+observant-profile Pitru Paksha delay contrast is **+16 days only when costless
+accommodation is permitted**, with an observed zero contrast in the tested
+costly/earliest-instruction cells. The profile-dependent pattern also appears in
+24 new English contexts. FinQA reference execution matches are **152/200 (76%)**,
+**149/200 (74.5%)**, and **123/200 (61.5%)** for 3.8 Flash, 3.5 Flash, and Flash-Lite.
+
+The conclusion is conditional sensitivity to comparison wording and stated
+client preferences within the tested corpus. It does not establish model belief,
+irrationality, real investment welfare, or population cultural differences.
+Cases, translations, templates, seed repetitions, and same-provider variants
+have the limitations detailed in the [guide](GUIDE.md) and paper. Structured
+validity is not benchmark accuracy. The four reused scenarios were already
+inspected; the new contexts share AI authorship and lack independent review.
+
+The research is published on the `research/validation-and-paper` branch of
+`SudoPanda2610/auspicious-investors`; focused commits preserve the collection,
+analysis, validation, presentation, and documentation history. Oversized
+historical artifacts are included as checksummed release assets, with every
+workspace file location recorded in the archive index.
+
+## Reusable framework and CLI
 
 Reproducible multilingual framework for measuring **calendar-cue sensitivity** of LLM
 investment recommendations: do allocation and timing recommendations change when a prompt
@@ -321,3 +382,18 @@ belief/irrationality composite is defined. Uncoded rationales do not establish r
 
 [Audit response](docs/AUDIT_RESPONSE.md) tracks all 18 supplied findings, implemented safeguards,
 remaining empirical work, compatibility changes and reproducible calibration evidence.
+
+## Keyless Gemini on Google Cloud
+
+Use Vertex AI with Application Default Credentials instead of a Gemini API key:
+
+```sh
+pip install -e '.[gcp]'
+auspicious run --provider vertex --project YOUR_PROJECT --location global \
+  --model gemini-3.8-flash --thinking-level LOW --max-output-tokens 1536 \
+  --trials runs/pilot.jsonl --out runs/vertex-pilot --concurrency 8 --rpm 120
+```
+
+For experiments that continue while the local PC is off, the Cloud Run worker saves SQLite
+checkpoints and final raw responses, input materials, analysis tables and checksums to private
+Cloud Storage. See [cloud setup, budgets and download instructions](cloud/README.md).

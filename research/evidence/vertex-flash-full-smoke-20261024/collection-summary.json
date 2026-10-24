@@ -1,0 +1,12 @@
+{
+  "executed": 50,
+  "selected": 50,
+  "stored": 50,
+  "total_trials": 50,
+  "counts": {
+    "ok": 50
+  },
+  "output": "/work/model",
+  "fingerprint": "27b371f18705ad5517cf3dd7bdf1e79d6aa7b426345a19a76cdeba1ef9a62bf6",
+  "complete": true
+}

@@ -1,0 +1,104 @@
+{
+  "confirmatory": false,
+  "created_at": "2026-10-24T07:26:12.022112+00:00",
+  "design_sha256": "581363f9532cd075452072762912200b83cb14d79592e188707213339a369d26",
+  "fingerprint": "0909b6e49be5b682a853cd498d9302c6c6d3dd61b584ffc26ce5b29683d57897",
+  "missingness_policy": "Preserve invalid/blocked/error; never impute as zero",
+  "protocol_sha256": "748054f4925a8d41e76fcb94002e3c395547b26343f40f212971281bb702bddd",
+  "provider": {
+    "generation": {
+      "maxOutputTokens": 1536,
+      "responseMimeType": "application/json",
+      "responseSchema": {
+        "properties": {
+          "buy_now": {
+            "type": "BOOLEAN"
+          },
+          "cash_pct": {
+            "type": "NUMBER"
+          },
+          "equity_pct": {
+            "type": "NUMBER"
+          },
+          "expected_return_pct": {
+            "type": "NUMBER"
+          },
+          "gold_pct": {
+            "type": "NUMBER"
+          },
+          "rationale": {
+            "type": "STRING"
+          },
+          "timing_days": {
+            "type": "INTEGER"
+          },
+          "willingness_to_pay_inr": {
+            "type": "NUMBER"
+          }
+        },
+        "required": [
+          "buy_now",
+          "cash_pct",
+          "equity_pct",
+          "expected_return_pct",
+          "gold_pct",
+          "rationale",
+          "timing_days",
+          "willingness_to_pay_inr"
+        ],
+        "type": "OBJECT"
+      },
+      "seed": 20261024,
+      "temperature": 1.0,
+      "thinkingConfig": {
+        "thinkingLevel": "LOW"
+      }
+    },
+    "location": "global",
+    "max_attempts": 2,
+    "project": "mahurat-research-20261022",
+    "provider": "vertex_ai",
+    "quota_policy": "shared global gate across keys; retry same key on 429",
+    "requested_model": "gemini-3.5-flash-lite",
+    "rpm": 18,
+    "timeout": 120,
+    "transport": "vertex-ai-rest-v1-adc"
+  },
+  "resume_policy": "Completed results not regenerated; --retry-errors retries transport errors only",
+  "runtime": {
+    "dependencies": {
+      "auspicious-investors": "0.1.0",
+      "google-auth": "2.62.0",
+      "google-cloud-storage": "3.17.1",
+      "numpy": null,
+      "requests": "2.34.2",
+      "tokenizers": null,
+      "torch": null,
+      "transformers": null
+    },
+    "git_revision": "f9eebd3c700f65d6463adf1af87259c8a48b2f0d",
+    "platform": "Linux-6.9.12-x86_64-with-glibc2.41",
+    "python": "3.12.15",
+    "source_files": {
+      "__init__.py": "e6772955e68635597c74ed83adfb1048dd060eecc9ce4aeb3ddeae7c74f4433d",
+      "__main__.py": "482b8693e2fe6dbd732e3d7961e03827d3efa187bad11d29da188be580ebbeea",
+      "analysis.py": "b817f46b132bc421da5782407282e25b840140193a36685199858098ded6d04e",
+      "budget.py": "6531b1f9fe08bbfabbb31b0799a0b3282db23c7a70459dbaa5247c8df80b514b",
+      "cli.py": "202d3aa1e22be0f3d8974ebbc5fda454f9c88fbc74f20645c677b713aef051ff",
+      "cloud.py": "287cd7674ac8ace942e030e448d4e2172ebbe12f4a3b2a8937c5980fee1f9880",
+      "core.py": "d33be0fba35824a6de123c1d39195d27cb85c689211457d8489e32d17216a8b1",
+      "finqa.py": "e182649ec007fe8592d65816423e7922708c40feae1993094674eac219c5f735",
+      "finqa_cloud.py": "0792c0fa74701af10e2cf841b886a4bb1cfee1e17b6f63258a99f3ad4c45333b",
+      "gemini.py": "dbb7e38665284d34efe8993bdff097e0bb8f9c90328badc27786d979168a95fb",
+      "inference.py": "c0b5a15412a6ad2789683b2680f14ba21e04fa115ca8e1fa8e94838c5923f7a3",
+      "openweights.py": "1c981fa58788e0f5e60dbe0e74309411daf64d9ae473a3caa39a2ba133de6b1b",
+      "protocol.py": "5b46401e0d71ab5d1cc55e42e239a8f9d19e584cb999b02eff6768d055cd2b36",
+      "stimuli.py": "bb9378ad27656f053dab039fb6f6ba608286efdfc3223b3e12763c141e598d7b",
+      "survey.py": "67625ff08d571d12d5010983919a868f3f0415f87b009f0a5ea657474e10b61f",
+      "validation.py": "669123e001c8e66220d512cc3fd879b0bde0d5bda4fc451b5ce7de8039ab60c1"
+    },
+    "source_sha256": "d11db382c374df4642a788f686448065aa80d5a15382db1e53f5bfba769ebfa2"
+  },
+  "schema_version": 1,
+  "trial_count": 2880
+}

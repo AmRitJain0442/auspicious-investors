@@ -1,0 +1,39 @@
+{
+  "audited_at_utc": "2026-10-24T11:29:30.579908+00:00",
+  "summaries": [
+    {
+      "run_id": "validation-finqa-r38-20261024",
+      "records": 200,
+      "primary_correct": 152,
+      "official_correct": 152,
+      "execution_disagreements": 0,
+      "credit_disagreements": 0
+    },
+    {
+      "run_id": "validation-finqa-r35-20261024",
+      "records": 200,
+      "primary_correct": 149,
+      "official_correct": 149,
+      "execution_disagreements": 0,
+      "credit_disagreements": 0
+    },
+    {
+      "run_id": "validation-finqa-lite-20261024",
+      "records": 200,
+      "primary_correct": 123,
+      "official_correct": 123,
+      "execution_disagreements": 0,
+      "credit_disagreements": 0
+    }
+  ],
+  "official_evaluator_sha256": "845cd131cab843eceff256cf6d392978cc470a7da4a80107beb56027fdca5c13",
+  "primary_scorer_sha256": "e182649ec007fe8592d65816423e7922708c40feae1993094674eac219c5f735",
+  "audit_script_sha256": "f8b95c21b5a4774c2d91aa9e867493ae0c0b615c99201bb22c825382fff7acd4",
+  "input_compressed_records_sha256": {
+    "validation-finqa-r38-20261024": "04c05b2d170ae0dd90de7cbbf52f49083a24f4e8a367a755cb8e75d7c08988e5",
+    "validation-finqa-r35-20261024": "b9f2090faac5bde283d88e31ce469ed8480a7d82c26ba590eed6d45bc6494a42",
+    "validation-finqa-lite-20261024": "507d7972ad3b658f8f2b8a5c0c5c986170e70e239242c1ad42651567579f2c7c"
+  },
+  "items_sha256": "5bf55dc067c21c5e65c3b50c10c74d61b34f334961108fed0125ee5e700508fd",
+  "scope": "Literal official tokenization/execution of all 600 predictions; primary bounded-DSL metric unchanged. This is not symbolic program equivalence or full-test leaderboard scoring."
+}

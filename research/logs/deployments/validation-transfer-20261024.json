@@ -1,0 +1,70 @@
+﻿{
+  "apiVersion": "run.googleapis.com/v1",
+  "kind": "Execution",
+  "metadata": {
+    "annotations": {
+      "run.googleapis.com/client-name": "gcloud",
+      "run.googleapis.com/client-version": "575.0.0",
+      "run.googleapis.com/creator": "project.anubis.labs@gmail.com",
+      "run.googleapis.com/execution-environment": "gen2",
+      "run.googleapis.com/lastModifier": "project.anubis.labs@gmail.com",
+      "run.googleapis.com/operation-id": "631e8c04-f521-48fb-97e0-d1024dd3c33d"
+    },
+    "creationTimestamp": "2026-10-24T08:12:22.480150Z",
+    "generation": 1,
+    "labels": {
+      "client.knative.dev/nonce": "hip_noz_yel",
+      "cloud.googleapis.com/location": "us-central1",
+      "run.googleapis.com/job": "mahurat-v-transfer",
+      "run.googleapis.com/jobGeneration": "1",
+      "run.googleapis.com/jobResourceVersion": "1792829532791390",
+      "run.googleapis.com/jobUid": "ee2662ec-d6c3-4049-96bc-6163604f8e95"
+    },
+    "name": "mahurat-v-transfer-ml67q",
+    "namespace": "586208933285",
+    "ownerReferences": [
+      {
+        "apiVersion": "serving.knative.dev/v1",
+        "blockOwnerDeletion": true,
+        "controller": true,
+        "kind": "Job",
+        "name": "mahurat-v-transfer",
+        "uid": "ee2662ec-d6c3-4049-96bc-6163604f8e95"
+      }
+    ],
+    "resourceVersion": "AAZekagFuRY",
+    "selfLink": "/apis/run.googleapis.com/v1/namespaces/586208933285/executions/mahurat-v-transfer-ml67q",
+    "uid": "f8923993-2803-49e8-8151-0475826425df"
+  },
+  "spec": {
+    "parallelism": 1,
+    "taskCount": 1,
+    "template": {
+      "spec": {
+        "containers": [
+          {
+            "args": [
+              "--bucket",
+              "mahurat-research-20261022-results",
+              "--run-id",
+              "validation-transfer-20261024"
+            ],
+            "image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:635c2ed7332c40030dc983234f086f4c5173d097c82f264555a08b8b05add674",
+            "resources": {
+              "limits": {
+                "cpu": "2",
+                "memory": "8Gi"
+              }
+            }
+          }
+        ],
+        "maxRetries": 0,
+        "serviceAccountName": "mahurat-runner@mahurat-research-20261022.iam.gserviceaccount.com",
+        "timeoutSeconds": "43200"
+      }
+    }
+  },
+  "status": {
+    "logUri": "https://console.cloud.google.com/logs/viewer?project=mahurat-research-20261022&advancedFilter=resource.type%3D%22cloud_run_job%22%0Aresource.labels.job_name%3D%22mahurat-v-transfer%22%0Aresource.labels.location%3D%22us-central1%22%0Alabels.%22run.googleapis.com/execution_name%22%3D%22mahurat-v-transfer-ml67q%22"
+  }
+}

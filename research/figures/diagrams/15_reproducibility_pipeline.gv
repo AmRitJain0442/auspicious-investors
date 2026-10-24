@@ -1,0 +1,25 @@
+digraph research_pipeline {
+	graph [bgcolor=white fontname="DejaVu Sans" fontsize=9 nodesep=.24 pad=.12 rankdir=LR ranksep=.22 splines=ortho]
+	node [color="#939CA3" fillcolor=white fontname="DejaVu Sans" fontsize=9 margin=".10,.10" penwidth=.6 shape=box style=solid]
+	edge [arrowsize=.65 color="#626A71" penwidth=.65]
+	plan [label="Frozen plan
+Trial roster"]
+	worker [label="Hosted calls
+Pinned source"]
+	raw [label="Raw outputs
+All statuses"]
+	verify [label="Verify hashes
+Roster audits"]
+	score [label="Match + score
+CSV + trace"]
+	report [label="Report
+Figures + LaTeX"]
+	plan -> worker
+	worker -> raw
+	raw -> verify
+	verify -> score
+	score -> report
+	finqa [label="Pinned FinQA evaluator
+Execution checks"]
+	finqa -> score
+}

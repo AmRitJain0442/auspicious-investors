@@ -1,0 +1,10 @@
+{
+  "trials": 28800,
+  "max_attempts_per_trial": 2,
+  "conservative_input_tokens_per_attempt": 240616344,
+  "max_output_tokens_per_attempt": 44236800,
+  "model_cost_upper_bound_usd": 692.700516,
+  "model_budget_usd": 1000,
+  "pricing_source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing (verified 2026-10-24; introductory global Standard PayGo prices through 2026-12-31)",
+  "note": "Planning bound at the recorded prices; excludes cloud infrastructure and tax."
+}

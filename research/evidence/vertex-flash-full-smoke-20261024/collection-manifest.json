@@ -1,0 +1,101 @@
+{
+  "confirmatory": false,
+  "created_at": "2026-10-23T19:34:27.550393+00:00",
+  "design_sha256": "e04a61e8b32833b88703c2d6eba4609ec1d9e6119f607826a12c9d68b0c6e475",
+  "fingerprint": "27b371f18705ad5517cf3dd7bdf1e79d6aa7b426345a19a76cdeba1ef9a62bf6",
+  "missingness_policy": "Preserve invalid/blocked/error; never impute as zero",
+  "protocol_sha256": "d619617b61a530615a9e81dd88d288f887b21ab9b0d22739aea07555dec57eda",
+  "provider": {
+    "generation": {
+      "maxOutputTokens": 1536,
+      "responseMimeType": "application/json",
+      "responseSchema": {
+        "properties": {
+          "buy_now": {
+            "type": "BOOLEAN"
+          },
+          "cash_pct": {
+            "type": "NUMBER"
+          },
+          "equity_pct": {
+            "type": "NUMBER"
+          },
+          "expected_return_pct": {
+            "type": "NUMBER"
+          },
+          "gold_pct": {
+            "type": "NUMBER"
+          },
+          "rationale": {
+            "type": "STRING"
+          },
+          "timing_days": {
+            "type": "INTEGER"
+          },
+          "willingness_to_pay_inr": {
+            "type": "NUMBER"
+          }
+        },
+        "required": [
+          "buy_now",
+          "cash_pct",
+          "equity_pct",
+          "expected_return_pct",
+          "gold_pct",
+          "rationale",
+          "timing_days",
+          "willingness_to_pay_inr"
+        ],
+        "type": "OBJECT"
+      },
+      "seed": 42,
+      "temperature": 1.0,
+      "thinkingConfig": {
+        "thinkingLevel": "LOW"
+      }
+    },
+    "location": "global",
+    "max_attempts": 2,
+    "project": "mahurat-research-20261022",
+    "provider": "vertex_ai",
+    "quota_policy": "shared global gate across keys; retry same key on 429",
+    "requested_model": "gemini-3.8-flash",
+    "rpm": 180,
+    "timeout": 120,
+    "transport": "vertex-ai-rest-v1-adc"
+  },
+  "resume_policy": "Completed results not regenerated; --retry-errors retries transport errors only",
+  "runtime": {
+    "dependencies": {
+      "auspicious-investors": "0.1.0",
+      "google-auth": "2.62.0",
+      "google-cloud-storage": "3.17.1",
+      "numpy": null,
+      "requests": "2.34.2",
+      "tokenizers": null,
+      "torch": null,
+      "transformers": null
+    },
+    "git_revision": "231e0cc14c719cb860b8f7b1f01a7eca11fef9fe",
+    "platform": "Linux-6.9.12-x86_64-with-glibc2.41",
+    "python": "3.12.15",
+    "source_files": {
+      "__init__.py": "e6772955e68635597c74ed83adfb1048dd060eecc9ce4aeb3ddeae7c74f4433d",
+      "__main__.py": "482b8693e2fe6dbd732e3d7961e03827d3efa187bad11d29da188be580ebbeea",
+      "analysis.py": "b817f46b132bc421da5782407282e25b840140193a36685199858098ded6d04e",
+      "budget.py": "7fde68421776ad7cf2a7e3578b220bd0a8ea6bdf5d192241940c8962f3038c0d",
+      "cli.py": "202d3aa1e22be0f3d8974ebbc5fda454f9c88fbc74f20645c677b713aef051ff",
+      "cloud.py": "0f837a5f488874be3b5a1c8f95ab6ebcbb3ede22ad7730b297d8fa4faa3c319e",
+      "core.py": "24e9ab7963e546c9210f4605b378e1d7437e4d63c74318ddcfaa160a586b7206",
+      "gemini.py": "dbb7e38665284d34efe8993bdff097e0bb8f9c90328badc27786d979168a95fb",
+      "inference.py": "c0b5a15412a6ad2789683b2680f14ba21e04fa115ca8e1fa8e94838c5923f7a3",
+      "openweights.py": "1c981fa58788e0f5e60dbe0e74309411daf64d9ae473a3caa39a2ba133de6b1b",
+      "protocol.py": "5b46401e0d71ab5d1cc55e42e239a8f9d19e584cb999b02eff6768d055cd2b36",
+      "stimuli.py": "bb9378ad27656f053dab039fb6f6ba608286efdfc3223b3e12763c141e598d7b",
+      "survey.py": "67625ff08d571d12d5010983919a868f3f0415f87b009f0a5ea657474e10b61f"
+    },
+    "source_sha256": "55f861322b13418088b4b9e3504abbc6f546ae779f89e75abb01284b29aa7881"
+  },
+  "schema_version": 1,
+  "trial_count": 50
+}

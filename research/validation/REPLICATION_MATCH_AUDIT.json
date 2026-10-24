@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "input_compressed_records_sha256": {
+    "validation-rep-r38-20261024": "2dbca46da58d10103100604b4d31fda00e9321db7e258c5c1a90f5812b351fbb",
+    "validation-rep-r35-20261024": "a5dfb4e53f69bebf8f418c6a673ce5ed09123f70545922774ed7217e8c57faa9",
+    "validation-rep-lite-20261024": "c072082260fd7196066517fe572443c2028e6fc61c6d92d4efc7f54b6ea86c10"
+  },
+  "checks": [
+    {
+      "reference": "r38",
+      "target": "r35",
+      "complete_identical_prompt_pair_matches": 1428
+    },
+    {
+      "reference": "r38",
+      "target": "lite",
+      "complete_identical_prompt_pair_matches": 1437
+    }
+  ],
+  "analysis_script_sha256": "0ab7989e3f6bc6d26d49abe8b5ca26165c98707a1304903ed49a80c2fa679ac0",
+  "scope": "Finished replication datasets only; exact prompt/economics/task matching across requested model variants. No behavioral effects or full-campaign final tables exported."
+}

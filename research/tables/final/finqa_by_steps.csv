@@ -1,0 +1,10 @@
+dataset,reference_program_steps,n_items,n_correct,n_execution_valid,execution_accuracy,scope
+validation-finqa-r38-20261024,1,117,97,117,0.8290598290598291,Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test
+validation-finqa-r38-20261024,2,65,50,65,0.7692307692307693,Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test
+validation-finqa-r38-20261024,3+,18,5,18,0.2777777777777778,Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test
+validation-finqa-r35-20261024,1,117,94,114,0.8034188034188035,Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test
+validation-finqa-r35-20261024,2,65,51,65,0.7846153846153846,Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test
+validation-finqa-r35-20261024,3+,18,4,16,0.2222222222222222,Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test
+validation-finqa-lite-20261024,1,117,82,105,0.7008547008547008,Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test
+validation-finqa-lite-20261024,2,65,40,57,0.6153846153846154,Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test
+validation-finqa-lite-20261024,3+,18,1,9,0.05555555555555555,Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test

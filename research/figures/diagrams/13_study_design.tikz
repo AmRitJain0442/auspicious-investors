@@ -1,0 +1,20 @@
+\begin{tikzpicture}[font=\sffamily\footnotesize,>=Stealth,
+ box/.style={draw=black!45,fill=white,line width=.5pt,align=left,
+ text width=3.35cm,inner sep=8pt,minimum height=2.05cm},
+ arrow/.style={->,draw=black!65,line width=.6pt}]
+\node[box] (task) at (0,0) {\textbf{Construct tasks}\\[3pt]
+ Economic facts fixed\\Calendar and profile\\Language, role, template};
+\node[box,text width=3.0cm] (pair) at (4.25,0) {\textbf{Match comparisons}\\[3pt]
+ Event versus baseline\\Same task and facts\\Requested replicates};
+\node[box,text width=3.0cm] (model) at (8.3,0) {\textbf{Collect outputs}\\[3pt]
+ Gemini Flash variants\\Raw text, metadata\\Invalids and errors};
+\node[box,text width=3.25cm] (score) at (12.5,0) {\textbf{Score and aggregate}\\[3pt]
+ Allocation and timing\\Equal scenario weights\\Trace values to tables};
+\draw[arrow] (task) -- (pair);
+\draw[arrow] (pair) -- (model);
+\draw[arrow] (model) -- (score);
+\node[align=left,font=\sffamily\footnotesize,anchor=north west,text width=16.1cm]
+ at (-1.95,-1.45) {Cost $\times$ client-priority controls: 3.8 Flash only.\quad
+ FinQA: separate program-execution assessment.\\
+ Matched prompts share economic facts; repeated outputs do not create independent situations.};
+\end{tikzpicture}

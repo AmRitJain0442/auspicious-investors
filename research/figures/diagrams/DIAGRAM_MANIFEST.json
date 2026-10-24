@@ -1,0 +1,51 @@
+{
+  "analysis_manifest_sha256": "8b1858ad01b072c2ecd0465d41bd4b363cc465cabce3b29670298037801339aa",
+  "generator_sha256": "715913fd936da5ba63aa447be3ef7a08227a94f7f3c30d4bc399a22c895f34a7",
+  "numeric_figure_manifest_sha256": "c48855e5124b9d0d29e012daa50a26dfe930d110817ab921ad765c8f524360ad",
+  "diagrams": [
+    {
+      "name": "00_graphical_abstract"
+    },
+    {
+      "name": "13_study_design"
+    },
+    {
+      "name": "14_baseline_comparison"
+    },
+    {
+      "name": "15_reproducibility_pipeline"
+    }
+  ],
+  "figure_book_pages": 16,
+  "figure_book_sha256": "4c434cef841449bd4398a2ac78eb2b1fa7d21eb075d4cde3dee24f2f6bc14612",
+  "versions": {
+    "SciencePlots": "2.2.2",
+    "seaborn": "0.13.2",
+    "svgwrite": "1.4.3",
+    "CairoSVG": "2.9.1",
+    "graphviz": "0.21",
+    "PyMuPDF": "2.0"
+  },
+  "graphviz_runtime": "dot - graphviz version 2.43.0 (0)",
+  "files": {
+    "00_graphical_abstract.pdf": "dc6aa07335551bba97a496d90ddd10031bf07e88dba7c1aba251b3c102a27b3c",
+    "00_graphical_abstract.png": "901a447b3ff128046d939dc06ea3c1eb8934264ef0cddf205e0c7c98b7b54b96",
+    "00_graphical_abstract.svg": "414a8610428a1f405e7aa6b07f6bbbcf4a6fe9f168df685764c17a76052b6dd6",
+    "13_study_design.pdf": "fdd27bfa953645be8c276383c170b3106fa93fdd93607ead2b361dd6219f0fa0",
+    "13_study_design.png": "9748da709f7ec59922b7424aa924a9f93efff3bb28d371dc0b39fc999489bda1",
+    "13_study_design.svg": "18ad66e5f8e5ae8a3a4821ab594b4d95ac64ad4b948624d406501da75e6be0d2",
+    "13_study_design.tex": "a2981d84529ccf44fd32f783d02db0ef621743a211b52ff0fc890cfe76f93f1b",
+    "13_study_design.tikz": "d0180bc25d4843fbc87a3c6a5df69508e328608268bf3d8acf1b435f9bded322",
+    "14_baseline_comparison.dat": "30b293563059378c16a4f603d782c7f50428ca322c10eb7cbdee6d5ebb4f767d",
+    "14_baseline_comparison.pdf": "f658bd179051df84db9caeb05e1dc84c3deb40fbe65bed18b4ffeb10ea156b40",
+    "14_baseline_comparison.png": "21fa2cb73e824f0650abcca3ad4ed45d11611f75518922285915ee018d1676ac",
+    "14_baseline_comparison.svg": "2fe1227936893d971dcde584636191de8d61ef7c325bf1d6464d337b039ed68f",
+    "14_baseline_comparison.tex": "d8cacd9700cd5008ec5ee60489c91a69529d9dcabdeee47081e5aed637039007",
+    "14_baseline_comparison.tikz": "47ce020434f47bd53b948cb0e3159bf8077aa83a28c1d26c6a37d7e9d0764061",
+    "15_reproducibility_pipeline.gv": "a3964f0a7adae25bb3b7a4066ac11ed134c2fd0d5d1f6af1ac6d13a85fb303c6",
+    "15_reproducibility_pipeline.pdf": "02b6e9c9d0a4946d2975b670e5c1ca078f49121e893ac07183aa4981c81ca2c6",
+    "15_reproducibility_pipeline.png": "fed2ce611888efdd158624abd4bc18a13da9c268b4bf5763df58c64cb9317acf",
+    "15_reproducibility_pipeline.svg": "f6bd0fd154be0b326de029b5329efef32dbd0a644b36bd179bd8acf4888ae87f",
+    "VISUAL_DATA_TRACE.json": "d4a48d7d9d68a5d6bd788bec2c158f3a16347d16f7541c21a9a7ace276ac3bcc"
+  }
+}

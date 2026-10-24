@@ -1,0 +1,30 @@
+{
+  "run_id": "vertex-flash-smoke-20261023",
+  "planned_trials": 10,
+  "recorded_trials": 10,
+  "roster_complete": true,
+  "counts": {
+    "ok": 10
+  },
+  "schema_valid_fraction_of_recorded": 1.0,
+  "raw_records_sha256": "d3f50f1ee62a47b0ae2374176545a7b248e8f98487bb562f79fad55bd8cb1ca6",
+  "compressed_records_sha256": "bea89d3af2fd279415a42183b9c517a602cd61ea17b9624129a9a58c8536466a",
+  "original_roster_sha256": "acb619a520172c71cfc73da718c526158dd79bfa77f047483d3d40637bb7101c",
+  "compressed_roster_sha256": "6300c96c3fc5375379157245ce48a2ba0e7961e783d742476eabc6578d33a5f7",
+  "collector_revisions": {
+    "None": 10
+  },
+  "observed_model_versions": {
+    "gemini-3.8-flash": 10
+  },
+  "usage_recorded": {
+    "promptTokenCount": 9307,
+    "candidatesTokenCount": 1621,
+    "thoughtsTokenCount": 0,
+    "totalTokenCount": 10928
+  },
+  "latest_request_started_at": "2026-10-23T17:44:26.630683+00:00",
+  "original_roster_verified": true,
+  "scope": "Complete collection",
+  "archived_at_utc": "2026-10-24T07:11:48.488464+00:00"
+}

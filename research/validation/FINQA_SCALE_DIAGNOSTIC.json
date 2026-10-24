@@ -1,0 +1,11 @@
+{
+  "analysis_script_sha256": "60735680058ea4c088d38d16c9fc0d449f38c77dcb1ab3b854048dc6537f8e08",
+  "table_sha256": "6aaff6f1aa6d9e4e21b3aae81f4cdb9a0f0fa372f7cb492e204be49d9a5da72b",
+  "counts": {
+    "validation-finqa-r38-20261024": 5,
+    "validation-finqa-r35-20261024": 5,
+    "validation-finqa-lite-20261024": 10
+  },
+  "primary_correct_totals_unchanged": true,
+  "scope": "Post-hoc numerical representation candidates; no adjusted score or semantic-correctness claim."
+}

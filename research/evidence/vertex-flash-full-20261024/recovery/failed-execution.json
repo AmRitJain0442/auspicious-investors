@@ -1,0 +1,100 @@
+﻿{
+  "apiVersion": "run.googleapis.com/v1",
+  "kind": "Execution",
+  "metadata": {
+    "annotations": {
+      "run.googleapis.com/client-name": "gcloud",
+      "run.googleapis.com/client-version": "575.0.0",
+      "run.googleapis.com/creator": "project.anubis.labs@gmail.com",
+      "run.googleapis.com/execution-environment": "gen2",
+      "run.googleapis.com/lastModifier": "project.anubis.labs@gmail.com",
+      "run.googleapis.com/operation-id": "44266358-23e7-4d25-9691-e48f6a8cb53a"
+    },
+    "creationTimestamp": "2026-10-23T19:38:30.109787Z",
+    "generation": 1,
+    "labels": {
+      "client.knative.dev/nonce": "gex_tap_wic",
+      "cloud.googleapis.com/location": "us-central1",
+      "run.googleapis.com/job": "mahurat-full-study",
+      "run.googleapis.com/jobGeneration": "2",
+      "run.googleapis.com/jobResourceVersion": "1792783959655689",
+      "run.googleapis.com/jobUid": "66a0c2cf-1174-450a-a456-38650f531a62"
+    },
+    "name": "mahurat-full-study-mldfq",
+    "namespace": "586208933285",
+    "ownerReferences": [
+      {
+        "apiVersion": "serving.knative.dev/v1",
+        "blockOwnerDeletion": true,
+        "controller": true,
+        "kind": "Job",
+        "name": "mahurat-full-study",
+        "uid": "66a0c2cf-1174-450a-a456-38650f531a62"
+      }
+    ],
+    "resourceVersion": "AAZeis0HCNE",
+    "selfLink": "/apis/run.googleapis.com/v1/namespaces/586208933285/executions/mahurat-full-study-mldfq",
+    "uid": "7ec563f5-e551-4858-9ba4-e68a5a8271b2"
+  },
+  "spec": {
+    "parallelism": 1,
+    "taskCount": 1,
+    "template": {
+      "spec": {
+        "containers": [
+          {
+            "args": [
+              "--bucket",
+              "mahurat-research-20261022-results",
+              "--run-id",
+              "vertex-flash-full-20261024"
+            ],
+            "image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:2eb9b55c320e2a1718883ba93142d48ca99dfb2e30e163ef526f7f137136b00c",
+            "resources": {
+              "limits": {
+                "cpu": "2",
+                "memory": "4Gi"
+              }
+            }
+          }
+        ],
+        "maxRetries": 0,
+        "serviceAccountName": "mahurat-runner@mahurat-research-20261022.iam.gserviceaccount.com",
+        "timeoutSeconds": "43200"
+      }
+    }
+  },
+  "status": {
+    "completionTime": "2026-10-24T00:01:26.320884Z",
+    "conditions": [
+      {
+        "lastTransitionTime": "2026-10-24T00:01:26.320884Z",
+        "message": "Task mahurat-full-study-mldfq-task0 failed with exit code: 0 and message: The configured memory limit was reached.",
+        "status": "False",
+        "type": "Completed"
+      },
+      {
+        "lastTransitionTime": "2026-10-23T19:38:31.039397Z",
+        "message": "Provisioned imported containers.",
+        "status": "True",
+        "type": "ResourcesAvailable"
+      },
+      {
+        "lastTransitionTime": "2026-10-23T19:39:27.610972Z",
+        "message": "Started deployed execution in 56.57s.",
+        "status": "True",
+        "type": "Started"
+      },
+      {
+        "lastTransitionTime": "2026-10-23T19:38:30.914383Z",
+        "message": "Imported container image.",
+        "status": "True",
+        "type": "ContainerReady"
+      }
+    ],
+    "failedCount": 1,
+    "logUri": "https://console.cloud.google.com/logs/viewer?project=mahurat-research-20261022&advancedFilter=resource.type%3D%22cloud_run_job%22%0Aresource.labels.job_name%3D%22mahurat-full-study%22%0Aresource.labels.location%3D%22us-central1%22%0Alabels.%22run.googleapis.com/execution_name%22%3D%22mahurat-full-study-mldfq%22",
+    "observedGeneration": 1,
+    "startTime": "2026-10-23T19:38:41.661263Z"
+  }
+}

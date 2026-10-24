@@ -1,0 +1,32 @@
+﻿[
+    {
+        "run_id":  "check-validation-finqa-r38-20261024-v2",
+        "source_revision":  "fb7744249b09156413043aecc224f3e77602a4b2",
+        "spec_sha256":  "c5bc8dd0e1c42757e23a46ea7955a72fa7650eed2b8b671a1b1def914eaa01b5",
+        "recorded":  2,
+        "state":  "completed",
+        "archive_checksums_verified":  true,
+        "execution":  "mahurat-check-finqa-r38-v2-z8j5g",
+        "scientific_accuracy_not_a_launch_criterion":  true
+    },
+    {
+        "run_id":  "check-validation-finqa-r35-20261024-v2",
+        "source_revision":  "fb7744249b09156413043aecc224f3e77602a4b2",
+        "spec_sha256":  "4736d7ffbc34679a94429aa4d5e8b69d4f348de5c9456f17eab8a60d89a4e9c1",
+        "recorded":  2,
+        "state":  "completed",
+        "archive_checksums_verified":  true,
+        "execution":  "mahurat-check-finqa-r35-v2-nllfr",
+        "scientific_accuracy_not_a_launch_criterion":  true
+    },
+    {
+        "run_id":  "check-validation-finqa-lite-20261024-v2",
+        "source_revision":  "fb7744249b09156413043aecc224f3e77602a4b2",
+        "spec_sha256":  "b50fa7b53e792e31ef281b5f9120db279425be1f9675753e393528748a511a70",
+        "recorded":  2,
+        "state":  "completed",
+        "archive_checksums_verified":  true,
+        "execution":  "mahurat-check-finqa-lite-v2-jdnxz",
+        "scientific_accuracy_not_a_launch_criterion":  true
+    }
+]

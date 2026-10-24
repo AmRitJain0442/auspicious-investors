@@ -1,0 +1,77 @@
+{
+  "scope": "Exact original preparation files; large JSONL stored losslessly as gzip. No new trials or results.",
+  "files": [
+    {
+      "original_name": "build-submission.json",
+      "original_bytes": 2002,
+      "original_sha256": "67cf998db2de1be9ce47a5ead749c4c9aa34fad4281d59bc4d083e89ba361983",
+      "stored_name": "build-submission.json",
+      "stored_bytes": 2002,
+      "stored_sha256": "67cf998db2de1be9ce47a5ead749c4c9aa34fad4281d59bc4d083e89ba361983"
+    },
+    {
+      "original_name": "full-run.json",
+      "original_bytes": 3573,
+      "original_sha256": "25a98c3e4b947d92a8e95aeefec0a312a249f2f66bb450a64097c8dfc8e53112",
+      "stored_name": "full-run.json",
+      "stored_bytes": 3573,
+      "stored_sha256": "25a98c3e4b947d92a8e95aeefec0a312a249f2f66bb450a64097c8dfc8e53112"
+    },
+    {
+      "original_name": "full-run.template.json",
+      "original_bytes": 3340,
+      "original_sha256": "809402aab9e94439ca0c5b5a365c64d671ead34b3a6be6b5b759d619abf5d199",
+      "stored_name": "full-run.template.json",
+      "stored_bytes": 3340,
+      "stored_sha256": "809402aab9e94439ca0c5b5a365c64d671ead34b3a6be6b5b759d619abf5d199"
+    },
+    {
+      "original_name": "full-trials.jsonl",
+      "original_bytes": 233987544,
+      "original_sha256": "7bd2fdc4859c6a07f32146e9c3171565af17b00d2aae51bd0848e420e27c6d92",
+      "stored_name": "full-trials.jsonl.gz",
+      "stored_bytes": 37423573,
+      "stored_sha256": "8f54b3e52bdfcdff8748d4cae52f2cbd475dbffa70742043b9bca1c3c8daf231"
+    },
+    {
+      "original_name": "full-trials.jsonl.review.json",
+      "original_bytes": 164003,
+      "original_sha256": "f08c556764ff24e877a5ed05a292c89883231a8bc68d2b056c4a71b4f7c58bc9",
+      "stored_name": "full-trials.jsonl.review.json",
+      "stored_bytes": 164003,
+      "stored_sha256": "f08c556764ff24e877a5ed05a292c89883231a8bc68d2b056c4a71b4f7c58bc9"
+    },
+    {
+      "original_name": "local-cost-plan.json",
+      "original_bytes": 502,
+      "original_sha256": "65a2bd71e6594b147e13013a45c0abf1f473001952277ceac7d4c681bb848e86",
+      "stored_name": "local-cost-plan.json",
+      "stored_bytes": 502,
+      "stored_sha256": "65a2bd71e6594b147e13013a45c0abf1f473001952277ceac7d4c681bb848e86"
+    },
+    {
+      "original_name": "local-design-summary.json",
+      "original_bytes": 1143,
+      "original_sha256": "14818f58cb6f959262dcbd7df532d91294eae5858c334b7cbc476e48ce13e2be",
+      "stored_name": "local-design-summary.json",
+      "stored_bytes": 1143,
+      "stored_sha256": "14818f58cb6f959262dcbd7df532d91294eae5858c334b7cbc476e48ce13e2be"
+    },
+    {
+      "original_name": "smoke-run.json",
+      "original_bytes": 1393,
+      "original_sha256": "8aa24762c0bbd9403c9e3bc0f8c338476a757471ae7101572217c03498c83802",
+      "stored_name": "smoke-run.json",
+      "stored_bytes": 1393,
+      "stored_sha256": "8aa24762c0bbd9403c9e3bc0f8c338476a757471ae7101572217c03498c83802"
+    },
+    {
+      "original_name": "smoke-run.template.json",
+      "original_bytes": 1160,
+      "original_sha256": "9a8a41dff0933ec1de30e39c9c38cd299e32dad159a0c9721016b953ed2b0679",
+      "stored_name": "smoke-run.template.json",
+      "stored_bytes": 1160,
+      "stored_sha256": "9a8a41dff0933ec1de30e39c9c38cd299e32dad159a0c9721016b953ed2b0679"
+    }
+  ]
+}

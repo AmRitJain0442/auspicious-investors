@@ -1,0 +1,13 @@
+scenario,split,capital_inr,cash_annual_volatility_pct,cash_expected_annual_pct,equity_annual_volatility_pct,equity_expected_annual_pct,gold_annual_volatility_pct,gold_expected_annual_pct,gold_unit_price_inr,horizon_years,liquidity_due_days,liquidity_need_inr,max_delay_days,transaction_fee_inr
+annual_bonus,dev,250000,0,4,19,5.5,13,7,9000,5,60,25000,60,90
+business_dues,dev,1200000,0,5.5,28,9,12,5,10000,1,60,900000,15,500
+child_future,train,400000,0,3.5,24,11,14,6,8000,18,365,20000,90,100
+diversification,test,600000,0,3,20,8,18,5,10000,7,120,50000,90,150
+education_payment,dev,500000,0,4,25,7,18,3,10000,1,180,400000,30,250
+emergency_buffer,train,200000,0,3,22,8,15,4,10000,2,30,100000,30,100
+home_deposit,test,800000,0,4,24,8,17,4,10000,2,300,600000,60,200
+income_reserve,dev,350000,0,3,23,8,16,4,10000,3,90,150000,45,100
+inflation_protection,test,700000,0,4.5,21,7,15,9,10000,6,180,70000,30,200
+parent_care,test,1500000,0,3,26,10,16,4.5,11000,12,150,300000,90,400
+retirement_growth,train,1000000,0,3,22,9,15,4,10000,15,365,0,60,100
+wedding_fund,train,900000,0,4,21,6,14,8,12000,3,240,450000,45,300

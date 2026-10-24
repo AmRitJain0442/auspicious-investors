@@ -1,0 +1,12 @@
+{
+  "design-summary.json": "d0810fb2569fac8a720fac2332a5acbbefd2268cac94a72011ddf9ae93bd4ecb",
+  "budget-ledger.json": "fe2f5f7e53932955d0c381c52fab5705ecf8aeb004b1f303a40f286f7dae7f87",
+  "benchmark-summary.json": "2fb2e84d19d3b154c2f2d84b50e63524b91fa584b5648dd139636316c6fe8e6a",
+  "inputs/collection-plan.json": "d79979ca97b57461012df78e9db207cc044fe115672b97f56dad214eebc2651e",
+  "inputs/run.json": "c5bc8dd0e1c42757e23a46ea7955a72fa7650eed2b8b671a1b1def914eaa01b5",
+  "inputs/trials.jsonl": "bd718412016471c3c8eae990631980fb4db4b99c4f0ddb3eda06d52c7771e726",
+  "model/journal.sqlite": "352a9bb23c329c5a9bf235baf56917358b5b64b03f1a11d261fadae9c3cdb721",
+  "model/manifest.json": "1e5226c4cf25f13813f12d85e316e775ac3a708aacd829f90d12a6419beb7b71",
+  "model/checkpoint.sqlite": "542e0e39a112ed7da6c5dc162484154b823bfd323f4d5ffe37c497000d380a09",
+  "model/records.jsonl": "7c5a879e4b2b1f086e16ab3ff42cb55b3f615fe1ebbe75c6178205196bbb6584"
+}

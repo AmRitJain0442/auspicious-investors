@@ -1,0 +1,55 @@
+﻿{
+  "artifacts": {
+    "images": [
+      "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner:full-231e0cc1"
+    ]
+  },
+  "createTime": "2026-10-23T19:27:54.527422314Z",
+  "id": "c6a6a4fa-86d1-462f-a24f-8f2ca1ac5fd9",
+  "images": [
+    "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner:full-231e0cc1"
+  ],
+  "logUrl": "https://console.cloud.google.com/cloud-build/builds;region=us-central1/c6a6a4fa-86d1-462f-a24f-8f2ca1ac5fd9?project=586208933285",
+  "name": "projects/586208933285/locations/us-central1/builds/c6a6a4fa-86d1-462f-a24f-8f2ca1ac5fd9",
+  "options": {
+    "logging": "CLOUD_LOGGING_ONLY",
+    "pool": {},
+    "workerRelease": "legacy"
+  },
+  "projectId": "mahurat-research-20261022",
+  "queueTtl": "3600s",
+  "serviceAccount": "projects/mahurat-research-20261022/serviceAccounts/mahurat-builder@mahurat-research-20261022.iam.gserviceaccount.com",
+  "source": {
+    "storageSource": {
+      "bucket": "mahurat-research-20261022-results",
+      "generation": "1792783673071351",
+      "object": "build-source/1792783667.1528-acdb774dae444fddb2ee83ba1ab381e7.tgz"
+    }
+  },
+  "sourceProvenance": {
+    "resolvedStorageSource": {
+      "bucket": "mahurat-research-20261022-results",
+      "generation": "1792783673071351",
+      "object": "build-source/1792783667.1528-acdb774dae444fddb2ee83ba1ab381e7.tgz"
+    }
+  },
+  "status": "QUEUED",
+  "steps": [
+    {
+      "args": [
+        "build",
+        "--build-arg",
+        "SOURCE_REVISION=231e0cc14c719cb860b8f7b1f01a7eca11fef9fe",
+        "-t",
+        "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner:full-231e0cc1",
+        "."
+      ],
+      "name": "gcr.io/cloud-builders/docker"
+    }
+  ],
+  "substitutions": {
+    "_IMAGE": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner:full-231e0cc1",
+    "_SOURCE_REVISION": "231e0cc14c719cb860b8f7b1f01a7eca11fef9fe"
+  },
+  "timeout": "1200s"
+}

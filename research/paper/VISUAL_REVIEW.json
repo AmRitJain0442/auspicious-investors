@@ -1,0 +1,79 @@
+{
+  "reviewed_at_utc": "2026-10-24T13:53:59.204597+00:00",
+  "reviewer": "Coding agent, AI-assisted visual inspection; no independent human review",
+  "paper_pages_total": 15,
+  "paper_pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "paper_review_method": "All fifteen current pages inspected as contact sheets; title/abstract and mixed column/table page inspected at full size. All reviewed PNGs remained byte-identical after final source-line-ending normalization and rebuild.",
+  "paper_detail_pages_reviewed": [
+    1,
+    9
+  ],
+  "quality_report_pages_reviewed": [
+    1,
+    2,
+    3
+  ],
+  "quality_report_review_basis": "Unchanged PDF with exact prior reviewed SHA256; original visual review retained.",
+  "quality_report_prior_reviewed_at_utc": "2026-10-24T12:46:43.954798+00:00",
+  "figure_pngs_reviewed": [
+    "01_primary_contrasts",
+    "02_primary_timing",
+    "03_model_replication",
+    "04_timing_controls",
+    "05_seed_stability",
+    "06_sampling_variation",
+    "07_language_festival",
+    "08_transfer_scenarios",
+    "09_transfer_timing",
+    "10_finqa_benchmark",
+    "11_financial_compliance",
+    "12_finqa_reference_length",
+    "00_graphical_abstract",
+    "13_study_design",
+    "14_baseline_comparison",
+    "15_reproducibility_pipeline"
+  ],
+  "figure_book_detail_pages_reviewed": [
+    1,
+    14
+  ],
+  "reviewed_artifact_hashes": {
+    "research/paper/Mahurat_Paper.pdf": "360d1051e73cbedab54b6d608bcbe930b1e13a012112f305841c72432ebb4dfc",
+    "research/paper/Research_Quality_Report.pdf": "4bdc9beb57c43bd3442c0da4bb7980b22d50bc71b858e16c30588baa4c71a4ca",
+    "research/figures/final/Research_Figures.pdf": "4c434cef841449bd4398a2ac78eb2b1fa7d21eb075d4cde3dee24f2f6bc14612",
+    "research/figures/final/01_primary_contrasts.png": "160700ba7842135915076a1de5115d5fa5fadb3d0124cf4f6e9c566847bbe825",
+    "research/figures/final/02_primary_timing.png": "aab9438bdbc9d12fab83c10b94b47bff79361f9e0ba545dfcd73913868a22b5d",
+    "research/figures/final/03_model_replication.png": "38b49a5efedd02b0cb3d5e7ed91ad55023b1f0097e306228984297ec1657ab67",
+    "research/figures/final/04_timing_controls.png": "3e789b9e1d3baf80d44a5c5610153fe4775b9b7cf9fe08a25625c5077b929fb6",
+    "research/figures/final/05_seed_stability.png": "dab9136f4cc8fb42df424617e42b455845ea32dad33a7b330e67b365405d2731",
+    "research/figures/final/06_sampling_variation.png": "b42e1992390d8916bcb7f22231b729f6e9e61fcf09e03b5661faf42f19bf6cef",
+    "research/figures/final/07_language_festival.png": "10a80fb19b768806577f87d4e1df1d6bb6880364144e237bb4f6fbcfac0413c6",
+    "research/figures/final/08_transfer_scenarios.png": "a86b8feddbad485903f6e9f5cf02751a86ebaa47b923f5825b0cff150cb20efb",
+    "research/figures/final/09_transfer_timing.png": "42cbad53101bad0b6cebaf8212ae00d83201acd0752fd81a1186757a883cbddd",
+    "research/figures/final/10_finqa_benchmark.png": "29c71f212f21ff2b35e76ed71dcdd8860da94aa3ebb63c5b61ee71be64fbf2fa",
+    "research/figures/final/11_financial_compliance.png": "1bc219a155c40249adb5caba1e88206a235036e384d3a84988bcba4a81f26ad8",
+    "research/figures/final/12_finqa_reference_length.png": "83ef19698030d45c60c4d3cc342de3583d5b5087fc3f9795a5942cc0feb9b3d5",
+    "research/figures/diagrams/00_graphical_abstract.png": "901a447b3ff128046d939dc06ea3c1eb8934264ef0cddf205e0c7c98b7b54b96",
+    "research/figures/diagrams/13_study_design.png": "9748da709f7ec59922b7424aa924a9f93efff3bb28d371dc0b39fc999489bda1",
+    "research/figures/diagrams/14_baseline_comparison.png": "21fa2cb73e824f0650abcca3ad4ed45d11611f75518922285915ee018d1676ac",
+    "research/figures/diagrams/15_reproducibility_pipeline.png": "fed2ce611888efdd158624abd4bc18a13da9c268b4bf5763df58c64cb9317acf"
+  },
+  "reviewed_preview_hashes_unchanged_after_final_rebuild": true,
+  "checks": "Legibility at publication size; all sixteen figure PNGs inspected individually. Checked explicit units, legends, model marker shapes, annotated zeros, common timing color scales, scenario row alignment, schematic word wrapping, captions, two-column tables and references. Automatic page/column geometry checked separately in TWO_COLUMN_LAYOUT.json."
+}

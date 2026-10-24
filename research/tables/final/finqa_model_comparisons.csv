@@ -1,0 +1,3 @@
+target,reference,n_matched_items,accuracy_difference,target_only_correct,reference_only_correct
+validation-finqa-r35-20261024,validation-finqa-r38-20261024,200,-0.015,5,8
+validation-finqa-lite-20261024,validation-finqa-r38-20261024,200,-0.145,5,34

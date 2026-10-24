@@ -1,0 +1,12 @@
+{
+  "input_compressed_records_sha256": {
+    "validation-finqa-r38-20261024": "04c05b2d170ae0dd90de7cbbf52f49083a24f4e8a367a755cb8e75d7c08988e5",
+    "validation-finqa-r35-20261024": "b9f2090faac5bde283d88e31ce469ed8480a7d82c26ba590eed6d45bc6494a42",
+    "validation-finqa-lite-20261024": "507d7972ad3b658f8f2b8a5c0c5c986170e70e239242c1ad42651567579f2c7c"
+  },
+  "analysis_script_sha256": "8a0aac9c7c05109f0a7dd1610a00eb839c86ee05feec3c31caf0b47e2178ac68",
+  "table_sha256": "ee74018b1f8dcad40194ef66d64de7346bf30af9f787293a69f5edcb618bcde7",
+  "all_600_items_accounted_for": true,
+  "primary_correct_totals_unchanged": true,
+  "scope": "Explicitly post-hoc descriptive breakdown of completed FinQA datasets; main campaign still collecting."
+}

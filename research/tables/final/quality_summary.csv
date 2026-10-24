@@ -1,0 +1,8 @@
+dataset,kind,planned,recorded,distinct_prompt_strings,authored_scenario_ids,valid,return_violations,reserve_violations,pair_exclusion_entries
+vertex-flash-pilot-20261023,pilot,2400,2400,1080,12,2400,0.0,0.0,0
+vertex-flash-full-20261024,original,28800,28800,12240,12,28790,0.0,0.0,19
+validation-rep-r38-20261024,replication,2880,2880,600,4,2880,0.0,0.0,0
+validation-rep-r35-20261024,replication,2880,2880,600,4,2868,0.0,0.0,12
+validation-rep-lite-20261024,replication,2880,2880,600,4,2877,0.0,0.0,3
+validation-timing-20261024,timing,4608,4608,960,4,4606,0.0,0.0,4
+validation-transfer-20261024,transfer,2304,2304,720,24,2300,0.0,0.0,6

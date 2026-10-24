@@ -1,0 +1,16 @@
+﻿{
+  "bucket": "mahurat-research-20261022-results",
+  "content_type": "application/octet-stream",
+  "crc32c_hash": "M7ckng==",
+  "creation_time": "2026-10-24T11:03:39+0000",
+  "etag": "COSwxuTA0pcDEAE=",
+  "generation": "1792839819303012",
+  "md5_hash": "mb4gMuCd+Tl7g720tSLu0g==",
+  "metageneration": 1,
+  "name": "local-git-snapshots/vertex-flash-full-20261024/20261024T110327912Z-1.sqlite",
+  "size": 470433792,
+  "storage_class": "STANDARD",
+  "storage_class_update_time": "2026-10-24T11:03:39+0000",
+  "storage_url": "gs://mahurat-research-20261022-results/local-git-snapshots/vertex-flash-full-20261024/20261024T110327912Z-1.sqlite#1792839819303012",
+  "update_time": "2026-10-24T11:03:39+0000"
+}

@@ -1,0 +1,10 @@
+﻿{
+    "run_id":  "vertex-flash-full-20261024",
+    "verification_scope":  "Every SHA256-listed artifact; raw responses, trial roster and scientific metadata. Unlisted redundant bulk objects are not part of this checksum proof.",
+    "state":  "completed_with_errors",
+    "checksums_verified":  true,
+    "source":  "gs://mahurat-research-20261022-results/runs/vertex-flash-full-20261024",
+    "downloaded_at":  "2026-10-24T11:30:50.4761421Z",
+    "bulk_prefix_sync_finished":  false,
+    "manifest_files_verified":  53
+}

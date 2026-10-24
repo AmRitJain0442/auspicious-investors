@@ -1,0 +1,37 @@
+﻿{
+    "bucket":  "mahurat-research-20261022-results",
+    "budget_ledger":  {
+                          "accounted_microusd":  89350,
+                          "crash_reservations_charged":  0,
+                          "held_microusd":  0,
+                          "held_trial_count":  200,
+                          "held_trial_ids_sha256":  "cf3c4b0776f82b61b0229384a1ecb3f43aea8d15fc70d29a37fe30c9bf997b4f",
+                          "last_chunk_accounted_microusd":  89350,
+                          "last_chunk_uncertain_trials":  0,
+                          "limit_microusd":  10000000,
+                          "schema_version":  1,
+                          "settled_chunks":  1,
+                          "spec_sha256":  "e09bef0a48bcc24be327c274d06c25d2a7be9e81d9bc5da6fd785ca2b84074ad"
+                      },
+    "container_image":  "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:6533c1251c4a1da9d04b3ba5da31c470657c4e5e089be971dccf96575775c656",
+    "execution":  "mahurat-v-finqa-lite-cfzn5",
+    "finished_at":  "2026-10-24T07:51:03.864455+00:00",
+    "model":  "gemini-3.5-flash-lite",
+    "project":  "mahurat-research-20261022",
+    "run_id":  "validation-finqa-lite-20261024",
+    "source_revision":  "fb7744249b09156413043aecc224f3e77602a4b2",
+    "spec_sha256":  "e09bef0a48bcc24be327c274d06c25d2a7be9e81d9bc5da6fd785ca2b84074ad",
+    "started_at":  "2026-10-24T07:34:26.708312+00:00",
+    "state":  "completed",
+    "summary":  {
+                    "counts":  {
+                                   "ok":  200
+                               },
+                    "execution_accuracy":  0.615,
+                    "execution_correct":  123,
+                    "execution_valid":  171,
+                    "metric_scope":  "Deterministic public 200-item subset; five-decimal execution answer matching; no program equivalence or population interval",
+                    "planned":  200,
+                    "recorded":  200
+                }
+}

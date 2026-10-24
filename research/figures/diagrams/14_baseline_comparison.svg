@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="427.52125" height="135.64818" viewBox="0 0 427.52125 135.64818">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,-7.6589968,193.888)" d="M7.6589968 58.239824H435.18025V193.888H7.6589968Z" clip-rule="evenodd"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<path transform="matrix(1,0,0,-1,112.988,6.9999926)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#e8e8e8" d="M27.57333 0V-93.54689M82.72003 0V-93.54689M137.86673 0V-93.54689M193.01343 0V-93.54689M248.16013 0V-93.54689M303.30683 0V-93.54689"/>
+<path transform="matrix(1,0,0,-1,112.988,6.9999926)" stroke-width=".19925" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#7f807f" d="M27.57333-97.79869V-93.54689M82.72003-97.79869V-93.54689M137.86673-97.79869V-93.54689M193.01343-97.79869V-93.54689M248.16013-97.79869V-93.54689M303.30683-97.79869V-93.54689"/>
+<path transform="matrix(1,0,0,-1,112.988,6.9999926)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M0-93.54689H303.30683"/>
+<path transform="matrix(1,0,0,-1,112.988,6.9999926)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M0 0V-93.54689"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6589968 193.888)" font-size="7.9701" font-family="Computer Modern" font-style="italic"><tspan y="-80.434" x="140.693">&#x2212;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6589968 193.888)" font-size="7.9701" font-family="Computer Modern"><tspan y="-80.434" x="147.27629 151.5084">10</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6589968 193.888)" font-size="7.9701" font-family="Computer Modern"><tspan y="-80.434" x="201.249">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.659012 193.888)" font-size="7.9701" font-family="Computer Modern"><tspan y="-80.434" x="254.278 258.51014">10</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.659027 193.888)" font-size="7.9701" font-family="Computer Modern"><tspan y="-80.434" x="309.424 313.65614">20</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6589968 193.888)" font-size="7.9701" font-family="Computer Modern"><tspan y="-80.434" x="364.57 368.80213">30</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6589968 193.888)" font-size="7.9701" font-family="Computer Modern"><tspan y="-80.434" x="419.716 423.94813">40</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6590006 193.88799)" font-size="7.9701" font-family="Computer Modern"><tspan y="-167.355" x="37.255 42.331956 46.237306 49.99919 54.374776">Event</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6590006 193.88799)" font-size="7.9701" font-family="Computer Modern" font-style="italic"><tspan y="-167.355" x="60.25671">&#x2212;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6590006 193.88799)" font-size="7.9701" font-family="Computer Modern"><tspan y="-167.355" x="69.66143 73.66242 76.555568 80.93115 82.95556 87.33115 91.15679 94.049938 100.7767 105.15229 108.98591">ordinaryday</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6590006 193.88799)" font-size="7.9701" font-family="Computer Modern"><tspan y="-137.762" x="39.953 45.029954 48.935304 52.69719 57.072774">Event</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6590006 193.88799)" font-size="7.9701" font-family="Computer Modern" font-style="italic"><tspan y="-137.762" x="62.95471">&#x2212;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6590006 193.88799)" font-size="7.9701" font-family="Computer Modern"><tspan y="-137.762" x="72.35943 76.735019 83.796527 87.55841 91.62316 93.64757 97.409458 101.78504 106.16063 109.986278">nocalendar</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6590006 193.888)" font-size="7.9701" font-family="Computer Modern"><tspan y="-108.889" x="14.659 20.91553 23.808676 28.184262 30.208668 34.58425 38.4099 41.303049 48.03778 52.413366 56.239015">Ordinaryday</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6590006 193.888)" font-size="7.9701" font-family="Computer Modern" font-style="italic"><tspan y="-108.889" x="62.96578">&#x2212;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6590006 193.888)" font-size="7.9701" font-family="Computer Modern"><tspan y="-108.889" x="72.3705 76.746089 83.807598 87.56948 91.63423 93.65864 97.420528 101.79611 106.1717 109.997348">nocalendar</tspan></text>
+<path transform="matrix(1,0,0,-1,112.988,6.9999926)" d="M82.72003-21.02701H39.9239V-14.05307H82.72003ZM82.72003-50.2604H215.12953V-43.28646H82.72003ZM82.72003-79.49382H257.92567V-72.51988H82.72003Z" fill="#24658a"/>
+<path transform="matrix(1,0,0,-1,112.988,6.9999926)" stroke-width=".3985" stroke-linecap="butt" stroke-dasharray="2.98883,1.99255" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#7f807f" d="M82.72003-4.38501V-89.16188"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6589968 193.888)" font-size="7.9701" font-family="Computer Modern" font-style="italic"><tspan y="-167.195" x="135.409">&#x2212;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6589968 193.888)" font-size="7.9701" font-family="Computer Modern"><tspan y="-167.195" x="141.9923">7</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6589968 193.888)" font-size="7.9701" font-family="Computer Modern" font-style="italic"><tspan y="-167.195" x="146.22441">.</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6589968 193.888)" font-size="7.9701" font-family="Computer Modern"><tspan y="-167.195" x="148.57559 152.80771">76</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6589968 193.888)" font-size="7.9701" font-family="Computer Modern"><tspan y="-137.962" x="339.294 345.87733 350.10945">+24</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6589968 193.888)" font-size="7.9701" font-family="Computer Modern" font-style="italic"><tspan y="-137.962" x="354.34156">.</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6589968 193.888)" font-size="7.9701" font-family="Computer Modern"><tspan y="-137.962" x="356.69273 360.92485">01</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6589968 193.88799)" font-size="7.9701" font-family="Computer Modern"><tspan y="-108.729" x="382.089 388.6723 392.90443">+31</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6589968 193.88799)" font-size="7.9701" font-family="Computer Modern" font-style="italic"><tspan y="-108.729" x="397.13655">.</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6589968 193.88799)" font-size="7.9701" font-family="Computer Modern"><tspan y="-108.729" x="399.4877 403.71983">77</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -7.6589968 193.888)" font-size="7.9701" font-family="Computer Modern"><tspan y="-66.786" x="170.909 173.26018 179.98694 186.7137 190.47559 194.85117 196.87557 200.94033 204.00084 210.58414 212.60854 219.3353 223.71088 225.73528 229.49716 236.22393 239.98581 244.36139 247.4219 251.48667 254.54718 256.5716 260.8037 268.0007 272.37629 274.4007 276.87144 279.34217 283.10408 285.99723 289.75914 294.1347 297.8966 304.48789 307.77955 312.38627 316.14817 319.04133 322.80323 326.56513 330.9407 334.00123 338.06599 342.2981 348.8814 353.4961 357.7282 359.75263 364.1282 367.18873 370.43257">Immediateimplementationdifference(percentagepoints)</tspan></text>
+</g>
+</svg>

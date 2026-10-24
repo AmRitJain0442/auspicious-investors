@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "analysis_manifest_sha256": "8b1858ad01b072c2ecd0465d41bd4b363cc465cabce3b29670298037801339aa",
+  "claim_trace_sha256": "94cf1a98dc1a8a9eccaa236873e30d4ee9b68a80cbe9c3ebc9bd8a15c863bf82",
+  "validator_sha256": "a505d094be6c4243affce4e4157550e3559d8416c3c3148c4978c1d153bf984a",
+  "numeric_values_checked": 1057,
+  "referenced_keys_checked": 310,
+  "scope": "Numeric source/scaling/rounding/LaTeX-key checks. Narrative interpretation, citation relevance and visual layout still require separate review."
+}
