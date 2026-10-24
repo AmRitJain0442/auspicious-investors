@@ -1,0 +1,24 @@
+{
+  "checked_at_utc": "2026-10-24T14:54:05.554128+00:00",
+  "checked_revision": "a652308a4b01cc2f4deac115abdff04262ddc173",
+  "offline_tests": {
+    "passed": true,
+    "count": 224,
+    "seconds": 31.741,
+    "log": "research/logs/repository-publication-tests.txt",
+    "sha256": "11aa24d8ead8146f534de4d001bcf39186c8d52b2f247803579837fab5462806"
+  },
+  "existing_scientific_validation_artifacts_unchanged": true,
+  "pinned_collector_archives_verified": 5,
+  "original_preparation_files_verified": 9,
+  "readme_and_guide_local_links_checked": true,
+  "pending_generated_link": "research/publication/WORKSPACE_INDEX.json is checked after snapshot generation",
+  "archive_tool_checks": {
+    "multipart_boundary_crossing": true,
+    "full_content_verification": true,
+    "duplicate_content_links": true,
+    "restore_to_empty_destination": true,
+    "three_restored_files_match_exact_bytes": true
+  },
+  "scope": "Offline tests, preservation hashes, documentation links and archive verifier/restore checks. No experiments or hosted-model calls."
+}
