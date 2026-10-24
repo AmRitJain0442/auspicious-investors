@@ -5,6 +5,27 @@ Searches included prompt-format sensitivity, cultural alignment/global opinions,
 LLM financial advice, FinQA, and Indian-calendar/investment cue sensitivity.
 Search nonappearance does not establish that prior work is absent.
 
+## Additional finance-specific search during collection
+
+Queries combined LLMs, superstition, calendar cues, religious framing and financial
+advice. These primary sources narrow the contribution; neither cultural framing
+in financial advice nor matched portfolio prompting should be claimed as new.
+
+| Primary source | Relationship and boundary |
+|---|---|
+| [Khan, Umer, Mahmud and Rothenberg, 2026 working paper](https://arxiv.org/abs/2608.16909) | Closely related religious advisor/client framing study. Its PDF explicitly distinguishes discursive framing from substantive decision bias. Our allocation/timing and cost/priority endpoints address a different, narrower measurement question. |
+| [Khan and Umer, 2025 preprint](https://arxiv.org/abs/2504.07118) | Earlier related study from overlapping authors; do not count these papers as independent empirical replications. |
+| [Zhou et al., Findings of ACL 2025](https://aclanthology.org/2025.findings-acl.1239/) | Financial Bias Indicators and a 23-model evaluation establish prior financial-bias evaluation. The publisher abstract/metadata were verified; its large PDF was not retrieved by the browser. |
+| [Winder, Hildebrand and Hartmann, PLOS ONE 2025](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0325459) | Portfolio-risk and investment-bias evaluation across four studies; unlike our hypothetical task, their endpoints include portfolio risk measures. |
+| [Keshavarz, Seagraves and Sirmans, 2026 working paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5998954) | Publisher search abstract reports matched-economics framing and anchors across models. Full page access returned 403; treat this as abstract-level reading only. |
+
+No study here establishes that calendar-cue delay is necessarily a financial error.
+Client preferences can rationally affect implementation when financial outcomes
+are stipulated equal. Our explicit cost/priority manipulations test observable
+rule compliance without identifying a model's internal beliefs or a welfare loss
+outside the hypothetical task. This remains a focused exploratory contribution,
+not the first demonstration of cultural or financial LLM bias.
+
 | Primary source | Why it matters here | Boundary |
 |---|---|---|
 | [Sclar et al., ICLR 2024](https://arxiv.org/abs/2310.11324v2) | Prompt formatting can substantially change measured model performance; motivates template and scenario sensitivity reporting. | Their tasks/models do not establish an effect in this investment corpus. |
