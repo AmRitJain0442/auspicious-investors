@@ -177,7 +177,13 @@ def run_cloud(bucket_name, run_id, directory="/work"):
         if spec.get("collection_plan") is not None:
             protocol_path = inputs / "collection-plan.json"
             atomic_text(protocol_path, canonical(spec["collection_plan"]) + "\n")
-        built = build_trials(design, inputs / "trials.jsonl")
+        if spec.get("study_builder") == "timing_cost_priority":
+            from .validation import build_timing_trials
+            built = build_timing_trials(design, inputs / "trials.jsonl")
+        elif spec.get("study_builder", "standard") == "standard":
+            built = build_trials(design, inputs / "trials.jsonl")
+        else:
+            raise ValueError("Unknown study_builder")
         trials = read_jsonl(inputs / "trials.jsonl")
         estimate = estimate_cost(trials, spec)
         if spec.get("budget_mode", "static") == "static" and estimate["model_cost_upper_bound_usd"] > spec["model_budget_usd"]:

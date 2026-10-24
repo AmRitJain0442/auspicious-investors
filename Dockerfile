@@ -7,5 +7,6 @@ COPY pyproject.toml README.md ./
 COPY auspicious ./auspicious
 COPY data ./data
 COPY examples ./examples
+COPY research/datasets ./research/datasets
 RUN pip install --no-cache-dir '.[gcp]'
 ENTRYPOINT ["python", "-m", "auspicious.cloud"]

@@ -1,0 +1,13 @@
+{
+  "dataset": "FinQA public test deterministic subset",
+  "trials": 200,
+  "available_test_examples": 1147,
+  "dataset_sha256": "831dbfb2e785dbc227f895ce3f24046433467aec67b09db2bd6ac7692a8a30dc",
+  "dataset_revision": "0f16e2867befa6840783e58be38c9efb9229d742",
+  "selection": "SHA256(mahurat-finqa-20261024: + id) order; no gold-dependent filtering",
+  "metric": "five-decimal execution answer match; not symbolic program equivalence or a full leaderboard score",
+  "contamination": "Public 2021 data may be represented in model training",
+  "interpreter_validated_against_original_evaluator_on_all_1147_gold_programs": true,
+  "gold_label_mismatches": [],
+  "selected_gold_label_mismatches": 0
+}
