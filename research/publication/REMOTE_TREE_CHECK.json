@@ -1,0 +1,21 @@
+{
+  "checked_at_utc": "2026-10-24T14:59:32.778728+00:00",
+  "branch": "research/validation-and-paper",
+  "commit": "eee85b8bc94149365636fe032847e79315f32ad0",
+  "remote_tree_matches_all_local_files": true,
+  "tracked_files_verified": 553,
+  "all_local_branch_heads_reachable_from_published_branch": {
+    "feat/full-vertex-study": true,
+    "feat/vertex-cloud-experiments": true,
+    "fix/research-audit-protocol": true,
+    "fix/research-inference-and-cache-integrity": true,
+    "main": true,
+    "research/validation-and-paper": true
+  },
+  "workspace_archive_full_content_verification": {
+    "passed": true,
+    "file_paths": 2539,
+    "parts": 12,
+    "command": "python scripts/archive_workspace.py verify"
+  }
+}

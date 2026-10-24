@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-10-24T14:54:05.554128+00:00",
+  "checked_at_utc": "2026-10-24T15:02:24.038715+00:00",
   "checked_revision": "a652308a4b01cc2f4deac115abdff04262ddc173",
   "offline_tests": {
     "passed": true,
@@ -28,5 +28,14 @@
     "unique_content_bytes": 8221592368,
     "compressed_bytes": 2966333262,
     "parts": 12
+  },
+  "workspace_archive_full_content_verification": {
+    "passed": true,
+    "parts": 12,
+    "original_file_paths": 2539,
+    "unique_content_files": 1197,
+    "original_file_bytes": 11861155146,
+    "compressed_bytes": 2966333262,
+    "command": "python scripts/archive_workspace.py verify"
   }
 }
