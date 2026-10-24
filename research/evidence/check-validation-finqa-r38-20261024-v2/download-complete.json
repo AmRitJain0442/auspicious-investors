@@ -1,0 +1,7 @@
+﻿{
+    "downloaded_at":  "2026-10-24T07:30:38.6754907Z",
+    "run_id":  "check-validation-finqa-r38-20261024-v2",
+    "source":  "gs://mahurat-research-20261022-results/runs/check-validation-finqa-r38-20261024-v2",
+    "checksums_verified":  true,
+    "state":  "completed"
+}
