@@ -16,6 +16,8 @@ from auspicious.core import read_jsonl
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--source-revision',required=True);p.add_argument('--image',required=True)
     a=p.parse_args()
+    if Path('research/campaign.json').exists():
+        raise FileExistsError('Campaign already frozen; preserve the committed run specifications and their identities')
     plan_path=Path('research/protocols/validation-plan.json');plan=json.loads(plan_path.read_text())
     specs_dir=Path('research/protocols/runs');specs_dir.mkdir(exist_ok=True)
     prepared=Path('runs/validation-preparation')

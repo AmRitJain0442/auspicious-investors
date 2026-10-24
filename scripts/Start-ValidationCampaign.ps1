@@ -1,4 +1,4 @@
-param([switch]$Smoke, [string[]]$Kind = @('replication','timing','finqa'))
+param([switch]$Smoke, [string[]]$Kind = @('replication','timing','finqa','transfer'))
 $ErrorActionPreference = 'Stop'
 $repoDir = Split-Path $PSScriptRoot -Parent
 $campaign = Get-Content -LiteralPath (Join-Path $repoDir 'research\campaign.json') -Raw -Encoding UTF8 | ConvertFrom-Json
@@ -6,6 +6,7 @@ $deployDir = Join-Path $repoDir 'research\logs\deployments'
 New-Item -ItemType Directory -Path $deployDir -Force | Out-Null
 foreach ($run in $campaign.runs) {
     if ($run.kind -notin $Kind) { continue }
+    if ($Smoke -and -not $run.smoke_run_id) { Write-Output ('Preflight reused as documented: ' + $run.run_id); continue }
     $runId = if ($Smoke) { $run.smoke_run_id } else { $run.run_id }
     $jobName = if ($Smoke) { $run.smoke_job_name } else { $run.job_name }
     if ($runId -notmatch '^[a-zA-Z0-9_-]+$' -or $jobName -notmatch '^mahurat-[a-zA-Z0-9-]+$') { throw 'Unexpected campaign identifier' }

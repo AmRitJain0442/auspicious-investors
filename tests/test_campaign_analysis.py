@@ -1,0 +1,37 @@
+"""Checks for planned-denominator bounds and genuinely matched model contrasts."""
+from copy import deepcopy
+from pathlib import Path
+import sys
+import unittest
+
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
+from analyze_validation_campaign import planned_bounds,matched_difference,TASK
+
+
+class CampaignAnalysisTests(unittest.TestCase):
+    def test_bounds_cover_an_entirely_absent_pair_with_equal_template_scenario_weights(self):
+        roster=[];observed={}
+        for cluster in ['A','B']:
+            for template in ['t1','t2']:
+                for condition in ['event','neutral']:
+                    uid=cluster+template+condition
+                    roster.append({'trial_id':uid,'pair_id':cluster+template,'cluster_id':cluster,
+                        'template_id':template,'condition':condition,'split':'test','economics':{'max_delay_days':30}})
+                    if template=='t2':observed[uid]={'gold_pct':0}
+        observed['At1neutral']={'gold_pct':10}
+        b=planned_bounds(roster,observed,'event_minus_neutral',{'split':'test'},'gold_pct')
+        self.assertEqual(b['n_planned_pairs'],4);self.assertEqual(b['n_nonvalid_sides'],3)
+        self.assertEqual((b['bound_low'],b['bound_high']),(-27.5,47.5))
+
+    def test_model_matching_rejects_prompt_changes_and_ambiguous_observations(self):
+        t={f:'fixture' for f in TASK};t.update(replicate=0,economics={'capital_inr':100},data_sha256='same',prompt_sha256='prompt')
+        a={'a':t,'b':deepcopy(t),'subject':None,'cluster':'fixture','diff':{'gold_pct':2}}
+        b=deepcopy(a);b['diff']['gold_pct']=1
+        result=matched_difference([a],[b],require_same_prompts=True)
+        self.assertEqual(result[0]['diff']['gold_pct'],1)
+        b['a']['prompt_sha256']='changed'
+        with self.assertRaisesRegex(ValueError,'not identical'):matched_difference([a],[b],require_same_prompts=True)
+        with self.assertRaisesRegex(ValueError,'Ambiguous'):matched_difference([a,a],[a])
+
+
+if __name__=='__main__':unittest.main()

@@ -1,0 +1,11 @@
+{
+  "anonymous_manuscript": true,
+  "authors": [],
+  "affiliations": [],
+  "format": "standard LaTeX research article; no target venue selected",
+  "scope": "computational study only",
+  "authorship_note": "The user explicitly requested anonymous authorship until reviewing the final paper and providing names later.",
+  "deliverables": ["anonymous LaTeX source", "compiled final manuscript PDF", "graphs and numeric tables", "research quality rating report with evidence rubric", "complete raw-data and reproducibility archive"],
+  "writing_order": "Collect all planned data, verify and analyze it, then write the detailed manuscript.",
+  "git_policy": "Incremental local commits; no public release or remote publication implied."
+}

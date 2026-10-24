@@ -4,7 +4,9 @@ import datetime as dt
 import hashlib
 import json
 from pathlib import Path
+import sys
 
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from auspicious.core import canonical
 
 # Unique goal contexts, AI-authored here. Economic variation is not counted as
@@ -38,6 +40,8 @@ CASES=[
 
 
 def main():
+    if Path('research/protocols/transfer-plan.json').exists():
+        raise FileExistsError('Transfer protocol already frozen; use its archived bytes rather than overwriting the timestamp or materials')
     source=Path('data/stimuli.json');data=json.loads(source.read_text())
     existing=set(data['scenarios']);ids=[]
     for i,(name,text,capital,liquidity,due,horizon,delay) in enumerate(CASES):
