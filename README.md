@@ -1,5 +1,8 @@
 # auspicious-investors
 
+**New agents:** start with [GUIDE.md](GUIDE.md) for the completed MAHURAT study,
+result locations, key findings, worktree map, and offline reproduction workflow.
+
 Reproducible multilingual framework for measuring **calendar-cue sensitivity** of LLM
 investment recommendations: do allocation and timing recommendations change when a prompt
 names or implies an Indian auspicious calendar occasion (Dhanteras, Akshaya Tritiya, Diwali

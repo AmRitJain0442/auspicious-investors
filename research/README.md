@@ -1,5 +1,7 @@
 # MAHURAT computational research campaign
 
+For the complete file map and handoff, read the [new-agent guide](../GUIDE.md).
+
 This branch (`research/validation-and-paper`) records the user's computational
 study, local evidence checkpoints, analyses and completed anonymous LaTeX manuscript.
 The deployed 28,800-trial study stays on its original immutable image and plan.
