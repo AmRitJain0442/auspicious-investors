@@ -1,0 +1,7 @@
+# Versions used for final analysis/figure generation (Python 3.12.3).
+# Core descriptive analysis and bounded FinQA scoring use the standard library.
+numpy==2.5.4
+matplotlib==3.11.2
+# PDF inspection/validation; LaTeX compilation requires a separate TeX install.
+PyMuPDF==2.0
+pypdf==6.21.2
