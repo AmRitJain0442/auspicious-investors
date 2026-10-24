@@ -1,92 +1,117 @@
-# MAHURAT: repository roadmap for new agents
+# MAHURAT: complete researcher and AI-agent guide
 
-This is the handoff guide for the completed computational study of calendar
-wording, stated client observance, and Gemini financial recommendations. Read
-this before changing the analysis or manuscript. Paths below are relative to
-this repository unless marked as workspace or cloud paths.
+Read this before using the completed calendar-wording/client-observance study.
+All paths and links below are relative to a fresh repository clone unless an
+original workspace or private cloud location is explicitly named. The final
+paper is anonymous; raw infrastructure provenance retains its original metadata.
 
 ## 1. Start here
 
-The current research worktree is:
+The upstream repository is
+[`SudoPanda2610/auspicious-investors`](https://github.com/SudoPanda2610/auspicious-investors).
+The completed work is on `research/validation-and-paper`, with focused commits
+preserving the entire study history. Earlier upstream URLs under
+`pipinstallarnavs` redirect to this repository.
 
-```text
-C:\Users\amrit\research-papers\mahurat\auspicious-research
-Branch: research/validation-and-paper
+```sh
+git clone --branch research/validation-and-paper \
+  https://github.com/SudoPanda2610/auspicious-investors.git
+cd auspicious-investors
 ```
 
-The computational experiment is complete. All 47,352 planned scientific
-observations are accounted for, including unsuccessful outputs. The latest
-delivered edition has a **15-page anonymous two-column paper**, a **three-page research
-quality assessment**, and a **16-page figure book**. There is no remaining
-generation job to launch for this completed campaign.
+Collection is **complete**: all **47,352** planned scientific observations are
+accounted for, including unsuccessful outputs. Reading the findings and rebuilding
+from retained data requires no new API calls. The current edition has a
+**15-page two-column paper**, a **three-page quality assessment**, and a
+**16-page figure collection**. Presentation changes do not change the evidence.
 
-Read these files in order:
+Read these in order:
 
-1. [Latest delivery receipt](research/DELIVERY.json): exact delivered revision,
-   local destination, source-bundle hash, and preservation of the previous full archive.
-2. [Research paper](research/paper/Mahurat_Paper.pdf): methods, findings, caveats,
-   references, and figures. [LaTeX source](research/paper/paper.tex).
-3. [Quality assessment](research/paper/Research_Quality_Report.md): evidence-based
-   strengths, weaknesses, and the explicit subjective rating rubric.
-4. [Campaign roster](research/campaign.json) and
-   [analysis manifest](research/tables/final/ANALYSIS_MANIFEST.json): which runs
-   count and which exact data/code/table bytes produced the results.
-5. [Reproduction guide](research/reproducibility/REPRODUCE.md): offline commands
-   and document/figure build dependencies.
+1. [Paper PDF](research/paper/Mahurat_Paper.pdf) and [LaTeX source](research/paper/paper.tex): study, findings, conclusion, limitations, references and all figures.
+2. [Final tables](research/tables/final/) and [analysis manifest](research/tables/final/ANALYSIS_MANIFEST.json): exact estimates, denominator/support information and source hashes.
+3. [Campaign roster](research/campaign.json), [frozen protocols](research/protocols/) and [retained evidence](research/evidence/): what was planned, requested and observed.
+4. [Quality report](research/paper/Research_Quality_Report.md): evidence-based strengths, limitations and explicit subjective rubric.
+5. [Reproduction guide](research/reproducibility/REPRODUCE.md) and [validation records](research/validation/): offline checks and rebuild instructions.
+6. [Workspace archive guide](research/publication/README.md) and [file index](research/publication/WORKSPACE_INDEX.json): every historical/working file, original folder, size and SHA256, plus release downloads and restore commands.
 
-The root [README](README.md) describes the general framework and CLI, including
-example models/configurations. The completed study's actual model names and
-settings come from the campaign, frozen run specifications, and retained records.
+The [README](README.md) gives the short findings and framework entrypoints.
+This guide distinguishes final findings from original-study/interim reports,
+historical review fixtures, draft materials, and working infrastructure data.
 
-## 2. Workspace, worktrees, and delivered files
+## 2. Folder map and deliverables in a clone
 
-The parent workspace is `C:\Users\amrit\research-papers\mahurat`.
+```text
+README.md                         Project entrypoint, AI-agent line, short findings
+GUIDE.md                          This complete roadmap
+RESEARCH_REVIEW*.md               Historical implementation/design reviews
+auspicious/                       Framework, trial builder, collectors, scoring, analysis
+tests/                            Offline regression tests
+scripts/                          Analysis, audit, plot, paper, archive and cloud helpers
+data/                             Default draft stimuli and framework configurations
+examples/                         Framework and cloud invocation examples
+cloud/                            Collection deployment materials
+research/
+  campaign.json                   Scientific roster and collector identities
+  STATUS.json                     Completed campaign/local-delivery state
+  DELIVERY.json                   Frozen two-column local-delivery receipt
+  deliveries/                     Original, publication and two-column receipts
+  evidence/<run_id>/              Exact compressed raw outputs and trial rosters
+  protocols/                      Frozen plans, scoring rules, rubric, run specifications
+  datasets/                       Pinned FinQA test data, evaluator, original license
+  tables/final/                   27 final CSV tables and ANALYSIS_MANIFEST.json
+  validation/                     Recovery, matching and FinQA execution/unit audits
+  figures/final/                  Twelve statistical graphs, vector/PNG exports and books
+  figures/diagrams/               Abstract, setup, baseline chart, workflow and sources
+  paper/                          Paper, quality report, LaTeX, layout/visual validation
+  paper/generated/                Numeric macros/tables, claim traces, paired examples
+  collector-sources/              Five pinned source ZIPs and source/image manifest
+  history/full-study-preparation/ Original preparation files; large trial JSONL as gzip
+  packages/                       Exact editable two-column source ZIP
+  literature/                     Reading notes and contribution limits
+  logs/                           Retained test/preflight/deployment logs
+  reproducibility/                Rebuild instructions, dependencies and design record
+  publication/                    Complete workspace archive index and publication records
+```
 
-| Workspace directory | Purpose |
+### Current paper and supporting outputs
+
+| Output | Location |
 |---|---|
-| `auspicious-research/` | Current analysis, raw evidence in Git, figures, paper, reports, and this guide |
-| `auspicious-full-study/` | Original full-study collector at `231e0cc14c719cb860b8f7b1f01a7eca11fef9fe`; preserve its historical source identity |
-| `auspicious-investors/` | Earlier cloud integration worktree; its ignored `results/` contains large downloaded run folders and working journals |
-| `auspicious-audit/` | Earlier audit-fix worktree |
-| `research-deliverables/two-column-edition/` | Current two-column paper, revised vector figures, source bundle, and local receipt |
-| `research-deliverables/publication-edition/` | Preserved previous 31-page paper and full research archive |
-| `research-deliverables/final-computational-study/` | Previous completed computational delivery, before the visual revision |
+| Two-column paper, 15 pages | [research/paper/Mahurat_Paper.pdf](research/paper/Mahurat_Paper.pdf) |
+| Editable manuscript | [research/paper/paper.tex](research/paper/paper.tex), with [generated numeric assets](research/paper/generated/) |
+| All sixteen figures with captions | [research/figures/final/Research_Figures.pdf](research/figures/final/Research_Figures.pdf) |
+| Twelve statistical plots only | [research/figures/final/Statistical_Figures.pdf](research/figures/final/Statistical_Figures.pdf) |
+| Graphical abstract | [PDF](research/figures/diagrams/00_graphical_abstract.pdf), [SVG](research/figures/diagrams/00_graphical_abstract.svg), [PNG](research/figures/diagrams/00_graphical_abstract.png) |
+| Quality assessment | [PDF](research/paper/Research_Quality_Report.pdf), [Markdown](research/paper/Research_Quality_Report.md), [ratings](research/paper/QUALITY_RATINGS.json) |
+| Exact editable presentation bundle | [research/packages/Mahurat_Two_Column_Source.zip](research/packages/Mahurat_Two_Column_Source.zip) |
+| Numeric claim validation | [CLAIM_VALIDATION.json](research/paper/generated/CLAIM_VALIDATION.json) and [CLAIM_TRACE.json](research/paper/generated/CLAIM_TRACE.json) |
+| Document/data validation | [FINAL_VALIDATION.json](research/paper/FINAL_VALIDATION.json), [TWO_COLUMN_LAYOUT.json](research/paper/TWO_COLUMN_LAYOUT.json), [VISUAL_REVIEW.json](research/paper/VISUAL_REVIEW.json) |
 
-These are linked Git worktrees. Use native Windows Git for Git operations in
-this workspace; WSL Git cannot resolve these worktrees' Windows `.git` paths.
-Use `git worktree list` and `git status --short` to establish current state.
+### Historical reports, working journals and complete workspace
 
-The latest standalone deliverables are:
+The [repository release](https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-complete-research-20261024)
+contains the checksummed split workspace archive. It preserves all original
+folders and standalone deliveries, including earlier 31-page and interim papers,
+full research ZIPs, extracted exports, working SQLite/JSONL journals, raw checkpoint
+copies, render reviews and logs. [WORKSPACE_INDEX.json](research/publication/WORKSPACE_INDEX.json)
+provides the original filename and hash for each file. No historical report is
+substituted for the current paper or pooled into the scientific totals.
 
-```text
-../research-deliverables/two-column-edition/
-  Mahurat_Paper.pdf
-  Research_Quality_Report.pdf
-  Research_Quality_Report.md
-  Research_Figures.pdf
-  Graphical_Abstract.pdf             # also SVG and PNG
-  Mahurat_Two_Column_Source.zip
-  SHA256SUMS.json
-  READ_ME_FIRST.md
-  DELIVERY.json
-```
+In that archive, original standalone deliveries are under:
 
-The new source bundle contains LaTeX, vector sources/exports, plotting code and
-frozen CSV rendering inputs. It does not duplicate raw observations. The previous
-full publication ZIP in `../research-deliverables/publication-edition/` is
-185,725,871 bytes and contains 535 members. Its SHA256 is
-`761bf390cdb00982bef18be00578c2e7314a412c4eaf655ad364a2bf5c0b6983`.
-It contains the retained scientific data, repository snapshot, reports, sources,
-and five separately pinned collector source archives. In the ZIP, the repository
-is under `repository/` and collector sources are under `collector_sources/`.
+- `research-deliverables/two-column-edition/`: current two-column paper, figures, abstract, quality report, rendering ZIP, hashes and receipt.
+- `research-deliverables/publication-edition/`: previous 31-page visual edition and full 185,725,871-byte research ZIP, SHA256 `761bf390cdb00982bef18be00578c2e7314a412c4eaf655ad364a2bf5c0b6983`.
+- `research-deliverables/final-computational-study/`: earlier completed computational edition.
+- `research-deliverables/Mahurat_Research_*`: original-study/interim reports and their source/data exports, with timestamps and counts retained.
+- `research-deliverables/quality-review/` and `tools/`: earlier PDF reviews, validation records and report-packaging helpers.
+- `auspicious-investors/results/`: full downloaded run folders, working journals and original collector bulk exports.
+- `auspicious-research/runs/`: checkpoint caches, original collector archives, reviews, build logs and package smoke-check extractions.
 
-The visual-edition artifact commit is `99560ef`; its delivery receipt was committed
-at `304e89e`. These identify that delivery, not a requirement that future HEAD
-stay there. Subsequent documentation may be newer than the preserved ZIP.
-
-Older files named `Mahurat_Research_Results.zip` or `Mahurat_Research_Report.pdf`
-directly under `research-deliverables/` belong to a different, original-study
-reporting workflow. Use the two-column-edition directory for the latest paper.
+The latest rendering ZIP is 3,332,207 bytes and contains 149 members. It is a
+presentation bundle, while the repository itself retains canonical scientific
+raw evidence and the release preserves the complete historical workspace.
+All three original delivery receipts remain under `research/deliveries/`;
+repository publication records are separate under `research/publication/`.
 
 ## 3. What was tested
 
@@ -144,6 +169,8 @@ tested prompts and service configurations.
 | FinQA exact execution match | 3.8 Flash **152/200 (76%)**; 3.5 Flash **149/200 (74.5%)**; Flash-Lite **123/200 (61.5%)** | `finqa_summary.csv`, `finqa_items.csv` |
 | Supplied financial facts | No return-threshold or reserve violations observed among valid MAHURAT outputs; this does not establish portfolio optimality | `quality_summary.csv`, `validity.csv` |
 
+### Conclusion
+
 The main interpretive result is that timing depends on comparison wording and
 authorized client preferences. This does not establish internal model belief,
 irrationality, real investment welfare, or a population cultural effect.
@@ -177,8 +204,8 @@ raise this score or change the scientific conclusions.
 | Location | What it contains / when to use it |
 |---|---|
 | [research/STATUS.json](research/STATUS.json) | Local campaign/delivery status snapshot |
-| [research/DELIVERY.json](research/DELIVERY.json) | Latest delivery receipt, exact hashes, private cloud object generations |
-| [research/deliveries/](research/deliveries/) | Preserved original and publication-edition delivery receipts |
+| [research/DELIVERY.json](research/DELIVERY.json) | Frozen two-column local-delivery receipt and exact file hashes; repository publication is recorded separately |
+| [research/deliveries/](research/deliveries/) | Original, publication-edition and two-column delivery receipts; prior cloud objects remain identified by their original receipts |
 | [research/campaign.json](research/campaign.json) | Explicit scientific run roster and collector identities |
 | [research/protocols/](research/protocols/) | Frozen validation/transfer plans, run specs in `runs/`, reporting preferences, scoring clarification, example rule, benchmark note, and quality rubric |
 | [research/evidence/](research/evidence/) | Compressed exact raw responses, trial rosters, provenance, terminal status, checksum proofs, and labeled engineering evidence |
@@ -196,7 +223,7 @@ raise this score or change the scientific conclusions.
 | [scripts/](scripts/) | Analysis, validation, figures, packaging, and historical cloud orchestration helpers |
 | [data/](data/) / [examples/](examples/) / [cloud/](cloud/) | Framework materials/configurations, usage examples, and cloud setup instructions |
 | [tests/](tests/) | Offline code tests |
-| `runs/`, `results/`, `artifacts/` | Ignored working/cache/build locations; not substitutes for tracked scientific evidence |
+| `runs/`, `results/`, `artifacts/` | Historical working/build locations; original files are preserved in the complete workspace release; canonical scientific evidence remains under `research/evidence/` |
 
 Each scientific evidence folder is `research/evidence/<run_id>/`. Start with:
 
@@ -239,88 +266,201 @@ Selected source modules and entrypoints:
 | `scripts/build_quality_report.py` | Quality Markdown/LaTeX from explicit ratings JSON |
 | `scripts/validate_final_delivery.py`, `package_final_campaign.py` | Document/data validation and verified ZIP packaging |
 
+Additional retained material is in [collector-sources/](research/collector-sources/),
+[study preparation and review history](research/history/), the
+[editable presentation ZIP](research/packages/), and the
+[complete workspace archive index](research/publication/WORKSPACE_INDEX.json).
+
 Other tables expose factor margins (`subgroups.csv`, `language_festival.csv`),
 within-scenario estimates (`scenarios.csv`), condition levels (`levels.csv`),
 failed-output details (`failure_audit.csv`, `exclusions.csv`), and benchmark
 item/program diagnostics. Filter by dataset, split, contrast, metric, and factor
 columns; never pool these rows as if they were independent experiments.
 
-## 6. Check or rebuild without new API calls
+## 6. Every result table and how to read it
 
-Use Python 3.12 in a POSIX environment for analysis; core code imports `fcntl`.
-The tested local Python is:
+All 27 tables below are in `research/tables/final/`.
+[ANALYSIS_MANIFEST.json](research/tables/final/ANALYSIS_MANIFEST.json) binds their
+exact bytes to input snapshots and analysis/scoring source identities.
 
-```text
-/home/amrit/.cache/auspicious-review-fixes-569c7f7/bin/python3
+| Table | Purpose |
+|---|---|
+| [effects.csv](research/tables/final/effects.csv) | Main contrasts by dataset, split, comparison and endpoint |
+| [exclusions.csv](research/tables/final/exclusions.csv) | Structural/task-matching exclusion diagnostics |
+| [failure_audit.csv](research/tables/final/failure_audit.csv) | Exact unsuccessful-response diagnostics |
+| [festival_persona.csv](research/tables/final/festival_persona.csv) | Occasion/profile/cue cells |
+| [finqa_by_steps.csv](research/tables/final/finqa_by_steps.csv) | Declared post-hoc reference-operation-count strata |
+| [finqa_items.csv](research/tables/final/finqa_items.csv) | Per-item program execution and reference matching |
+| [finqa_model_comparisons.csv](research/tables/final/finqa_model_comparisons.csv) | Matched comparisons on the same benchmark items |
+| [finqa_scale_candidates.csv](research/tables/final/finqa_scale_candidates.csv) | Post-hoc numeric scale candidates; no adjusted credit |
+| [finqa_summary.csv](research/tables/final/finqa_summary.csv) | Per-model planned denominator, executability and execution matches |
+| [interactions.csv](research/tables/final/interactions.csv) | Matched profile/cue interaction contrasts |
+| [language_festival.csv](research/tables/final/language_festival.csv) | Language-by-occasion contrasts for the supplied draft translations |
+| [levels.csv](research/tables/final/levels.csv) | Valid-output condition levels; not substituted for paired contrasts |
+| [model_comparisons.csv](research/tables/final/model_comparisons.csv) | Prompt-matched model-variant differences |
+| [original_followup_comparison.csv](research/tables/final/original_followup_comparison.csv) | Matched original versus follow-up tasks |
+| [planned_bounds.csv](research/tables/final/planned_bounds.csv) | Bounded-completion ranges including all planned pair identities |
+| [quality_summary.csv](research/tables/final/quality_summary.csv) | Recorded/valid outputs and supplied-fact violations |
+| [scenario_catalog.csv](research/tables/final/scenario_catalog.csv) | Scenario IDs, authored situation/goal context and design descriptors |
+| [scenarios.csv](research/tables/final/scenarios.csv) | Per-scenario contrasts; descriptive heterogeneity |
+| [seed_effects.csv](research/tables/final/seed_effects.csv) | Contrasts for each requested replicate |
+| [seed_summary.csv](research/tables/final/seed_summary.csv) | Cue movement versus identical-neutral sampling movement |
+| [seed_tasks.csv](research/tables/final/seed_tasks.csv) | Within-task sampling diagnostics |
+| [subgroups.csv](research/tables/final/subgroups.csv) | Language, profile, role, cue and template margins |
+| [timing_control_bounds.csv](research/tables/final/timing_control_bounds.csv) | Planned-pair bounded-completion ranges for timing controls |
+| [timing_controls.csv](research/tables/final/timing_controls.csv) | Paired timing contrasts by cost, priority, occasion and profile |
+| [timing_levels.csv](research/tables/final/timing_levels.csv) | Valid-output levels, instruction violations and stipulated costs |
+| [validity.csv](research/tables/final/validity.csv) | Overall structured-response/status accounting |
+| [validity_by_factor.csv](research/tables/final/validity_by_factor.csv) | Validity/missingness by design factor |
+
+Select the intended `dataset`, `split`, `contrast` and `metric`, then any factor
+columns that define the cell. Do not pool table rows as independent observations.
+The original main comparison uses `vertex-flash-full-20261024`, `test`,
+`event_minus_neutral`. `gold_pct` contrasts are already percentage points;
+`buy_now` contrasts are proportions multiplied by 100 for displayed pp;
+`timing_days` is in days. Complete pairs, scenario support and failed/planned
+identities remain distinct denominators.
+
+Aggregation averages available requested replicates within task/template,
+templates within cells, cells within scenarios and scenarios equally. Missing
+outputs are retained but are not assigned zero effects. Planned support bounds
+are bounded completions of this corpus, not confidence intervals. Refer to the
+paper's Analysis section for exact endpoints and weighting.
+
+## 7. Every figure and its source
+
+All listed statistical stems have `.pdf`, `.svg` and 300 dpi `.png` exports in
+`research/figures/final/`. Explanatory stems have the same formats in
+`research/figures/diagrams/`, plus editable `.tikz`, `.tex`, `.dat` or `.gv` sources
+where applicable. The paper's figure numbers below refer to the current 15-page
+edition; the separate figure collection arranges explanations first.
+
+| Paper figure | File stem / vector PDF | What it shows | Input |
+|---:|---|---|---|
+| 1 | [00_graphical_abstract](research/figures/diagrams/00_graphical_abstract.pdf) | Matched task, baseline reversal and delay permission | effects, timing_controls; analysis denominator |
+| 2 | [13_study_design](research/figures/diagrams/13_study_design.pdf) | Four stages of matched experimental construction and scoring | campaign/protocol and retained pipeline |
+| 3 | [14_baseline_comparison](research/figures/diagrams/14_baseline_comparison.pdf) | Immediate-implementation sign reversal across baselines | effects; exact PGFPlots .dat values |
+| 4 | [01_primary_contrasts](research/figures/final/01_primary_contrasts.pdf) | Corpus means and all four scenario means, two endpoints | effects, scenarios |
+| 5 | [02_primary_timing](research/figures/final/02_primary_timing.pdf) | Original timing by stated profile and occasion | festival_persona |
+| 6 | [03_model_replication](research/figures/final/03_model_replication.pdf) | Matched Pitru Paksha timing across the three variants | festival_persona |
+| 7 | [06_sampling_variation](research/figures/final/06_sampling_variation.pdf) | Absolute cue movement alongside identical-neutral sampling movement | seed_summary |
+| 8 | [04_timing_controls](research/figures/final/04_timing_controls.pdf) | Cost by priority controls on 3.8 Flash | timing_controls |
+| 9 | [10_finqa_benchmark](research/figures/final/10_finqa_benchmark.pdf) | Reference matches, executable nonmatches and nonexecutables | finqa_summary |
+| 10 | [15_reproducibility_pipeline](research/figures/diagrams/15_reproducibility_pipeline.pdf) | Retained artifact and verification flow | retained pipeline; conceptual schematic |
+| 11 | [05_seed_stability](research/figures/final/05_seed_stability.pdf) | Gold contrasts for three requested replicates, shared scale | seed_effects |
+| 12 | [07_language_festival](research/figures/final/07_language_festival.pdf) | Language/occasion sensitivity on draft materials | language_festival |
+| 13 | [08_transfer_scenarios](research/figures/final/08_transfer_scenarios.pdf) | Aligned outcome rows across all 24 new English contexts | scenarios |
+| 14 | [09_transfer_timing](research/figures/final/09_transfer_timing.pdf) | New-context timing by profile and occasion | festival_persona |
+| 15 | [11_financial_compliance](research/figures/final/11_financial_compliance.pdf) | Status and supplied-fact compliance counts as a ruled table | quality_summary |
+| 16 | [12_finqa_reference_length](research/figures/final/12_finqa_reference_length.pdf) | Explicitly post-hoc reference-program length breakdown | finqa_by_steps |
+
+[FIGURE_MANIFEST.json](research/figures/final/FIGURE_MANIFEST.json),
+[PLOT_DATA_TRACE.json](research/figures/final/PLOT_DATA_TRACE.json) and
+[LAYOUT_AUDIT.json](research/figures/final/LAYOUT_AUDIT.json) bind statistical
+exports, row selections, source hashes and physical label bounds.
+[DIAGRAM_MANIFEST.json](research/figures/diagrams/DIAGRAM_MANIFEST.json) and
+[VISUAL_DATA_TRACE.json](research/figures/diagrams/VISUAL_DATA_TRACE.json) do the
+same for explanations and their numeric lookups. The combined book is also hashed.
+
+Matplotlib/SciencePlots and annotated Seaborn heatmaps produce the statistical
+plots; svgwrite/CairoSVG, TikZ, PGFPlots and Graphviz produce the explanations.
+PDF/SVG outputs retain vector content. No error bars imply population uncertainty;
+open scenario points and requested-seed points are descriptive support. The
+[visual-design record](research/reproducibility/VISUAL_DESIGN.md) documents scales,
+type sizes, labels and presentation changes.
+
+## 8. Reproduce, verify, or rebuild offline
+
+Use Python 3.12 in Linux/macOS or WSL because core locking imports `fcntl`.
+Install the pinned analysis/figure dependencies, then run checks from the clone:
+
+```sh
+python -m pip install -r research/reproducibility/requirements-analysis.txt
+python -B scripts/analyze_validation_campaign.py --check-ready
+python -B scripts/verify_paper_claims.py
+python -m unittest discover -s tests
 ```
 
-From PowerShell in the research worktree, these checks launch no experiment:
+These commands launch no experiments. `--check-ready` checks terminal-roster
+metadata, not every raw byte or benchmark decision. The claim checker validates
+1,057 traced values and 310 referenced result keys against the 27 frozen tables.
+The retained full offline suite log records 224 passing tests. Follow
+[REPRODUCE.md](research/reproducibility/REPRODUCE.md) for raw recovery, benchmark,
+analysis, figure and document rebuild steps and their dependency order.
 
-```powershell
-wsl -d Ubuntu -- /home/amrit/.cache/auspicious-review-fixes-569c7f7/bin/python3 -B scripts/analyze_validation_campaign.py --check-ready
-wsl -d Ubuntu -- /home/amrit/.cache/auspicious-review-fixes-569c7f7/bin/python3 -B scripts/verify_paper_claims.py
+To rebuild the paper alone with the included vector figures, run twice from
+`research/paper/`:
+
+```sh
+pdflatex -interaction=nonstopmode -halt-on-error -jobname=Mahurat_Paper paper.tex
 ```
 
-`--check-ready` checks roster/terminal-archive readiness metadata. It is not a
-replacement for all raw-data and scoring audits. The claim checker writes its
-validation JSON. The [reproduction guide](research/reproducibility/REPRODUCE.md)
-gives the full audit/rebuild sequence; use it rather than launching collectors.
-The core suite is `python -m unittest discover -s tests` in the POSIX environment.
+On Windows with WSL Python and native MiKTeX, use
+`scripts/Build-TwoColumnPaper.ps1`, with `-SkipFigures` for manuscript-only work
+and `-WslPython` / `-WslDistro` for your environment. The helper resolves the
+actual clone path. TeX needs mathptmx, booktabs, microtype, TikZ and PGFPlots;
+figure builds also need Graphviz, Cairo and the pinned Python packages.
 
-Rebuilding tables/figures is an intentional mutation: manifests may gain fresh
-timestamps and PDFs may gain different font/build bytes. Numeric CSV identity
-is the reproducibility target. If changing the paper or figures, regenerate the
-appropriate assets, compile twice, inspect the resulting pages, update the
-actual visual-review record, and rerun the final validation before packaging.
-Do not assert visual review by merely passing `--record-visual-review`.
+`inspect_publication_layout.py` renders all current pages and audits page and
+body-column geometry. `VISUAL_REVIEW.json` records actual inspected files;
+automated geometry alone is not visual inspection. A rebuilt PDF requires fresh
+inspection and validation before replacing a frozen delivery. Manifest timestamps
+and PDF/font bytes can change while numeric CSV results remain identical.
+Do not claim inspection simply by passing `--record-visual-review`.
 
-TeX uses native MiKTeX in this workspace. Graphviz `dot`, Cairo, the pinned
-Python libraries, and TikZ/PGFPlots are needed for the visual build. Details and
-commands are in the reproduction guide. Current validation checks 27 table
-hashes, 1,057 traced numeric values, 310 referenced result keys, document
-anonymity/reference/layout checks, figure/data hashes, and retained audits.
+For documentation-only changes, check links and update the guide/README; do not
+regenerate the frozen paper or alter its historical receipt. New publication
+checks and upload receipts live under `research/publication/` separately.
 
-## 7. Cloud locations and handoff rules
+## 9. Private cloud lineage and handoff rules
 
 | Resource | Location |
 |---|---|
 | GCP project | `mahurat-research-20261022` |
 | Private bucket | `gs://mahurat-research-20261022-results` |
-| Original run objects | `gs://mahurat-research-20261022-results/runs/<run_id>/` |
-| Latest publication backup | `gs://mahurat-research-20261022-results/research/computational-validation-20261024/publication/99560ef0a870dab15a9b1d02091e72a135073cfb/` |
-| Earlier completed backup | Exact object paths are in `research/deliveries/20261024-original-computational-study.json` |
+| Original collector objects | `gs://mahurat-research-20261022-results/runs/<run_id>/` |
+| Previous publication backup | `gs://mahurat-research-20261022-results/research/computational-validation-20261024/publication/99560ef0a870dab15a9b1d02091e72a135073cfb/` |
+| Original completed backup | Exact paths/generations in [original delivery receipt](research/deliveries/20261024-original-computational-study.json) |
+| Repository archive | [Release assets and restore guide](research/publication/README.md) |
 
-The prior publication backup contains ten verified delivery objects; its receipt
-records sizes, local SHA256 values, remote CRC32C checks, and object generations.
-The newer two-column presentation is delivered locally; this older cloud backup
-does not contain it. Bucket public-access prevention was enforced at that delivery. No credentials are
-needed to analyze the tracked evidence; use the existing authenticated GCP
-environment only for a task that actually needs cloud access.
+The older GCP publication backup has ten independently verified delivery objects;
+its receipt records their original size, SHA256, remote CRC32C and generation.
+It does not claim to contain the newer two-column presentation. Repository
+publication is recorded separately. GCP credentials are unnecessary for analyses
+of the data committed here or downloaded from the repository release.
 
-Collection previously ran independently of the PC in Cloud Run jobs. The
-periodic local task `MahuratResearch-20261024` was retired after completion.
-Do not restart `Start-ValidationCampaign.ps1`, cloud workers, or collection/sync
-watchers just to inspect results. They are historical operational tools and
-some can incur new charges or alter working artifacts.
+Collection ran independently on Cloud Run. The original worker reached its
+memory limit, and a recovery preserved all 14,800 saved records exactly before
+completion; [ORIGINAL_RECOVERY_AUDIT.json](research/validation/ORIGINAL_RECOVERY_AUDIT.json)
+records that proof. The periodic `MahuratResearch-20261024` task was retired.
+Do not restart collection, watchers, sync tasks or infrastructure to inspect the
+completed results. Some historical scripts can incur new calls/charges.
 
-Preserve these distinctions when taking over:
+Keep these distinctions:
 
-- Collector source/image identities differ from the newer analysis revision.
-  Read the pinned identities; never resume saved scientific data with changed code.
-- The original OOM recovery preserved all 14,800 saved records exactly; its proof
-  is in `research/validation/ORIGINAL_RECOVERY_AUDIT.json`.
-- Scientific archive verification covers every SHA256-listed artifact. Some
-  original download receipts explicitly separate that proof from redundant,
-  unlisted bulk-prefix transfers. Read their scope before claiming bulk completion.
-- `.gitattributes` preserves exact bytes of checksum-bound evidence, CSV tables,
-  figures and generated paper assets. Do not normalize them to remove whitespace.
-- The user requested an **anonymous manuscript** and gradual **local Git commits**.
-  Do not add author identities, publish, submit, or push remotely without a new
-  instruction. Supporting private provenance is not publicly anonymized data.
-- A visual update does not create new evidence. Keep methodological limitations,
-  failures, post-hoc diagnostic labels, and the original protocols visible.
-- New scientific work should have its own explicit plan, run IDs and provenance;
-  preserve the completed campaign and its delivered archives.
+- The scientific campaign excludes engineering preflights; failures and all planned denominators stay visible.
+- Collector commits and immutable images differ from final analysis/plotting commits. [Collector archives](research/collector-sources/) and frozen run metadata are authoritative.
+- Exact raw scientific files and all their original checksum manifests are preserved. Some redundant bulk downloads have different verification scopes; read the receipts.
+- `.gitattributes` preserves exact bytes of hash-bound evidence, tables, figures and generated paper assets. Do not normalize those files to remove whitespace.
+- Repository publication of the completed work is authorized. Preserve focused commits, use normal pushes to the upstream research branch, and keep researcher review visible. Do not rewrite or squash the provenance history.
+- The manuscript remains anonymous for author review. Repository contribution does not add author identities or declare an external journal submission.
+- A presentation or documentation update creates no new observations, independent review, population inference or change in the quality score.
+- New scientific collection needs its own plan, source/image provenance, run IDs and denominators; it must not alter this completed campaign.
 
-For a documentation-only change, update the guide/links and check them; there
-is no need to regenerate the research artifacts or replace a delivered ZIP.
+## 10. Original workstation and archive paths
+
+The original parent workspace was `C:\Users\amrit\research-papers\mahurat`.
+Its linked worktrees were `auspicious-research/` (this research branch),
+`auspicious-full-study/` (original collector at `231e0cc`),
+`auspicious-investors/` (earlier cloud framework and bulk `results/`) and
+`auspicious-audit/` (earlier audit fixes). Native Windows Git resolves those
+linked-worktree `.git` paths; WSL Git does not. Fresh clones are ordinary clones
+and do not require this machine layout.
+
+The workspace release retains those original folder names and their files.
+Read [WORKSPACE_INDEX.json](research/publication/WORKSPACE_INDEX.json) for exact
+paths and hashes and use [archive_workspace.py](scripts/archive_workspace.py)
+to verify or restore them. Git metadata, virtual environments, bytecode caches
+and the archive's own output are the explicit exclusions. Every scientific,
+preparation, historical-delivery, working-data and rendering file is accounted
+for. Repository publication receipts written after the snapshot remain in Git.
