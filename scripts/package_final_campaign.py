@@ -18,6 +18,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--tracked-files',required=True);p.add_argument('--collector-archives',required=True)
     p.add_argument('--output',required=True);p.add_argument('--source-revision',required=True)
+    p.add_argument('--edition',default='completed-computational-study')
     a=p.parse_args();repo=Path(__file__).resolve().parents[1];dest=Path(a.output).resolve()
     if dest.exists():raise ValueError('Refusing to overwrite an existing final delivery archive')
     campaign=json.loads((repo/'research/campaign.json').read_text())
@@ -56,13 +57,18 @@ def main():
         if sha(source)!=entry['sha256']:raise ValueError('Changed collector source archive')
         members['collector_sources/'+source.name]=source
     members['collector_sources/COLLECTOR_SOURCES.json']=collectors/'COLLECTOR_SOURCES.json'
-    for name in ['Mahurat_Paper.pdf','Research_Quality_Report.pdf','Research_Quality_Report.md']:
+    for name in ['Mahurat_Paper.pdf','Research_Quality_Report.pdf']:
         members[name]=papers/name
     members['Research_Figures.pdf']=repo/'research/figures/final/Research_Figures.pdf'
     readme=(repo/'research/reproducibility/FINAL_DELIVERY_README.md').read_bytes()
-    generated={'READ_ME_FIRST.md':readme}
+    quality_markdown=(papers/'Research_Quality_Report.md').read_text()
+    quality_markdown=quality_markdown.replace('(../','(repository/research/').replace('(generated/','(repository/research/paper/generated/')
+    generated={'READ_ME_FIRST.md':readme,'Research_Quality_Report.md':quality_markdown.encode()}
+    for suffix in ['pdf','svg','png']:
+        graphic=repo/'research/figures/diagrams'/('00_graphical_abstract.'+suffix)
+        if graphic.exists():members['Graphical_Abstract.'+suffix]=graphic
     metadata={'packaged_at_utc':dt.datetime.now(dt.timezone.utc).isoformat(),
-        'source_revision':a.source_revision,'campaign_id':campaign['campaign_id'],
+        'source_revision':a.source_revision,'campaign_id':campaign['campaign_id'],'edition':a.edition,
         'planned_observations_across_scientific_datasets':2400+28800+campaign['follow_up_planned_trials'],
         'observation_key':['run_id','trial_id'],'all_planned_terminal_archives_verified':True,
         'analysis_manifest_sha256':sha(analysis),'document_validation_sha256':sha(papers/'FINAL_VALIDATION.json'),

@@ -5,6 +5,7 @@ The optional visual-review flag records inspection performed by the coding agent
 it does not simulate a human reviewer or inspect image meaning automatically.
 """
 import argparse
+import csv
 import datetime as dt
 import hashlib
 import json
@@ -19,6 +20,7 @@ from analyze_validation_campaign import progress, sha
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--record-visual-review', action='store_true')
+    parser.add_argument('--visual-review-file', default='research/paper/VISUAL_REVIEW.json')
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     paper = root / 'research/paper'
@@ -73,6 +75,31 @@ def main():
     layout = read('research/figures/final/LAYOUT_AUDIT.json')
     require(len(layout) == 12 and all(not r['text_outside_canvas'] for r in layout),
             'Figure text extends beyond its canvas')
+    diagrams = read('research/figures/diagrams/DIAGRAM_MANIFEST.json')
+    require(len(diagrams['diagrams']) == 4 and diagrams['analysis_manifest_sha256'] == sha(analysis_path),
+            'Explanatory diagram analysis/count changed')
+    require(diagrams['generator_sha256'] == sha(root / 'scripts/build_publication_visuals.py') and
+            diagrams['numeric_figure_manifest_sha256'] == sha(root / 'research/figures/final/FIGURE_MANIFEST.json'),
+            'Explanatory visual code or numeric figures changed')
+    for name, wanted in diagrams['files'].items():
+        require(sha(root / 'research/figures/diagrams' / name) == wanted, 'Diagram changed: ' + name)
+    require(sha(root / 'research/figures/final/Research_Figures.pdf') == diagrams['figure_book_sha256'],
+            'Combined figure book changed')
+    visual_data = read('research/figures/diagrams/VISUAL_DATA_TRACE.json')
+    require(visual_data['analysis_manifest_sha256'] == sha(analysis_path) and
+            visual_data['total_planned'] == totals['planned'], 'Graphical abstract denominator changed')
+    source_rows = {}
+    for lookup in visual_data['table_lookups']:
+        source = analysis_path.parent / lookup['table']
+        require(sha(source) == lookup['sha256'], 'Visual numeric source changed')
+        if source.name not in source_rows:
+            source_rows[source.name] = list(csv.DictReader(source.open(encoding='utf-8-sig')))
+        row = source_rows[source.name][lookup['row_index_zero_based']]
+        require(all(row[k] == str(v) for k, v in lookup['filters'].items()) and
+                row[lookup['field']] == lookup['raw_value'], 'Visual data lookup changed')
+    native_data = list(csv.DictReader((root / 'research/figures/diagrams/14_baseline_comparison.dat').open(), delimiter=' '))
+    require(len(native_data) == 3 and all(abs(float(row['contrast_pp']) - 100 * float(lookup['raw_value'])) < 1e-10
+            for row, lookup in zip(native_data, visual_data['table_lookups'][:3])), 'PGFPlots data do not match verified contrasts')
 
     claims = read('research/paper/generated/CLAIM_VALIDATION.json')
     trace = read('research/paper/generated/CLAIM_TRACE.json')
@@ -142,34 +169,45 @@ def main():
                           'author_metadata': doc.metadata.get('author'),
                           'unresolved_references_or_placeholders': False, 'text_outside_page': outside,
                           'extracted_text_sha256': hashlib.sha256(text.encode()).hexdigest()})
-    require(documents[0]['pages'] == 27 and documents[1]['pages'] == 3 and documents[2]['pages'] == 12,
-            'Document page counts changed; inspect current rendering')
     require(args.record_visual_review, 'Record actual agent visual inspection before final delivery')
+    review = read(args.visual_review_file)
+    require(review['paper_pages_total'] == documents[0]['pages'] and documents[1]['pages'] == 3 and
+            documents[2]['pages'] == diagrams['figure_book_pages'] == 16,
+            'Document page counts changed; inspect current rendering')
+    require(set(review['figure_pngs_reviewed']) == {r['name'] for r in figures['figures'] + diagrams['diagrams']},
+            'The sixteen current figure exports have not all been visually reviewed')
+    require(1 in review['paper_pages_reviewed'] and documents[0]['pages'] in review['paper_pages_reviewed'] and
+            all(1 <= p <= documents[0]['pages'] for p in review['paper_pages_reviewed']),
+            'Invalid or insufficient current PDF review page list')
+    for name, wanted in review['reviewed_artifact_hashes'].items():
+        require(sha(root / name) == wanted, 'Visually reviewed artifact changed: ' + name)
     relative_files = [
         'research/tables/final/ANALYSIS_MANIFEST.json', 'research/figures/final/FIGURE_MANIFEST.json',
         'research/logs/final-offline-tests.txt', 'scripts/validate_final_delivery.py',
         'research/reproducibility/REPRODUCE.md', 'research/reproducibility/FINAL_DELIVERY_README.md',
         'research/protocols/QUALITY_RUBRIC.md',
+        'research/figures/diagrams/DIAGRAM_MANIFEST.json', 'research/figures/final/Research_Figures.pdf',
+        'scripts/build_publication_visuals.py', 'scripts/Build-PublicationVisuals.ps1',
+        'research/reproducibility/requirements-analysis.txt',
+        'research/reproducibility/VISUAL_DESIGN.md',
     ]
     relative_files += [str(path.relative_to(root)) for path in paper.iterdir()
                        if path.is_file() and path.suffix in ['.tex', '.pdf', '.md', '.json']
                        and path.name != 'FINAL_VALIDATION.json']
     relative_files += [str(path.relative_to(root)) for path in (paper / 'generated').iterdir() if path.is_file()]
     relative_files += ['research/figures/final/' + name for name in figures['files']]
+    relative_files += ['research/figures/diagrams/' + name for name in diagrams['files']]
     relative_files += ['research/validation/' + name for name in
                        ['ORIGINAL_RECOVERY_AUDIT.json', 'FINQA_PREDICTION_AUDIT.json', 'REPLICATION_MATCH_AUDIT.json']]
     report = {
         'passed': True, 'validated_at_utc': dt.datetime.now(dt.timezone.utc).isoformat(),
         'analysis_manifest_sha256': sha(analysis_path), 'scientific_observation_totals': totals,
-        'final_tables_hash_checked': len(analysis['tables']), 'figures': 12,
+        'final_tables_hash_checked': len(analysis['tables']), 'statistical_figures': 12, 'explanatory_visuals': 4, 'figures': 16,
         'numeric_values_checked': claims['numeric_values_checked'], 'referenced_keys_checked': len(used),
         'offline_tests_passed': 224, 'exact_recovered_records_preserved': 14800,
         'official_prediction_execution_disagreements': 0, 'quality_score_10': score,
         'documents': documents,
-        'visual_review': {'reviewer': 'Coding agent, AI-assisted inspection; no independent human review',
-                          'figure_pngs_reviewed': [r['name'] for r in figures['figures']],
-                          'paper_pages_reviewed': [1, 2, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 19, 27],
-                          'quality_report_pages_reviewed': [1, 2, 3]},
+        'visual_review': review,
         'artifact_hashes': {name: sha(root / name) for name in sorted(set(relative_files))},
         'scope': 'Retained data integrity, numeric-source traces, document/rendering checks and explicit AI-assisted visual inspection. No external peer review, population inference, or public-release anonymization audit is implied.'
     }

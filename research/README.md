@@ -9,8 +9,12 @@ original study and follow-ups: 47,321 satisfy structured-response checks, 18 are
 invalid and 13 are transport errors. Schema validity is not answer accuracy.
 The final artifacts are [the paper](paper/Mahurat_Paper.pdf),
 [quality assessment](paper/Research_Quality_Report.pdf),
-[twelve-figure book](figures/final/Research_Figures.pdf), and
+[sixteen-page figure book](figures/final/Research_Figures.pdf), and
 [reproduction instructions](reproducibility/REPRODUCE.md).
+The publication visual edition adds an editable graphical abstract, TikZ setup,
+native PGFPlots baseline chart and Graphviz verification pipeline, with all twelve
+statistical figures restyled using SciencePlots/Matplotlib and Seaborn. See the
+[visual-design record](reproducibility/VISUAL_DESIGN.md) for tools and traceability.
 
 The strongest result concerns interpretation: the original aggregate timing
 contrast changes sign with the comparison wording. In the explicit cost/priority

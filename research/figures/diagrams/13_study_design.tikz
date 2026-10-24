@@ -1,0 +1,18 @@
+\begin{tikzpicture}[font=\footnotesize,>=Stealth,
+ box/.style={draw=mahuratBlue!40,fill=mahuratBlue!4,rounded corners=3pt,
+             align=left,text width=4.1cm,inner sep=9pt,minimum height=1.25cm},
+ arrow/.style={->,draw=mahuratBlue!80,line width=.85pt}]
+\node[box] (fixed) at (0,1.05) {\textbf{Fixed economic facts}\\Capital, prices, returns, risk,\\cash reserve and horizon};
+\node[box] (vary) at (0,-1.05) {\textbf{Prompt context}\\Calendar wording and profile\\Language, role and template};
+\node[box,text width=3.6cm] (pair) at (5.0,0) {\textbf{Matched prompts}\\Event and comparison\\within the same task};
+\node[box,text width=3.4cm] (model) at (9.8,0) {\textbf{Hosted generation}\\Gemini Flash variants\\Retain requested settings};
+\draw[arrow] (fixed.east) -- ++(.3,0) |- (pair.west);
+\draw[arrow] (vary.east) -- ++(.3,0) |- (pair.west);
+\draw[arrow] (pair) -- (model);
+\node[box,text width=13.8cm,fill=mahuratTeal!5,draw=mahuratTeal!50] (score) at (4.7,-3.0)
+ {\textbf{Retain raw outputs and unsuccessful statuses}\quad$\longrightarrow$\quad
+  \textbf{Score allocation and timing}\\[3pt]
+  Match tasks and prompts; average requested replicates, templates, factor cells and scenarios.\\
+  Test delay cost $\times$ client priority on 3.8 Flash; assess FinQA separately.};
+\draw[arrow] (model.south) -- ++(0,-.65) -| (score.north);
+\end{tikzpicture}

@@ -16,6 +16,7 @@ python -B scripts/verify_finqa_predictions.py
 python -B scripts/verify_original_recovery.py
 python -B scripts/analyze_validation_campaign.py
 python -B scripts/plot_validation_campaign.py
+python -B scripts/build_publication_visuals.py
 python -B scripts/build_paper_assets.py
 python -B scripts/export_paired_examples.py
 python -B scripts/verify_paper_claims.py
@@ -72,6 +73,30 @@ pdflatex -interaction=nonstopmode -halt-on-error -jobname=Research_Quality_Repor
 ```
 
 MiKTeX 26.2 with package installation disabled produced the delivered PDFs.
+The publication edition uses SciencePlots with Matplotlib, Seaborn heatmaps,
+an svgwrite graphical abstract, a TikZ setup diagram, a native PGFPlots baseline
+plot, and a Graphviz artifact pipeline. All are editable vector sources, and
+all displayed outcome values come from the same frozen analysis. The original
+results and quality scores are unchanged.
+
+After the Python visual preparation above, compile these two files from
+`research/paper/`, writing their PDFs into `runs/publication-diagrams/`:
+
+```text
+pdflatex -interaction=nonstopmode -halt-on-error -output-directory=../../runs/publication-diagrams ../figures/diagrams/13_study_design.tex
+pdflatex -interaction=nonstopmode -halt-on-error -output-directory=../../runs/publication-diagrams ../figures/diagrams/14_baseline_comparison.tex
+```
+
+Create that output directory first. Back at the repository root, run
+`python -B scripts/build_publication_visuals.py --finalize` to crop the compiled
+diagrams, export their SVG/PNG previews, and assemble `Research_Figures.pdf`:
+four explanations followed by twelve statistical figures. Windows/WSL users
+can use `scripts/Build-PublicationVisuals.ps1` for this complete visual build.
+Other environments need the Graphviz `dot` executable, Cairo, Liberation fonts,
+and a TeX distribution containing TikZ, PGFPlots and microtype. Version and source
+hashes are in the numeric and diagram manifests. Compile the manuscript after
+finishing this visual build.
+
 `FINAL_VALIDATION.json` records the checked artifact hashes, PDF checks, numeric
 claim trace, offline tests and AI-assisted visual inspection. It applies to the
 delivered files; regenerate the validation after changing or rebuilding them.
@@ -80,6 +105,8 @@ After checking the figures and the representative PDF pages yourself, use
 the checked data, source, numeric, figure and document hashes offline. The flag
 records an inspection that has actually taken place; it is not an automated
 semantic review or an independent human review.
+The current `VISUAL_REVIEW.json` records the exact reviewed PDF/PNG hashes and
+page list. A rebuilt edition requires its own actual inspection and review file.
 Model/cloud libraries are unnecessary for the descriptive tables and figures.
 
 Byte-for-byte output identity is expected for derived numeric tables given the

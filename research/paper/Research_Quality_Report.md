@@ -71,7 +71,7 @@ Remaining limit: Prior work already studies financial framing and religious pers
 
 ### Reporting completeness
 
-Every planned scientific collection is terminal and accounted for. The delivery includes the anonymous LaTeX manuscript, full outcome tables, twelve figures, raw outputs and prompts, benchmark diagnostics, recovery proof, a claim trace, reproducibility instructions and a separate quality report.
+Every planned scientific collection is terminal and accounted for. The delivery includes the anonymous LaTeX manuscript, full outcome tables, twelve statistical figures, four visual explanations, raw outputs and prompts, benchmark diagnostics, recovery proof, a claim trace, reproducibility instructions and a separate quality report.
 
 Remaining limit: This score refers to the agreed computational reporting scope. Author identities, affiliations, funding/conflict declarations, venue formatting, public release and independent review remain for subsequent author decisions.
 

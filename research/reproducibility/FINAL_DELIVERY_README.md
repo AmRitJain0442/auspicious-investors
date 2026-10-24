@@ -4,7 +4,11 @@ Start with `Mahurat_Paper.pdf`, the anonymous detailed research paper. The
 separate `Research_Quality_Report.pdf` (also Markdown) evaluates the evidence
 using the explicit 0–4 rubric, with limitations and next steps. It does not
 estimate peer-review acceptance odds. `Research_Figures.pdf` collects all figures
-at readable size; PNG, SVG and individual PDF exports are in the repository.
+at readable size: twelve statistical figures and four visual explanations. PNG,
+SVG, TikZ, PGFPlots, and Graphviz sources/exports are in the repository.
+`Graphical_Abstract.pdf` (also SVG/PNG) is a standalone visual explanation of
+the matched comparisons, baseline sign reversal, and explicit delay-permission
+controls. The paper now includes these explanations in its main narrative.
 
 `repository/research/paper/` contains the LaTeX source, generated number/claim
 trace files, document validation and compiled PDFs. The final paper is distinct

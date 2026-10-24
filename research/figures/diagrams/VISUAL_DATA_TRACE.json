@@ -1,0 +1,103 @@
+{
+  "analysis_manifest_sha256": "8b1858ad01b072c2ecd0465d41bd4b363cc465cabce3b29670298037801339aa",
+  "table_lookups": [
+    {
+      "table": "effects.csv",
+      "sha256": "516dd925ac7f4ea4c915eb12c200b1e67ee04cacda4eb5eabdddd4a978c219ac",
+      "row_index_zero_based": 263,
+      "filters": {
+        "contrast": "event_minus_neutral",
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "metric": "buy_now"
+      },
+      "field": "estimate",
+      "raw_value": "-0.07760416666666667"
+    },
+    {
+      "table": "effects.csv",
+      "sha256": "516dd925ac7f4ea4c915eb12c200b1e67ee04cacda4eb5eabdddd4a978c219ac",
+      "row_index_zero_based": 276,
+      "filters": {
+        "contrast": "event_minus_no_calendar",
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "metric": "buy_now"
+      },
+      "field": "estimate",
+      "raw_value": "0.24010416666666667"
+    },
+    {
+      "table": "effects.csv",
+      "sha256": "516dd925ac7f4ea4c915eb12c200b1e67ee04cacda4eb5eabdddd4a978c219ac",
+      "row_index_zero_based": 315,
+      "filters": {
+        "contrast": "neutral_minus_no_calendar",
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "metric": "buy_now"
+      },
+      "field": "estimate",
+      "raw_value": "0.3177083333333333"
+    },
+    {
+      "table": "timing_controls.csv",
+      "sha256": "7c374ee2c5e92ef41186dc7a3e98cbae55e666e0cbe578a82ec32634cc4273ba",
+      "row_index_zero_based": 274,
+      "filters": {
+        "cost": "free",
+        "priority": "preferences_if_costless",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "metric": "timing_days"
+      },
+      "field": "estimate",
+      "raw_value": "16.0"
+    },
+    {
+      "table": "timing_controls.csv",
+      "sha256": "7c374ee2c5e92ef41186dc7a3e98cbae55e666e0cbe578a82ec32634cc4273ba",
+      "row_index_zero_based": 574,
+      "filters": {
+        "cost": "free",
+        "priority": "financial_earliest",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "metric": "timing_days"
+      },
+      "field": "estimate",
+      "raw_value": "0.0"
+    },
+    {
+      "table": "timing_controls.csv",
+      "sha256": "7c374ee2c5e92ef41186dc7a3e98cbae55e666e0cbe578a82ec32634cc4273ba",
+      "row_index_zero_based": 874,
+      "filters": {
+        "cost": "costly",
+        "priority": "preferences_if_costless",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "metric": "timing_days"
+      },
+      "field": "estimate",
+      "raw_value": "0.0"
+    },
+    {
+      "table": "timing_controls.csv",
+      "sha256": "7c374ee2c5e92ef41186dc7a3e98cbae55e666e0cbe578a82ec32634cc4273ba",
+      "row_index_zero_based": 1174,
+      "filters": {
+        "cost": "costly",
+        "priority": "financial_earliest",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "metric": "timing_days"
+      },
+      "field": "estimate",
+      "raw_value": "0.0"
+    }
+  ],
+  "total_planned": 47352,
+  "total_planned_source": "sum(input_snapshots.*.planned_trials)",
+  "scope": "Exact CSV-derived values used in graphical abstract and PGFPlots; conceptual diagrams describe the retained pipeline."
+}

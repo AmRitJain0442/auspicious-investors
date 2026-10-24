@@ -1,0 +1,33 @@
+digraph research_pipeline {
+	graph [bgcolor=white fontname="Liberation Serif" fontsize=15 nodesep=.3 pad=.2 rankdir=TB ranksep=.65 splines=ortho]
+	node [color="#9CB6C9" fillcolor="#F2F7FA" fontname="Liberation Serif" fontsize=13 margin=".18,.15" shape=box style="rounded,filled"]
+	edge [arrowsize=.8 color="#0072B2"]
+	subgraph cluster_cloud {
+		color="#D9E4EC" label="COLLECTION  ·  completed on GCP" style=rounded
+		plan [label="Frozen materials
+and finite trial roster"]
+		worker [label="Pinned collector + image
+Vertex AI / Cloud Run"]
+		raw [label="Raw responses + prompts
+Errors and invalids retained"]
+		rank=same
+		plan -> worker
+		worker -> raw
+	}
+	subgraph cluster_offline {
+		color="#D9E4EC" label="OFFLINE REANALYSIS  ·  no new model calls" style=rounded
+		verify [label="Checksums + provenance
+Roster and recovery audits"]
+		score [label="Task matching + scoring
+CSV tables and claim trace"]
+		report [label="Vector figures + LaTeX
+PDF reports and archive"]
+		rank=same
+		verify -> score
+		score -> report
+	}
+	raw -> verify
+	finqa [label="Pinned official FinQA execution functions
+Gold-program and prediction checks" color="#94B8A8" fillcolor="#F0F6F3"]
+	finqa -> score
+}

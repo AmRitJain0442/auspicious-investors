@@ -111,7 +111,7 @@
       "execution": "mahurat-v-transfer-ml67q"
     }
   ],
-  "phase": "Completed computational study; validated anonymous reports and verified private archive delivered",
+  "phase": "Publication visual edition validated; preparing updated private archive",
   "all_planned_scientific_observations_accounted": true,
   "scientific_totals": {
     "transport_error": 13,
@@ -123,5 +123,11 @@
   },
   "document_validation": "paper/FINAL_VALIDATION.json",
   "delivery_receipt": "DELIVERY.json",
-  "periodic_sync_retired": true
+  "periodic_sync_retired": true,
+  "visual_edition": {
+    "paper_pages": 31,
+    "statistical_figures": 12,
+    "explanatory_visuals": 4,
+    "analysis_unchanged": true
+  }
 }

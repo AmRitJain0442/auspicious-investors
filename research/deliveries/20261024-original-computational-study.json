@@ -1,0 +1,115 @@
+{
+  "delivered_at_utc": "2026-10-24T12:14:54.039353+00:00",
+  "status": "Completed computational study; anonymous paper and evidence assessment delivered privately",
+  "research_artifact_revision": "be458ce30e3403cf950d8b4c358ffce1a0c7b236",
+  "local_branch": "research/validation-and-paper",
+  "local_delivery_directory": "C:\\Users\\amrit\\research-papers\\mahurat\\research-deliverables\\final-computational-study",
+  "archive": {
+    "archive": "Mahurat_Final_Computational_Study_20261024.zip",
+    "bytes": 183833959,
+    "sha256": "0c341f978df07106ba8f162340fdf37535f121ffddd64a9a247818a0531a5092",
+    "zip_members": 504,
+    "individually_sha256_verified_members": 503,
+    "manifest_self_hash_excluded": true,
+    "packaged_at_utc": "2026-10-24T12:09:04.111760+00:00",
+    "source_revision": "be458ce30e3403cf950d8b4c358ffce1a0c7b236",
+    "campaign_id": "computational-validation-20261024",
+    "planned_observations_across_scientific_datasets": 47352,
+    "observation_key": [
+      "run_id",
+      "trial_id"
+    ],
+    "all_planned_terminal_archives_verified": true,
+    "analysis_manifest_sha256": "8b1858ad01b072c2ecd0465d41bd4b363cc465cabce3b29670298037801339aa",
+    "document_validation_sha256": "ae01ddd2c5eab243607f1ea02d507b269803323237d4f504733592c4525294fc",
+    "scope": "Completed computational protocol with retained errors/invalid outputs; anonymous manuscript; private delivery, no independent review or public release implied."
+  },
+  "document_validation_sha256": "ae01ddd2c5eab243607f1ea02d507b269803323237d4f504733592c4525294fc",
+  "scientific_observation_totals": {
+    "planned": 47352,
+    "recorded": 47352,
+    "ok": 47321,
+    "invalid": 18,
+    "error": 13,
+    "blocked": 0
+  },
+  "extracted_archive_numeric_smoke_check": {
+    "passed": true,
+    "numeric_values": 1057,
+    "referenced_result_keys": 310
+  },
+  "private_backup": {
+    "bucket": "mahurat-research-20261022-results",
+    "public_access_prevention": "enforced",
+    "files": [
+      {
+        "remote_size_and_crc32c_verified": true,
+        "bytes": 991,
+        "local_sha256": "62ac0041002fa0a60ce6b72fae3c77d3728514309e444800b8dbb8ecaa780e2c",
+        "uri": "gs://mahurat-research-20261022-results/research/computational-validation-20261024/final/be458ce30e3403cf950d8b4c358ffce1a0c7b236/Mahurat_Final_Computational_Study_20261024.verification.json",
+        "crc32c": "NdFDLg==",
+        "filename": "Mahurat_Final_Computational_Study_20261024.verification.json",
+        "generation": "1792843856142583"
+      },
+      {
+        "remote_size_and_crc32c_verified": true,
+        "bytes": 183833959,
+        "local_sha256": "0c341f978df07106ba8f162340fdf37535f121ffddd64a9a247818a0531a5092",
+        "uri": "gs://mahurat-research-20261022-results/research/computational-validation-20261024/final/be458ce30e3403cf950d8b4c358ffce1a0c7b236/Mahurat_Final_Computational_Study_20261024.zip",
+        "crc32c": "MWDEtA==",
+        "filename": "Mahurat_Final_Computational_Study_20261024.zip",
+        "generation": "1792843917023015"
+      },
+      {
+        "remote_size_and_crc32c_verified": true,
+        "bytes": 670128,
+        "local_sha256": "50989729626d5cd7365d15a6075cd5aa71ad286bcc9a7b087269dea57cb72059",
+        "uri": "gs://mahurat-research-20261022-results/research/computational-validation-20261024/final/be458ce30e3403cf950d8b4c358ffce1a0c7b236/Mahurat_Paper.pdf",
+        "crc32c": "NoDatw==",
+        "filename": "Mahurat_Paper.pdf",
+        "generation": "1792843931652769"
+      },
+      {
+        "remote_size_and_crc32c_verified": true,
+        "bytes": 2236,
+        "local_sha256": "270b78a2a080e45ee88b9fc9acfcb25d3ef38df404af5bc9dce303d6afbb3e54",
+        "uri": "gs://mahurat-research-20261022-results/research/computational-validation-20261024/final/be458ce30e3403cf950d8b4c358ffce1a0c7b236/READ_ME_FIRST.md",
+        "crc32c": "ZN1OWg==",
+        "filename": "READ_ME_FIRST.md",
+        "generation": "1792843944517388"
+      },
+      {
+        "remote_size_and_crc32c_verified": true,
+        "bytes": 95915,
+        "local_sha256": "8ce528f30c107458b633e8b9903f0b85aa490dc112236424860278300727a499",
+        "uri": "gs://mahurat-research-20261022-results/research/computational-validation-20261024/final/be458ce30e3403cf950d8b4c358ffce1a0c7b236/Research_Figures.pdf",
+        "crc32c": "NQ/ghA==",
+        "filename": "Research_Figures.pdf",
+        "generation": "1792843954766484"
+      },
+      {
+        "remote_size_and_crc32c_verified": true,
+        "bytes": 7555,
+        "local_sha256": "80141a851cf4952a39806c2cce8f53cc3164c7f91492aedbd1d3226dba451adf",
+        "uri": "gs://mahurat-research-20261022-results/research/computational-validation-20261024/final/be458ce30e3403cf950d8b4c358ffce1a0c7b236/Research_Quality_Report.md",
+        "crc32c": "1bVWLw==",
+        "filename": "Research_Quality_Report.md",
+        "generation": "1792843965678636"
+      },
+      {
+        "remote_size_and_crc32c_verified": true,
+        "bytes": 111336,
+        "local_sha256": "8bedc4054db7b1a829e00f3ceb952ecfe65133a5000b24ae52d648fc53608f9a",
+        "uri": "gs://mahurat-research-20261022-results/research/computational-validation-20261024/final/be458ce30e3403cf950d8b4c358ffce1a0c7b236/Research_Quality_Report.pdf",
+        "crc32c": "TCXmug==",
+        "filename": "Research_Quality_Report.pdf",
+        "generation": "1792843975934651"
+      }
+    ]
+  },
+  "completed_campaign_sync_task": {
+    "name": "MahuratResearch-20261024",
+    "retired": true
+  },
+  "scope": "All retained scientific trial rosters and raw responses, code, protocols, benchmarks, analyses, figures and anonymous reports. Redundant bulk journals and legacy packages are separate. No external review, public release or human comparison is implied."
+}

@@ -4,6 +4,8 @@
 *.tex text eol=lf
 auspicious/*.py text eol=lf
 scripts/*.py text eol=lf
+scripts/*.ps1 text eol=lf
+research/reproducibility/requirements-analysis.txt text eol=lf
 research/protocols/*.json text eol=lf
 research/protocols/runs/*.json text eol=lf
 research/campaign.json text eol=lf
