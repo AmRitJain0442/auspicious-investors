@@ -10,12 +10,14 @@ try { $syncLock = [IO.File]::Open($lockPath,[IO.FileMode]::OpenOrCreate,[IO.File
 catch { Write-Output 'Another research sync owns the local lock.'; exit 0 }
 try {
     Start-Transcript -Path (Join-Path $repoDir 'runs\research-sync.log') -Append | Out-Null
+    Write-Output 'Authenticating read-only checkpoint sync.'
     $campaign = Get-Content -LiteralPath (Join-Path $repoDir 'research\campaign.json') -Raw -Encoding UTF8 | ConvertFrom-Json
     $accessToken = ((gcloud auth print-access-token) -join '').Trim()
     if ($LASTEXITCODE -ne 0 -or -not $accessToken) { throw 'Cannot authenticate checkpoint reads' }
     $authHeaders = @{Authorization=('Bearer ' + $accessToken)}
     $runIds = @($campaign.original_run_id) + @($campaign.runs | ForEach-Object { $_.run_id })
     foreach ($runId in $runIds) {
+        Write-Output ('Checking cloud run: ' + $runId)
         if ($runId -notmatch '^[a-zA-Z0-9][a-zA-Z0-9_-]{0,100}$') { throw 'Unsafe campaign run ID' }
         $runCache = Join-Path $cacheDir $runId
         New-Item -ItemType Directory -Path $runCache -Force | Out-Null
@@ -54,15 +56,25 @@ try {
         $download = $null
         for ($attempt = 1; $attempt -le 3; $attempt++) {
             try {
-                $download = Invoke-WebRequest -UseBasicParsing -Uri ($baseUrl + '/checkpoint.sqlite') -Headers $authHeaders -OutFile $temporaryCheckpoint -PassThru -TimeoutSec 300
+                Write-Output ('Streaming checkpoint: ' + $runId)
+                $request = [System.Net.HttpWebRequest]::Create($baseUrl + '/checkpoint.sqlite')
+                $request.Method = 'GET'; $request.Timeout = 300000; $request.ReadWriteTimeout = 300000
+                $request.Headers['Authorization'] = $authHeaders.Authorization
+                $response = $request.GetResponse()
+                try {
+                    $sourceStream = $response.GetResponseStream()
+                    $targetStream = [IO.File]::Create($temporaryCheckpoint)
+                    try { $sourceStream.CopyTo($targetStream) } finally { $targetStream.Dispose(); $sourceStream.Dispose() }
+                    $download = @{hash=[string]$response.Headers['x-goog-hash']; length=[long]$response.ContentLength}
+                } finally { $response.Dispose() }
                 break
             } catch { Write-Output ($runId + ': transient checkpoint read, attempt ' + $attempt); Start-Sleep -Seconds $attempt }
         }
         if (-not $download) { Write-Output ($runId + ': preserving the last verified checkpoint'); continue }
-        $hashHeader = [string]$download.Headers['x-goog-hash']
+        $hashHeader = $download.hash
         if ($hashHeader -notmatch 'crc32c=([^, ]+)') { throw 'GCS checkpoint response lacks a CRC32C header' }
         $crc = $Matches[1]
-        $byteCount = [long]$download.Headers['Content-Length']
+        $byteCount = $download.length
         $wslPath = '/mnt/c/Users/amrit/research-papers/mahurat/auspicious-research/runs/live-cache/' + $runId + '/.checkpoint-download.sqlite'
         wsl -d Ubuntu --cd /mnt/c/Users/amrit/research-papers/mahurat/auspicious-research --exec /home/amrit/.cache/auspicious-review-fixes-569c7f7/bin/python3 -B scripts/verify_checkpoint_download.py --file $wslPath --crc32c $crc --size $byteCount
         if ($LASTEXITCODE -ne 0) { throw ('Checkpoint verification failed: ' + $runId) }
