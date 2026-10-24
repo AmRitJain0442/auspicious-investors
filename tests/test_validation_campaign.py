@@ -61,6 +61,20 @@ class FollowupTests(unittest.TestCase):
         self.assertEqual(timing_scores(trial,{'timing_days':2})['timing_instruction_violation'],1)
         self.assertEqual(timing_scores(trial,{'timing_days':0})['timing_instruction_violation'],0)
 
+    @unittest.skipIf(storage is None,'Google Cloud optional dependency absent')
+    def test_material_archive_resolves_the_selected_designs_actual_data_path(self):
+        from auspicious.cloud import run_cloud
+        bucket=Bucket()
+        spec=json.loads(Path('cloud/run-template.json').read_text())
+        spec.update(project='research-project',design_config='examples/validation-transfer.json',model_budget_usd=.000001)
+        bucket.blob('runs/fixture/run.json').upload_from_string(json.dumps(spec))
+        with tempfile.TemporaryDirectory() as d,patch.object(storage,'Client',return_value=SimpleNamespace(bucket=lambda _:bucket)),\
+             patch.object(GeminiProvider,'generate_trial') as generate:
+            with self.assertRaisesRegex(ValueError,'exceeds'):
+                run_cloud('bucket','fixture',d)
+            self.assertEqual((Path(d)/'inputs/stimuli.json').read_bytes(),Path('data/transfer-stimuli.json').read_bytes())
+            generate.assert_not_called()
+
 
 class FinQATests(unittest.TestCase):
     def test_execution_dependencies_ratios_boolean_and_table(self):

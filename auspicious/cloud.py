@@ -171,7 +171,11 @@ def run_cloud(bucket_name, run_id, directory="/work"):
         inputs.mkdir(exist_ok=True)
         design = Path(spec["design_config"])
         shutil.copyfile(design, inputs / "design.json")
-        shutil.copyfile("data/stimuli.json", inputs / "stimuli.json")
+        design_spec = strict_json(design.read_text(encoding="utf-8"))
+        material_path = Path(design_spec["data_path"])
+        if not material_path.is_absolute():
+            material_path = design.parent / material_path
+        shutil.copyfile(material_path, inputs / "stimuli.json")
         atomic_text(inputs / "run.json", raw.decode("utf-8"))
         protocol_path = None
         if spec.get("collection_plan") is not None:

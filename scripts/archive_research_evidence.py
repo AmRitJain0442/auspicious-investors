@@ -97,6 +97,25 @@ def archive(run_dir,output_root,cache_root):
         if (run/filename).exists():shutil.copy2(run/filename,out/filename)
     for filename in ['status.json','progress.json']:
         if (cache/filename).exists():shutil.copy2(cache/filename,out/('last-observed-cloud-'+filename))
+    inputs_out=out/'inputs';inputs_out.mkdir(exist_ok=True)
+    for filename in ['collection-plan.json','design.json','run.json','stimuli.json']:
+        if (run/'inputs'/filename).exists():shutil.copy2(run/'inputs'/filename,inputs_out/filename)
+    review=run/'inputs/trials.jsonl.review.json'
+    if review.exists():compress(review,inputs_out/'trials.review.json.gz')
+    if name=='validation-transfer-20261024':
+        # The deployed legacy collector copied the default stimuli file under its
+        # generic name, despite correctly building the new roster from data_path.
+        # Preserve that original artifact and supply/hash the actual frozen data.
+        actual=Path(__file__).resolve().parents[1]/'data/transfer-stimuli.json'
+        plan=json.loads((Path(__file__).resolve().parents[1]/'research/protocols/transfer-plan.json').read_text())
+        if sha(actual)!=plan['data_sha256']:raise ValueError('Frozen transfer source file changed')
+        first=next(jsonl(roster))
+        if hashlib.sha256(canonical(json.loads(actual.read_text())).encode()).hexdigest()!=first['data_sha256']:
+            raise ValueError('Transfer roster does not bind the actual stimulus data')
+        shutil.copy2(actual,inputs_out/'actual-stimuli.json')
+        (inputs_out/'MATERIAL_PROVENANCE.json').write_text(json.dumps({'actual_stimuli_sha256':sha(actual),
+            'actual_canonical_data_sha256':first['data_sha256'],'source_collector_revision':'ebc87d3',
+            'note':'The legacy inputs/stimuli.json file is the original default-data copy; actual-stimuli.json is the correct protocol-bound transfer corpus. Original artifacts are retained.'},indent=2)+'\n')
     return summary
 
 
