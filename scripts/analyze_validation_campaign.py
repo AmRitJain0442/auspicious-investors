@@ -43,6 +43,28 @@ def read_gz(path):
             if line.strip():yield json.loads(line)
 
 
+def verify_request_provenance(record,spec,run_id):
+    """Check requested settings and trial-derived seeds, including failed calls."""
+    result=record['result'];trial=record['trial'];generation=result.get('generation',{})
+    wanted=spec['generation']
+    if result.get('provider')!='vertex_ai' or result.get('requested_model')!=spec['model']:
+        raise ValueError('Requested provider/model differs from frozen run specification')
+    for actual,planned in [('temperature','temperature'),('maxOutputTokens','max_output_tokens'),('seed','seed')]:
+        if generation.get(actual)!=wanted[planned]:raise ValueError('Requested generation setting changed: '+actual)
+    if generation.get('thinkingConfig',{}).get('thinkingLevel')!=wanted['thinking_level']:
+        raise ValueError('Requested thinking level changed')
+    expected_seed=int.from_bytes(hashlib.sha256(f"{wanted['seed']}:{trial['trial_id']}".encode()).digest()[:4],'big')%(2**31)
+    if result.get('sampling_seed')!=expected_seed:raise ValueError('Sampling seed differs from trial-bound request')
+    if not 1<=result.get('attempts',0)<=wanted['max_attempts']:raise ValueError('Transport attempt count outside frozen limit')
+    collection=record.get('collection')
+    if collection is None:
+        if run_id!='vertex-flash-pilot-20261023':raise ValueError('Missing per-record collection provenance')
+        # Legacy pilot predates per-record runtime metadata; its root status pins
+        # the source and image. Do not manufacture missing runtime attestation.
+    elif collection.get('runtime',{}).get('git_revision')!=spec['source_revision']:
+        raise ValueError('Collector source differs from the frozen source revision')
+
+
 def csvwrite(path,rows):
     keys=list(dict.fromkeys(k for r in rows for k in r))
     with Path(path).open('w',encoding='utf-8',newline='') as f:
@@ -135,6 +157,7 @@ def verify_inputs(folder,expected):
         raise ValueError('Incomplete planned roster: '+folder.name)
     for name,key in [('records.jsonl.gz','compressed_records_sha256'),('trials.jsonl.gz','compressed_roster_sha256')]:
         if sha(folder/name)!=snapshot[key]:raise ValueError('Compressed input checksum mismatch')
+    spec=json.loads((folder/'run.json').read_text(encoding='utf-8-sig'))
     roster=list(read_gz(folder/'trials.jsonl.gz'))
     identities={t['trial_id']:digest(t) for t in roster}
     records=[];seen=set();h=hashlib.sha256()
@@ -143,6 +166,7 @@ def verify_inputs(folder,expected):
             h.update(raw);r=json.loads(raw);t=r['trial'];ident=t['trial_id']
             if ident in seen or identities.get(ident)!=digest(t):raise ValueError('Raw task relabeled or duplicated')
             if hashlib.sha256(t['prompt'].encode()).hexdigest()!=t['prompt_sha256']:raise ValueError('Prompt hash changed')
+            verify_request_provenance(r,spec,folder.name)
             seen.add(ident);records.append(r)
     if seen!=set(identities) or h.hexdigest()!=snapshot['raw_records_sha256']:raise ValueError('Unaccounted raw data')
     return snapshot,roster,records

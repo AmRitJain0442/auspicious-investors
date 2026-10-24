@@ -3,15 +3,31 @@ from copy import deepcopy
 from pathlib import Path
 import sys
 import tempfile
+import hashlib
 import unittest
 from unittest.mock import patch
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
-from analyze_validation_campaign import planned_bounds,matched_difference,TASK,mean
+from analyze_validation_campaign import planned_bounds,matched_difference,TASK,mean,verify_request_provenance
 import archive_research_evidence
 
 
 class CampaignAnalysisTests(unittest.TestCase):
+    def test_analysis_rejects_changed_request_settings_or_collector_identity(self):
+        spec={'model':'model','source_revision':'fixed','generation':{'temperature':1,'max_output_tokens':1536,
+            'seed':42,'thinking_level':'LOW','max_attempts':2}}
+        seed=int.from_bytes(hashlib.sha256(b'42:trial').digest()[:4],'big')%(2**31)
+        record={'trial':{'trial_id':'trial'},'collection':{'runtime':{'git_revision':'fixed'}},
+            'result':{'provider':'vertex_ai','requested_model':'model','sampling_seed':seed,'attempts':1,
+            'generation':{'temperature':1,'maxOutputTokens':1536,'seed':42,'thinkingConfig':{'thinkingLevel':'LOW'}}}}
+        verify_request_provenance(record,spec,'fixture')
+        changed=deepcopy(record);changed['result']['generation']['temperature']=.1
+        with self.assertRaisesRegex(ValueError,'setting changed'):verify_request_provenance(changed,spec,'fixture')
+        changed=deepcopy(record);changed['collection']['runtime']['git_revision']='changed'
+        with self.assertRaisesRegex(ValueError,'source differs'):verify_request_provenance(changed,spec,'fixture')
+        changed=deepcopy(record);changed['result']['sampling_seed']+=1
+        with self.assertRaisesRegex(ValueError,'seed differs'):verify_request_provenance(changed,spec,'fixture')
+
     def test_archiver_includes_running_cache_and_preserves_prior_evidence(self):
         with tempfile.TemporaryDirectory() as d:
             base=Path(d)
