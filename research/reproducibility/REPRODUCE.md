@@ -4,8 +4,10 @@ Collection runs are finite, frozen datasets. The scripts below make no model
 calls and require no GCP credentials. Do not rerun cloud launchers to reproduce
 tables: that would incur new charges and sample new hosted-model responses.
 
-Use Python 3.12 with the recorded plotting/PDF versions in
-`requirements-analysis.txt`. At the repository root:
+Use Python 3.12 on Linux/macOS, or WSL Ubuntu on Windows, with the recorded
+plotting/PDF versions in `requirements-analysis.txt`. The core imports POSIX
+`fcntl` file locking, so these analysis commands require a POSIX environment;
+native Windows Python is not the tested execution path. At the repository root:
 
 ```text
 python -m pip install -r research/reproducibility/requirements-analysis.txt

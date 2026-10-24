@@ -20,7 +20,7 @@ import sys
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from auspicious.analysis import _prepare,_contrast_sets,_cluster_values,CONTRASTS,METRICS
-from auspicious.core import canonical,digest
+from auspicious.core import canonical,digest,strict_json
 from auspicious.finqa import normalize as normalize_finqa
 from auspicious.validation import timing_scores
 
@@ -168,6 +168,8 @@ def verify_inputs(folder,expected):
             if ident in seen or identities.get(ident)!=digest(t):raise ValueError('Raw task relabeled or duplicated')
             if hashlib.sha256(t['prompt'].encode()).hexdigest()!=t['prompt_sha256']:raise ValueError('Prompt hash changed')
             verify_request_provenance(r,spec,folder.name)
+            if r['result']['status']=='ok' and canonical(strict_json(r['result']['raw_text']))!=canonical(r['result']['payload']):
+                raise ValueError('Stored valid payload differs from the exact raw response text')
             seen.add(ident);records.append(r)
     if seen!=set(identities) or h.hexdigest()!=snapshot['raw_records_sha256']:raise ValueError('Unaccounted raw data')
     return snapshot,roster,records
