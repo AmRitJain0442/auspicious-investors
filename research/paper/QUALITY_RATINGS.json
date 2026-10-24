@@ -1,0 +1,66 @@
+{
+  "title": "MAHURAT: Evidence and Research Quality Assessment",
+  "date": "24 October 2026",
+  "assessor": "AI-assisted evidence audit for anonymous author review",
+  "scope": "Completed computational protocol; no external peer review or acceptance prediction",
+  "ratings": [
+    {
+      "dimension": "Reproducibility",
+      "score": 3.5,
+      "evidence": "All planned trial rosters and retained outputs are archived, with exact prompt hashes, source/image identities, request settings, checksum manifests, raw/payload consistency checks and runnable offline analyses. The original 14,800 recovered records were verified unchanged. Numeric LaTeX values are traced to verified tables.",
+      "limit": "Hosted weight identities and future generation behavior remain unresolved. The legacy pilot has source/image attestation in terminal metadata rather than per-record runtime attestation. The current delivery is private."
+    },
+    {
+      "dimension": "Design and controls",
+      "score": 3.0,
+      "evidence": "The study matches supplied economic facts within comparisons, includes multiple calendar/control wordings, varies stated client observance, and crosses delay cost with explicit priority instructions. Baseline choice changes the timing conclusion, and the cost/priority controls sharply qualify its interpretation.",
+      "limit": "Control wording has unvalidated semantic and norm confounds. The timing controls use four reused English cases on one model, one large nonzero cost, and appended instructions. A general valence effect is not identified."
+    },
+    {
+      "dimension": "Coverage",
+      "score": 1.5,
+      "evidence": "The original corpus covers five draft languages, two roles, two templates, three observance profiles and twelve project-authored situations. Twenty-four new English contexts were prospectively frozen before their responses.",
+      "limit": "There is no independently reviewed translation set, random situation sample, independent context authorship, or representative human reference. The three models belong to the same provider family. More calls cannot remove these coverage limits."
+    },
+    {
+      "dimension": "Robustness",
+      "score": 3.0,
+      "evidence": "Three requested sampling replicates on three model variants, identical-prompt model matching, scenario diagnostics, alternative baselines, support bounds, and new-context transfer make the evidence substantially stronger than a single-prompt demonstration.",
+      "limit": "The focused replications reuse four inspected cases. Effective temperature may differ for Flash-Lite, hosted aliases are mutable, and no independent provider or later collection window is tested."
+    },
+    {
+      "dimension": "Measurement validity",
+      "score": 2.5,
+      "evidence": "Outcomes are observable structured fields and literal supplied-fact/instruction checks. The FinQA interpreter agrees with reviewed official execution code on all 1,147 public gold programs and all 600 retained predictions. Unit-convention candidates are disclosed without changing credit.",
+      "limit": "There is no verified portfolio-optimality or welfare target, independent material validation, or belief measure. Exact FinQA execution matching mixes reading, units, arithmetic and program formatting; the public data may be contaminated."
+    },
+    {
+      "dimension": "Statistical honesty",
+      "score": 4.0,
+      "evidence": "The report retains unsuccessful outputs and planned denominators, averages repeated task cells without counting them as new situations, keeps original partitions separate, and uses descriptive scenario support and bounded-completion ranges. It discloses interim-informed follow-ups, scoring clarifications and post-hoc benchmark diagnostics.",
+      "limit": "The conclusions remain conditional on an authored convenience corpus. No population significance, confidence interval, equivalence, causal cognitive mechanism, or human-alignment claim is justified."
+    },
+    {
+      "dimension": "Contribution",
+      "score": 2.5,
+      "evidence": "The most informative result is the joint dependence on baseline wording and explicit client priorities: the aggregate timing sign reverses with the baseline, while controlled postponement occurs in the costless authorized-preference cell. This produces a concrete methodological lesson for interpreting cultural cues in financial prompts.",
+      "limit": "Prior work already studies financial framing and religious personalization. The study offers a focused computational audit, with limited independent semantic and model coverage. Novelty is incremental and has not been judged by external reviewers."
+    },
+    {
+      "dimension": "Reporting completeness",
+      "score": 4.0,
+      "evidence": "Every planned scientific collection is terminal and accounted for. The delivery includes the anonymous LaTeX manuscript, full outcome tables, twelve figures, raw outputs and prompts, benchmark diagnostics, recovery proof, a claim trace, reproducibility instructions and a separate quality report.",
+      "limit": "This score refers to the agreed computational reporting scope. Author identities, affiliations, funding/conflict declarations, venue formatting, public release and independent review remain for subsequent author decisions."
+    }
+  ],
+  "overall_score_10": 7.5,
+  "aggregation": "Equal weight for the eight explicit dimensions: sum(scores) / 32 * 10",
+  "calibration": "Subjective rubric judgments, not a validated scientific quality scale, external peer review, or acceptance probability",
+  "completion_status": "Computational study complete; anonymous report prepared for author review",
+  "priorities": [
+    "Independently review language, finance wording and control semantics before making broader cultural claims.",
+    "Use a fresh externally frozen case set with independent authorship, more avoidance occasions, smaller delay-cost levels and alternative instruction positions.",
+    "Compare additional providers and collection windows while preserving request/effective-setting uncertainty.",
+    "Add actual human-reference data only if a later question concerns human alignment; do not simulate participant results."
+  ]
+}

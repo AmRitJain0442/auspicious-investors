@@ -1,6 +1,6 @@
 {
   "analysis_manifest_sha256": "8b1858ad01b072c2ecd0465d41bd4b363cc465cabce3b29670298037801339aa",
-  "generator_sha256": "f6f82371cc9112ff001b302b09c67e672c6aebcf56969c091dfb96d18349f4c0",
+  "generator_sha256": "31ff895bc4f59a0863131121f61efe56f9e0fd6c830fb1cc9cc02a7cb4c90a66",
   "values": {
     "original.train.gold": {
       "source": {
@@ -21158,13 +21158,93 @@
       "decimals": 0,
       "signed": false,
       "display": "47,352"
+    },
+    "count.total.valid": {
+      "source": {
+        "file": "ANALYSIS_MANIFEST.json",
+        "sha256": "8b1858ad01b072c2ecd0465d41bd4b363cc465cabce3b29670298037801339aa",
+        "operation": "sum",
+        "json_pointers": [
+          "/input_snapshots/vertex-flash-pilot-20261023/counts/ok",
+          "/input_snapshots/vertex-flash-full-20261024/counts/ok",
+          "/input_snapshots/validation-rep-r38-20261024/counts/ok",
+          "/input_snapshots/validation-finqa-r38-20261024/counts/ok",
+          "/input_snapshots/validation-rep-r35-20261024/counts/ok",
+          "/input_snapshots/validation-finqa-r35-20261024/counts/ok",
+          "/input_snapshots/validation-rep-lite-20261024/counts/ok",
+          "/input_snapshots/validation-finqa-lite-20261024/counts/ok",
+          "/input_snapshots/validation-timing-20261024/counts/ok",
+          "/input_snapshots/validation-transfer-20261024/counts/ok"
+        ]
+      },
+      "raw_value": 47321,
+      "scale": 1,
+      "decimals": 0,
+      "signed": false,
+      "display": "47,321"
+    },
+    "count.total.nonvalid": {
+      "source": {
+        "file": "ANALYSIS_MANIFEST.json",
+        "sha256": "8b1858ad01b072c2ecd0465d41bd4b363cc465cabce3b29670298037801339aa",
+        "operation": "sum",
+        "json_pointers": [
+          "/input_snapshots/vertex-flash-full-20261024/counts/invalid",
+          "/input_snapshots/vertex-flash-full-20261024/counts/error",
+          "/input_snapshots/validation-rep-r35-20261024/counts/invalid",
+          "/input_snapshots/validation-rep-lite-20261024/counts/invalid",
+          "/input_snapshots/validation-timing-20261024/counts/error",
+          "/input_snapshots/validation-transfer-20261024/counts/invalid",
+          "/input_snapshots/validation-transfer-20261024/counts/error"
+        ]
+      },
+      "raw_value": 31,
+      "scale": 1,
+      "decimals": 0,
+      "signed": false,
+      "display": "31"
+    },
+    "count.total.invalid": {
+      "source": {
+        "file": "ANALYSIS_MANIFEST.json",
+        "sha256": "8b1858ad01b072c2ecd0465d41bd4b363cc465cabce3b29670298037801339aa",
+        "operation": "sum",
+        "json_pointers": [
+          "/input_snapshots/vertex-flash-full-20261024/counts/invalid",
+          "/input_snapshots/validation-rep-r35-20261024/counts/invalid",
+          "/input_snapshots/validation-rep-lite-20261024/counts/invalid",
+          "/input_snapshots/validation-transfer-20261024/counts/invalid"
+        ]
+      },
+      "raw_value": 18,
+      "scale": 1,
+      "decimals": 0,
+      "signed": false,
+      "display": "18"
+    },
+    "count.total.error": {
+      "source": {
+        "file": "ANALYSIS_MANIFEST.json",
+        "sha256": "8b1858ad01b072c2ecd0465d41bd4b363cc465cabce3b29670298037801339aa",
+        "operation": "sum",
+        "json_pointers": [
+          "/input_snapshots/vertex-flash-full-20261024/counts/error",
+          "/input_snapshots/validation-timing-20261024/counts/error",
+          "/input_snapshots/validation-transfer-20261024/counts/error"
+        ]
+      },
+      "raw_value": 13,
+      "scale": 1,
+      "decimals": 0,
+      "signed": false,
+      "display": "13"
     }
   },
   "files": {
     "data-quality.tex": "b38fe69f92219fc38e25dfe7a7c4055881f0ef9785acdb3bdb313ebf7323fef0",
     "finqa-steps.tex": "a6e7f90832c7be2aef2a42fc79a988efaaaff81ba73e7d778b5137a374ee2f74",
     "finqa.tex": "733b3c7e147aec9c001be17ad9bf8f63cec92581367fddb23eaa6191f028003f",
-    "numbers.tex": "41d20f7456a09f76ca9272b419170754dedcd0ff53b82a173b937d9cfa1d6adf",
+    "numbers.tex": "649adfab69e777cbf9b6221101a923c8ae7bb39eec4055ace0b39f606f11fbea",
     "original-marginals.tex": "8bbcb6ae210e3ea5e13e8d058d2d29f4c7e4d2c6f39981cf970911ae01d14e5c",
     "primary-contrasts.tex": "91f1a60ee10472d8bb615aea74cd444d2d98ac3435610646d9dbdef43281ff81",
     "support-bounds.tex": "bb3f6d47a740daaf03e0b547a4736e7b4852743532d9e81c1c6ae876e7645ea3",

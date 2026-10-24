@@ -1,8 +1,22 @@
 # MAHURAT computational research campaign
 
 This branch (`research/validation-and-paper`) records the user's computational
-study, local evidence checkpoints, analyses and eventual LaTeX manuscript.
+study, local evidence checkpoints, analyses and completed anonymous LaTeX manuscript.
 The deployed 28,800-trial study stays on its original immutable image and plan.
+
+All **47,352 planned scientific observations** are accounted for across the pilot,
+original study and follow-ups: 47,321 satisfy structured-response checks, 18 are
+invalid and 13 are transport errors. Schema validity is not answer accuracy.
+The final artifacts are [the paper](paper/Mahurat_Paper.pdf),
+[quality assessment](paper/Research_Quality_Report.pdf),
+[twelve-figure book](figures/final/Research_Figures.pdf), and
+[reproduction instructions](reproducibility/REPRODUCE.md).
+
+The strongest result concerns interpretation: the original aggregate timing
+contrast changes sign with the comparison wording. In the explicit cost/priority
+controls, postponement occurs for observant clients when costless accommodation
+is authorized; all valid outputs follow the supplied timing rules. These are
+descriptive findings for the tested prompts and service configurations.
 
 The initial results justify investigation, particularly the stated-observance
 interaction with avoidance-occasion implementation timing. They do not establish

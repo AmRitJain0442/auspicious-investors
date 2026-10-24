@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-10-24T11:31:07.344192</dc:date>
+    <dc:date>2026-10-24T11:51:19.218556</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -43,7 +43,7 @@ L 142.133333 339.84
 L 142.133333 161.120571 
 L 82.656 161.120571 
 z
-" clip-path="url(#p3f03c14b50)" style="fill: #244e74"/>
+" clip-path="url(#p0b99c78a8a)" style="fill: #244e74"/>
    </g>
    <g id="patch_4">
     <path d="M 257.589333 339.84 
@@ -51,7 +51,7 @@ L 317.066667 339.84
 L 317.066667 164.647929 
 L 257.589333 164.647929 
 z
-" clip-path="url(#p3f03c14b50)" style="fill: #244e74"/>
+" clip-path="url(#p0b99c78a8a)" style="fill: #244e74"/>
    </g>
    <g id="patch_5">
     <path d="M 432.522667 339.84 
@@ -59,7 +59,7 @@ L 492 339.84
 L 492 195.218357 
 L 432.522667 195.218357 
 z
-" clip-path="url(#p3f03c14b50)" style="fill: #244e74"/>
+" clip-path="url(#p0b99c78a8a)" style="fill: #244e74"/>
    </g>
    <g id="patch_6">
     <path d="M 145.632 339.84 
@@ -67,7 +67,7 @@ L 205.109333 339.84
 L 205.109333 104.682857 
 L 145.632 104.682857 
 z
-" clip-path="url(#p3f03c14b50)" style="fill: #138477; opacity: 0.65"/>
+" clip-path="url(#p0b99c78a8a)" style="fill: #138477; opacity: 0.65"/>
    </g>
    <g id="patch_7">
     <path d="M 320.565333 339.84 
@@ -75,7 +75,7 @@ L 380.042667 339.84
 L 380.042667 110.561786 
 L 320.565333 110.561786 
 z
-" clip-path="url(#p3f03c14b50)" style="fill: #138477; opacity: 0.65"/>
+" clip-path="url(#p0b99c78a8a)" style="fill: #138477; opacity: 0.65"/>
    </g>
    <g id="patch_8">
     <path d="M 495.498667 339.84 
@@ -83,18 +83,18 @@ L 554.976 339.84
 L 554.976 138.780643 
 L 495.498667 138.780643 
 z
-" clip-path="url(#p3f03c14b50)" style="fill: #138477; opacity: 0.65"/>
+" clip-path="url(#p0b99c78a8a)" style="fill: #138477; opacity: 0.65"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
       <defs>
-       <path id="m3414c04793" d="M 0 0 
+       <path id="m56fa7fdb67" d="M 0 0 
 L 0 3.5 
 " style="stroke: #000000; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m3414c04793" x="143.882667" y="339.84" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m56fa7fdb67" x="143.882667" y="339.84" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
@@ -104,7 +104,7 @@ L 0 3.5
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use xlink:href="#m3414c04793" x="318.816" y="339.84" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m56fa7fdb67" x="318.816" y="339.84" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
@@ -114,7 +114,7 @@ L 0 3.5
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use xlink:href="#m3414c04793" x="493.749333" y="339.84" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m56fa7fdb67" x="493.749333" y="339.84" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
@@ -126,12 +126,12 @@ L 0 3.5
     <g id="ytick_1">
      <g id="line2d_4">
       <defs>
-       <path id="m020c0a408a" d="M 0 0 
+       <path id="m11e58be320" d="M 0 0 
 L -3.5 0 
 " style="stroke: #000000; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m020c0a408a" x="59.04" y="339.84" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m11e58be320" x="59.04" y="339.84" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
@@ -141,7 +141,7 @@ L -3.5 0
     <g id="ytick_2">
      <g id="line2d_5">
       <g>
-       <use xlink:href="#m020c0a408a" x="59.04" y="292.808571" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m11e58be320" x="59.04" y="292.808571" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
@@ -151,7 +151,7 @@ L -3.5 0
     <g id="ytick_3">
      <g id="line2d_6">
       <g>
-       <use xlink:href="#m020c0a408a" x="59.04" y="245.777143" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m11e58be320" x="59.04" y="245.777143" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_6">
@@ -161,7 +161,7 @@ L -3.5 0
     <g id="ytick_4">
      <g id="line2d_7">
       <g>
-       <use xlink:href="#m020c0a408a" x="59.04" y="198.745714" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m11e58be320" x="59.04" y="198.745714" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_7">
@@ -171,7 +171,7 @@ L -3.5 0
     <g id="ytick_5">
      <g id="line2d_8">
       <g>
-       <use xlink:href="#m020c0a408a" x="59.04" y="151.714286" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m11e58be320" x="59.04" y="151.714286" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_8">
@@ -181,7 +181,7 @@ L -3.5 0
     <g id="ytick_6">
      <g id="line2d_9">
       <g>
-       <use xlink:href="#m020c0a408a" x="59.04" y="104.682857" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m11e58be320" x="59.04" y="104.682857" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_9">
@@ -213,26 +213,26 @@ L 578.592 339.84
    </g>
    <g id="legend_1">
     <g id="patch_11">
-     <path d="M 430.356375 316.077187 
-L 448.356375 316.077187 
-L 448.356375 309.777187 
-L 430.356375 309.777187 
+     <path d="M 174.027836 55.359876 
+L 193.027836 55.359876 
+L 193.027836 48.709876 
+L 174.027836 48.709876 
 z
 " style="fill: #244e74"/>
     </g>
     <g id="text_14">
-     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e2c38" x="455.556375" y="316.077187" transform="rotate(-0 455.556375 316.077187)">Correct execution answer</text>
+     <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e2c38" x="200.627836" y="55.359876" transform="rotate(-0 200.627836 55.359876)">Correct execution answer</text>
     </g>
     <g id="patch_12">
-     <path d="M 430.356375 329.577891 
-L 448.356375 329.577891 
-L 448.356375 323.277891 
-L 430.356375 323.277891 
+     <path d="M 340.948773 55.359876 
+L 359.948773 55.359876 
+L 359.948773 48.709876 
+L 340.948773 48.709876 
 z
 " style="fill: #138477; opacity: 0.65"/>
     </g>
     <g id="text_15">
-     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e2c38" x="455.556375" y="329.577891" transform="rotate(-0 455.556375 329.577891)">Executable program</text>
+     <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e2c38" x="367.548773" y="55.359876" transform="rotate(-0 367.548773 55.359876)">Executable program</text>
     </g>
    </g>
   </g>
@@ -240,12 +240,12 @@ z
    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e2c38" x="295.2" y="18.430844" transform="rotate(-0 295.2 18.430844)">10 | Public FinQA subset: a separate numerical-reasoning control</text>
   </g>
   <g id="text_17">
-   <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #586875" transform="translate(14.76 404.828756)">Fixed 200-item hash-selected subset; invalid/error responses count incorrect. Five-decimal execution matching, not symbolic</text>
-   <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #586875" transform="translate(14.76 414.430944)">equivalence or a full-set leaderboard score. Public-data training contamination is possible.</text>
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #586875" transform="translate(14.76 404.828756)">Fixed 200-item hash-selected subset; invalid/error responses count incorrect. Exact reference-unit conventions enter the five-</text>
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #586875" transform="translate(14.76 414.430944)">decimal execution score. No symbolic-equivalence or full-leaderboard claim; public-data contamination is possible.</text>
   </g>
  </g>
  <defs>
-  <clipPath id="p3f03c14b50">
+  <clipPath id="p0b99c78a8a">
    <rect x="59.04" y="76.464" width="519.552" height="263.376"/>
   </clipPath>
  </defs>

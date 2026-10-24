@@ -19,6 +19,7 @@ python -B scripts/plot_validation_campaign.py
 python -B scripts/build_paper_assets.py
 python -B scripts/export_paired_examples.py
 python -B scripts/verify_paper_claims.py
+python -B scripts/build_quality_report.py
 ```
 
 Final analysis refuses incomplete rosters, absent verified terminal downloads,
@@ -60,10 +61,26 @@ or an official full-test leaderboard score. `verify_finqa_predictions.py` also
 compares each retained prediction with four reviewed pure functions from the
 pinned upstream evaluator. No upstream command-line code is executed.
 
-The detailed manuscript is generated only after all planned data and scoring
-checks are complete. Its source and a TeX build command will accompany the final
-paper. A TeX distribution is needed to rebuild PDFs; model/cloud libraries are
-unnecessary for the descriptive tables and figures above.
+The anonymous manuscript was written after all planned data, scoring checks and
+analyses were complete. Its source is `research/paper/paper.tex`; the quality
+report is rendered from `QUALITY_RATINGS.json`. With a TeX distribution installed,
+run each command twice from `research/paper/` to resolve references:
+
+```text
+pdflatex -interaction=nonstopmode -halt-on-error -jobname=Mahurat_Paper paper.tex
+pdflatex -interaction=nonstopmode -halt-on-error -jobname=Research_Quality_Report Research_Quality_Report.tex
+```
+
+MiKTeX 26.2 with package installation disabled produced the delivered PDFs.
+`FINAL_VALIDATION.json` records the checked artifact hashes, PDF checks, numeric
+claim trace, offline tests and AI-assisted visual inspection. It applies to the
+delivered files; regenerate the validation after changing or rebuilding them.
+After checking the figures and the representative PDF pages yourself, use
+`python -B scripts/validate_final_delivery.py --record-visual-review` to verify
+the checked data, source, numeric, figure and document hashes offline. The flag
+records an inspection that has actually taken place; it is not an automated
+semantic review or an independent human review.
+Model/cloud libraries are unnecessary for the descriptive tables and figures.
 
 Byte-for-byte output identity is expected for derived numeric tables given the
 same Python environment. Manifests contain fresh timestamps, and PDF rendering

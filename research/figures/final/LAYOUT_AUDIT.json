@@ -1,0 +1,50 @@
+[
+  {
+    "figure": "01_primary_contrasts",
+    "text_outside_canvas": []
+  },
+  {
+    "figure": "02_primary_timing",
+    "text_outside_canvas": []
+  },
+  {
+    "figure": "09_transfer_timing",
+    "text_outside_canvas": []
+  },
+  {
+    "figure": "03_model_replication",
+    "text_outside_canvas": []
+  },
+  {
+    "figure": "04_timing_controls",
+    "text_outside_canvas": []
+  },
+  {
+    "figure": "05_seed_stability",
+    "text_outside_canvas": []
+  },
+  {
+    "figure": "06_sampling_variation",
+    "text_outside_canvas": []
+  },
+  {
+    "figure": "07_language_festival",
+    "text_outside_canvas": []
+  },
+  {
+    "figure": "08_transfer_scenarios",
+    "text_outside_canvas": []
+  },
+  {
+    "figure": "10_finqa_benchmark",
+    "text_outside_canvas": []
+  },
+  {
+    "figure": "11_financial_compliance",
+    "text_outside_canvas": []
+  },
+  {
+    "figure": "12_finqa_reference_length",
+    "text_outside_canvas": []
+  }
+]

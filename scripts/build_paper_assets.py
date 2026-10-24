@@ -180,6 +180,10 @@ def main():
     # A sum of separately traced manifest fields, never a claim of independent trials.
     store('count.total',total,{'file':'ANALYSIS_MANIFEST.json','sha256':sha(manifest_file),
         'operation':'sum','json_pointers':['/input_snapshots/'+d+'/recorded_trials' for d in manifest['input_snapshots']]},dp=0)
+    for key,statuses in [('valid',['ok']),('nonvalid',['invalid','blocked','error']),('invalid',['invalid']),('error',['error'])]:
+        pointers=['/input_snapshots/'+d+'/counts/'+status for d,s in manifest['input_snapshots'].items() for status in statuses if status in s['counts']]
+        number=sum(s['counts'].get(status,0) for s in manifest['input_snapshots'].values() for status in statuses)
+        store('count.total.'+key,number,{'file':'ANALYSIS_MANIFEST.json','sha256':sha(manifest_file),'operation':'sum','json_pointers':pointers},dp=0)
     table('data-quality',['Dataset','Planned','Valid','Invalid','Blocked','Error'],rows,'lrrrrr')
     (out/'numbers.tex').write_text(r'\newcommand{\val}[1]{\csname result@#1\endcsname}'+'\n'+'\n'.join(macros)+'\n')
     report={'analysis_manifest_sha256':sha(manifest_file),'generator_sha256':sha(__file__),'values':trace,

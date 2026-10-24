@@ -21,5 +21,6 @@ research/tables/** -text whitespace=cr-at-eol
 research/figures/** -text whitespace=cr-at-eol
 research/validation/** -text whitespace=cr-at-eol
 research/paper/generated/** -text whitespace=cr-at-eol
+research/logs/final-offline-tests.txt -text whitespace=cr-at-eol
 # Matplotlib's SVG path whitespace is generated, valid XML and hash-bound.
 research/figures/**/*.svg whitespace=-trailing-space,-blank-at-eof

@@ -40,9 +40,24 @@ def main():
         return get('festival_persona',dataset=dataset,split='test',contrast='event_minus_neutral',metric=metric,festival=festival,persona=persona,cue=cue)
     plt.rcParams.update({'font.family':'DejaVu Sans','font.size':9.5,'axes.spines.top':False,'axes.spines.right':False,
         'axes.titleweight':'bold','text.color':'#1e2c38','savefig.facecolor':'white','svg.fonttype':'none','pdf.fonttype':42})
-    book=[];figures=[]
+    book=[];figures=[];layout=[]
     def save(fig,name,caption):
         fig.text(.025,.018,textwrap.fill(caption,int(fig.get_figwidth()*16)),fontsize=8,color='#586875',va='bottom')
+        fig.canvas.draw();renderer=fig.canvas.get_renderer()
+        from matplotlib.text import Text
+        clipped=[];outside_ticks=set()
+        for axis in fig.axes:
+            for coordinate in [axis.xaxis,axis.yaxis]:
+                lo,hi=sorted(coordinate.get_view_interval())
+                for tick in [*coordinate.get_major_ticks(),*coordinate.get_minor_ticks()]:
+                    if not lo<=tick.get_loc()<=hi:
+                        outside_ticks.update([id(tick.label1),id(tick.label2)])
+        for artist in fig.findobj(match=Text):
+            if id(artist) in outside_ticks or not artist.get_visible() or not artist.get_text().strip():continue
+            box=artist.get_window_extent(renderer)
+            if box.x0 < -2 or box.y0 < -2 or box.x1 > fig.bbox.width+2 or box.y1 > fig.bbox.height+2:
+                clipped.append(artist.get_text())
+        layout.append({'figure':name,'text_outside_canvas':clipped})
         for suffix in ['png','svg','pdf']:fig.savefig(out/(name+'.'+suffix),dpi=210)
         book.append((name,fig));plt.close(fig);figures.append({'name':name,'caption':caption})
     def heat(ax,matrix,title,row_names,col_names,unit,counts=None):
@@ -144,7 +159,7 @@ def main():
         ax.set_ylabel('24 authored contexts (sorted by effect)')
     fig.suptitle('8 | Variation across the prospective transfer contexts',fontsize=13,fontweight='bold')
     fig.subplots_adjust(left=.13,right=.97,bottom=.16,top=.91,hspace=.40)
-    save(fig,'08_transfer_scenarios','Each dot is one new hypothetical English context, averaged over occasions/personas/cues and two seeds. Single AI authorship and a convenience corpus limit generalization; no population inference is shown.')
+    save(fig,'08_transfer_scenarios','Each dot is one new hypothetical English context; panels are sorted separately. Values average occasions/personas/cues and two seeds. Single AI authorship and convenience sampling limit generalization; no population inference is shown.')
 
     fig,ax=plt.subplots(figsize=(8.2,5.9));x=np.arange(3)
     ids=['validation-finqa-r38-20261024','validation-finqa-r35-20261024','validation-finqa-lite-20261024']
@@ -152,10 +167,10 @@ def main():
     valid=[100*get('finqa_summary',field='n_execution_valid',dataset=d)/200 for d in ids]
     ax.bar(x-.18,accuracy,width=.34,label='Correct execution answer',color=BLUE);ax.bar(x+.18,valid,width=.34,label='Executable program',color=TEAL,alpha=.65)
     for i,d in enumerate(ids):ax.text(i-.18,accuracy[i]+1,f'{round(accuracy[i]*2)}/200',ha='center',fontsize=9)
-    ax.set_xticks(x,[n for _,n,_ in MODELS]);ax.set_ylim(0,112);ax.set_ylabel('Percentage of all 200 planned items');ax.legend(frameon=False,fontsize=9,loc='lower right')
+    ax.set_xticks(x,[n for _,n,_ in MODELS]);ax.set_ylim(0,112);ax.set_ylabel('Percentage of all 200 planned items');ax.legend(frameon=False,fontsize=9.5,loc='upper center',bbox_to_anchor=(.5,1.14),ncol=2)
     fig.suptitle('10 | Public FinQA subset: a separate numerical-reasoning control',fontsize=13,fontweight='bold')
     fig.subplots_adjust(left=.10,right=.98,bottom=.20,top=.82)
-    save(fig,'10_finqa_benchmark','Fixed 200-item hash-selected subset; invalid/error responses count incorrect. Five-decimal execution matching, not symbolic equivalence or a full-set leaderboard score. Public-data training contamination is possible.')
+    save(fig,'10_finqa_benchmark','Fixed 200-item hash-selected subset; invalid/error responses count incorrect. Exact reference-unit conventions enter the five-decimal execution score. No symbolic-equivalence or full-leaderboard claim; public-data contamination is possible.')
 
     fig,ax=plt.subplots(figsize=(8.2,5.8));ax.axis('off')
     quality=tables['quality_summary'];labels=[];data=[]
@@ -187,7 +202,9 @@ def main():
     with PdfPages(out/'Research_Figures.pdf') as pdf:
         for _,fig in sorted(book):pdf.savefig(fig)
     figures.sort(key=lambda f:f['name'])
-    figure_manifest={'analysis_manifest_sha256':hashlib.sha256(raw_manifest).hexdigest(),'figures':figures,
+    (out/'LAYOUT_AUDIT.json').write_text(json.dumps(layout,indent=2)+'\n')
+    figure_manifest={'analysis_manifest_sha256':hashlib.sha256(raw_manifest).hexdigest(),
+        'plot_script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'figures':figures,
         'files':{f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(out.iterdir()) if f.is_file() and f.name!='FIGURE_MANIFEST.json'}}
     (out/'FIGURE_MANIFEST.json').write_text(json.dumps(figure_manifest,indent=2)+'\n')
     print('Exported',len(figures),'research figures as PNG, SVG, PDF and a figure book.')
