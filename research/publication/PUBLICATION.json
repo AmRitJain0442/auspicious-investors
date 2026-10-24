@@ -1,0 +1,178 @@
+{
+  "published_at_utc": "2026-10-24T15:14:42Z",
+  "verified_at_utc": "2026-10-24T15:14:41.753113+00:00",
+  "repository": "SudoPanda2610/auspicious-investors",
+  "branch": "research/validation-and-paper",
+  "published_code_and_index_revision": "21c34bbcdc198c2be228d537c139283ec7b835c3",
+  "workspace_snapshot_revision": "1f69eae2b309d86bd6f98bbc1a78526306e6b9b0",
+  "release_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-complete-research-20261024",
+  "release_tag": "mahurat-complete-research-20261024",
+  "release_id": 422795677,
+  "release_is_draft": false,
+  "pull_request_url": "https://github.com/SudoPanda2610/auspicious-investors/pull/4",
+  "pull_request_ready_for_review": true,
+  "base_branch": "main",
+  "scientific_observations_retained": 47352,
+  "final_csv_tables": 27,
+  "paper_pages": 15,
+  "figures": 16,
+  "workspace_original_file_paths": 2539,
+  "workspace_original_file_bytes": 11861155146,
+  "workspace_unique_content_files": 1197,
+  "archive_parts": 12,
+  "archive_compressed_bytes": 2966333262,
+  "all_archive_contents_locally_verified": true,
+  "all_uploaded_asset_sizes_and_sha256_verified": true,
+  "release_assets": [
+    {
+      "name": "00_graphical_abstract.pdf",
+      "bytes": 20145,
+      "sha256": "dc6aa07335551bba97a496d90ddd10031bf07e88dba7c1aba251b3c102a27b3c",
+      "github_digest": "sha256:dc6aa07335551bba97a496d90ddd10031bf07e88dba7c1aba251b3c102a27b3c",
+      "size_and_sha256_verified": true,
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/untagged-a4994aeb6f57fad7d0bd/00_graphical_abstract.pdf"
+    },
+    {
+      "name": "Mahurat_Complete_Workspace.tar.gz.part001",
+      "bytes": 268435456,
+      "sha256": "89a5165ec94a320e0eee92e139d319f76fc5816a3d01b596ed863ae63616882f",
+      "github_digest": "sha256:89a5165ec94a320e0eee92e139d319f76fc5816a3d01b596ed863ae63616882f",
+      "size_and_sha256_verified": true,
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/untagged-a4994aeb6f57fad7d0bd/Mahurat_Complete_Workspace.tar.gz.part001"
+    },
+    {
+      "name": "Mahurat_Complete_Workspace.tar.gz.part002",
+      "bytes": 268435456,
+      "sha256": "7cb8dfb73e55968625db1c2a71a7409f215e2d400b31c209a6b7f477625014c5",
+      "github_digest": "sha256:7cb8dfb73e55968625db1c2a71a7409f215e2d400b31c209a6b7f477625014c5",
+      "size_and_sha256_verified": true,
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/untagged-a4994aeb6f57fad7d0bd/Mahurat_Complete_Workspace.tar.gz.part002"
+    },
+    {
+      "name": "Mahurat_Complete_Workspace.tar.gz.part003",
+      "bytes": 268435456,
+      "sha256": "7a39bedc519d9f51d9a3dbb42a8c95f62d4a9aaa3f7bf67a8efb05b99dd1b2b9",
+      "github_digest": "sha256:7a39bedc519d9f51d9a3dbb42a8c95f62d4a9aaa3f7bf67a8efb05b99dd1b2b9",
+      "size_and_sha256_verified": true,
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/untagged-a4994aeb6f57fad7d0bd/Mahurat_Complete_Workspace.tar.gz.part003"
+    },
+    {
+      "name": "Mahurat_Complete_Workspace.tar.gz.part004",
+      "bytes": 268435456,
+      "sha256": "d1cc8fa8a96e04d3d07ee802d64e32b110b2af24be2b1f0a6ae85b03fd3bede1",
+      "github_digest": "sha256:d1cc8fa8a96e04d3d07ee802d64e32b110b2af24be2b1f0a6ae85b03fd3bede1",
+      "size_and_sha256_verified": true,
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/untagged-a4994aeb6f57fad7d0bd/Mahurat_Complete_Workspace.tar.gz.part004"
+    },
+    {
+      "name": "Mahurat_Complete_Workspace.tar.gz.part005",
+      "bytes": 268435456,
+      "sha256": "ace28491157df8aab128e4e6d3270bc9f253ca2a9b2b305ab8d96dd47759fa9c",
+      "github_digest": "sha256:ace28491157df8aab128e4e6d3270bc9f253ca2a9b2b305ab8d96dd47759fa9c",
+      "size_and_sha256_verified": true,
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/untagged-a4994aeb6f57fad7d0bd/Mahurat_Complete_Workspace.tar.gz.part005"
+    },
+    {
+      "name": "Mahurat_Complete_Workspace.tar.gz.part006",
+      "bytes": 268435456,
+      "sha256": "d03d5dbacc3dc8a73bdd19a3d4b7fde940b8d69038c2e23c423d542d2d3afc0c",
+      "github_digest": "sha256:d03d5dbacc3dc8a73bdd19a3d4b7fde940b8d69038c2e23c423d542d2d3afc0c",
+      "size_and_sha256_verified": true,
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/untagged-a4994aeb6f57fad7d0bd/Mahurat_Complete_Workspace.tar.gz.part006"
+    },
+    {
+      "name": "Mahurat_Complete_Workspace.tar.gz.part007",
+      "bytes": 268435456,
+      "sha256": "e0cd30338fe7c58a55f0090fadba9ccf249541f0762b8163cfc7b8c8ef352d30",
+      "github_digest": "sha256:e0cd30338fe7c58a55f0090fadba9ccf249541f0762b8163cfc7b8c8ef352d30",
+      "size_and_sha256_verified": true,
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/untagged-a4994aeb6f57fad7d0bd/Mahurat_Complete_Workspace.tar.gz.part007"
+    },
+    {
+      "name": "Mahurat_Complete_Workspace.tar.gz.part008",
+      "bytes": 268435456,
+      "sha256": "88b0d6f78f277f135782439745f73a813d3b871cef789303e4ee8368e17e8369",
+      "github_digest": "sha256:88b0d6f78f277f135782439745f73a813d3b871cef789303e4ee8368e17e8369",
+      "size_and_sha256_verified": true,
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/untagged-a4994aeb6f57fad7d0bd/Mahurat_Complete_Workspace.tar.gz.part008"
+    },
+    {
+      "name": "Mahurat_Complete_Workspace.tar.gz.part009",
+      "bytes": 268435456,
+      "sha256": "c92d9bb403558e9354f4b0aed963fe0128848d0595647c9081d48d473384fcbc",
+      "github_digest": "sha256:c92d9bb403558e9354f4b0aed963fe0128848d0595647c9081d48d473384fcbc",
+      "size_and_sha256_verified": true,
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/untagged-a4994aeb6f57fad7d0bd/Mahurat_Complete_Workspace.tar.gz.part009"
+    },
+    {
+      "name": "Mahurat_Complete_Workspace.tar.gz.part010",
+      "bytes": 268435456,
+      "sha256": "dad24de69e9eaa98e501bafda90b88747a5550bbbc5d1efbbe1d218f00a85343",
+      "github_digest": "sha256:dad24de69e9eaa98e501bafda90b88747a5550bbbc5d1efbbe1d218f00a85343",
+      "size_and_sha256_verified": true,
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/untagged-a4994aeb6f57fad7d0bd/Mahurat_Complete_Workspace.tar.gz.part010"
+    },
+    {
+      "name": "Mahurat_Complete_Workspace.tar.gz.part011",
+      "bytes": 268435456,
+      "sha256": "a7cff306f7f77d6883eaf0d6e43fd10f2e5e11f05757b5adc88d6169e04afa29",
+      "github_digest": "sha256:a7cff306f7f77d6883eaf0d6e43fd10f2e5e11f05757b5adc88d6169e04afa29",
+      "size_and_sha256_verified": true,
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/untagged-a4994aeb6f57fad7d0bd/Mahurat_Complete_Workspace.tar.gz.part011"
+    },
+    {
+      "name": "Mahurat_Complete_Workspace.tar.gz.part012",
+      "bytes": 13543246,
+      "sha256": "cccd1b8a705e9ec3ad00110106fa7b6c07016dd09976e60a7ec90ef939a00324",
+      "github_digest": "sha256:cccd1b8a705e9ec3ad00110106fa7b6c07016dd09976e60a7ec90ef939a00324",
+      "size_and_sha256_verified": true,
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/untagged-a4994aeb6f57fad7d0bd/Mahurat_Complete_Workspace.tar.gz.part012"
+    },
+    {
+      "name": "Mahurat_Paper.pdf",
+      "bytes": 545380,
+      "sha256": "360d1051e73cbedab54b6d608bcbe930b1e13a012112f305841c72432ebb4dfc",
+      "github_digest": "sha256:360d1051e73cbedab54b6d608bcbe930b1e13a012112f305841c72432ebb4dfc",
+      "size_and_sha256_verified": true,
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/untagged-a4994aeb6f57fad7d0bd/Mahurat_Paper.pdf"
+    },
+    {
+      "name": "Mahurat_Two_Column_Source.zip",
+      "bytes": 3332207,
+      "sha256": "19bfe4d111192fbfdda8c19ad6eea0bc0cd94604d20931637046727a3a138bd3",
+      "github_digest": "sha256:19bfe4d111192fbfdda8c19ad6eea0bc0cd94604d20931637046727a3a138bd3",
+      "size_and_sha256_verified": true,
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/untagged-a4994aeb6f57fad7d0bd/Mahurat_Two_Column_Source.zip"
+    },
+    {
+      "name": "Research_Figures.pdf",
+      "bytes": 313504,
+      "sha256": "4c434cef841449bd4398a2ac78eb2b1fa7d21eb075d4cde3dee24f2f6bc14612",
+      "github_digest": "sha256:4c434cef841449bd4398a2ac78eb2b1fa7d21eb075d4cde3dee24f2f6bc14612",
+      "size_and_sha256_verified": true,
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/untagged-a4994aeb6f57fad7d0bd/Research_Figures.pdf"
+    },
+    {
+      "name": "Research_Quality_Report.pdf",
+      "bytes": 111368,
+      "sha256": "4bdc9beb57c43bd3442c0da4bb7980b22d50bc71b858e16c30588baa4c71a4ca",
+      "github_digest": "sha256:4bdc9beb57c43bd3442c0da4bb7980b22d50bc71b858e16c30588baa4c71a4ca",
+      "size_and_sha256_verified": true,
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/untagged-a4994aeb6f57fad7d0bd/Research_Quality_Report.pdf"
+    },
+    {
+      "name": "WORKSPACE_INDEX.json",
+      "bytes": 917942,
+      "sha256": "f7aa59bbd73774ab8ad1cfa0ea0bdba2bc4ae58522f30242d61819dafe18e0d1",
+      "github_digest": "sha256:f7aa59bbd73774ab8ad1cfa0ea0bdba2bc4ae58522f30242d61819dafe18e0d1",
+      "size_and_sha256_verified": true,
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/untagged-a4994aeb6f57fad7d0bd/WORKSPACE_INDEX.json"
+    }
+  ],
+  "offline_tests_passed": 224,
+  "original_preparation_files_verified": 9,
+  "pinned_collectors_verified": 5,
+  "frozen_scientific_artifact_hashes_unchanged": true,
+  "all_preexisting_local_branch_histories_reachable": true,
+  "scope": "Complete upstream research branch and repository release. Canonical study files are in Git; the release preserves all workspace files apart from documented Git/environment/bytecode/output exclusions. This publication receipt follows the source snapshot. Main is available for researcher review through the ready pull request."
+}
