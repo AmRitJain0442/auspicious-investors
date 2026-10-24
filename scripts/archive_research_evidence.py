@@ -95,6 +95,8 @@ def archive(run_dir,output_root,cache_root):
     (out/'snapshot.json').write_text(json.dumps(summary,indent=2)+'\n',encoding='utf-8')
     for filename in ['run.json','status.json','download-complete.json','design-summary.json','benchmark-summary.json']:
         if (run/filename).exists():shutil.copy2(run/filename,out/filename)
+    for filename in ['status.json','progress.json']:
+        if (cache/filename).exists():shutil.copy2(cache/filename,out/('last-observed-cloud-'+filename))
     return summary
 
 
