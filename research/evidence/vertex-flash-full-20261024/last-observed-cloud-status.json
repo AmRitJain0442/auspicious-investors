@@ -1,1 +1,12 @@
-﻿{"bucket":"mahurat-research-20261022-results","container_image":"us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:2eb9b55c320e2a1718883ba93142d48ca99dfb2e30e163ef526f7f137136b00c","execution":"mahurat-full-study-q7kpr","model":"gemini-3.8-flash","project":"mahurat-research-20261022","run_id":"vertex-flash-full-20261024","source_revision":"231e0cc14c719cb860b8f7b1f01a7eca11fef9fe","spec_sha256":"25a98c3e4b947d92a8e95aeefec0a312a249f2f66bb450a64097c8dfc8e53112","started_at":"2026-10-24T05:49:24.640255+00:00","state":"running"}
+﻿{
+    "bucket":  "mahurat-research-20261022-results",
+    "container_image":  "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:2eb9b55c320e2a1718883ba93142d48ca99dfb2e30e163ef526f7f137136b00c",
+    "execution":  "mahurat-full-study-q7kpr",
+    "model":  "gemini-3.8-flash",
+    "project":  "mahurat-research-20261022",
+    "run_id":  "vertex-flash-full-20261024",
+    "source_revision":  "231e0cc14c719cb860b8f7b1f01a7eca11fef9fe",
+    "spec_sha256":  "25a98c3e4b947d92a8e95aeefec0a312a249f2f66bb450a64097c8dfc8e53112",
+    "started_at":  "2026-10-24T05:49:24.640255+00:00",
+    "state":  "running"
+}

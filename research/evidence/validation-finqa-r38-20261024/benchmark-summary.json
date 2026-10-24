@@ -1,0 +1,11 @@
+{
+  "planned": 200,
+  "recorded": 200,
+  "counts": {
+    "ok": 200
+  },
+  "execution_correct": 152,
+  "execution_valid": 200,
+  "execution_accuracy": 0.76,
+  "metric_scope": "Deterministic public 200-item subset; five-decimal execution answer matching; no program equivalence or population interval"
+}
