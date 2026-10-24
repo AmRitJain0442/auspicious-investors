@@ -1,0 +1,17 @@
+{
+  "sqlite_integrity": "ok",
+  "planned": 28800,
+  "stored": 14800,
+  "status_counts": {
+    "ok": 14797,
+    "error": 2,
+    "invalid": 1
+  },
+  "checkpoint_sha256": "bce93a2742465ba90f6d741eb0bacf812cf2cde7201105080d4da7153a67c7fa",
+  "original_roster_verified": true,
+  "source_files_match_collector": true,
+  "source_revision": "231e0cc14c719cb860b8f7b1f01a7eca11fef9fe",
+  "collection_fingerprint": "89dcb5bf6d458fe70ce187d412ddb097f5a5a55b1f77b8a6353fa53eb72ba53a",
+  "latest_request_started_at": "2026-10-23T23:59:47.624248+00:00",
+  "protocol_sha256": "3050fcc19117b51bdd31d483e5c265b414e20eab70c714b2c8465767dccbb61e"
+}

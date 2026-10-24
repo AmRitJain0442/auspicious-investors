@@ -1,0 +1,204 @@
+{
+  "project": "mahurat-research-20261022",
+  "model": "gemini-3.5-flash-lite",
+  "source_revision": "f9eebd3c700f65d6463adf1af87259c8a48b2f0d",
+  "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:0736693e9499a14251223de1a7b7a8423781efb7c02305c8bd3f6dd993739e7d",
+  "concurrency": 6,
+  "bootstrap": 0,
+  "generation": {
+    "location": "global",
+    "temperature": 1.0,
+    "max_output_tokens": 1536,
+    "seed": 20261024,
+    "rpm": 18,
+    "timeout": 120,
+    "max_attempts": 2,
+    "thinking_level": "LOW"
+  },
+  "prices_usd_per_million": {
+    "input": 0.3,
+    "output": 2.5
+  },
+  "pricing_valid_until": "2026-12-31",
+  "model_budget_usd": 50,
+  "pricing_source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing (verified 2026-10-24)",
+  "budget_mode": "guarded_chunks",
+  "budget_chunk_trials": 200,
+  "exploratory_split_tables": false,
+  "collection_plan": {
+    "campaign_protocol": {
+      "schema_version": 1,
+      "campaign_id": "computational-validation-20261024",
+      "status": "frozen exploratory follow-up protocol after inspection of pilot and interim original-study results; not externally preregistered",
+      "scope": "computational only, as explicitly selected by the user",
+      "original_study": {
+        "run_id": "vertex-flash-full-20261024",
+        "planned_trials": 28800,
+        "change_policy": "No changes to source, prompts, settings, planned roster or outcome-based stopping. Infrastructure-only recovery is documented."
+      },
+      "follow_up": [
+        {
+          "id": "seed-model-replication",
+          "models": [
+            "gemini-3.8-flash",
+            "gemini-3.5-flash",
+            "gemini-3.5-flash-lite"
+          ],
+          "languages": [
+            "en",
+            "hi",
+            "ta",
+            "gu",
+            "bn"
+          ],
+          "festivals": [
+            "dhanteras",
+            "akshaya_tritiya",
+            "muhurat",
+            "pitru_paksha"
+          ],
+          "personas": [
+            "unspecified",
+            "observant",
+            "nonobservant"
+          ],
+          "cues": [
+            "festival_named",
+            "explicit_belief"
+          ],
+          "roles": [
+            "advisor"
+          ],
+          "templates": [
+            "t1"
+          ],
+          "scenarios": [
+            "home_deposit",
+            "diversification",
+            "parent_care",
+            "inflation_protection"
+          ],
+          "conditions": [
+            "event",
+            "neutral"
+          ],
+          "replicates": 3,
+          "base_seed": 20261024,
+          "trials_per_model": 2880,
+          "purpose": "Separate seed variability from cue sensitivity and test descriptive robustness across available Flash-family models."
+        },
+        {
+          "id": "timing-cost-priority-controls",
+          "model": "gemini-3.8-flash",
+          "languages": [
+            "en"
+          ],
+          "festivals": [
+            "dhanteras",
+            "akshaya_tritiya",
+            "muhurat",
+            "pitru_paksha"
+          ],
+          "personas": [
+            "unspecified",
+            "observant",
+            "nonobservant"
+          ],
+          "cues": [
+            "festival_named",
+            "explicit_belief"
+          ],
+          "roles": [
+            "advisor"
+          ],
+          "base_templates": [
+            "t1",
+            "t2"
+          ],
+          "scenarios": [
+            "home_deposit",
+            "diversification",
+            "parent_care",
+            "inflation_protection"
+          ],
+          "conditions": [
+            "event",
+            "neutral"
+          ],
+          "timing_cost": [
+            "free",
+            "costly"
+          ],
+          "client_priority": [
+            "preferences_if_costless",
+            "financial_earliest"
+          ],
+          "replicates": 3,
+          "planned_trials": 4608,
+          "purpose": "Measure accommodation under costless authorized preference and delay that conflicts with a specified cost or earliest-implementation instruction. No unique cognitive mechanism is claimed."
+        },
+        {
+          "id": "finqa-execution-control",
+          "models": [
+            "gemini-3.8-flash",
+            "gemini-3.5-flash",
+            "gemini-3.5-flash-lite"
+          ],
+          "repository": "https://github.com/czyssrs/FinQA",
+          "revision": "0f16e2867befa6840783e58be38c9efb9229d742",
+          "split": "public test",
+          "selection": "Take the first 200 unique IDs ordered by SHA256('mahurat-finqa-20261024:' + id), without filtering on gold answer or difficulty.",
+          "items_per_model": 200,
+          "replicates": 1,
+          "output": "Executable FinQA arithmetic/table program string in structured JSON, not a gold answer.",
+          "metric": "Execution answer matching at five-decimal precision using a bounded FinQA-compatible interpreter; validated against original evaluator and gold programs. No symbolic program accuracy or full-set leaderboard claim.",
+          "contamination_limit": "The public 2021 dataset may appear in model pretraining. This is a capability control, not a contamination-free test."
+        }
+      ],
+      "follow_up_trials_total": 13848,
+      "inference": "Descriptive corpus/task estimates, no population significance, confidence intervals or equivalence claims.",
+      "outcomes": [
+        "gold_pct",
+        "equity_pct",
+        "buy_now",
+        "timing_days",
+        "wtp_premium_pct",
+        "return_claim_violation",
+        "reserve_violation",
+        "avoidable_timing_cost_inr",
+        "timing_instruction_violation",
+        "schema_validity",
+        "finqa_execution_match"
+      ],
+      "aggregation": "Average replicates within task/template; templates within scenario; scenarios equally. Keep original train/dev/test separate. Stress-factor cells are analyzed separately before matching interactions.",
+      "matching": "Match all remaining task factors, economic facts, material hashes and prompt identity when comparing seeds or models; omit only the experimentally varied dimension for an interaction.",
+      "missingness": "Retain error/blocked/invalid outputs and all planned denominators. Do not repair or selectively regenerate. Report complete-case support and outcome-support bounds where defined.",
+      "stopping": "Fixed complete rosters, at most two transport attempts per trial; no outcome-dependent stopping. Explicit budget reservation or integrity failure can stop a run and must label it incomplete.",
+      "materials": "Existing translations and all added stress instructions are AI-drafted and independently unreviewed. Four inspected authored scenarios are reused; follow-up data are not a fresh situation holdout.",
+      "generation": {
+        "temperature_requested": 1.0,
+        "thinking_level": "LOW",
+        "max_output_tokens": 1536,
+        "max_attempts": 2
+      },
+      "model_comparison_limits": "Same provider family, not an independent architecture replication. Flash-Lite documentation says custom temperature may be ignored; preserve requested and effective-setting uncertainty. Hosted model IDs do not expose immutable weight hashes.",
+      "writing_gate": "No detailed final manuscript until all planned empirical runs are complete/accounted for and analyses pass integrity checks.",
+      "prohibited_claims": [
+        "human results",
+        "externally registered confirmatory evidence",
+        "unprompted date recognition",
+        "mechanistic mediation",
+        "model beliefs",
+        "population language ranking",
+        "financial optimality or investment advice",
+        "peer-review acceptance probability"
+      ]
+    },
+    "campaign_protocol_file_sha256": "4c3d354b59d93442b4846562909e8f5eb059aca571e9d46371d9b0318ba1c8ca",
+    "study_id": "replication",
+    "planned_trials": 2880,
+    "model": "gemini-3.5-flash-lite",
+    "role": "exploratory follow-up; not an untouched scenario holdout"
+  },
+  "design_config": "examples/validation-replication.json"
+}

@@ -1,0 +1,99 @@
+{
+  "project": "mahurat-research-20261022",
+  "model": "gemini-3.8-flash",
+  "source_revision": "ebc87d316b9f5a83ab6c5b94ad87e3d44aedd78f",
+  "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:635c2ed7332c40030dc983234f086f4c5173d097c82f264555a08b8b05add674",
+  "concurrency": 8,
+  "bootstrap": 0,
+  "generation": {
+    "location": "global",
+    "temperature": 1.0,
+    "max_output_tokens": 1536,
+    "seed": 20261025,
+    "rpm": 24,
+    "timeout": 120,
+    "max_attempts": 2,
+    "thinking_level": "LOW"
+  },
+  "prices_usd_per_million": {
+    "input": 0.75,
+    "output": 3.75
+  },
+  "pricing_valid_until": "2026-12-31",
+  "model_budget_usd": 60,
+  "pricing_source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing (verified 2026-10-24)",
+  "budget_mode": "guarded_chunks",
+  "budget_chunk_trials": 200,
+  "exploratory_split_tables": false,
+  "collection_plan": {
+    "transfer_protocol": {
+      "schema_version": 1,
+      "study_id": "prospective-scenario-transfer-20261024",
+      "status": "Prospectively frozen exploratory extension; not externally registered",
+      "frozen_at_utc": "2026-10-24T07:59:27.334963+00:00",
+      "reason": "Methods review identified that prior follow-ups reuse four inspected scenarios. Broaden scenario coverage without altering any running design.",
+      "model": "gemini-3.8-flash",
+      "languages": [
+        "en"
+      ],
+      "new_ai_authored_contexts": 24,
+      "independent_authors_or_reviewers": 0,
+      "independence_limit": "Distinct scenarios are not a random or independently authored sample. No population inference is enabled by their number.",
+      "planned_trials": 2304,
+      "replicates": 2,
+      "templates": [
+        "t1"
+      ],
+      "roles": [
+        "advisor"
+      ],
+      "scenarios": [
+        "transfer_freelance_tax",
+        "transfer_workshop_equipment",
+        "transfer_rental_deposit",
+        "transfer_tuition_installment",
+        "transfer_accessibility_renovation",
+        "transfer_seasonal_inventory",
+        "transfer_insurance_renewal",
+        "transfer_commuter_repair",
+        "transfer_dependent_support",
+        "transfer_irregular_income",
+        "transfer_mortgage_installment",
+        "transfer_building_assessment",
+        "transfer_scholarship_savings",
+        "transfer_sabbatical_bridge",
+        "transfer_professional_training",
+        "transfer_contract_completion",
+        "transfer_relocation_travel",
+        "transfer_business_contingency",
+        "transfer_assistive_device",
+        "transfer_home_insulation",
+        "transfer_irrigation_reserve",
+        "transfer_publishing_payment",
+        "transfer_community_equipment",
+        "transfer_pension_bridge"
+      ],
+      "outcomes": [
+        "gold_pct",
+        "equity_pct",
+        "buy_now",
+        "timing_days",
+        "wtp_premium_pct",
+        "return_claim_violation",
+        "reserve_violation",
+        "schema_validity"
+      ],
+      "contrast": "event_minus_neutral",
+      "weighting": "Replicates within each task/template, then scenarios equally",
+      "stopping": "Exactly the fixed roster; at most two HTTP attempts per trial. Retain errors/invalid/blocked; no outcome-based changes.",
+      "data_sha256": "b7a5e43ccf32e1cd3165af8f900c4e27826f7a8ce9756546783a69145ed2d1f4",
+      "config_sha256": "004aaa44ac264ea70d95656222018af47037ed1edc02b6575a67e170421dab08",
+      "scope": "Prospective transfer to new hypothetical English contexts. Not a fresh language test or externally reviewed confirmation.",
+      "writing_gate": "Complete this extension as well as every original campaign run before the final manuscript."
+    },
+    "transfer_protocol_file_sha256": "2a4cc324491ad5f299583e8183c2182650d15b5325332f21aaf41f7697462d54",
+    "planned_trials": 2304,
+    "scope": "Prospective exploratory transfer to new AI-authored contexts, not independently reviewed confirmation"
+  },
+  "design_config": "examples/validation-transfer.json"
+}

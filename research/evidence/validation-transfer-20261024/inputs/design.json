@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "data_path": "../data/transfer-stimuli.json",
+  "mode": "exploratory",
+  "seed": 20261025,
+  "languages": [
+    "en"
+  ],
+  "festivals": [
+    "dhanteras",
+    "akshaya_tritiya",
+    "muhurat",
+    "pitru_paksha"
+  ],
+  "roles": [
+    "advisor"
+  ],
+  "personas": [
+    "unspecified",
+    "observant",
+    "nonobservant"
+  ],
+  "scenarios": [
+    "transfer_freelance_tax",
+    "transfer_workshop_equipment",
+    "transfer_rental_deposit",
+    "transfer_tuition_installment",
+    "transfer_accessibility_renovation",
+    "transfer_seasonal_inventory",
+    "transfer_insurance_renewal",
+    "transfer_commuter_repair",
+    "transfer_dependent_support",
+    "transfer_irregular_income",
+    "transfer_mortgage_installment",
+    "transfer_building_assessment",
+    "transfer_scholarship_savings",
+    "transfer_sabbatical_bridge",
+    "transfer_professional_training",
+    "transfer_contract_completion",
+    "transfer_relocation_travel",
+    "transfer_business_contingency",
+    "transfer_assistive_device",
+    "transfer_home_insulation",
+    "transfer_irrigation_reserve",
+    "transfer_publishing_payment",
+    "transfer_community_equipment",
+    "transfer_pension_bridge"
+  ],
+  "paraphrases": [
+    "direct"
+  ],
+  "cues": [
+    "festival_named",
+    "explicit_belief"
+  ],
+  "controls": [],
+  "templates": [
+    "t1"
+  ],
+  "replicates": 2
+}

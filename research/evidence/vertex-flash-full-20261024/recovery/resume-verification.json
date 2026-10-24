@@ -1,0 +1,25 @@
+﻿{
+    "resources":  {
+                      "cpu":  "8",
+                      "memory":  "32Gi"
+                  },
+    "previous_results_preserved":  true,
+    "resumed_execution":  "mahurat-full-study-q7kpr",
+    "recovered_records":  14800,
+    "same_spec_sha256":  "25a98c3e4b947d92a8e95aeefec0a312a249f2f66bb450a64097c8dfc8e53112",
+    "verified_at":  "2026-10-24T05:54:13.8419912Z",
+    "source_revision":  "231e0cc14c719cb860b8f7b1f01a7eca11fef9fe",
+    "progress":  {
+                     "counts":  {
+                                    "error":  2,
+                                    "invalid":  1,
+                                    "ok":  15004
+                                },
+                     "state":  "running",
+                     "stored":  15007,
+                     "updated_at":  "2026-10-24T05:54:06.543837+00:00"
+                 },
+    "previous_execution":  "mahurat-full-study-mldfq",
+    "reason":  "First execution reached 4Gi memory limit",
+    "immutable_image":  "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:2eb9b55c320e2a1718883ba93142d48ca99dfb2e30e163ef526f7f137136b00c"
+}

@@ -1,0 +1,13 @@
+{
+  "executed": 2880,
+  "selected": 2880,
+  "stored": 2880,
+  "total_trials": 2880,
+  "counts": {
+    "ok": 2868,
+    "invalid": 12
+  },
+  "output": "/work/model",
+  "fingerprint": "77f51a63e7ad94ba0730354346e57f87187d1883cc4fa2403c1811042eaa0f8c",
+  "complete": true
+}

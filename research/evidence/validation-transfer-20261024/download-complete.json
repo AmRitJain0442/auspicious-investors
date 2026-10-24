@@ -1,0 +1,7 @@
+﻿{
+    "downloaded_at":  "2026-10-24T10:14:23.3846506Z",
+    "run_id":  "validation-transfer-20261024",
+    "source":  "gs://mahurat-research-20261022-results/runs/validation-transfer-20261024",
+    "checksums_verified":  true,
+    "state":  "completed_with_errors"
+}
