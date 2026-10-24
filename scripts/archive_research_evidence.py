@@ -110,6 +110,14 @@ def archive(run_dir,output_root,cache_root):
         for filename in ['verification.json','resume-verification.json','failed-execution.json',
                          'original-job.json','budget-ledger.json','progress.json','resumed-execution-submission.json']:
             if (recovery/filename).exists():shutil.copy2(recovery/filename,recovery_out/filename)
+        if (recovery/'records.jsonl').exists():
+            old_raw_sha=sha(recovery/'records.jsonl');archive_path=recovery_out/'ARCHIVE.json'
+            prior=json.loads(archive_path.read_text()) if archive_path.exists() else {}
+            if prior.get('original_raw_sha256') not in [None,old_raw_sha]:raise ValueError('Frozen recovery export changed')
+            old_gzip=recovery_out/'records.jsonl.gz'
+            if not old_gzip.exists():compress(recovery/'records.jsonl',old_gzip)
+            archive_path.write_text(json.dumps({'original_raw_sha256':old_raw_sha,
+                'compressed_sha256':sha(old_gzip),'scope':'Exact recovered pre-resume JSONL export, separately retained for final comparison'},indent=2)+'\n')
     inputs_out=out/'inputs';inputs_out.mkdir(exist_ok=True)
     for filename in ['collection-plan.json','design.json','run.json','stimuli.json']:
         if (run/'inputs'/filename).exists():shutil.copy2(run/'inputs'/filename,inputs_out/filename)

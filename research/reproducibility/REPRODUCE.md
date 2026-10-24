@@ -13,6 +13,7 @@ native Windows Python is not the tested execution path. At the repository root:
 python -m pip install -r research/reproducibility/requirements-analysis.txt
 python -B scripts/analyze_validation_campaign.py --check-ready
 python -B scripts/verify_finqa_predictions.py
+python -B scripts/verify_original_recovery.py
 python -B scripts/analyze_validation_campaign.py
 python -B scripts/plot_validation_campaign.py
 python -B scripts/build_paper_assets.py
