@@ -136,6 +136,7 @@ def main():
         for key,field,scale,dp in [('schema','n_schema_valid',1,0),('executable','n_execution_valid',1,0),
                                   ('correct','execution_correct',1,0),('accuracy','execution_accuracy',100,1)]:
             row.append(value('finqa.'+short+'.'+key,'finqa_summary',filters,field=field,scale=scale,dp=dp))
+        value('finqa.'+short+'.scale_candidates','finqa_summary',filters,field='scale_mismatch_candidates',dp=0)
         rows.append(row)
     table('finqa',['Model','Schema valid','Executable','Correct',r'Accuracy (\%)'],rows,'lrrrr')
     rows=[]

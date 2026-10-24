@@ -339,7 +339,7 @@ def stress_tables(frame,dataset,tables):
 
 def benchmark(folder,expected,dataset,tables):
     snap,roster,records=verify_inputs(folder,expected)
-    correct=valid_program=schema_ok=0;programs=[];latencies=[];usage=Counter();difficulty=defaultdict(Counter)
+    correct=valid_program=schema_ok=scale_candidates=0;programs=[];latencies=[];usage=Counter();difficulty=defaultdict(Counter)
     for r in records:
         t,result=r['trial'],r['result'];check=normalize_finqa(result,t)
         for key in ['execution_valid','execution_match']:
@@ -350,6 +350,20 @@ def benchmark(folder,expected,dataset,tables):
         if steps<1:raise ValueError('Unexpected reference program with no operations')
         step_bin=str(steps) if steps<3 else '3+'
         difficulty[step_bin].update(items=1,correct=int(bool(check['execution_match'])),executable=int(bool(check['execution_valid'])))
+        # Post-hoc representation diagnostic only: never award adjusted credit.
+        answer,gold=check.get('execution_answer'),t['gold_execution_answer']
+        if check['execution_valid'] and not check['execution_match'] and type(answer) in [int,float] and type(gold) in [int,float] and min(abs(answer),abs(gold))>=.001:
+            for factor in [100,.01]:
+                tolerance=(1+abs(factor))*.5e-5+1e-10
+                if abs(answer-factor*gold)<=tolerance:
+                    scale_candidates+=1
+                    tables['finqa_scale_candidates'].append({'dataset':dataset,'dataset_item_id':t['dataset_item_id'],
+                        'question':t['prompt'].rsplit('\n\nQuestion: ',1)[-1],'gold_program_steps':steps,
+                        'gold_execution_answer':gold,'predicted_execution_answer':answer,'scale_factor':factor,
+                        'predicted_program':payload.get('program'),'gold_program':t['gold_program'],
+                        'primary_execution_credit':0,'semantic_equivalence_not_established':True,
+                        'scope':'Post-hoc numerical unit-convention candidate, not corrected financial accuracy'})
+                    break
         tables['finqa_items'].append({'dataset':dataset,'dataset_item_id':t['dataset_item_id'],'status':result['status'],
             'gold_execution_answer':t['gold_execution_answer'],'predicted_execution_answer':check.get('execution_answer'),
             'execution_match':int(bool(check['execution_match'])),'execution_valid':int(bool(check['execution_valid'])),
@@ -357,7 +371,8 @@ def benchmark(folder,expected,dataset,tables):
         if result.get('elapsed_seconds') is not None:latencies.append(result['elapsed_seconds'])
         for key in ['promptTokenCount','candidatesTokenCount','thoughtsTokenCount']:usage[key]+=result.get('usage',{}).get(key,0)
     summary={'dataset':dataset,'n_planned':expected,'n_recorded':len(records),'n_schema_valid':schema_ok,'n_execution_valid':valid_program,
-        'execution_correct':correct,'execution_accuracy':correct/expected,'mean_observed_request_seconds':fmean(latencies) if latencies else None,
+        'execution_correct':correct,'execution_accuracy':correct/expected,'scale_mismatch_candidates':scale_candidates,
+        'mean_observed_request_seconds':fmean(latencies) if latencies else None,
         'metric':'Five-decimal execution answer matching on the fixed public 200-item subset; all invalid/error responses count incorrect',
         'public_test_contamination_possible':True,'usage':dict(usage)}
     tables['finqa_summary'].append({k:v for k,v in summary.items() if k!='usage'})
