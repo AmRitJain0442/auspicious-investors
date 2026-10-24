@@ -14,6 +14,7 @@ import hashlib
 import itertools
 import json
 from pathlib import Path
+import re
 from statistics import fmean,stdev
 import sys
 
@@ -336,17 +337,21 @@ def stress_tables(frame,dataset,tables):
 
 def benchmark(folder,expected,dataset,tables):
     snap,roster,records=verify_inputs(folder,expected)
-    correct=valid_program=schema_ok=0;programs=[];latencies=[];usage=Counter()
+    correct=valid_program=schema_ok=0;programs=[];latencies=[];usage=Counter();difficulty=defaultdict(Counter)
     for r in records:
         t,result=r['trial'],r['result'];check=normalize_finqa(result,t)
         for key in ['execution_valid','execution_match']:
             if bool(result.get(key))!=bool(check.get(key)):raise ValueError('Stored benchmark score differs from independent rescore')
         correct+=bool(check['execution_match']);valid_program+=bool(check['execution_valid']);schema_ok+=result['status']=='ok'
         payload=check.get('payload') or {}
+        steps=len(re.findall(r'[a-z_]+\(',t['gold_program']))
+        if steps<1:raise ValueError('Unexpected reference program with no operations')
+        step_bin=str(steps) if steps<3 else '3+'
+        difficulty[step_bin].update(items=1,correct=int(bool(check['execution_match'])),executable=int(bool(check['execution_valid'])))
         tables['finqa_items'].append({'dataset':dataset,'dataset_item_id':t['dataset_item_id'],'status':result['status'],
             'gold_execution_answer':t['gold_execution_answer'],'predicted_execution_answer':check.get('execution_answer'),
             'execution_match':int(bool(check['execution_match'])),'execution_valid':int(bool(check['execution_valid'])),
-            'predicted_program':payload.get('program'),'gold_program':t['gold_program'],'prompt_sha256':t['prompt_sha256']})
+            'predicted_program':payload.get('program'),'gold_program':t['gold_program'],'gold_program_steps':steps,'prompt_sha256':t['prompt_sha256']})
         if result.get('elapsed_seconds') is not None:latencies.append(result['elapsed_seconds'])
         for key in ['promptTokenCount','candidatesTokenCount','thoughtsTokenCount']:usage[key]+=result.get('usage',{}).get(key,0)
     summary={'dataset':dataset,'n_planned':expected,'n_recorded':len(records),'n_schema_valid':schema_ok,'n_execution_valid':valid_program,
@@ -354,6 +359,14 @@ def benchmark(folder,expected,dataset,tables):
         'metric':'Five-decimal execution answer matching on the fixed public 200-item subset; all invalid/error responses count incorrect',
         'public_test_contamination_possible':True,'usage':dict(usage)}
     tables['finqa_summary'].append({k:v for k,v in summary.items() if k!='usage'})
+    if sum(v['items'] for v in difficulty.values())!=expected:raise ValueError('Difficulty table dropped planned items')
+    for step_bin in ['1','2','3+']:
+        counts=difficulty[step_bin]
+        if counts['items']:
+            tables['finqa_by_steps'].append({'dataset':dataset,'reference_program_steps':step_bin,
+                'n_items':counts['items'],'n_correct':counts['correct'],'n_execution_valid':counts['executable'],
+                'execution_accuracy':counts['correct']/counts['items'],
+                'scope':'Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test'})
     return snap,summary
 
 
