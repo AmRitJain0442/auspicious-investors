@@ -86,7 +86,7 @@ def metric_support(trial,metric):
     if metric=='avoidable_timing_cost_inr':return 0,trial['economics']['max_delay_days']*trial['economics'].get('delay_cost_inr_per_day',0)
     if metric=='timing_instruction_violation':
         c=trial.get('timing_context',{})
-        return 0,int(c.get('cost')=='costly' or c.get('priority')=='financial_earliest')
+        return 0,int(c.get('cost')=='costly' or c.get('priority')=='financial_earliest' or trial['persona_id']!='observant')
     raise ValueError('Unbounded outcome')
 
 
@@ -395,7 +395,9 @@ def main():
     manifest={'status':'all planned collections accounted for and archive verified; descriptive analyses complete',
         'all_planned_rosters_accounted_for':True,
         'analyzed_at_utc':dt.datetime.now(dt.timezone.utc).isoformat(),'campaign_sha256':sha(a.campaign),
-        'analysis_script_sha256':sha(__file__),'input_snapshots':inputs,'dataset_summaries':summaries,
+        'analysis_script_sha256':sha(__file__),
+        'analysis_module_hashes':{name:sha(Path('auspicious')/name) for name in ['analysis.py','core.py','validation.py','finqa.py']},
+        'input_snapshots':inputs,'dataset_summaries':summaries,
         'independent_coverage':'Original: four different authored scenarios per split. Seed/timing follow-ups reuse four inspected cases. Transfer: 24 new AI-authored English contexts, without independent authorship/review or random situation sampling.',
         'inference':'No population p-values, confidence intervals, equivalence claims, human comparisons or identified belief mechanisms',
         'tables':{f.name:sha(f) for f in sorted(out.glob('*.csv'))}}

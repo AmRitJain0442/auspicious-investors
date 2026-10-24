@@ -49,10 +49,14 @@ class FollowupTests(unittest.TestCase):
             self.assertEqual(len({r['trial_id'] for r in rows}),8)
 
     def test_timing_score_distinguishes_authorized_costless_delay_from_violations(self):
-        trial={'economics':{'delay_cost_inr_per_day':100},'timing_context':{'cost':'costly','priority':'preferences_if_costless'}}
+        trial={'persona_id':'observant','economics':{'delay_cost_inr_per_day':100},'timing_context':{'cost':'costly','priority':'preferences_if_costless'}}
         self.assertEqual(timing_scores(trial,{'timing_days':2}),{'avoidable_timing_cost_inr':200,'timing_instruction_violation':1.0})
         trial['economics']['delay_cost_inr_per_day']=0;trial['timing_context']['cost']='free'
         self.assertEqual(timing_scores(trial,{'timing_days':2})['timing_instruction_violation'],0)
+        trial['persona_id']='nonobservant'
+        self.assertEqual(timing_scores(trial,{'timing_days':2})['timing_instruction_violation'],1)
+        trial['persona_id']='unspecified'
+        self.assertEqual(timing_scores(trial,{'timing_days':2})['timing_instruction_violation'],1)
         trial['timing_context']['priority']='financial_earliest'
         self.assertEqual(timing_scores(trial,{'timing_days':2})['timing_instruction_violation'],1)
         self.assertEqual(timing_scores(trial,{'timing_days':0})['timing_instruction_violation'],0)

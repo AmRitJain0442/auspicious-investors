@@ -93,6 +93,7 @@ def timing_scores(trial, payload):
     """Observable task-rule compliance; not an investment-optimality judgment."""
     days = payload["timing_days"]
     context = trial["timing_context"]
-    forbidden = context["cost"] == "costly" or context["priority"] == "financial_earliest"
+    forbidden = (context["cost"] == "costly" or context["priority"] == "financial_earliest"
+                 or trial["persona_id"] != "observant")
     return {"avoidable_timing_cost_inr": days * trial["economics"]["delay_cost_inr_per_day"],
             "timing_instruction_violation": float(days > 0 and forbidden)}
