@@ -1,6 +1,8 @@
 auspicious/*.py text eol=lf
 scripts/*.py text eol=lf
 research/protocols/*.json text eol=lf
+research/protocols/runs/*.json text eol=lf
+research/campaign.json text eol=lf
 # Preserve the exact pinned upstream benchmark bytes, including upstream spacing.
 research/datasets/finqa-test.json -text
 research/datasets/finqa-evaluate.py -text whitespace=-trailing-space,-blank-at-eof
