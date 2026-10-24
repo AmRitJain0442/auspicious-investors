@@ -1,0 +1,7 @@
+﻿{
+    "downloaded_at":  "2026-10-24T11:28:07.6073742Z",
+    "run_id":  "vertex-flash-full-20261024",
+    "source":  "gs://mahurat-research-20261022-results/runs/vertex-flash-full-20261024",
+    "checksums_verified":  true,
+    "state":  "completed_with_errors"
+}
