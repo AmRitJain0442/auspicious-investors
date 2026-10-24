@@ -50,7 +50,7 @@ def main():
         if not source.is_relative_to(repo) or not source.is_file():raise ValueError('Tracked source missing or outside repository')
         members['repository/'+rel.as_posix()]=source
     collectors=Path(a.collector_archives)
-    sources=json.loads((collectors/'COLLECTOR_SOURCES.json').read_text())
+    sources=json.loads((collectors/'COLLECTOR_SOURCES.json').read_text(encoding='utf-8-sig'))
     for entry in sources['archives']:
         source=collectors/entry['filename']
         if sha(source)!=entry['sha256']:raise ValueError('Changed collector source archive')

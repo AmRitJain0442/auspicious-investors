@@ -96,8 +96,11 @@ def archive(run_dir,output_root,cache_root):
     if old.get('raw_records_sha256')==summary['raw_records_sha256']:summary['archived_at_utc']=old.get('archived_at_utc')
     else:summary['archived_at_utc']=dt.datetime.now(dt.timezone.utc).isoformat()
     (out/'snapshot.json').write_text(json.dumps(summary,indent=2)+'\n',encoding='utf-8')
-    for filename in ['run.json','status.json','download-complete.json','design-summary.json','benchmark-summary.json']:
+    for filename in ['run.json','status.json','download-complete.json','checksums.json',
+                     'budget-ledger.json','design-summary.json','benchmark-summary.json']:
         if (run/filename).exists():shutil.copy2(run/filename,out/filename)
+    for filename in ['manifest.json','summary.json']:
+        if (run/'model'/filename).exists():shutil.copy2(run/'model'/filename,out/('collection-'+filename))
     for filename in ['status.json','progress.json']:
         if (cache/filename).exists():shutil.copy2(cache/filename,out/('last-observed-cloud-'+filename))
     if (cache/'cloud-snapshot-object.json').exists():shutil.copy2(cache/'cloud-snapshot-object.json',out/'cloud-snapshot-object.json')
