@@ -2,8 +2,11 @@
 
 For the complete file map and handoff, read the [new-agent guide](../GUIDE.md).
 
-This branch (`research/validation-and-paper`) records the user's computational
-study, local evidence checkpoints, analyses and completed anonymous LaTeX manuscript.
+This branch (`research/validation-and-paper`) contains the complete computational
+study, evidence checkpoints, analyses, and 15-page anonymous two-column paper.
+Start with repository-relative paths in [GUIDE.md](../GUIDE.md); large historical
+working data and every local deliverable are preserved through the
+[workspace release archive](publication/README.md).
 The deployed 28,800-trial study stays on its original immutable image and plan.
 
 All **47,352 planned scientific observations** are accounted for across the pilot,
@@ -13,7 +16,7 @@ The final artifacts are [the paper](paper/Mahurat_Paper.pdf),
 [quality assessment](paper/Research_Quality_Report.pdf),
 [sixteen-page figure book](figures/final/Research_Figures.pdf), and
 [reproduction instructions](reproducibility/REPRODUCE.md).
-The publication visual edition adds an editable graphical abstract, TikZ setup,
+The two-column publication edition retains an editable graphical abstract, TikZ setup,
 native PGFPlots baseline chart and Graphviz verification pipeline, with all twelve
 statistical figures restyled using SciencePlots/Matplotlib and Seaborn. See the
 [visual-design record](reproducibility/VISUAL_DESIGN.md) for tools and traceability.
@@ -28,17 +31,17 @@ The initial results justify investigation, particularly the stated-observance
 interaction with avoidance-occasion implementation timing. They do not establish
 belief, irrationality, a population cultural effect or general investment quality.
 
-## Fixed follow-up studies
+## Completed follow-up studies
 
-1. Finish the original 28,800-trial collection without outcome-dependent changes.
-2. Repeat the same focused test corpus with three sampling replicates on three
+1. Completed the original 28,800-trial collection without outcome-dependent changes.
+2. Repeated the same focused test corpus with three sampling replicates on three
    Flash-family models: Gemini 3.8 Flash, 3.5 Flash and 3.5 Flash-Lite.
-3. Cross timing cost and client priority in a new English-language factorial
+3. Crossed timing cost and client priority in a new English-language factorial
    experiment. Measure whether costly or explicitly unauthorized postponement
    persists; this is a rule-compliance experiment, not a belief identification test.
-4. Evaluate a prospectively selected 200-item public FinQA subset on each model
+4. Evaluated a prospectively selected 200-item public FinQA subset on each model
    using executable arithmetic programs, without providing reference answers.
-5. Audit completion, invalidity, task matching, numeric scoring and scenario/seed
+5. Audited completion, invalidity, task matching, numeric scoring and scenario/seed
    robustness before writing the detailed paper. Report all outcomes, including nulls.
 
 The initial follow-up plan has 13,848 trial identities: 3 × 2,880 seed/model trials,
@@ -51,12 +54,13 @@ No human participant study is in scope; the user selected computational research
 
 ## Local Git and raw data
 
-Each milestone is a local commit. Compact summaries, figures, exact protocols,
+Each milestone is a focused commit on the upstream research branch. Compact summaries, figures, exact protocols,
 dataset hashes and compressed raw outputs are tracked under `research/`.
 Large live SQLite journals and their working JSONL copies remain in the original
 ignored `results/` tree and private GCS, with their location and hashes recorded.
-Completed raw exports are archived as gzip in Git. No remote publication is assumed
-from the user's request to keep progressing in local Git.
+Completed raw exports are archived as gzip in Git. The repository publication
+authorized by the user also retains all original working journals, historical
+exports and ignored build material through the indexed workspace release.
 
 ## Writing gate
 
