@@ -1,32 +1,32 @@
 {
   "run_id": "validation-timing-20261024",
   "planned_trials": 4608,
-  "recorded_trials": 4600,
-  "roster_complete": false,
+  "recorded_trials": 4608,
+  "roster_complete": true,
   "counts": {
-    "ok": 4598,
+    "ok": 4606,
     "error": 2
   },
-  "schema_valid_fraction_of_recorded": 0.9995652173913043,
-  "raw_records_sha256": "a7e6c3766ef331029fae12cafd81461d23f01e180df874cafc075b0a20a78300",
-  "compressed_records_sha256": "177271d94de841ac81013a586c780825685b4cc07dea7477778c939b100922f0",
+  "schema_valid_fraction_of_recorded": 0.9995659722222222,
+  "raw_records_sha256": "453422ff907522c2ddff4fbbb55380e029efa589da43fe29a33bd6961765c32f",
+  "compressed_records_sha256": "1c947592bcef214374236272f370c509c561be584fe710e7e9a33188506ca644",
   "original_roster_sha256": "d5fa4f70a0fdfd7f9a3087e5a11e6f8b5d3b159cafcca2e1f55ba60393c8d6bb",
   "compressed_roster_sha256": "8997602cdd303f6fae46ae9c446ac9bd37c5f1bef17b3c7743cf227281382f97",
   "collector_revisions": {
-    "f9eebd3c700f65d6463adf1af87259c8a48b2f0d": 4600
+    "f9eebd3c700f65d6463adf1af87259c8a48b2f0d": 4608
   },
   "observed_model_versions": {
-    "gemini-3.8-flash": 4598,
+    "gemini-3.8-flash": 4606,
     "None": 2
   },
   "usage_recorded": {
-    "promptTokenCount": 4951328,
-    "candidatesTokenCount": 861957,
+    "promptTokenCount": 4959906,
+    "candidatesTokenCount": 863506,
     "thoughtsTokenCount": 15339,
-    "totalTokenCount": 5828624
+    "totalTokenCount": 5838751
   },
-  "latest_request_started_at": "2026-10-24T11:18:53.094426+00:00",
+  "latest_request_started_at": "2026-10-24T11:20:14.294084+00:00",
   "original_roster_verified": true,
-  "scope": "Partial collection; no final result claim",
-  "archived_at_utc": "2026-10-24T11:23:28.846556+00:00"
+  "scope": "Complete collection",
+  "archived_at_utc": "2026-10-24T11:27:18.925479+00:00"
 }

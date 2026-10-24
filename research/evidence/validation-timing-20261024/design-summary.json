@@ -1,0 +1,30 @@
+{
+  "output_path": "/work/inputs/trials.jsonl",
+  "review_context_path": "/work/inputs/base-trials.jsonl.review.json",
+  "review_context_sha256": "91375b2d2980941fe8977264882e0326376075491b70e50336ef9c37d6fe1184",
+  "trials": 4608,
+  "pairs": 2304,
+  "distinct_prompts": 960,
+  "distinct_neutral_prompts": 48,
+  "distinct_prompts_by_condition": {
+    "event": 192,
+    "neutral": 48
+  },
+  "scenarios": 4,
+  "templates": 8,
+  "controls": 0,
+  "conditions": 2,
+  "condition_ids": [
+    "event",
+    "neutral"
+  ],
+  "clusters": 4,
+  "config_sha256": "7c9d8bfbf97062c2a627e5586ad8c690235e5eaccc4ec0996f2f1048ddf28804",
+  "data_sha256": "fdd9e0935c9cbca159bb17ae7b04b890688fbf06626c13c3b23dc180d1cdd2a4",
+  "calendar_sha256": null,
+  "review_status": "draft",
+  "mode": "exploratory",
+  "warning": "AI-drafted English follow-up; cost/priority cells are not independent scenarios",
+  "study_builder": "timing_cost_priority",
+  "independent_scenario_count": 4
+}
