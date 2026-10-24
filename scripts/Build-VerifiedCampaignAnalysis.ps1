@@ -1,4 +1,4 @@
-param([string]$TaskName='MahuratAnalysis-20261024')
+param([string]$TaskName='')
 $ErrorActionPreference='Stop'
 $repoDir=Split-Path $PSScriptRoot -Parent
 $runsDir=Join-Path $repoDir 'runs'

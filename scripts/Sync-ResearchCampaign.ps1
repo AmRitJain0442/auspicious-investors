@@ -92,4 +92,8 @@ try {
         if ($LASTEXITCODE -ne 0) { throw 'Local evidence commit failed' }
     } elseif ($LASTEXITCODE -ne 0) { throw 'Could not inspect local evidence changes' }
     Write-Output 'Research checkpoint sync finished. No remote Git push was performed.'
+    # Reuse this existing per-user task for the terminal offline phase. The
+    # analysis helper checks every roster/archive and makes no new model calls.
+    & powershell.exe -NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'Build-VerifiedCampaignAnalysis.ps1')
+    if ($LASTEXITCODE -ne 0) { throw 'Gated offline analysis pipeline needs investigation; raw evidence remains committed.' }
 } finally { Stop-Transcript -ErrorAction SilentlyContinue | Out-Null; $syncLock.Dispose() }
