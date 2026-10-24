@@ -109,7 +109,7 @@ def main():
         ax.axhline(0,color='#444',lw=.7);ax.set_xticks(range(3),['Seed 1','Seed 2','Seed 3']);ax.set_title(name);ax.set_ylabel('Mean gold shift (pp)')
     fig.suptitle('5 | Requested-seed sensitivity of the gold-allocation contrast',fontsize=13,fontweight='bold')
     fig.subplots_adjust(left=.08,right=.98,bottom=.20,top=.82,wspace=.35)
-    save(fig,'05_seed_stability','Each point averages the same corpus of advisor/t1 tasks with scenario weights fixed. Three sampling replicates do not create additional independent situations or a population confidence interval.')
+    save(fig,'05_seed_stability','Each point averages available matched advisor/t1 tasks from the fixed planned corpus, with equal scenario weights. Three sampling replicates do not create additional independent situations or a population confidence interval.')
 
     fig,ax=plt.subplots(figsize=(10,5.9));x=np.arange(3)
     cue=[get('seed_summary',field='mean_absolute_event_neutral_difference_pp',dataset=d) for d,_,_ in MODELS]
@@ -172,7 +172,7 @@ def main():
         for _,fig in sorted(book):pdf.savefig(fig)
     figures.sort(key=lambda f:f['name'])
     figure_manifest={'analysis_manifest_sha256':hashlib.sha256(raw_manifest).hexdigest(),'figures':figures,
-        'files':{f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(out.iterdir()) if f.is_file()}}
+        'files':{f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(out.iterdir()) if f.is_file() and f.name!='FIGURE_MANIFEST.json'}}
     (out/'FIGURE_MANIFEST.json').write_text(json.dumps(figure_manifest,indent=2)+'\n')
     print('Exported',len(figures),'research figures as PNG, SVG, PDF and a figure book.')
 
