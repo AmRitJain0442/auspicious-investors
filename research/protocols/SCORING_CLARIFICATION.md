@@ -21,3 +21,20 @@ The final analysis records its source module hashes separately from each collect
 revision. Raw delay and monetary-cost endpoints are also reported, so the rule-based
 indicator does not replace the underlying behavioral measurements. The planned
 outcome-support bounds use the same corrected eligibility rule for nonvalid answers.
+
+## Aggregation clarification
+
+Before reading the final follow-up behavioral tables, the local analysis was also
+checked for unequal numbers of valid sampling replicates. Pooling all surviving
+replicates directly would give a task with three valid responses more weight than
+an otherwise comparable task with only one. The final helper first averages
+replicates within each factorial cell/template, then templates within the cell,
+then cells within the scenario and scenarios equally. Timing cost/priority cells
+remain separate factors. Missing entire cells stay missing in complete-pair
+estimates and are covered by planned-roster support bounds.
+
+This implements the intended balanced-task aggregation and is separately tested
+with unequal valid replicate counts. It is a documented analysis clarification
+after pilot/interim inspection, rather than a change to any running collector or
+a claim of externally registered confirmatory analysis. The final manifest states
+the exact hierarchy, input hashes and analysis code hashes.

@@ -14,6 +14,8 @@ python -B scripts/verify_finqa_predictions.py
 python -B scripts/analyze_validation_campaign.py
 python -B scripts/plot_validation_campaign.py
 python -B scripts/build_paper_assets.py
+python -B scripts/export_paired_examples.py
+python -B scripts/verify_paper_claims.py
 ```
 
 Final analysis refuses incomplete rosters, absent verified terminal downloads,
