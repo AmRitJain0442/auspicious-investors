@@ -53,28 +53,27 @@ try {
             if ($LASTEXITCODE -ne 0) { throw ('Cannot retrieve immutable roster: ' + $runId) }
         }
         $temporaryCheckpoint = Join-Path $runCache '.checkpoint-download.sqlite'
-        $download = $null
+        $snapshotUri = $null
+        $stamp = (Get-Date).ToUniversalTime().ToString('yyyyMMddTHHmmssfffZ')
         for ($attempt = 1; $attempt -le 3; $attempt++) {
             try {
-                Write-Output ('Streaming checkpoint: ' + $runId)
-                $request = [System.Net.HttpWebRequest]::Create($baseUrl + '/checkpoint.sqlite')
-                $request.Method = 'GET'; $request.Timeout = 300000; $request.ReadWriteTimeout = 300000
-                $request.Headers['Authorization'] = $authHeaders.Authorization
-                $response = $request.GetResponse()
-                try {
-                    $sourceStream = $response.GetResponseStream()
-                    $targetStream = [IO.File]::Create($temporaryCheckpoint)
-                    try { $sourceStream.CopyTo($targetStream) } finally { $targetStream.Dispose(); $sourceStream.Dispose() }
-                    $download = @{hash=[string]$response.Headers['x-goog-hash']; length=[long]$response.ContentLength}
-                } finally { $response.Dispose() }
+                $candidate = 'gs://' + $campaign.bucket + '/local-git-snapshots/' + $runId + '/' + $stamp + '-' + $attempt + '.sqlite'
+                Write-Output ('Freezing immutable cloud checkpoint: ' + $runId)
+                gcloud storage cp ($prefix + '/checkpoint.sqlite') $candidate --if-generation-match=0 --project=$($campaign.project)
+                if ($LASTEXITCODE -ne 0) { throw 'Cloud checkpoint changed during copy' }
+                $snapshotUri = $candidate
                 break
             } catch { Write-Output ($runId + ': transient checkpoint read, attempt ' + $attempt); Start-Sleep -Seconds $attempt }
         }
-        if (-not $download) { Write-Output ($runId + ': preserving the last verified checkpoint'); continue }
-        $hashHeader = $download.hash
-        if ($hashHeader -notmatch 'crc32c=([^, ]+)') { throw 'GCS checkpoint response lacks a CRC32C header' }
-        $crc = $Matches[1]
-        $byteCount = $download.length
+        if (-not $snapshotUri) { Write-Output ($runId + ': preserving the last verified checkpoint'); continue }
+        $metadataText = gcloud storage objects describe $snapshotUri --project=$($campaign.project) --format=json
+        if ($LASTEXITCODE -ne 0) { throw 'Cannot retrieve immutable checkpoint metadata' }
+        $metadata = ($metadataText -join "`n") | ConvertFrom-Json
+        $metadataText | Set-Content -LiteralPath (Join-Path $runCache 'cloud-snapshot-object.json') -Encoding UTF8
+        gcloud storage cp $snapshotUri $temporaryCheckpoint --project=$($campaign.project)
+        if ($LASTEXITCODE -ne 0) { throw ('Immutable checkpoint download failed: ' + $runId) }
+        $crc = $metadata.crc32c_hash
+        $byteCount = [long]$metadata.size
         $wslPath = '/mnt/c/Users/amrit/research-papers/mahurat/auspicious-research/runs/live-cache/' + $runId + '/.checkpoint-download.sqlite'
         wsl -d Ubuntu --cd /mnt/c/Users/amrit/research-papers/mahurat/auspicious-research --exec /home/amrit/.cache/auspicious-review-fixes-569c7f7/bin/python3 -B scripts/verify_checkpoint_download.py --file $wslPath --crc32c $crc --size $byteCount
         if ($LASTEXITCODE -ne 0) { throw ('Checkpoint verification failed: ' + $runId) }

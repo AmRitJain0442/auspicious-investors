@@ -100,6 +100,7 @@ def archive(run_dir,output_root,cache_root):
         if (run/filename).exists():shutil.copy2(run/filename,out/filename)
     for filename in ['status.json','progress.json']:
         if (cache/filename).exists():shutil.copy2(cache/filename,out/('last-observed-cloud-'+filename))
+    if (cache/'cloud-snapshot-object.json').exists():shutil.copy2(cache/'cloud-snapshot-object.json',out/'cloud-snapshot-object.json')
     inputs_out=out/'inputs';inputs_out.mkdir(exist_ok=True)
     for filename in ['collection-plan.json','design.json','run.json','stimuli.json']:
         if (run/'inputs'/filename).exists():shutil.copy2(run/'inputs'/filename,inputs_out/filename)
