@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "exact_records_preserved": 14800,
+  "recovered_source_file": "records.jsonl.gz",
+  "recovered_source_sha256": "3e5596a22a32c7f26f378ee3646dc65c959f9d43f0988a172226fbe46b8f330d",
+  "terminal_compressed_records_sha256": "6878f61412371a3a2ed7baede9a72a964a68869bd0f15ff54e6b5b5f29b02ea4",
+  "resume_proof_sha256": "91e1ad7c387ae86b57ab3ff319eecfbdc27711054ee1285cc97136ca0ad58f84",
+  "validator_sha256": "8b6665aafddb88e3c99a6def853f52f80b149712bb5208a0e1eb020554cc4b09",
+  "source_revision": "231e0cc14c719cb860b8f7b1f01a7eca11fef9fe",
+  "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:2eb9b55c320e2a1718883ba93142d48ca99dfb2e30e163ef526f7f137136b00c",
+  "scope": "Exact retained-response and source/image audit across infrastructure-only recovery. This does not observe provider-side work absent from the stored response metadata."
+}
