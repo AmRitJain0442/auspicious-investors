@@ -1,0 +1,70 @@
+﻿{
+  "apiVersion": "run.googleapis.com/v1",
+  "kind": "Execution",
+  "metadata": {
+    "annotations": {
+      "run.googleapis.com/client-name": "gcloud",
+      "run.googleapis.com/client-version": "575.0.0",
+      "run.googleapis.com/creator": "project.anubis.labs@gmail.com",
+      "run.googleapis.com/execution-environment": "gen2",
+      "run.googleapis.com/lastModifier": "project.anubis.labs@gmail.com",
+      "run.googleapis.com/operation-id": "36aa724f-c14a-41ac-8764-fba88b24c18f"
+    },
+    "creationTimestamp": "2026-10-24T07:17:34.699905Z",
+    "generation": 1,
+    "labels": {
+      "client.knative.dev/nonce": "rux_buf_mil",
+      "cloud.googleapis.com/location": "us-central1",
+      "run.googleapis.com/job": "mahurat-check-timing",
+      "run.googleapis.com/jobGeneration": "1",
+      "run.googleapis.com/jobResourceVersion": "1792826246396056",
+      "run.googleapis.com/jobUid": "36a8818b-1137-4844-bf0e-36b80e3aabab"
+    },
+    "name": "mahurat-check-timing-2fc44",
+    "namespace": "586208933285",
+    "ownerReferences": [
+      {
+        "apiVersion": "serving.knative.dev/v1",
+        "blockOwnerDeletion": true,
+        "controller": true,
+        "kind": "Job",
+        "name": "mahurat-check-timing",
+        "uid": "36a8818b-1137-4844-bf0e-36b80e3aabab"
+      }
+    ],
+    "resourceVersion": "AAZekOQOLYE",
+    "selfLink": "/apis/run.googleapis.com/v1/namespaces/586208933285/executions/mahurat-check-timing-2fc44",
+    "uid": "10f14c55-4e35-43f1-9c4b-eba4bfa7a8b3"
+  },
+  "spec": {
+    "parallelism": 1,
+    "taskCount": 1,
+    "template": {
+      "spec": {
+        "containers": [
+          {
+            "args": [
+              "--bucket",
+              "mahurat-research-20261022-results",
+              "--run-id",
+              "check-validation-timing-20261024"
+            ],
+            "image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:0736693e9499a14251223de1a7b7a8423781efb7c02305c8bd3f6dd993739e7d",
+            "resources": {
+              "limits": {
+                "cpu": "4",
+                "memory": "16Gi"
+              }
+            }
+          }
+        ],
+        "maxRetries": 0,
+        "serviceAccountName": "mahurat-runner@mahurat-research-20261022.iam.gserviceaccount.com",
+        "timeoutSeconds": "43200"
+      }
+    }
+  },
+  "status": {
+    "logUri": "https://console.cloud.google.com/logs/viewer?project=mahurat-research-20261022&advancedFilter=resource.type%3D%22cloud_run_job%22%0Aresource.labels.job_name%3D%22mahurat-check-timing%22%0Aresource.labels.location%3D%22us-central1%22%0Alabels.%22run.googleapis.com/execution_name%22%3D%22mahurat-check-timing-2fc44%22"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "project": "mahurat-research-20261022",
   "model": "gemini-3.8-flash",
-  "source_revision": "f9eebd3c700f65d6463adf1af87259c8a48b2f0d",
-  "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:0736693e9499a14251223de1a7b7a8423781efb7c02305c8bd3f6dd993739e7d",
+  "source_revision": "fb7744249b09156413043aecc224f3e77602a4b2",
+  "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:6533c1251c4a1da9d04b3ba5da31c470657c4e5e089be971dccf96575775c656",
   "concurrency": 6,
   "bootstrap": 0,
   "generation": {

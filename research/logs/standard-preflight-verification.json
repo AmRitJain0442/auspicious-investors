@@ -1,0 +1,34 @@
+﻿[
+    {
+        "run_id":  "check-validation-rep-r38-20261024",
+        "state":  "completed",
+        "stored":  2,
+        "source_revision":  "f9eebd3c700f65d6463adf1af87259c8a48b2f0d",
+        "spec_sha256":  "2f988f24775c1d80c8b9406037b8d18b80db3b5806bca74b9d13d2c5799fe4d4",
+        "execution":  "mahurat-check-rep-r38-ldc52"
+    },
+    {
+        "run_id":  "check-validation-rep-r35-20261024",
+        "state":  "completed",
+        "stored":  2,
+        "source_revision":  "f9eebd3c700f65d6463adf1af87259c8a48b2f0d",
+        "spec_sha256":  "a01a211bb9fed9ce56fb53b0dd0964b6a4e63af63bdd0d5e47adb1b210a97ae2",
+        "execution":  "mahurat-check-rep-r35-jxkkx"
+    },
+    {
+        "run_id":  "check-validation-rep-lite-20261024",
+        "state":  "completed",
+        "stored":  2,
+        "source_revision":  "f9eebd3c700f65d6463adf1af87259c8a48b2f0d",
+        "spec_sha256":  "94a1ef0d08b804b2f936fccc80a2437a08811606150c50ea7f2aa6bb110e1ea3",
+        "execution":  "mahurat-check-rep-lite-vkhz8"
+    },
+    {
+        "run_id":  "check-validation-timing-20261024",
+        "state":  "completed",
+        "stored":  8,
+        "source_revision":  "f9eebd3c700f65d6463adf1af87259c8a48b2f0d",
+        "spec_sha256":  "a20caf212643d1efe555c1fcb7c97f394aab7abcdd7b60a26b8c95c33ab07c6d",
+        "execution":  "mahurat-check-timing-2fc44"
+    }
+]

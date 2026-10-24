@@ -1,0 +1,75 @@
+﻿{
+  "apiVersion": "run.googleapis.com/v1",
+  "kind": "Execution",
+  "metadata": {
+    "annotations": {
+      "run.googleapis.com/client-name": "gcloud",
+      "run.googleapis.com/client-version": "575.0.0",
+      "run.googleapis.com/creator": "project.anubis.labs@gmail.com",
+      "run.googleapis.com/execution-environment": "gen2",
+      "run.googleapis.com/lastModifier": "project.anubis.labs@gmail.com",
+      "run.googleapis.com/operation-id": "30f2950b-79a3-46c3-b398-03ea36a148df"
+    },
+    "creationTimestamp": "2026-10-24T07:15:51.261688Z",
+    "generation": 1,
+    "labels": {
+      "client.knative.dev/nonce": "zon_zoh_tut",
+      "cloud.googleapis.com/location": "us-central1",
+      "run.googleapis.com/job": "mahurat-check-finqa-r38",
+      "run.googleapis.com/jobGeneration": "1",
+      "run.googleapis.com/jobResourceVersion": "1792826142846361",
+      "run.googleapis.com/jobUid": "39a10e15-f755-4ad0-aaa5-a9e75504b202"
+    },
+    "name": "mahurat-check-finqa-r38-r2gxr",
+    "namespace": "586208933285",
+    "ownerReferences": [
+      {
+        "apiVersion": "serving.knative.dev/v1",
+        "blockOwnerDeletion": true,
+        "controller": true,
+        "kind": "Job",
+        "name": "mahurat-check-finqa-r38",
+        "uid": "39a10e15-f755-4ad0-aaa5-a9e75504b202"
+      }
+    ],
+    "resourceVersion": "AAZekN3j1fg",
+    "selfLink": "/apis/run.googleapis.com/v1/namespaces/586208933285/executions/mahurat-check-finqa-r38-r2gxr",
+    "uid": "7269e133-8766-4a4d-a16c-a668efbac725"
+  },
+  "spec": {
+    "parallelism": 1,
+    "taskCount": 1,
+    "template": {
+      "spec": {
+        "containers": [
+          {
+            "args": [
+              "-m",
+              "auspicious.finqa_cloud",
+              "--bucket",
+              "mahurat-research-20261022-results",
+              "--run-id",
+              "check-validation-finqa-r38-20261024"
+            ],
+            "command": [
+              "python"
+            ],
+            "image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:0736693e9499a14251223de1a7b7a8423781efb7c02305c8bd3f6dd993739e7d",
+            "resources": {
+              "limits": {
+                "cpu": "2",
+                "memory": "8Gi"
+              }
+            }
+          }
+        ],
+        "maxRetries": 0,
+        "serviceAccountName": "mahurat-runner@mahurat-research-20261022.iam.gserviceaccount.com",
+        "timeoutSeconds": "43200"
+      }
+    }
+  },
+  "status": {
+    "logUri": "https://console.cloud.google.com/logs/viewer?project=mahurat-research-20261022&advancedFilter=resource.type%3D%22cloud_run_job%22%0Aresource.labels.job_name%3D%22mahurat-check-finqa-r38%22%0Aresource.labels.location%3D%22us-central1%22%0Alabels.%22run.googleapis.com/execution_name%22%3D%22mahurat-check-finqa-r38-r2gxr%22"
+  }
+}
