@@ -16,6 +16,10 @@ research/datasets/FinQA-LICENSE -text
 *.gz binary
 *.pdf binary
 *.png binary
+*.zip binary
+# Preserve original collector and preparation metadata alongside source archives.
+research/collector-sources/** -text whitespace=cr-at-eol
+research/history/full-study-preparation/** -text whitespace=cr-at-eol
 # Preserve exact bytes of hash-bound research artifacts on Windows and POSIX.
 # In particular, csv.writer emits CRLF even when analysis runs on Linux.
 research/evidence/** -text whitespace=cr-at-eol

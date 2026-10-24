@@ -1,0 +1,35 @@
+﻿{
+    "archives":  [
+                     {
+                         "container_image":  "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:fd0cae1beb92280497f50bf71197c9e1d377c938204a1dcd032b203ed06baddc",
+                         "revision":  "f2fc8861827bff215df6830d3f0e86878e0422e6",
+                         "sha256":  "7e80ecf6368724d4d0c0514b4efe86548e818437e03b48cd2df63cf712132ed8",
+                         "filename":  "collector-f2fc8861827bff215df6830d3f0e86878e0422e6.zip"
+                     },
+                     {
+                         "container_image":  "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:2eb9b55c320e2a1718883ba93142d48ca99dfb2e30e163ef526f7f137136b00c",
+                         "revision":  "231e0cc14c719cb860b8f7b1f01a7eca11fef9fe",
+                         "sha256":  "4bca57c624863d155321e3a49e2a2ac6f6dbbd43bbb7d3963ee23bbd2c31007b",
+                         "filename":  "collector-231e0cc14c719cb860b8f7b1f01a7eca11fef9fe.zip"
+                     },
+                     {
+                         "container_image":  "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:0736693e9499a14251223de1a7b7a8423781efb7c02305c8bd3f6dd993739e7d",
+                         "revision":  "f9eebd3c700f65d6463adf1af87259c8a48b2f0d",
+                         "sha256":  "289e220a39047f040ccbb6fdfc5e1f8eb1ed2baef5fd436659fc8c39cfd2d1c5",
+                         "filename":  "collector-f9eebd3c700f65d6463adf1af87259c8a48b2f0d.zip"
+                     },
+                     {
+                         "container_image":  "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:6533c1251c4a1da9d04b3ba5da31c470657c4e5e089be971dccf96575775c656",
+                         "revision":  "fb7744249b09156413043aecc224f3e77602a4b2",
+                         "sha256":  "5d04343d73488dc924045bd4ee52725ba0b1655b8927cbee4f9312cf1b5c2b91",
+                         "filename":  "collector-fb7744249b09156413043aecc224f3e77602a4b2.zip"
+                     },
+                     {
+                         "container_image":  "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:635c2ed7332c40030dc983234f086f4c5173d097c82f264555a08b8b05add674",
+                         "revision":  "ebc87d316b9f5a83ab6c5b94ad87e3d44aedd78f",
+                         "sha256":  "fafb90113ec9bb837a5c0ff110ba1b5a89fc043de37db495af8f14f80b4d81b7",
+                         "filename":  "collector-ebc87d316b9f5a83ab6c5b94ad87e3d44aedd78f.zip"
+                     }
+                 ],
+    "scope":  "Pinned source paths used for scientific collection; shared frozen FinQA dataset, exact run specs, raw prompts and runtime dependency metadata are in the main repository."
+}
