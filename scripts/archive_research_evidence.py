@@ -1,0 +1,113 @@
+"""Commit-ready, deterministic gzip snapshots of verified local raw experiment data.
+
+No cloud mutations, model calls, Git operations or interpretation. Partial data
+retain planned denominators. Native Windows Git can commit the generated files.
+"""
+import argparse
+from collections import Counter
+import datetime as dt
+import gzip
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import sqlite3
+import tempfile
+
+
+def canonical(x):
+    return json.dumps(x,sort_keys=True,ensure_ascii=False,separators=(',',':'),allow_nan=False)
+
+
+def sha(path):
+    h=hashlib.sha256()
+    with Path(path).open('rb') as f:
+        for b in iter(lambda:f.read(4*1024*1024),b''):h.update(b)
+    return h.hexdigest()
+
+
+def jsonl(path):
+    with Path(path).open(encoding='utf-8-sig') as f:
+        for line in f:
+            if line.strip():yield json.loads(line)
+
+
+def compress(source,target):
+    fd,tmp=tempfile.mkstemp(dir=target.parent,prefix='.gzip-');os.close(fd)
+    try:
+        with open(tmp,'wb') as raw,gzip.GzipFile(filename='',mode='wb',fileobj=raw,mtime=0,compresslevel=6) as out,open(source,'rb') as inp:
+            shutil.copyfileobj(inp,out)
+        os.replace(tmp,target)
+    finally:
+        if os.path.exists(tmp):os.unlink(tmp)
+
+
+def archive(run_dir,output_root,cache_root):
+    run=Path(run_dir);name=run.name
+    if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]{0,100}',name):raise ValueError('Unsafe run ID')
+    cache=Path(cache_root)/name
+    roster=next((p for p in [run/'inputs/trials.jsonl',cache/'trials.jsonl'] if p.exists()),None)
+    if roster is None:return None
+    source=next((p for p in [run/'model/records.jsonl',cache/'checkpoint.sqlite',run/'recovery-20261024/checkpoint.sqlite'] if p.exists()),None)
+    if source is None:return None
+    expected={t['trial_id']:hashlib.sha256(canonical(t).encode()).hexdigest() for t in jsonl(roster)}
+    out=Path(output_root)/name;out.mkdir(parents=True,exist_ok=True)
+    connection=None
+    if source.suffix=='.sqlite':
+        connection=sqlite3.connect(f'file:{source.resolve()}?mode=ro',uri=True)
+        if connection.execute('PRAGMA integrity_check').fetchone()[0]!='ok':raise ValueError('Checkpoint integrity failure')
+        iterator=(json.loads(row[0]) for row in connection.execute('SELECT record FROM results ORDER BY trial_id'))
+    else:iterator=jsonl(source)
+    counts=Counter();models=Counter();revisions=Counter();usage=Counter();seen=set();latest='';raw_hash=hashlib.sha256()
+    fd,tmp=tempfile.mkstemp(dir=out,prefix='.records-');os.close(fd)
+    try:
+        with open(tmp,'wb') as file,gzip.GzipFile(filename='',mode='wb',fileobj=file,mtime=0,compresslevel=6) as z:
+            for record in iterator:
+                trial,result=record['trial'],record['result'];ident=trial['trial_id']
+                if ident in seen or ident not in expected:raise ValueError('Duplicate or unknown original trial')
+                if hashlib.sha256(canonical(trial).encode()).hexdigest()!=expected[ident]:raise ValueError('Record differs from exact original trial')
+                if hashlib.sha256(trial['prompt'].encode()).hexdigest()!=trial['prompt_sha256']:raise ValueError('Prompt hash mismatch')
+                seen.add(ident);counts[result['status']]+=1;models[str(result.get('model_version'))]+=1
+                revisions[str(record.get('collection',{}).get('runtime',{}).get('git_revision'))]+=1
+                latest=max(latest,result.get('started_at',''))
+                for k in ['promptTokenCount','candidatesTokenCount','thoughtsTokenCount','totalTokenCount']:
+                    usage[k]+=result.get('usage',{}).get(k,0)
+                raw=(canonical(record)+'\n').encode();raw_hash.update(raw);z.write(raw)
+        os.replace(tmp,out/'records.jsonl.gz')
+    finally:
+        if connection is not None:connection.close()
+        if os.path.exists(tmp):os.unlink(tmp)
+    roster_sha=sha(roster)
+    old=json.loads((out/'snapshot.json').read_text()) if (out/'snapshot.json').exists() else {}
+    if old.get('original_roster_sha256')!=roster_sha or not (out/'trials.jsonl.gz').exists():
+        compress(roster,out/'trials.jsonl.gz')
+    summary={'run_id':name,'planned_trials':len(expected),'recorded_trials':len(seen),'roster_complete':len(seen)==len(expected),
+        'counts':dict(counts),'schema_valid_fraction_of_recorded':counts['ok']/len(seen) if seen else None,
+        'raw_records_sha256':raw_hash.hexdigest(),'compressed_records_sha256':sha(out/'records.jsonl.gz'),
+        'original_roster_sha256':roster_sha,'compressed_roster_sha256':sha(out/'trials.jsonl.gz'),
+        'collector_revisions':dict(revisions),'observed_model_versions':dict(models),'usage_recorded':dict(usage),
+        'latest_request_started_at':latest,'original_roster_verified':True,
+        'scope':'Complete collection' if len(seen)==len(expected) else 'Partial collection; no final result claim'}
+    if old.get('raw_records_sha256')==summary['raw_records_sha256']:summary['archived_at_utc']=old.get('archived_at_utc')
+    else:summary['archived_at_utc']=dt.datetime.now(dt.timezone.utc).isoformat()
+    (out/'snapshot.json').write_text(json.dumps(summary,indent=2)+'\n',encoding='utf-8')
+    for filename in ['run.json','status.json','download-complete.json','design-summary.json','benchmark-summary.json']:
+        if (run/filename).exists():shutil.copy2(run/filename,out/filename)
+    return summary
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--results-root',required=True);p.add_argument('--output-root',required=True);p.add_argument('--cache-root',required=True)
+    p.add_argument('--run-id',action='append',default=[]);a=p.parse_args()
+    root=Path(a.results_root);out=Path(a.output_root);out.mkdir(parents=True,exist_ok=True)
+    rows=[]
+    for name in a.run_id or sorted(d.name for d in root.iterdir() if d.is_dir()):
+        result=archive(root/name,out,a.cache_root)
+        if result:rows.append(result);print(name,result['recorded_trials'],'/',result['planned_trials'],result['counts'],flush=True)
+    (out/'INDEX.json').write_text(json.dumps(rows,indent=2)+'\n',encoding='utf-8')
+
+
+if __name__=='__main__':main()
