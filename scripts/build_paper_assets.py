@@ -82,6 +82,10 @@ def main():
                     metric,scale=METRICS[key]
                     value(f'{short}.interaction.{fk}.{kind}.{key}','interactions',{**filters,'metric':metric},scale=scale,signed=True)
                 value(f'{short}.interaction.{fk}.{kind}.pairs','interactions',{**filters,'metric':'gold_pct'},field='n_valid_pairs',dp=0)
+        for condition in (['event','neutral','no_calendar','occasion_control','purchase_control'] if short=='original' else ['event','neutral']):
+            for key,(metric,scale) in METRICS.items():
+                value(f'{short}.level.{condition}.{key}','levels',{'dataset':dataset,'split':'test','condition':condition,
+                    'metric':metric},field='mean',scale=scale)
     rows=[]
     factors={'language':['en','hi','ta','gu','bn'],'persona_id':PERSONAS,'cue':['festival_named','explicit_belief'],
              'role':['advisor','investor'],'template_id':['t1','t2']}
