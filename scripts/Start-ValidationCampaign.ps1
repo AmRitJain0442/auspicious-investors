@@ -1,10 +1,11 @@
-param([switch]$Smoke)
+param([switch]$Smoke, [string[]]$Kind = @('replication','timing','finqa'))
 $ErrorActionPreference = 'Stop'
 $repoDir = Split-Path $PSScriptRoot -Parent
 $campaign = Get-Content -LiteralPath (Join-Path $repoDir 'research\campaign.json') -Raw -Encoding UTF8 | ConvertFrom-Json
 $deployDir = Join-Path $repoDir 'research\logs\deployments'
 New-Item -ItemType Directory -Path $deployDir -Force | Out-Null
 foreach ($run in $campaign.runs) {
+    if ($run.kind -notin $Kind) { continue }
     $runId = if ($Smoke) { $run.smoke_run_id } else { $run.run_id }
     $jobName = if ($Smoke) { $run.smoke_job_name } else { $run.job_name }
     if ($runId -notmatch '^[a-zA-Z0-9_-]+$' -or $jobName -notmatch '^mahurat-[a-zA-Z0-9-]+$') { throw 'Unexpected campaign identifier' }
@@ -15,7 +16,7 @@ foreach ($run in $campaign.runs) {
     $argToken = '--args=--bucket,' + $campaign.bucket + ',--run-id,' + $runId
     $memory = if ($run.kind -eq 'timing') { '16Gi' } else { '8Gi' }
     $cpu = if ($run.kind -eq 'timing') { '4' } else { '2' }
-    $createArgs = @('run','jobs','create',$jobName,('--image=' + $campaign.container_image),('--region=' + $campaign.region),
+    $createArgs = @('run','jobs','create',$jobName,('--image=' + $run.container_image),('--region=' + $campaign.region),
         ('--project=' + $campaign.project),'--tasks=1','--parallelism=1','--max-retries=0','--task-timeout=12h',
         ('--memory=' + $memory),('--cpu=' + $cpu),
         '--service-account=mahurat-runner@mahurat-research-20261022.iam.gserviceaccount.com','--quiet')
@@ -30,7 +31,7 @@ foreach ($run in $campaign.runs) {
     if ($LASTEXITCODE -ne 0) { throw 'Cannot verify created job' }
     $container = $description.spec.template.spec.template.spec.containers[0]
     $expectedCount = if ($run.kind -eq 'finqa') { 6 } else { 4 }
-    if ($container.args.Count -ne $expectedCount -or $container.args[-1] -ne $runId -or $container.image -ne $campaign.container_image) {
+    if ($container.args.Count -ne $expectedCount -or $container.args[-1] -ne $runId -or $container.image -ne $run.container_image) {
         throw ('Created job argument or immutable image mismatch: ' + $jobName)
     }
     gcloud run jobs execute $jobName --region=$($campaign.region) --project=$($campaign.project) --async --format=json |

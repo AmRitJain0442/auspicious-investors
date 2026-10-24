@@ -9,6 +9,7 @@ $lockPath = Join-Path $cacheDir '.research-sync.lock'
 try { $syncLock = [IO.File]::Open($lockPath,[IO.FileMode]::OpenOrCreate,[IO.FileAccess]::ReadWrite,[IO.FileShare]::None) }
 catch { Write-Output 'Another research sync owns the local lock.'; exit 0 }
 try {
+    Start-Transcript -Path (Join-Path $repoDir 'runs\research-sync.log') -Append | Out-Null
     $campaign = Get-Content -LiteralPath (Join-Path $repoDir 'research\campaign.json') -Raw -Encoding UTF8 | ConvertFrom-Json
     $runIds = @($campaign.original_run_id) + @($campaign.runs | ForEach-Object { $_.run_id })
     foreach ($runId in $runIds) {
@@ -16,7 +17,8 @@ try {
         $runCache = Join-Path $cacheDir $runId
         New-Item -ItemType Directory -Path $runCache -Force | Out-Null
         $prefix = 'gs://' + $campaign.bucket + '/runs/' + $runId
-        $statusText = gcloud storage cat ($prefix + '/status.json') --project=$($campaign.project) 2>$null
+        try { $statusText = gcloud storage cat ($prefix + '/status.json') --project=$($campaign.project) 2>$null }
+        catch { Write-Output ($runId + ': status not published yet'); continue }
         if ($LASTEXITCODE -ne 0) { Write-Output ($runId + ': not started or status unavailable'); continue }
         $status = ($statusText -join "`n") | ConvertFrom-Json
         $statusText | Set-Content -LiteralPath (Join-Path $runCache 'status.json') -Encoding UTF8
@@ -35,7 +37,8 @@ try {
             }
             if (Test-Path -LiteralPath $donePath) { Write-Output ($runId + ': verified terminal export available'); continue }
         }
-        $progressText = gcloud storage cat ($prefix + '/progress.json') --project=$($campaign.project) 2>$null
+        try { $progressText = gcloud storage cat ($prefix + '/progress.json') --project=$($campaign.project) 2>$null }
+        catch { Write-Output ($runId + ': progress not published yet'); continue }
         if ($LASTEXITCODE -ne 0) { Write-Output ($runId + ': checkpoint not published yet'); continue }
         $progress = ($progressText -join "`n") | ConvertFrom-Json
         $progressText | Set-Content -LiteralPath (Join-Path $runCache 'progress.json') -Encoding UTF8
@@ -61,4 +64,4 @@ try {
         if ($LASTEXITCODE -ne 0) { throw 'Local evidence commit failed' }
     } elseif ($LASTEXITCODE -ne 0) { throw 'Could not inspect local evidence changes' }
     Write-Output 'Research checkpoint sync finished. No remote Git push was performed.'
-} finally { $syncLock.Dispose() }
+} finally { Stop-Transcript -ErrorAction SilentlyContinue | Out-Null; $syncLock.Dispose() }

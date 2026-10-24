@@ -113,7 +113,10 @@ def run_cloud(bucket_name,run_id,directory='/work'):
         pending=[t for t in trials if t['trial_id'] not in completed]
         ledger=BudgetLedger(bucket.blob(prefix+'/budget-ledger.json'),root/'budget-ledger.json',spec_hash,spec['model_budget_usd'])
         if pending:ledger.reserve(pending,estimate_cost(pending,spec)['model_cost_upper_bound_usd'])
-        upload_tree(bucket,prefix,root)
+        # Never bulk-upload the live budget ledger: that would change its remote
+        # generation outside BudgetLedger and invalidate settlement preconditions.
+        upload_tree(bucket,prefix+'/inputs',inputs)
+        bucket.blob(prefix+'/design-summary.json').upload_from_filename(str(root/'design-summary.json'))
         records=collect(trials,model,provider,hashlib.sha256(plan.encode()).hexdigest(),Checkpoint(bucket,prefix))
         if len(records)!=len(trials) or {r['trial']['trial_id'] for r in records}!={t['trial_id'] for t in trials}:
             raise ValueError('FinQA output does not account for the full original trial roster')

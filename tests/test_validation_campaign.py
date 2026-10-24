@@ -15,7 +15,7 @@ from auspicious.finqa_cloud import run_cloud as finqa_cloud
 from auspicious.gemini import GeminiProvider
 from auspicious.stimuli import build_trials
 from auspicious.validation import build_timing_trials, timing_scores
-from test_cloud import Bucket, storage
+from test_cloud import Blob, Bucket, storage
 
 
 class FollowupTests(unittest.TestCase):
@@ -125,7 +125,18 @@ class FinQATests(unittest.TestCase):
 
     @unittest.skipIf(storage is None,'Google Cloud optional dependency absent')
     def test_finqa_cloud_reserves_before_calls_archives_outputs_and_is_idempotent(self):
-        bucket=Bucket()
+        from google.api_core.exceptions import PreconditionFailed
+        class VersionedBlob(Blob):
+            def upload_from_string(self,data,**kwargs):
+                expected=kwargs.get('if_generation_match')
+                if expected is not None and int(expected)!=self.generation:
+                    raise PreconditionFailed('Stale simulated object generation')
+                super().upload_from_string(data,**kwargs)
+            def upload_from_filename(self,path):
+                super().upload_from_filename(path);self.generation+=1
+        class VersionedBucket(Bucket):
+            def blob(self,name):return self.blobs.setdefault(name,VersionedBlob())
+        bucket=VersionedBucket()
         spec=json.loads(Path('cloud/run-template.json').read_text())
         spec.update(project='research-project',source_revision='offline-fixture',dataset_path='research/datasets/finqa-test.json',
                     items=2,collection_plan={'status':'synthetic transport fixture'},model_budget_usd=5)
