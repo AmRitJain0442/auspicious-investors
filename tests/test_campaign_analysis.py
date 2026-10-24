@@ -2,13 +2,32 @@
 from copy import deepcopy
 from pathlib import Path
 import sys
+import tempfile
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 from analyze_validation_campaign import planned_bounds,matched_difference,TASK,mean
+import archive_research_evidence
 
 
 class CampaignAnalysisTests(unittest.TestCase):
+    def test_archiver_includes_running_cache_and_preserves_prior_evidence(self):
+        with tempfile.TemporaryDirectory() as d:
+            base=Path(d)
+            for folder in ['results/terminal','cache/running','evidence/earlier']:
+                (base/folder).mkdir(parents=True)
+            calls=[]
+            def capture(run,*args):
+                calls.append(run.name)
+                return {'run_id':run.name,'recorded_trials':0,'planned_trials':0,'counts':{}}
+            with patch.object(sys,'argv',['archive','--results-root',str(base/'results'),
+                    '--cache-root',str(base/'cache'),'--output-root',str(base/'evidence')]),\
+                 patch.object(archive_research_evidence,'archive',side_effect=capture),\
+                 patch('builtins.print'):
+                archive_research_evidence.main()
+            self.assertEqual(calls,['earlier','running','terminal'])
+
     def test_missing_replicates_do_not_downweight_a_surviving_factorial_cell(self):
         pairs=[]
         for language,template,values in [('en','t1',[0,0,0]),('hi','t1',[10]),('en','t2',[20]),('hi','t2',[40])]:

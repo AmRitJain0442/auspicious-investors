@@ -129,7 +129,13 @@ def main():
     p.add_argument('--run-id',action='append',default=[]);a=p.parse_args()
     root=Path(a.results_root);out=Path(a.output_root);out.mkdir(parents=True,exist_ok=True)
     rows=[]
-    for name in a.run_id or sorted(d.name for d in root.iterdir() if d.is_dir()):
+    # Running studies may exist only in the verified checkpoint cache until the
+    # terminal export is downloaded. Include them and previously archived runs,
+    # rather than silently omitting their evidence from local Git.
+    available=set()
+    for directory in [root,Path(a.cache_root),out]:
+        if directory.exists():available.update(d.name for d in directory.iterdir() if d.is_dir())
+    for name in a.run_id or sorted(available):
         result=archive(root/name,out,a.cache_root)
         if result is None and (out/name/'snapshot.json').exists():
             result=json.loads((out/name/'snapshot.json').read_text())
