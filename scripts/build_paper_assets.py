@@ -37,7 +37,7 @@ def main():
         if value is None or value=='':raise ValueError('Undefined displayed result: '+key)
         number=float(value)*scale
         displayed=format(number,('+' if signed else '')+(',' if dp==0 else '')+'.'+str(dp)+'f')
-        if number==0:displayed=displayed.lstrip('+')
+        if float(displayed.replace(',',''))==0:displayed=displayed.lstrip('+-')
         trace[key]={'source':source,'raw_value':value,'scale':scale,'decimals':dp,'signed':signed,'display':displayed}
         macros.append(r'\expandafter\def\csname result@'+key+r'\endcsname{'+displayed+'}')
         return r'\val{'+key+'}'
@@ -47,8 +47,10 @@ def main():
         i,row=hits[0]
         return store(key,row[field],{'file':table+'.csv','sha256':manifest['tables'][table+'.csv'],
             'row_index_zero_based':i,'filters':filters,'field':field},scale,dp,signed)
-    def direct(key,value_,pointer,dp=0):
-        return store(key,value_,{'file':'ANALYSIS_MANIFEST.json','sha256':sha(manifest_file),'json_pointer':pointer},dp=dp)
+    def direct(key,value_,pointer,dp=0,missing_default=None):
+        source={'file':'ANALYSIS_MANIFEST.json','sha256':sha(manifest_file),'json_pointer':pointer}
+        if missing_default is not None:source['default_when_absent']=missing_default
+        return store(key,value_,source,dp=dp)
     def table(name,header,rows,columns):
         text=[r'\begin{tabular}{'+columns+'}',r'\toprule',' & '.join(header)+r' \\',r'\midrule']
         text+=[' & '.join(row)+r' \\' for row in rows]
@@ -130,7 +132,7 @@ def main():
         prefix='count.'+dataset
         row=[names[dataset],direct(prefix+'.planned',planned,'/input_snapshots/'+dataset+'/planned_trials')]
         for status in ['ok','invalid','blocked','error']:
-            row.append(direct(prefix+'.'+status,counts.get(status,0),'/input_snapshots/'+dataset+'/counts/'+status))
+            row.append(direct(prefix+'.'+status,counts.get(status,0),'/input_snapshots/'+dataset+'/counts/'+status,missing_default=0))
         rows.append(row)
     # A sum of separately traced manifest fields, never a claim of independent trials.
     store('count.total',total,{'file':'ANALYSIS_MANIFEST.json','sha256':sha(manifest_file),
