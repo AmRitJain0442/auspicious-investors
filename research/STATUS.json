@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-10-24T12:14:54.039353+00:00",
+  "checked_at_utc": "2026-10-24T12:54:46.907049+00:00",
   "writing_gate": "All planned datasets complete and verified before final manuscript",
   "runs": [
     {
@@ -111,7 +111,7 @@
       "execution": "mahurat-v-transfer-ml67q"
     }
   ],
-  "phase": "Publication visual edition validated; preparing updated private archive",
+  "phase": "Publication visual edition complete; validated paper, visual explanations and archive privately delivered",
   "all_planned_scientific_observations_accounted": true,
   "scientific_totals": {
     "transport_error": 13,
