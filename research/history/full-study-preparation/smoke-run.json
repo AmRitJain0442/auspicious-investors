@@ -1,0 +1,36 @@
+{
+  "project": "mahurat-research-20261022",
+  "model": "gemini-3.8-flash",
+  "design_config": "examples/vertex-full-smoke.json",
+  "concurrency": 12,
+  "bootstrap": 0,
+  "model_budget_usd": 2,
+  "pricing_valid_until": "2026-12-31",
+  "prices_usd_per_million": {
+    "input": 0.75,
+    "output": 3.75
+  },
+  "pricing_source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing (verified 2026-10-24; introductory global Standard PayGo prices through 2026-12-31)",
+  "generation": {
+    "location": "global",
+    "temperature": 1.0,
+    "max_output_tokens": 1536,
+    "seed": 42,
+    "rpm": 180,
+    "timeout": 120,
+    "max_attempts": 2,
+    "thinking_level": "LOW"
+  },
+  "budget_mode": "guarded_chunks",
+  "budget_chunk_trials": 10,
+  "exploratory_split_tables": true,
+  "collection_plan": {
+    "status": "smoke test only",
+    "planned_trials": 50,
+    "inference_method": "descriptive"
+  },
+  "budget_authorization": "Full experiment authorized after user relaxed the initial US$100 preliminary-run limit; fixed roster, cost tracking and conservative reservations retained.",
+  "pilot_based_model_cost_projection_usd": 42.48,
+  "source_revision": "231e0cc14c719cb860b8f7b1f01a7eca11fef9fe",
+  "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:2eb9b55c320e2a1718883ba93142d48ca99dfb2e30e163ef526f7f137136b00c"
+}
