@@ -1,0 +1,6 @@
+{
+  "actual_stimuli_sha256": "b7a5e43ccf32e1cd3165af8f900c4e27826f7a8ce9756546783a69145ed2d1f4",
+  "actual_canonical_data_sha256": "4706b955a7f2088ca0c5d1a4f2cce29311b64ba03fce31e9ff96722c73cdbdeb",
+  "source_collector_revision": "ebc87d3",
+  "note": "The legacy inputs/stimuli.json file is the original default-data copy; actual-stimuli.json is the correct protocol-bound transfer corpus. Original artifacts are retained."
+}

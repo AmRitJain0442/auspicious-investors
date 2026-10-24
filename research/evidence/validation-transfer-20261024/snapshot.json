@@ -1,0 +1,33 @@
+{
+  "run_id": "validation-transfer-20261024",
+  "planned_trials": 2304,
+  "recorded_trials": 1358,
+  "roster_complete": false,
+  "counts": {
+    "ok": 1356,
+    "invalid": 1,
+    "error": 1
+  },
+  "schema_valid_fraction_of_recorded": 0.9985272459499264,
+  "raw_records_sha256": "583be6f15bbd325ff6b6dcc7dd117374a068a649468fc5fb431062dcfafdd317",
+  "compressed_records_sha256": "1dc40d2689c9704b7906a32e1e9fdebfd515791a127826c8ce168c9125319737",
+  "original_roster_sha256": "03e941ab3cd9eb2b04cc48ee521792cafb562f04342eab5bd2148c3a6dcc564b",
+  "compressed_roster_sha256": "756d61d46bcdb427825ccf6dcafb7dd0792ca2f9678ff895718608c59074c246",
+  "collector_revisions": {
+    "ebc87d316b9f5a83ab6c5b94ad87e3d44aedd78f": 1358
+  },
+  "observed_model_versions": {
+    "gemini-3.8-flash": 1357,
+    "None": 1
+  },
+  "usage_recorded": {
+    "promptTokenCount": 1318471,
+    "candidatesTokenCount": 249854,
+    "thoughtsTokenCount": 0,
+    "totalTokenCount": 1568325
+  },
+  "latest_request_started_at": "2026-10-24T09:23:31.896080+00:00",
+  "original_roster_verified": true,
+  "scope": "Partial collection; no final result claim",
+  "archived_at_utc": "2026-10-24T09:24:35.510152+00:00"
+}

@@ -1,0 +1,12 @@
+﻿{
+    "bucket":  "mahurat-research-20261022-results",
+    "container_image":  "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:0736693e9499a14251223de1a7b7a8423781efb7c02305c8bd3f6dd993739e7d",
+    "execution":  "mahurat-v-timing-9w7dq",
+    "model":  "gemini-3.8-flash",
+    "project":  "mahurat-research-20261022",
+    "run_id":  "validation-timing-20261024",
+    "source_revision":  "f9eebd3c700f65d6463adf1af87259c8a48b2f0d",
+    "spec_sha256":  "781c8b8a2c1063ff348ba9e5fb89e67557ae5451ee6e195b9fa2c2b62bc492e7",
+    "started_at":  "2026-10-24T07:26:09.228256+00:00",
+    "state":  "running"
+}
