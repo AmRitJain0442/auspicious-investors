@@ -1,5 +1,31 @@
 # Reproduce the computational study
 
+The current presentation is the **15-page two-column edition**. It retains the
+completed analysis and all sixteen figures; the previous 31-page delivery remains
+preserved in `research-deliverables/publication-edition/` in the parent workspace.
+The current standalone delivery is `research-deliverables/two-column-edition/`.
+Its source ZIP contains rendering code, LaTeX, figures and frozen numeric tables;
+the earlier full research archive retains the raw responses and collector sources.
+
+On this Windows/WSL workstation, rebuild figures and compile the paper twice with:
+
+```powershell
+./scripts/Build-TwoColumnPaper.ps1
+```
+
+Use `-SkipFigures` when only the manuscript changes. This helper checks numeric
+claims and rejects unresolved references, missing glyphs and overfull boxes.
+It does not claim a visual review. After compiling, render and audit all pages:
+
+```text
+python -B scripts/inspect_publication_layout.py
+```
+
+The resulting `runs/two-column-review/` contains full page previews, contact
+sheets and `LAYOUT_REPORT.json`. The audit checks actual 10 pt body text against
+the column gutter, with 2.5 pt tolerance for microtype's optical margins, as well
+as page boundaries and nearly empty pages. Read the rendered pages separately.
+
 Collection runs are finite, frozen datasets. The scripts below make no model
 calls and require no GCP credentials. Do not rerun cloud launchers to reproduce
 tables: that would incur new charges and sample new hosted-model responses.
@@ -73,11 +99,14 @@ pdflatex -interaction=nonstopmode -halt-on-error -jobname=Research_Quality_Repor
 ```
 
 MiKTeX 26.2 with package installation disabled produced the delivered PDFs.
-The publication edition uses SciencePlots with Matplotlib, Seaborn heatmaps,
-an svgwrite graphical abstract, a TikZ setup diagram, a native PGFPlots baseline
-plot, and a Graphviz artifact pipeline. All are editable vector sources, and
-all displayed outcome values come from the same frozen analysis. The original
-results and quality scores are unchanged.
+The two-column edition uses Matplotlib/SciencePlots with 7–8 pt sans-serif plot
+type at actual publication size, annotated Seaborn heatmaps, an svgwrite abstract,
+a TikZ setup diagram, a PGFPlots baseline plot and a compact Graphviz pipeline.
+Wide figures are 7 inches; column figures are 3.35 inches. Plot titles and caveats
+are in the manuscript captions; the separate figure book also supplies captions.
+The manuscript uses 10 pt Times, two columns, a full-width title/abstract and
+booktabs tables. All figures are editable vector sources with PNG previews.
+Outcome values, limitations, analysis inputs and quality scores are unchanged.
 
 After the Python visual preparation above, compile these two files from
 `research/paper/`, writing their PDFs into `runs/publication-diagrams/`:

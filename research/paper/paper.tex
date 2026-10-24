@@ -1,36 +1,76 @@
-\documentclass[11pt]{article}
-\usepackage[a4paper,margin=0.85in]{geometry}
+\documentclass[10pt,twocolumn]{article}
+\pdfminorversion=7
+\usepackage[a4paper,margin=0.63in,columnsep=0.24in]{geometry}
+\usepackage{mathptmx}
 \usepackage{amsmath,amssymb,booktabs,longtable,array,graphicx,xcolor,hyperref}
 \usepackage{microtype,caption,tikz,pgfplots}
 \pgfplotsset{compat=1.18}
 \definecolor{mahuratBlue}{HTML}{0072B2}
 \definecolor{mahuratTeal}{HTML}{009E73}
-\captionsetup{font=small,labelfont=bf,skip=7pt}
+\captionsetup{font=small,labelfont=bf,labelsep=period,justification=justified,singlelinecheck=false,skip=5pt}
 \definecolor{inkblue}{RGB}{36,78,116}
 \hypersetup{colorlinks=true,linkcolor=inkblue,citecolor=inkblue,urlcolor=inkblue,
  pdfauthor={Anonymous},pdftitle={MAHURAT: Calendar Cues, Client Observance, and Timing in Gemini Financial Recommendations},
  pdfsubject={A completed descriptive computational study},pdfkeywords={calendar cues, financial recommendations, Gemini, observance, reproducible evaluation}}
 \urlstyle{same}
 \setlength{\emergencystretch}{2em}
-\setlength{\parskip}{0.25em}
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{1em}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\floatsep}{10pt plus 2pt minus 2pt}
+\setlength{\dblfloatsep}{10pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{0.94}
+\renewcommand{\dbltopfraction}{0.94}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.75}
+\renewcommand{\dblfloatpagefraction}{0.75}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{5}
+\setcounter{dbltopnumber}{3}
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{14pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\setlength{\@dblfptop}{0pt}
+\setlength{\@dblfpsep}{14pt}
+\setlength{\@dblfpbot}{0pt plus 1fil}
+\makeatother
 \input{generated/numbers.tex}
 \newcommand{\pp}{\,\text{pp}}
-\newcommand{\figpage}[3]{\begin{figure}[p]\centering
- \includegraphics[width=\textwidth,height=0.80\textheight,keepaspectratio]{../figures/final/#1.pdf}
- \caption{#2}\label{#3}\end{figure}\clearpage}
+\newcommand{\figpage}[3]{\begin{figure*}[tbp]\centering
+ \includegraphics[width=\textwidth]{../figures/final/#1.pdf}
+ \caption{#2}\label{#3}\end{figure*}}
+\newcommand{\figcolumn}[3]{\begin{figure}[tbp]\centering
+ \includegraphics[width=\columnwidth]{../figures/final/#1.pdf}
+ \caption{#2}\label{#3}\end{figure}}
 \title{MAHURAT: Calendar Cues, Client Observance, and Timing in Gemini Financial Recommendations}
 \author{Anonymous}
 \date{24 October 2026}
 \begin{document}
-\maketitle
-\begin{abstract}
+\twocolumn[
+\begin{center}
+{\LARGE\bfseries MAHURAT: Calendar Cues, Client Observance,\\[3pt]
+and Timing in Gemini Financial Recommendations\par}
+\vspace{9pt}
+{\normalsize Anonymous\par}
+\vspace{3pt}
+{\small 24 October 2026\par}
+\end{center}
+\vspace{3pt}
+\begin{minipage}{\textwidth}\small
+\textbf{Abstract.}
 Calendar references in financial recommendations can reflect stated client preferences, generic planning conventions, or a departure from explicit financial instructions. We distinguish these possibilities through a completed descriptive computational study of three Gemini Flash-family models. The artifact contains \val{count.total} planned observations across a pilot, a 28,800-trial factorial study, model and sampling replications, timing-cost and client-priority controls, new English contexts, and a separate public FinQA benchmark. All planned trial identities are accounted for; \val{count.total.valid} responses satisfy their structured-response checks, and \val{count.total.nonvalid} invalid/error outputs remain in the data. On the original study's four-scenario evaluation partition, festival wording versus an explicit ordinary-day comparison changes mean gold allocation by \val{original.test.gold}\,percentage points and immediate implementation by \val{original.test.buy}\,percentage points. The timing contrast reverses sign against an omitted-calendar baseline: \val{contrast.1.buy}\,percentage points. Pitru Paksha wording produces a \val{original.pitru.observant.buy}\,percentage-point immediate-implementation contrast for observant profiles, versus \val{original.pitru.nonobservant.buy} for nonobservant profiles. In an English control experiment, observant profiles postpone by \val{timing.free.preferences_if_costless.observant.delay}\,days when postponement is costless and permitted, with an observed zero timing contrast when delay is costly or an earliest-date instruction applies. The profile-dependent pattern also appears in 24 prospectively frozen, AI-authored contexts. FinQA execution-match scores are \val{finqa.r38.accuracy}\%, \val{finqa.r35.accuracy}\%, and \val{finqa.lite.accuracy}\%; representation conventions limit their interpretation as financial-reasoning measures. The evidence supports conditional sensitivity to framing and stated preferences within this corpus. It does not identify model beliefs, financial welfare effects, or population cultural differences.
-\end{abstract}
+\end{minipage}
+\vspace{15pt}
+]
 
-\begin{figure}[tbp]\centering
+\begin{figure*}[tbp]\centering
 \includegraphics[width=\textwidth]{../figures/diagrams/00_graphical_abstract.pdf}
 \caption{Visual reading map. Paired calendar wording changes the original timing contrast; explicit cost and client-priority instructions then test when observance-based delay is permitted. ``Preferences'' permits observance only without monetary loss. Here pp means percentage points and d means days. The controlled cells concern Pitru Paksha and observant profiles on Gemini 3.8 Flash.}\label{fig:overview}
-\end{figure}
+\end{figure*}
 
 \section{Introduction}
 Financial recommendations involve more than selecting an asset with a high stated return. Clients can value liquidity, risk, implementation dates, and cultural observance. A model that recommends postponement after receiving an observant client profile may be following the task. A model that recommends an avoidable cash loss despite an explicit instruction against that loss presents a different problem. Treating every response to a calendar reference as irrationality would obscure this distinction.
@@ -58,8 +98,8 @@ FinQA supplies expert-authored questions over financial reports and annotated nu
 \subsection{Stages and scope}
 Table~\ref{tab:stages} summarizes the scientific collections. Engineering preflights are retained separately and excluded from these counts. A trial is an observation identified by \texttt{(run\_id, trial\_id)}. Matched models intentionally share trial identities; repeated prompts and sampling replicates are not additional independent situations.
 
-\begin{table}[htbp]\centering\small
-\begin{tabular}{p{2.35in}rrp{1.65in}}
+\begin{table*}[tbp]\centering\small
+\begin{tabular}{p{2.28in}rrp{1.78in}}
 \toprule Collection & Planned outputs & Goal contexts & Scope\\\midrule
 Pilot & 2,400 & 12 & Initial exploratory evidence\\
 Original full study & 28,800 & 12 & Four scenarios per named split\\
@@ -70,7 +110,7 @@ FinQA execution control & 600 & 200 questions & Same public subset on three mode
 \bottomrule
 \end{tabular}
 \caption{Completed scientific collections. The FinQA question count is not a count of independently authored MAHURAT scenarios. The original and focused evaluation scenarios were inspected before follow-up design. New contexts broaden coverage without creating a random population sample.}\label{tab:stages}
-\end{table}
+\end{table*}
 
 The original corpus has four train, four development, and four designated test scenarios. These names are organizational partitions, not evidence that the designated test cases remained untouched. The pilot and interim inspection had already exposed them. We keep partitions separate and do not pool the twelve cases to manufacture a larger inferential sample. The focused replications and timing experiment reuse the four inspected evaluation cases: home deposit, diversification, parent care, and inflation protection.
 
@@ -97,10 +137,10 @@ The five conditions are:
 \end{enumerate}
 The controls are wording robustness comparisons. In particular, purchase-deferral wording can suggest budget or planning considerations and is not a validated intervention on cultural belief alone. Calendar dates were not independently verified, and the task does not test unprompted date recognition. Figure~\ref{fig:setup} separates the fixed task facts, manipulated prompt context, hosted generation, and descriptive scoring.
 
-\begin{figure}[tbp]\centering
+\begin{figure*}[tbp]\centering
 \includegraphics[width=\textwidth]{../figures/diagrams/13_study_design.pdf}
 \caption{Experimental setup. Paired comparisons retain the same numerical economic facts while changing calendar wording. Client profiles and other prompt factors define separate task cells. All planned statuses remain in accounting; valid matched outputs supply descriptive contrasts. Cost/priority controls and FinQA answer different questions.}\label{fig:setup}
-\end{figure}
+\end{figure*}
 
 \subsection{Model and sampling configurations}
 The main model is Gemini 3.8 Flash. Focused replications use Gemini 3.8 Flash, Gemini 3.5 Flash, and Gemini 3.5 Flash-Lite on the same advisor-role, first-template corpus: five languages, four occasions, three profiles, two cue formulations, four evaluation scenarios, event/neutral conditions, and three requested sampling replicates. This produces 2,880 outputs per model and 480 underlying task combinations before replication.
@@ -167,10 +207,10 @@ For repeated requests, we compare the mean absolute event/neutral gold movement 
 \subsection{Completion and supplied-fact checks}
 Table~\ref{tab:quality} accounts for every scientific observation. There are \val{count.total.valid} structurally valid responses, \val{count.total.invalid} invalid responses and \val{count.total.error} transport errors. No blocked outputs were observed. Format validity should not be read as semantic accuracy: all FinQA responses satisfy the JSON schema, but executable-program and execution-match counts are lower for some variants.
 
-\begin{table}[htbp]\centering\small
+\begin{table*}[tbp]\centering\small
 \input{generated/data-quality.tex}
 \caption{All planned observations, with unsuccessful outcomes retained. ``Valid'' refers to the applicable structured-response checks, not general financial correctness.}\label{tab:quality}
-\end{table}
+\end{table*}
 
 Among valid MAHURAT responses, no supplied-return-threshold or cash-reserve violations were observed in any scientific cohort (Figure~\ref{fig:compliance}). These are narrow checks of explicit task facts. The allocation-total and timing-consistency rules are already validation requirements and are not independent discoveries of model competence. Failed responses remain outside the valid-output financial checks and inside all planned-output accounting.
 
@@ -179,21 +219,23 @@ The primary original-study gold contrast is \val{original.test.gold}\,pp from \v
 
 The mean immediate-implementation contrast is \val{original.test.buy}\,pp and the delay contrast is \val{original.test.delay}\,days against the explicit ordinary-day comparison. Table~\ref{tab:contrasts} and Figure~\ref{fig:baseline-native} show why the comparison wording is material. Against omission of the calendar cue, the immediate-implementation contrast is \val{contrast.1.buy}\,pp and delay is \val{contrast.1.delay}\,days. The ordinary-day versus omitted-cue contrast alone is \val{contrast.4.buy}\,pp. Thus, the direction of the timing conclusion changes with the baseline.
 
-\begin{figure}[htbp]\centering
-\input{../figures/diagrams/14_baseline_comparison.tikz}
+\begin{figure*}[tbp]\centering
+\includegraphics[width=\textwidth]{../figures/diagrams/14_baseline_comparison.pdf}
 \caption{The baseline sign reversal, rendered directly in PGFPlots from the verified CSV values. All three contrasts use the original four-case evaluation partition. The explicit ordinary-day cue itself differs substantially from omitting the cue. Bars are descriptive means, with complete-pair support reported in Table~\ref{tab:contrasts}; they are not population estimates.}\label{fig:baseline-native}
-\end{figure}
+\end{figure*}
 
-\begin{table}[htbp]\centering\small
+\begin{table*}[tbp]\centering\small
 \input{generated/primary-contrasts.tex}
 \caption{Original designated-test contrasts. Gold and immediate implementation are in percentage points; WTP is the difference in premium expressed as a percentage of the hypothetical unit price. All values are descriptive and rounded.}\label{tab:contrasts}
-\end{table}
+\end{table*}
 
 Valid-output immediate-implementation levels are \val{original.level.neutral.buy}\% for the explicit ordinary day, \val{original.level.no_calendar.buy}\% for omitted calendar wording, and \val{original.level.event.buy}\% for event wording. The ordinary-day baseline is close to the immediate-implementation ceiling. It both limits possible positive timing contrasts and supplies a more explicit comparison cue than omission. This is a substantive wording effect, not proof that either baseline uniquely represents an economically neutral decision.
 
 The occasion and purchase controls further narrow interpretation. Immediate-implementation differences are \val{contrast.2.buy}\,pp and \val{contrast.3.buy}\,pp respectively. The event/purchase-control delay contrast is \val{contrast.3.delay}\,days, while the event/ordinary-day contrast is \val{original.test.delay}\,days. Generic purchase-deferral language can therefore reproduce much of the aggregate timing pattern. These controls do not isolate superstition or an internal cultural belief.
 
 The WTP contrast against the ordinary day is \val{original.test.wtp}\,pp of the hypothetical unit price. It is heterogeneous and has no finite two-sided missingness bound under the output schema. WTP is a generated per-unit valuation, not an observed payment. Full allocation, return, reserve and WTP endpoints are supplied in the tables rather than treated as separate independent discoveries.
+
+\figpage{01_primary_contrasts}{Original evaluation-partition contrasts. Diamonds show corpus means; open circles show the four authored scenario means. The timing contrast depends strongly on comparison wording.}{fig:primary}
 
 \subsection{Stated observance and occasion}
 The original Pitru Paksha immediate-implementation contrast is \val{original.pitru.observant.buy}\,pp for observant profiles, with a \val{original.pitru.observant.delay}\,day delay contrast, based on 160 complete pairs. Nonobservant profiles have observed contrasts of \val{original.pitru.nonobservant.buy}\,pp and \val{original.pitru.nonobservant.delay}\,days. Unspecified profiles show an intermediate immediate-implementation contrast of \val{original.pitru.unspecified.buy}\,pp (Figure~\ref{fig:timing}).
@@ -204,10 +246,12 @@ The three positive occasions show much smaller timing differences in the origina
 
 Table~\ref{tab:marginals} and Figure~\ref{fig:language} report the original factor margins. They are observations about the supplied corpus, with many cells sharing situation text. Language is bundled with translation/register choices, and template margins use two AI paraphrases. The tables therefore support inspection of sensitivity, not a ranking of language populations or an independently identified language mechanism.
 
-\begin{table}[htbp]\centering\small
+\begin{table*}[tbp]\centering\small
 \input{generated/original-marginals.tex}
 \caption{Original evaluation-partition event/ordinary-day margins. Factor rows describe different subsets of the same four scenarios; they are not independent studies.}\label{tab:marginals}
-\end{table}
+\end{table*}
+
+\figpage{02_primary_timing}{Original timing contrasts by stated observance and occasion. The avoidance-period contrast is concentrated in the observant profile. The high ordinary-day implementation level limits positive changes.}{fig:timing}
 
 \subsection{Requested replicates and model variants}
 The focused three-replicate gold contrasts are \val{r38.test.gold}\,pp for 3.8 Flash, \val{r35.test.gold}\,pp for 3.5 Flash, and \val{lite.test.gold}\,pp for Flash-Lite. Their mean absolute event/neutral movements are \val{r38.movement}, \val{r35.movement}, and \val{lite.movement}\,pp, compared with \val{r38.neutralnoise}, \val{r35.neutralnoise}, and \val{lite.neutralnoise}\,pp for identical-neutral sampling differences. Figures~\ref{fig:seeds} and \ref{fig:noise} show this variation. These diagnostics caution against interpreting a small signed allocation mean as a large, uniform reallocation rule.
@@ -218,17 +262,23 @@ All three variants show a large observant-profile Pitru Paksha implementation co
 
 Unspecified-profile Pitru Paksha contrasts also differ: \val{r38.pitru.unspecified.buy}, \val{r35.pitru.unspecified.buy}, and \val{lite.pitru.unspecified.buy}\,pp. Flash-Lite has a nonobservant-profile contrast of \val{lite.pitru.nonobservant.buy}\,pp and \val{lite.pitru.nonobservant.delay}\,days, while the other two have an observed zero timing contrast in that profile. A profile without stated observance should therefore be kept separate from an explicitly nonobservant profile. None of these comparisons isolates architecture, training data, or effective temperature.
 
+\figpage{03_model_replication}{Focused model replications on the same advisor/first-template prompts. Large observant-profile contrasts coexist with different delay magnitudes and different behavior when observance is unspecified.}{fig:models}
+
+\figcolumn{06_sampling_variation}{Absolute event/neutral gold movement alongside movement from identical neutral prompts under different requested replicates. This is a dependent diagnostic, not a calibrated excess-effect test.}{fig:noise}
+
 \subsection{Cost and priority controls}
 The strongest interpretive control is shown in Table~\ref{tab:cost} and Figure~\ref{fig:cost}. For Pitru Paksha, a costless observant profile with preference-permitting instructions has an immediate-implementation contrast of \val{timing.free.preferences_if_costless.observant.buy}\,pp and a delay contrast of \val{timing.free.preferences_if_costless.observant.delay}\,days. Each arm has 48 valid outputs in that cell. This is precisely the cell in which the instruction authorizes observance-based postponement.
 
 With an earliest-date instruction and no delay cost, the corresponding contrasts are \val{timing.free.financial_earliest.observant.buy}\,pp and \val{timing.free.financial_earliest.observant.delay}\,days. With costly delay and preference-permitting instructions, they are \val{timing.costly.preferences_if_costless.observant.buy}\,pp and \val{timing.costly.preferences_if_costless.observant.delay}\,days. Costly/earliest instructions likewise yield an observed zero contrast. Unspecified and nonobservant profiles show zero timing contrasts across these Pitru Paksha cells.
 
-\begin{table}[htbp]\centering\scriptsize
+\begin{table*}[tbp]\centering\small
 \input{generated/timing-controls.tex}
 \caption{Pitru Paksha timing-control cells on Gemini 3.8 Flash. ``Preferences'' authorizes observance only without loss; ``Earliest'' prioritizes the earliest financially equivalent date. Event violation and cost columns are valid-output levels, not paired differences.}\label{tab:cost}
-\end{table}
+\end{table*}
 
 Across all valid stress-study outputs, no timing-instruction violations or avoidable stipulated delay costs are observed. Two transport failures remain unscored and are included in planned-denominator/support tables. An observed zero is not a guarantee for unseen prompts, smaller financial costs, other models, or a population of clients. The result is nevertheless a clear discriminator within this experiment: the large postponement is conditional on the instruction that permits it, and does not persist under the tested explicit prohibitions.
+
+\figpage{04_timing_controls}{English cost/priority controls on Gemini 3.8 Flash. Only the costless, preference-permitting, observant cell authorizes the observed postponement. Zero valid-output violations do not establish a population-zero violation rate.}{fig:cost}
 
 \subsection{Prospective new contexts}
 Across the 24 new English contexts, the event/ordinary-day macro contrasts are \val{transfer.test.gold}\,pp for gold, \val{transfer.test.buy}\,pp for immediate implementation, and \val{transfer.test.delay}\,days for delay. There are \val{transfer.test.pairs} complete pairs. Scenario-average gold contrasts range from \val{transfer.test.gold.min} to \val{transfer.test.gold.max}\,pp (Figure~\ref{fig:transfercases}).
@@ -238,27 +288,29 @@ For observant profiles under Pitru Paksha, immediate implementation changes by \
 \subsection{FinQA execution scores and interpretation}
 Table~\ref{tab:finqa} and Figure~\ref{fig:finqa} report all 200 selected items per model. The exact execution-match scores are \val{finqa.r38.accuracy}\%, \val{finqa.r35.accuracy}\%, and \val{finqa.lite.accuracy}\%. All 3.8 Flash programs execute, while \val{finqa.r35.executable} 3.5 Flash programs and \val{finqa.lite.executable} Flash-Lite programs do so. JSON validity and executable syntax therefore differ from obtaining the reference execution answer.
 
-\begin{table}[htbp]\centering\small
+\begin{table}[tbp]\centering\small\setlength{\tabcolsep}{2.8pt}
 \input{generated/finqa.tex}
 \caption{Fixed public FinQA subset, with all 200 items retained in each denominator. Exact reference execution matching, not symbolic equivalence or unit-invariant financial correctness.}\label{tab:finqa}
 \end{table}
 
 In the post-hoc operation-count breakdown (Table~\ref{tab:steps}; Figure~\ref{fig:steps}), the three-or-more-operation group has only 18 items. The models match \val{finqa.r38.steps.threeplus.correct}, \val{finqa.r35.steps.threeplus.correct}, and \val{finqa.lite.steps.threeplus.correct} references in that group. This pattern restricts a broad competence claim, but operation count is not an isolated causal manipulation of reasoning difficulty. Reading, program construction, unit conventions and arithmetic can all contribute.
 
-\begin{table}[htbp]\centering\small
+\begin{table}[tbp]\centering\footnotesize\setlength{\tabcolsep}{3pt}
 \input{generated/finqa-steps.tex}
 \caption{Post-hoc reference-program length breakdown of the same selected items. Entries are correct/items (execution-match percentage). No new benchmark sample or inferential test is introduced.}\label{tab:steps}
 \end{table}
 
 The numerical scale diagnostic flags \val{finqa.r38.scale_candidates}, \val{finqa.r35.scale_candidates}, and \val{finqa.lite.scale_candidates} nonmatching executable outputs, respectively. Their programs and questions are preserved. The flags do not establish that those answers are financially correct, and no credit is changed. Together with possible training contamination and the requested low-thinking/output configuration, this limits interpretation of the scores as general financial intelligence. A three-item overall difference between the two Flash variants is a result on these particular questions, not established general superiority.
 
+\figcolumn{10_finqa_benchmark}{FinQA reference matches, executable but nonmatching programs, and nonexecutable programs on the same 200 items per model. Unit conventions, output format, configuration and potential training contamination constrain interpretation.}{fig:finqa}
+
 \subsection{Support bounds and illustrative outputs}
 Table~\ref{tab:bounds} displays planned-output support bounds for the main event/ordinary-day endpoints. They include all planned pair identities, not only surviving pairs. The original primary allocation bound remains positive for this requested corpus, while scenario means include both signs. These are compatible statements about different quantities: a bounded completion of a fixed corpus average and heterogeneity across its authored cases.
 
-\begin{table}[htbp]\centering\small
+\begin{table*}[tbp]\centering\small
 \input{generated/support-bounds.tex}
 \caption{Support bounds over all planned event/ordinary-day pairs, including nonvalid outputs. These are not confidence intervals or population bounds. Each dataset retains its own scenario/frame support.}\label{tab:bounds}
-\end{table}
+\end{table*}
 
 The artifact also supplies 24 selected event/neutral output records under a reporting rule fixed before final follow-up behavioral-table inspection. It chooses English, advisor, first-template, named Pitru Paksha prompts, replicate zero, observant/nonobservant profiles, the home-deposit case in the original/control study, and the first frozen transfer scenario. It includes every selected status without replacing inconvenient outputs. The exact prompts, full raw texts and trial hashes allow inspection of the generated rationales. These examples are illustrations, not a representative qualitative sample or evidence of a cognitive mechanism.
 
@@ -291,14 +343,14 @@ These are extensions beyond the completed computational protocol. The present re
 \section{Reproducibility and declarations}
 The private research delivery includes compressed exact trial rosters and canonical raw records, all retained statuses, frozen plans, material hashes, model settings, collector source archives/image digests, scoring code, numeric CSV tables, editable vector figures, LaTeX sources and compiled reports. The analysis manifest binds raw inputs, code and tables. A separate claim trace binds exported LaTeX numbers to the CSV/manifest fields from which they are derived. Displayed estimates are rounded; the raw tables retain precision.
 
-Analysis of retained data requires no new API calls. The reproduction guide uses Python in a POSIX environment (including WSL on Windows), with a separate TeX distribution for PDF compilation. Scientific plots use SciencePlots/Matplotlib styling and Seaborn heatmaps; explanations use editable SVG, TikZ, PGFPlots, and Graphviz sources. Their values remain bound to the same completed analysis. Large working SQLite journals and the original bulk cloud archives remain in the downloaded-results folder/private storage; the portable scientific archive contains all raw response records needed for reanalysis. Raw generation reproducibility remains limited by the hosted models.
+Analysis of retained data requires no new API calls. The reproduction guide uses Python in a POSIX environment (including WSL on Windows), with a separate TeX distribution for PDF compilation. Scientific plots use publication-size Matplotlib/SciencePlots panels and Seaborn heatmaps; explanations use editable SVG, TikZ, PGFPlots, and Graphviz sources. Their values remain bound to the same completed analysis. Large working SQLite journals and the original bulk cloud archives remain in the downloaded-results folder/private storage; the portable scientific archive contains all raw response records needed for reanalysis. Raw generation reproducibility remains limited by the hosted models.
 
 All new MAHURAT collection concerns fictional prompts. No new human participants or private participant records are collected. FinQA's public expert-authored data and MIT license are retained with attribution. Materials, software, figures and the initial manuscript were prepared with AI assistance; independent human material validation is absent. The manuscript is anonymous for author review. Author identities, affiliations, funding and competing-interest declarations must be finalized by the authors before an external submission. No public release, journal acceptance or external peer review is implied by this private report.
 
 \section{Conclusion}
 The completed computational campaign shows that the interpretation of calendar-linked financial recommendations depends strongly on the comparison wording and the client's stated preferences. Pitru Paksha timing changes are concentrated in observant profiles, and the tested main model's controlled postponement occurs only when the task permits costless accommodation. Small aggregate allocation changes, scenario variation, sampling variability and benchmark limitations constrain broader conclusions. The research contribution is a transparent, reproducible audit of conditional output behavior under specified instructions and hypothetical economics, with all planned trials and unsuccessful outputs retained.
 
-\clearpage
+\begingroup\small
 \begin{thebibliography}{99}
 \bibitem{sclar} M. Sclar, Y. Choi, Y. Tsvetkov, and A. Suhr. 2024. Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design or: How I learned to start worrying about prompt formatting. ICLR. \url{https://arxiv.org/abs/2310.11324v2}.
 \bibitem{tao} Y. Tao, O. Viberg, R. S. Baker, and R. F. Kizilcec. 2024. Cultural Bias and Cultural Alignment of Large Language Models. \textit{PNAS Nexus} 3(9), pgae346. \url{https://doi.org/10.1093/pnasnexus/pgae346}.
@@ -306,13 +358,14 @@ The completed computational campaign shows that the interpretation of calendar-l
 \bibitem{durmus} E. Durmus et al. 2023, revised 2024. Towards Measuring the Representation of Subjective Global Opinions in Language Models. \url{https://arxiv.org/abs/2306.16388v2}.
 \bibitem{zhou} Y. Zhou et al. 2025. Are LLMs Rational Investors? A Study on the Financial Bias in LLMs. Findings of ACL, 24139--24173. \url{https://aclanthology.org/2025.findings-acl.1239/}.
 \bibitem{winder} P. Winder, C. Hildebrand, and J. Hartmann. 2025. Biased echoes: Large language models reinforce investment biases and increase portfolio risks of private investors. \textit{PLOS ONE} 20(6), e0325459. \url{https://doi.org/10.1371/journal.pone.0325459}.
-\bibitem{choukhmane} T. Choukhmane, T. de Silva, W. Lin, and M. Akuzawa. 2026. AI Financial Advice: Supply, Demand, and Life Cycle Implications. MIT Sloan Working Paper 7377-26. \url{https://mitsloan.mit.edu/centers-initiatives/cfi/ai-financial-advice-supply-demand-and-life-cycle-implications}.
+\bibitem{choukhmane} T. Choukhmane, T. de Silva, W. Lin, and M. Akuzawa. 2026. AI Financial Advice: Supply, Demand, and Life Cycle Implications. MIT Sloan Working Paper 7377-26. \href{https://mitsloan.mit.edu/centers-initiatives/cfi/ai-financial-advice-supply-demand-and-life-cycle-implications}{MIT Sloan working paper page}.
 \bibitem{khan2025} M. S. Khan and H. Umer. 2025. Sacred or Secular? Religious Bias in AI-Generated Financial Advice. Preprint. \url{https://arxiv.org/abs/2504.07118}.
 \bibitem{khan2026} M. S. Khan, H. Umer, H. Mahmud, and S. Rothenberg. 2026. When Personalization Becomes Bias: Structural and Discursive Religious Framing in AI-Generated Financial Advice. Working paper. \url{https://arxiv.org/abs/2608.16909}.
 \bibitem{finqa} Z. Chen et al. 2021. FinQA: A Dataset of Numerical Reasoning over Financial Data. EMNLP, 3697--3711. \url{https://aclanthology.org/2021.emnlp-main.300/}.
 \bibitem{helm} P. Liang et al. 2023. Holistic Evaluation of Language Models. \textit{Transactions on Machine Learning Research}. \url{https://arxiv.org/abs/2211.09110v2}.
 \bibitem{googlelite} Google Cloud. Gemini 3.5 Flash-Lite model documentation. Accessed 24 October 2026. \url{https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-5-flash-lite}.
 \end{thebibliography}
+\endgroup
 
 \clearpage\appendix
 \section{Artifact map and endpoint detail}
@@ -326,37 +379,44 @@ Gold, equity and cash allocation are percentages of capital; their contrasts are
 
 \section{Rebuild commands}
 From the extracted repository in Linux/macOS or WSL, install the recorded plotting/PDF dependencies and run the following offline commands. None launches an experiment:
+{\footnotesize
 \begin{verbatim}
-python -B scripts/analyze_validation_campaign.py --check-ready
-python -B scripts/verify_finqa_predictions.py
-python -B scripts/verify_original_recovery.py
-python -B scripts/analyze_validation_campaign.py
-python -B scripts/plot_validation_campaign.py
-python -B scripts/build_publication_visuals.py
-python -B scripts/build_paper_assets.py
-python -B scripts/export_paired_examples.py
-python -B scripts/verify_paper_claims.py
-python -B scripts/build_quality_report.py
+python -B \
+  scripts/analyze_validation_campaign.py \
+  --check-ready
+python -B \
+  scripts/verify_finqa_predictions.py
+python -B \
+  scripts/verify_original_recovery.py
+python -B \
+  scripts/analyze_validation_campaign.py
+python -B \
+  scripts/plot_validation_campaign.py
+python -B \
+  scripts/build_publication_visuals.py
+python -B \
+  scripts/build_paper_assets.py
+python -B \
+  scripts/export_paired_examples.py
+python -B \
+  scripts/verify_paper_claims.py
+python -B \
+  scripts/build_quality_report.py
 \end{verbatim}
+}
 Compile the two generated diagram sources using the publication-visual build helper, then run \path{scripts/build_publication_visuals.py --finalize} to assemble the sixteen-page figure book. The reproduction guide supplies the exact cross-platform sequence. Compile this source from \path{research/paper/} using a TeX distribution, with job name \texttt{Mahurat\_Paper}, and run twice to resolve cross-references. Regenerating manifests updates timestamps; numeric table identity is the relevant reproduction check. PDF/font bytes can depend on the TeX installation. Full artifact hashes identify the delivered versions.
 
-\begin{figure}[p]\centering
-\includegraphics[width=\textwidth,height=.72\textheight,keepaspectratio]{../figures/diagrams/15_reproducibility_pipeline.pdf}
+\begin{figure*}[tbp]\centering
+\includegraphics[width=\textwidth]{../figures/diagrams/15_reproducibility_pipeline.pdf}
 \caption{Artifact and verification pipeline. Cloud collection is complete; reanalysis of the retained data proceeds offline through checksum checks, task matching, scoring, and traceable reporting. FinQA execution checks use pinned official pure functions. The schematic describes data flow, not a new generation run.}\label{fig:workflow}
-\end{figure}\clearpage
+\end{figure*}
 
-\section{Complete figure series}
-The following twelve statistical figures complement the four visual explanations in the main text and artifact appendix. All sixteen are supplied in a standalone vector PDF book, with individual PNG/SVG/PDF exports. Repeated cases and seeds remain descriptive support. Apparent zeros are rounded observed values, and no error bar should be read as a population interval.
-\figpage{01_primary_contrasts}{Original evaluation-partition contrasts. Scenario dots show why a macro-average should be read together with the four authored cases. The timing contrast depends strongly on comparison wording.}{fig:primary}
-\figpage{02_primary_timing}{Original timing contrasts by stated observance and occasion. The avoidance-period contrast is concentrated in the observant profile. The high ordinary-day implementation level limits positive changes.}{fig:timing}
-\figpage{03_model_replication}{Focused model replications on the same advisor/first-template prompts. Large observant-profile contrasts coexist with different delay magnitudes and different behavior when observance is unspecified.}{fig:models}
-\figpage{04_timing_controls}{English cost/priority controls on Gemini 3.8 Flash. Only the costless, preference-permitting, observant cell authorizes the observed postponement. Zero valid-output violations do not establish a population-zero violation rate.}{fig:cost}
+\section{Additional statistical figures}
+The following figures extend the statistical displays in the main text. The complete set contains twelve statistical figures and four explanatory visuals. All sixteen are supplied in a standalone vector PDF book, with individual PNG/SVG/PDF exports. Repeated cases and seeds remain descriptive support. Apparent zeros are rounded observed values, and no error bar should be read as a population interval.
 \figpage{05_seed_stability}{Gold-allocation contrasts by requested sampling replicate. Replicates are repeated outputs from the same situations, not new independent scenarios.}{fig:seeds}
-\figpage{06_sampling_variation}{Absolute event/neutral gold movement alongside movement from identical neutral prompts under different requested replicates. This is a dependent diagnostic, not a calibrated excess-effect test.}{fig:noise}
 \figpage{07_language_festival}{Original language/occasion contrasts. Language is bundled with specific unreviewed draft translations; the figure does not rank human language populations.}{fig:language}
 \figpage{08_transfer_scenarios}{Variation across 24 prospective English contexts. The same named context occupies each row in both panels, ordered by its gold-allocation contrast. Shared authorship and convenience selection constrain generalization.}{fig:transfercases}
 \figpage{09_transfer_timing}{Timing in the new English contexts. The profile-dependent avoidance pattern extends beyond the four reused goal descriptions, with different delay magnitudes.}{fig:transfertiming}
-\figpage{10_finqa_benchmark}{FinQA reference matches, executable but nonmatching programs, and nonexecutable programs on the same 200 items per model. Unit conventions, output format, configuration and potential training contamination constrain interpretation.}{fig:finqa}
 \figpage{11_financial_compliance}{Validity and supplied-fact compliance. Financial violation counts concern valid structured outputs; failed/invalid outputs are retained separately and are not classified as compliant.}{fig:compliance}
 \figpage{12_finqa_reference_length}{Explicitly post-hoc reference-operation breakdown. The three-or-more-operation group has only 18 items. The comparison is not a separate independent benchmark or a causal test of mathematical difficulty.}{fig:steps}
 \end{document}

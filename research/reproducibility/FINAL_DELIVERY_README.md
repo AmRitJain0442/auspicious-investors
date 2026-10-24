@@ -1,40 +1,51 @@
-# MAHURAT: completed computational study
+# MAHURAT: two-column paper and revised figures
 
-Start with `Mahurat_Paper.pdf`, the anonymous detailed research paper. The
-separate `Research_Quality_Report.pdf` (also Markdown) evaluates the evidence
-using the explicit 0–4 rubric, with limitations and next steps. It does not
-estimate peer-review acceptance odds. `Research_Figures.pdf` collects all figures
-at readable size: twelve statistical figures and four visual explanations. PNG,
-SVG, TikZ, PGFPlots, and Graphviz sources/exports are in the repository.
-`Graphical_Abstract.pdf` (also SVG/PNG) is a standalone visual explanation of
-the matched comparisons, baseline sign reversal, and explicit delay-permission
-controls. The paper now includes these explanations in its main narrative.
+Open `Mahurat_Paper.pdf`: the anonymous manuscript now has 15 pages, including
+references and appendices, in two columns. All sixteen visuals are retained.
+The main result figures appear with their discussion; supporting displays are
+in the appendix. The previous 31-page publication delivery is preserved in
+the adjacent `publication-edition` directory.
 
-`repository/research/paper/` contains the LaTeX source, generated number/claim
-trace files, document validation and compiled PDFs. The final paper is distinct
-from earlier pilot/interim reports and the original-study automatic report.
+`Research_Figures.pdf` collects the sixteen vector figures with titles and
+captions. `Graphical_Abstract.pdf`, `.svg` and `.png` provide the overview alone.
+`Research_Quality_Report.pdf` and `.md` are unchanged: this presentation update
+does not change the research assessment, measurements or conclusions.
 
-`repository/research/evidence/` contains exact compressed JSONL trial rosters
-and raw outputs, checksums, model/settings provenance and terminal download
-verification. Follow `repository/research/reproducibility/REPRODUCE.md` to rebuild
-tables and graphs locally without making API calls. Scientific analysis uses
-the explicit campaign roster plus the pilot; engineering checks remain labeled
-and excluded. Errors and invalid responses are retained.
+`Mahurat_Two_Column_Source.zip` is an editable rendering bundle. Its `repository/`
+directory contains the LaTeX and generated numeric macros, PDF/SVG/PNG figures,
+TikZ/PGFPlots/Graphviz sources, plotting/build scripts, required Python modules,
+the 27 frozen CSV tables, data/claim traces and validation records. It includes
+every input needed to redraw these figures and recompile this manuscript.
+`SHA256SUMS.json` inside the ZIP covers every other member; the adjacent
+delivery receipt records the archive's own hash and size.
 
-`collector_sources/` preserves the separately pinned source revisions used for
-collection. The main repository supplies the final analysis code and hash-bound
-tables. `SHA256SUMS.json` covers every other ZIP member except itself. The
-adjacent archive verification JSON records the ZIP's own SHA256 and byte length.
+The source bundle does not duplicate raw responses or collector archives. The
+preserved `publication-edition/Mahurat_Publication_Edition_20261024.zip` remains
+the full 47,352-observation research archive. Full raw-data validation needs
+that archive or the existing research worktree. Figure regeneration and the
+numeric claim checker use only the included tables; they make no model calls.
 
-This is a completed **computational** protocol, with no human comparison, real
-investment performance, independent translation review, or population inference.
-The original evaluation cases were inspected before the follow-up. The 24 new
-English contexts were frozen before their responses, but share AI authorship.
-The three models belong to one provider's Flash family. These boundaries remain
-part of the findings even when response counts or timing contrasts are large.
+To compile the included paper without redrawing figures, open a shell in
+`repository/research/paper/` and run twice:
 
-The manuscript is anonymous for the user's review. This private archive has not
-been publicly released or submitted. It contains original research provenance
-and cloud project identifiers; the paper's anonymity is not a claim that all
-supporting source and infrastructure records have undergone public-release
-anonymization.
+```text
+pdflatex -interaction=nonstopmode -halt-on-error -jobname=Mahurat_Paper paper.tex
+```
+
+To redraw figures, install `repository/research/reproducibility/requirements-analysis.txt`
+in Python 3.12 on Linux/macOS or WSL. Follow `REPRODUCE.md` for the plotting,
+diagram compilation and finalization sequence. Graphviz, Cairo and a TeX
+distribution with TikZ/PGFPlots, mathptmx, microtype and booktabs are required.
+The Windows helpers discover the extracted repository path; pass `-WslPython`
+and `-WslDistro` if your Python environment differs from the recorded workstation.
+
+`inspect_publication_layout.py` renders current pages and checks page bounds,
+nearly empty pages and actual body-column geometry. It creates previews under
+`runs/two-column-review/`; inspect these before recording a new visual review.
+`FINAL_VALIDATION.json` refers to the delivered bytes, so rebuilding PDFs can
+require refreshed validation even when numeric results remain identical.
+
+The completed study remains descriptive. Repeated seeds and model variants do
+not create independent situations. Translations and AI-authored contexts lack
+independent material review; no human comparison or population inference is
+claimed. Presentation changes do not supply new scientific evidence.

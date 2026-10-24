@@ -169,6 +169,13 @@ def main():
                           'author_metadata': doc.metadata.get('author'),
                           'unresolved_references_or_placeholders': False, 'text_outside_page': outside,
                           'extracted_text_sha256': hashlib.sha256(text.encode()).hexdigest()})
+    columns = read('research/paper/TWO_COLUMN_LAYOUT.json')
+    require(columns['paper_sha256'] == sha(paper / 'Mahurat_Paper.pdf') and
+            len(columns['pages']) == documents[0]['pages'], 'Column audit is not for the current paper')
+    require(all(not p['text_outside_page'] and not p['body_gutter_crossings'] and p['words'] >= 20
+                for p in columns['pages']), 'Page or body-column geometry failed')
+    require(any(p['body_spans_left'] > 20 and p['body_spans_right'] > 20 for p in columns['pages']),
+            'Two-column body text was not verified')
     require(args.record_visual_review, 'Record actual agent visual inspection before final delivery')
     review = read(args.visual_review_file)
     require(review['paper_pages_total'] == documents[0]['pages'] and documents[1]['pages'] == 3 and
@@ -190,6 +197,8 @@ def main():
         'scripts/build_publication_visuals.py', 'scripts/Build-PublicationVisuals.ps1',
         'research/reproducibility/requirements-analysis.txt',
         'research/reproducibility/VISUAL_DESIGN.md',
+        'scripts/Build-TwoColumnPaper.ps1', 'scripts/inspect_publication_layout.py',
+        'scripts/package_two_column_edition.py',
     ]
     relative_files += [str(path.relative_to(root)) for path in paper.iterdir()
                        if path.is_file() and path.suffix in ['.tex', '.pdf', '.md', '.json']
@@ -207,6 +216,7 @@ def main():
         'offline_tests_passed': 224, 'exact_recovered_records_preserved': 14800,
         'official_prediction_execution_disagreements': 0, 'quality_score_10': score,
         'documents': documents,
+        'two_column_layout_sha256': sha(paper / 'TWO_COLUMN_LAYOUT.json'),
         'visual_review': review,
         'artifact_hashes': {name: sha(root / name) for name in sorted(set(relative_files))},
         'scope': 'Retained data integrity, numeric-source traces, document/rendering checks and explicit AI-assisted visual inspection. No external peer review, population inference, or public-release anonymization audit is implied.'

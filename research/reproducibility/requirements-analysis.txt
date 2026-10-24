@@ -13,3 +13,4 @@ graphviz==0.21
 # PDF inspection/validation; LaTeX compilation requires a separate TeX install.
 PyMuPDF==2.0
 pypdf==6.21.2
+Pillow==13.0.0

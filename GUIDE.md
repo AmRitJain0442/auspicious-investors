@@ -16,14 +16,14 @@ Branch: research/validation-and-paper
 
 The computational experiment is complete. All 47,352 planned scientific
 observations are accounted for, including unsuccessful outputs. The latest
-delivered edition has a **31-page anonymous paper**, a **three-page research
+delivered edition has a **15-page anonymous two-column paper**, a **three-page research
 quality assessment**, and a **16-page figure book**. There is no remaining
 generation job to launch for this completed campaign.
 
 Read these files in order:
 
 1. [Latest delivery receipt](research/DELIVERY.json): exact delivered revision,
-   local destination, archive hash, and verified private backup objects.
+   local destination, source-bundle hash, and preservation of the previous full archive.
 2. [Research paper](research/paper/Mahurat_Paper.pdf): methods, findings, caveats,
    references, and figures. [LaTeX source](research/paper/paper.tex).
 3. [Quality assessment](research/paper/Research_Quality_Report.md): evidence-based
@@ -48,7 +48,8 @@ The parent workspace is `C:\Users\amrit\research-papers\mahurat`.
 | `auspicious-full-study/` | Original full-study collector at `231e0cc14c719cb860b8f7b1f01a7eca11fef9fe`; preserve its historical source identity |
 | `auspicious-investors/` | Earlier cloud integration worktree; its ignored `results/` contains large downloaded run folders and working journals |
 | `auspicious-audit/` | Earlier audit-fix worktree |
-| `research-deliverables/publication-edition/` | Latest delivered paper, figures, graphical abstract, ZIP, and receipts |
+| `research-deliverables/two-column-edition/` | Current two-column paper, revised vector figures, source bundle, and local receipt |
+| `research-deliverables/publication-edition/` | Preserved previous 31-page paper and full research archive |
 | `research-deliverables/final-computational-study/` | Previous completed computational delivery, before the visual revision |
 
 These are linked Git worktrees. Use native Windows Git for Git operations in
@@ -58,19 +59,22 @@ Use `git worktree list` and `git status --short` to establish current state.
 The latest standalone deliverables are:
 
 ```text
-../research-deliverables/publication-edition/
+../research-deliverables/two-column-edition/
   Mahurat_Paper.pdf
   Research_Quality_Report.pdf
   Research_Quality_Report.md
   Research_Figures.pdf
   Graphical_Abstract.pdf             # also SVG and PNG
-  Mahurat_Publication_Edition_20261024.zip
-  Mahurat_Publication_Edition_20261024.verification.json
+  Mahurat_Two_Column_Source.zip
+  SHA256SUMS.json
   READ_ME_FIRST.md
   DELIVERY.json
 ```
 
-The latest ZIP is 185,725,871 bytes and contains 535 members. Its SHA256 is
+The new source bundle contains LaTeX, vector sources/exports, plotting code and
+frozen CSV rendering inputs. It does not duplicate raw observations. The previous
+full publication ZIP in `../research-deliverables/publication-edition/` is
+185,725,871 bytes and contains 535 members. Its SHA256 is
 `761bf390cdb00982bef18be00578c2e7314a412c4eaf655ad364a2bf5c0b6983`.
 It contains the retained scientific data, repository snapshot, reports, sources,
 and five separately pinned collector source archives. In the ZIP, the repository
@@ -82,7 +86,7 @@ stay there. Subsequent documentation may be newer than the preserved ZIP.
 
 Older files named `Mahurat_Research_Results.zip` or `Mahurat_Research_Report.pdf`
 directly under `research-deliverables/` belong to a different, original-study
-reporting workflow. Use the publication-edition directory for the latest paper.
+reporting workflow. Use the two-column-edition directory for the latest paper.
 
 ## 3. What was tested
 
@@ -229,8 +233,9 @@ Selected source modules and entrypoints:
 | `scripts/analyze_validation_campaign.py` | Completed-roster checks and final descriptive tables |
 | `scripts/verify_finqa_predictions.py`, `verify_original_recovery.py` | Retained prediction audit and exact preservation of 14,800 recovered records |
 | `scripts/plot_validation_campaign.py` | Twelve SciencePlots/Matplotlib/Seaborn figures from verified tables |
-| `scripts/build_publication_visuals.py`, `Build-PublicationVisuals.ps1` | Four explanatory visuals and combined figure book |
+| `scripts/build_publication_visuals.py`, `Build-PublicationVisuals.ps1` | Four explanatory visuals and captioned combined figure book |
 | `scripts/build_paper_assets.py`, `verify_paper_claims.py` | Numeric source-to-LaTeX trace and checks |
+| `scripts/Build-TwoColumnPaper.ps1`, `inspect_publication_layout.py` | Two-pass manuscript build, claim checks, page previews and two-column geometry audit |
 | `scripts/build_quality_report.py` | Quality Markdown/LaTeX from explicit ratings JSON |
 | `scripts/validate_final_delivery.py`, `package_final_campaign.py` | Document/data validation and verified ZIP packaging |
 
@@ -285,9 +290,10 @@ anonymity/reference/layout checks, figure/data hashes, and retained audits.
 | Latest publication backup | `gs://mahurat-research-20261022-results/research/computational-validation-20261024/publication/99560ef0a870dab15a9b1d02091e72a135073cfb/` |
 | Earlier completed backup | Exact object paths are in `research/deliveries/20261024-original-computational-study.json` |
 
-The publication backup contains ten verified delivery objects; its receipt
+The prior publication backup contains ten verified delivery objects; its receipt
 records sizes, local SHA256 values, remote CRC32C checks, and object generations.
-Bucket public-access prevention was enforced at delivery. No credentials are
+The newer two-column presentation is delivered locally; this older cloud backup
+does not contain it. Bucket public-access prevention was enforced at that delivery. No credentials are
 needed to analyze the tracked evidence; use the existing authenticated GCP
 environment only for a task that actually needs cloud access.
 
