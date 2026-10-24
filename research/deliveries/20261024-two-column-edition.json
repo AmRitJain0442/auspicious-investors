@@ -1,0 +1,40 @@
+{
+  "delivered_at_utc": "2026-10-24T13:54:18.948403+00:00",
+  "edition": "two-column-publication",
+  "status": "Validated and delivered locally",
+  "research_artifact_revision": "0134292664cbeed124350eeffb50ef7e2add1a7a",
+  "local_branch": "research/validation-and-paper",
+  "local_delivery_directory": "C:\\Users\\amrit\\research-papers\\mahurat\\research-deliverables\\two-column-edition",
+  "previous_delivery": "deliveries/20261024-publication-edition.json",
+  "paper_pages": 15,
+  "paper_format": "A4, 10 pt Times, two columns",
+  "statistical_figures": 12,
+  "explanatory_visuals": 4,
+  "figure_book_pages": 16,
+  "analysis_manifest_sha256": "8b1858ad01b072c2ecd0465d41bd4b363cc465cabce3b29670298037801339aa",
+  "analysis_and_raw_data_unchanged": true,
+  "document_validation_sha256": "00e28ed3b9beb5bbeebbd1672d3858e3bcc648ff024f1ab1612b510105307ac6",
+  "archive": {
+    "name": "Mahurat_Two_Column_Source.zip",
+    "bytes": 3332207,
+    "sha256": "19bfe4d111192fbfdda8c19ad6eea0bc0cd94604d20931637046727a3a138bd3",
+    "members": 149,
+    "members_individually_verified": 148,
+    "scope": "Editable presentation, plotting code and frozen numeric tables. Raw responses remain in the preserved full study archive."
+  },
+  "files_sha256": {
+    "FINAL_VALIDATION.json": "00e28ed3b9beb5bbeebbd1672d3858e3bcc648ff024f1ab1612b510105307ac6",
+    "Graphical_Abstract.pdf": "dc6aa07335551bba97a496d90ddd10031bf07e88dba7c1aba251b3c102a27b3c",
+    "Graphical_Abstract.png": "901a447b3ff128046d939dc06ea3c1eb8934264ef0cddf205e0c7c98b7b54b96",
+    "Graphical_Abstract.svg": "414a8610428a1f405e7aa6b07f6bbbcf4a6fe9f168df685764c17a76052b6dd6",
+    "Mahurat_Paper.pdf": "360d1051e73cbedab54b6d608bcbe930b1e13a012112f305841c72432ebb4dfc",
+    "READ_ME_FIRST.md": "95fddb87d1df2d6e0f77348cf48c12984a7fc6939d497053e092b39a13ee3a37",
+    "Research_Figures.pdf": "4c434cef841449bd4398a2ac78eb2b1fa7d21eb075d4cde3dee24f2f6bc14612",
+    "Research_Quality_Report.md": "9f1840a554b8eaeed864360d5b99daccaa3615be0d6861c1164d79132402a721",
+    "Research_Quality_Report.pdf": "4bdc9beb57c43bd3442c0da4bb7980b22d50bc71b858e16c30588baa4c71a4ca",
+    "TWO_COLUMN_LAYOUT.json": "4ce4ccaa7b52de6f73ae9cbac4ee89af3e5c16f652d6be86ca53d1aba628da8f",
+    "Mahurat_Two_Column_Source.zip": "19bfe4d111192fbfdda8c19ad6eea0bc0cd94604d20931637046727a3a138bd3"
+  },
+  "cloud_upload_performed": false,
+  "scope": "Presentation revision only. Prior publication delivery and its full research archive are preserved unchanged."
+}

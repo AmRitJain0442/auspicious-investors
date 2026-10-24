@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-10-24T12:54:46.907049+00:00",
+  "checked_at_utc": "2026-10-24T13:54:18.948403+00:00",
   "writing_gate": "All planned datasets complete and verified before final manuscript",
   "runs": [
     {
@@ -111,7 +111,7 @@
       "execution": "mahurat-v-transfer-ml67q"
     }
   ],
-  "phase": "Publication visual edition complete; validated paper, visual explanations and archive privately delivered",
+  "phase": "Two-column presentation complete; paper, vector figures and source bundle delivered locally",
   "all_planned_scientific_observations_accounted": true,
   "scientific_totals": {
     "transport_error": 13,
@@ -125,7 +125,8 @@
   "delivery_receipt": "DELIVERY.json",
   "periodic_sync_retired": true,
   "visual_edition": {
-    "paper_pages": 31,
+    "paper_pages": 15,
+    "paper_format": "two columns",
     "statistical_figures": 12,
     "explanatory_visuals": 4,
     "analysis_unchanged": true
