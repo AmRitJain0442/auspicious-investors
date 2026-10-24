@@ -182,35 +182,35 @@
   {
     "run_id": "vertex-flash-full-20261024",
     "planned_trials": 28800,
-    "recorded_trials": 23534,
+    "recorded_trials": 23850,
     "roster_complete": false,
     "counts": {
-      "ok": 23530,
+      "ok": 23846,
       "error": 3,
       "invalid": 1
     },
-    "schema_valid_fraction_of_recorded": 0.999830033143537,
-    "raw_records_sha256": "454f4ee9dc22985aa25741e908079ce8a975c4ade30b6c4d073f3f552364e717",
-    "compressed_records_sha256": "7012333f12b99e0a7d866140228f771a80038b1df1dcb5bfffd27024a1e10bb6",
+    "schema_valid_fraction_of_recorded": 0.999832285115304,
+    "raw_records_sha256": "2eee250a41e066107ec2e8336214d16cd543c4f3be80d95984c28aadd265b618",
+    "compressed_records_sha256": "2cb2cf802dcba0583871a3a203425d3980a3af6492a11216d66838522f057e7a",
     "original_roster_sha256": "7bd2fdc4859c6a07f32146e9c3171565af17b00d2aae51bd0848e420e27c6d92",
     "compressed_roster_sha256": "8f54b3e52bdfcdff8748d4cae52f2cbd475dbffa70742043b9bca1c3c8daf231",
     "collector_revisions": {
-      "231e0cc14c719cb860b8f7b1f01a7eca11fef9fe": 23534
+      "231e0cc14c719cb860b8f7b1f01a7eca11fef9fe": 23850
     },
     "observed_model_versions": {
-      "gemini-3.8-flash": 23531,
+      "gemini-3.8-flash": 23847,
       "None": 3
     },
     "usage_recorded": {
-      "promptTokenCount": 27064050,
-      "candidatesTokenCount": 4032504,
-      "thoughtsTokenCount": 174936,
-      "totalTokenCount": 31271490
+      "promptTokenCount": 27432103,
+      "candidatesTokenCount": 4085971,
+      "thoughtsTokenCount": 176914,
+      "totalTokenCount": 31694988
     },
-    "latest_request_started_at": "2026-10-24T08:50:21.255992+00:00",
+    "latest_request_started_at": "2026-10-24T09:00:17.399978+00:00",
     "original_roster_verified": true,
     "scope": "Partial collection; no final result claim",
-    "archived_at_utc": "2026-10-24T08:56:48.934842+00:00"
+    "archived_at_utc": "2026-10-24T09:07:11.377029+00:00"
   },
   {
     "run_id": "vertex-flash-full-smoke-20261024",
