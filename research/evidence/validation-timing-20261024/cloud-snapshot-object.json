@@ -1,16 +1,16 @@
 ﻿{
   "bucket": "mahurat-research-20261022-results",
   "content_type": "application/octet-stream",
-  "crc32c_hash": "voZ4lA==",
-  "creation_time": "2026-10-24T10:29:33+0000",
-  "etag": "CPaJgZW50pcDEAE=",
-  "generation": "1792837773444342",
-  "md5_hash": "ROL6l61q5PP3K8Cr99nMZQ==",
+  "crc32c_hash": "snY/kw==",
+  "creation_time": "2026-10-24T10:34:43+0000",
+  "etag": "CMe7/ai60pcDEAE=",
+  "generation": "1792838083763655",
+  "md5_hash": "M9rZ3/w+5eDtAeKluBsbmA==",
   "metageneration": 1,
-  "name": "local-git-snapshots/validation-timing-20261024/20261024T102923230Z-1.sqlite",
-  "size": 48107520,
+  "name": "local-git-snapshots/validation-timing-20261024/20261024T103432227Z-1.sqlite",
+  "size": 49631232,
   "storage_class": "STANDARD",
-  "storage_class_update_time": "2026-10-24T10:29:33+0000",
-  "storage_url": "gs://mahurat-research-20261022-results/local-git-snapshots/validation-timing-20261024/20261024T102923230Z-1.sqlite#1792837773444342",
-  "update_time": "2026-10-24T10:29:33+0000"
+  "storage_class_update_time": "2026-10-24T10:34:43+0000",
+  "storage_url": "gs://mahurat-research-20261022-results/local-git-snapshots/validation-timing-20261024/20261024T103432227Z-1.sqlite#1792838083763655",
+  "update_time": "2026-10-24T10:34:43+0000"
 }
