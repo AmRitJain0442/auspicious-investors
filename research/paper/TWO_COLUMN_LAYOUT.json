@@ -1,0 +1,142 @@
+{
+  "paper_sha256": "360d1051e73cbedab54b6d608bcbe930b1e13a012112f305841c72432ebb4dfc",
+  "optical_margin_tolerance_pt": 2.5,
+  "pages": [
+    {
+      "page": 1,
+      "words": 879,
+      "text_outside_page": [],
+      "body_spans_left": 19,
+      "body_spans_right": 21,
+      "body_gutter_crossings": [],
+      "preview_sha256": "883ef806d65630f3e6ebb210c025b7efa36e14bad886de5ae7dd6b38b61dfec5"
+    },
+    {
+      "page": 2,
+      "words": 827,
+      "text_outside_page": [],
+      "body_spans_left": 22,
+      "body_spans_right": 22,
+      "body_gutter_crossings": [],
+      "preview_sha256": "5abbac22848a489a9101452eac59a84fb092e534bf7e695079522728f9f1ef9c"
+    },
+    {
+      "page": 3,
+      "words": 804,
+      "text_outside_page": [],
+      "body_spans_left": 22,
+      "body_spans_right": 26,
+      "body_gutter_crossings": [],
+      "preview_sha256": "11860245058777eb3ebaaf0d65ac96126aacd999c8f31aede15f23c5c1c0e8e0"
+    },
+    {
+      "page": 4,
+      "words": 807,
+      "text_outside_page": [],
+      "body_spans_left": 30,
+      "body_spans_right": 21,
+      "body_gutter_crossings": [],
+      "preview_sha256": "b77493eae27c580df66288a1cc7751c19012e69ffffcf5104b0b47afe872c03f"
+    },
+    {
+      "page": 5,
+      "words": 891,
+      "text_outside_page": [],
+      "body_spans_left": 24,
+      "body_spans_right": 27,
+      "body_gutter_crossings": [],
+      "preview_sha256": "d2eac4e27cb27e5bf92202dfd0cbfc564d51fe94734c06b4aba36d39405f0359"
+    },
+    {
+      "page": 6,
+      "words": 349,
+      "text_outside_page": [],
+      "body_spans_left": 0,
+      "body_spans_right": 0,
+      "body_gutter_crossings": [],
+      "preview_sha256": "a47cf975cd450c18678663f1dccb990d2605ce53823ef0230ee9e03d7e81209f"
+    },
+    {
+      "page": 7,
+      "words": 941,
+      "text_outside_page": [],
+      "body_spans_left": 26,
+      "body_spans_right": 23,
+      "body_gutter_crossings": [],
+      "preview_sha256": "8540627056db37fb7c9ffe407ab8a14ebbd1da82a50ab373a4ac015a5f29fbb8"
+    },
+    {
+      "page": 8,
+      "words": 259,
+      "text_outside_page": [],
+      "body_spans_left": 0,
+      "body_spans_right": 0,
+      "body_gutter_crossings": [],
+      "preview_sha256": "58d44eb3b6fcc066d5a93336753c01ff2f4d9d49aa819ee38795d5600d214a66"
+    },
+    {
+      "page": 9,
+      "words": 701,
+      "text_outside_page": [],
+      "body_spans_left": 5,
+      "body_spans_right": 20,
+      "body_gutter_crossings": [],
+      "preview_sha256": "1053dd953f4daece006c1d867ee204c68a6ccedcccc546453dbf8c0a48c5a697"
+    },
+    {
+      "page": 10,
+      "words": 626,
+      "text_outside_page": [],
+      "body_spans_left": 8,
+      "body_spans_right": 21,
+      "body_gutter_crossings": [],
+      "preview_sha256": "61f3f37c8ea5e0b28810125bf2c01209821b3f987f1134e55d6b4f3057d50e4a"
+    },
+    {
+      "page": 11,
+      "words": 677,
+      "text_outside_page": [],
+      "body_spans_left": 29,
+      "body_spans_right": 0,
+      "body_gutter_crossings": [],
+      "preview_sha256": "32f35f4a681da1608b86d2359c83704aee3c78a2db88a68d00ed57d24be305a5"
+    },
+    {
+      "page": 12,
+      "words": 497,
+      "text_outside_page": [],
+      "body_spans_left": 18,
+      "body_spans_right": 6,
+      "body_gutter_crossings": [],
+      "preview_sha256": "89fd046d9dcc21971ee3e1d41c123c35c4ca6cbf1bf60ccfd866a799e00c740c"
+    },
+    {
+      "page": 13,
+      "words": 236,
+      "text_outside_page": [],
+      "body_spans_left": 0,
+      "body_spans_right": 0,
+      "body_gutter_crossings": [],
+      "preview_sha256": "bc5ee636a196d310390df58a75c1d1a44b791930d6f6ef8ef4f5e1a6aa92c2a5"
+    },
+    {
+      "page": 14,
+      "words": 187,
+      "text_outside_page": [],
+      "body_spans_left": 0,
+      "body_spans_right": 0,
+      "body_gutter_crossings": [],
+      "preview_sha256": "86f92ce75544558ba3d9eaec6c93742f62d7a960a223c825b370de1e7a19889b"
+    },
+    {
+      "page": 15,
+      "words": 188,
+      "text_outside_page": [],
+      "body_spans_left": 0,
+      "body_spans_right": 0,
+      "body_gutter_crossings": [],
+      "preview_sha256": "8f75479e61b53f8e1523d7180f1db784680ceda622d3a3eff76a335fcd4869f1"
+    }
+  ],
+  "scope": "Automated geometry plus rendered previews; inspect images separately."
+}

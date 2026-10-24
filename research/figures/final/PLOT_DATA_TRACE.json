@@ -2496,20 +2496,10 @@
       "table": "finqa_by_steps.csv",
       "filters": {
         "dataset": "validation-finqa-r38-20261024",
-        "reference_program_steps": "2"
+        "reference_program_steps": "1"
       },
       "row_indices_zero_based": [
-        1
-      ]
-    },
-    {
-      "table": "finqa_by_steps.csv",
-      "filters": {
-        "dataset": "validation-finqa-r38-20261024",
-        "reference_program_steps": "3+"
-      },
-      "row_indices_zero_based": [
-        2
+        0
       ]
     },
     {
@@ -2525,51 +2515,11 @@
     {
       "table": "finqa_by_steps.csv",
       "filters": {
-        "dataset": "validation-finqa-r38-20261024",
-        "reference_program_steps": "2"
-      },
-      "row_indices_zero_based": [
-        1
-      ]
-    },
-    {
-      "table": "finqa_by_steps.csv",
-      "filters": {
-        "dataset": "validation-finqa-r38-20261024",
-        "reference_program_steps": "3+"
-      },
-      "row_indices_zero_based": [
-        2
-      ]
-    },
-    {
-      "table": "finqa_by_steps.csv",
-      "filters": {
-        "dataset": "validation-finqa-r38-20261024",
+        "dataset": "validation-finqa-r35-20261024",
         "reference_program_steps": "1"
       },
       "row_indices_zero_based": [
-        0
-      ]
-    },
-    {
-      "table": "finqa_by_steps.csv",
-      "filters": {
-        "dataset": "validation-finqa-r38-20261024",
-        "reference_program_steps": "2"
-      },
-      "row_indices_zero_based": [
-        1
-      ]
-    },
-    {
-      "table": "finqa_by_steps.csv",
-      "filters": {
-        "dataset": "validation-finqa-r38-20261024",
-        "reference_program_steps": "3+"
-      },
-      "row_indices_zero_based": [
-        2
+        3
       ]
     },
     {
@@ -2586,80 +2536,10 @@
       "table": "finqa_by_steps.csv",
       "filters": {
         "dataset": "validation-finqa-r35-20261024",
-        "reference_program_steps": "2"
-      },
-      "row_indices_zero_based": [
-        4
-      ]
-    },
-    {
-      "table": "finqa_by_steps.csv",
-      "filters": {
-        "dataset": "validation-finqa-r35-20261024",
-        "reference_program_steps": "3+"
-      },
-      "row_indices_zero_based": [
-        5
-      ]
-    },
-    {
-      "table": "finqa_by_steps.csv",
-      "filters": {
-        "dataset": "validation-finqa-r35-20261024",
         "reference_program_steps": "1"
       },
       "row_indices_zero_based": [
         3
-      ]
-    },
-    {
-      "table": "finqa_by_steps.csv",
-      "filters": {
-        "dataset": "validation-finqa-r35-20261024",
-        "reference_program_steps": "2"
-      },
-      "row_indices_zero_based": [
-        4
-      ]
-    },
-    {
-      "table": "finqa_by_steps.csv",
-      "filters": {
-        "dataset": "validation-finqa-r35-20261024",
-        "reference_program_steps": "3+"
-      },
-      "row_indices_zero_based": [
-        5
-      ]
-    },
-    {
-      "table": "finqa_by_steps.csv",
-      "filters": {
-        "dataset": "validation-finqa-r35-20261024",
-        "reference_program_steps": "1"
-      },
-      "row_indices_zero_based": [
-        3
-      ]
-    },
-    {
-      "table": "finqa_by_steps.csv",
-      "filters": {
-        "dataset": "validation-finqa-r35-20261024",
-        "reference_program_steps": "2"
-      },
-      "row_indices_zero_based": [
-        4
-      ]
-    },
-    {
-      "table": "finqa_by_steps.csv",
-      "filters": {
-        "dataset": "validation-finqa-r35-20261024",
-        "reference_program_steps": "3+"
-      },
-      "row_indices_zero_based": [
-        5
       ]
     },
     {
@@ -2676,10 +2556,170 @@
       "table": "finqa_by_steps.csv",
       "filters": {
         "dataset": "validation-finqa-lite-20261024",
+        "reference_program_steps": "1"
+      },
+      "row_indices_zero_based": [
+        6
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-lite-20261024",
+        "reference_program_steps": "1"
+      },
+      "row_indices_zero_based": [
+        6
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024",
+        "reference_program_steps": "2"
+      },
+      "row_indices_zero_based": [
+        1
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024",
+        "reference_program_steps": "2"
+      },
+      "row_indices_zero_based": [
+        1
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024",
+        "reference_program_steps": "2"
+      },
+      "row_indices_zero_based": [
+        1
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r35-20261024",
+        "reference_program_steps": "2"
+      },
+      "row_indices_zero_based": [
+        4
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r35-20261024",
+        "reference_program_steps": "2"
+      },
+      "row_indices_zero_based": [
+        4
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r35-20261024",
+        "reference_program_steps": "2"
+      },
+      "row_indices_zero_based": [
+        4
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-lite-20261024",
         "reference_program_steps": "2"
       },
       "row_indices_zero_based": [
         7
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-lite-20261024",
+        "reference_program_steps": "2"
+      },
+      "row_indices_zero_based": [
+        7
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-lite-20261024",
+        "reference_program_steps": "2"
+      },
+      "row_indices_zero_based": [
+        7
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024",
+        "reference_program_steps": "3+"
+      },
+      "row_indices_zero_based": [
+        2
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024",
+        "reference_program_steps": "3+"
+      },
+      "row_indices_zero_based": [
+        2
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024",
+        "reference_program_steps": "3+"
+      },
+      "row_indices_zero_based": [
+        2
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r35-20261024",
+        "reference_program_steps": "3+"
+      },
+      "row_indices_zero_based": [
+        5
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r35-20261024",
+        "reference_program_steps": "3+"
+      },
+      "row_indices_zero_based": [
+        5
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r35-20261024",
+        "reference_program_steps": "3+"
+      },
+      "row_indices_zero_based": [
+        5
       ]
     },
     {
@@ -2696,50 +2736,10 @@
       "table": "finqa_by_steps.csv",
       "filters": {
         "dataset": "validation-finqa-lite-20261024",
-        "reference_program_steps": "1"
-      },
-      "row_indices_zero_based": [
-        6
-      ]
-    },
-    {
-      "table": "finqa_by_steps.csv",
-      "filters": {
-        "dataset": "validation-finqa-lite-20261024",
-        "reference_program_steps": "2"
-      },
-      "row_indices_zero_based": [
-        7
-      ]
-    },
-    {
-      "table": "finqa_by_steps.csv",
-      "filters": {
-        "dataset": "validation-finqa-lite-20261024",
         "reference_program_steps": "3+"
       },
       "row_indices_zero_based": [
         8
-      ]
-    },
-    {
-      "table": "finqa_by_steps.csv",
-      "filters": {
-        "dataset": "validation-finqa-lite-20261024",
-        "reference_program_steps": "1"
-      },
-      "row_indices_zero_based": [
-        6
-      ]
-    },
-    {
-      "table": "finqa_by_steps.csv",
-      "filters": {
-        "dataset": "validation-finqa-lite-20261024",
-        "reference_program_steps": "2"
-      },
-      "row_indices_zero_based": [
-        7
       ]
     },
     {

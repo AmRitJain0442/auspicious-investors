@@ -1,26 +1,36 @@
 {
-  "reviewed_at_utc": "2026-10-24T12:46:43.954798+00:00",
+  "reviewed_at_utc": "2026-10-24T13:53:59.204597+00:00",
   "reviewer": "Coding agent, AI-assisted visual inspection; no independent human review",
-  "paper_pages_total": 31,
+  "paper_pages_total": 15,
   "paper_pages_reviewed": [
     1,
     2,
+    3,
+    4,
     5,
+    6,
+    7,
+    8,
     9,
+    10,
     11,
+    12,
+    13,
     14,
-    16,
-    18,
-    22,
-    24,
-    29,
-    31
+    15
+  ],
+  "paper_review_method": "All fifteen current pages inspected as contact sheets; title/abstract and mixed column/table page inspected at full size. All reviewed PNGs remained byte-identical after final source-line-ending normalization and rebuild.",
+  "paper_detail_pages_reviewed": [
+    1,
+    9
   ],
   "quality_report_pages_reviewed": [
     1,
     2,
     3
   ],
+  "quality_report_review_basis": "Unchanged PDF with exact prior reviewed SHA256; original visual review retained.",
+  "quality_report_prior_reviewed_at_utc": "2026-10-24T12:46:43.954798+00:00",
   "figure_pngs_reviewed": [
     "01_primary_contrasts",
     "02_primary_timing",
@@ -39,26 +49,31 @@
     "14_baseline_comparison",
     "15_reproducibility_pipeline"
   ],
+  "figure_book_detail_pages_reviewed": [
+    1,
+    14
+  ],
   "reviewed_artifact_hashes": {
-    "research/paper/Mahurat_Paper.pdf": "1d6ab6ebaa015bf26ed7db6a775255fc5fe6eca960daa22382ea04d626ae96d1",
+    "research/paper/Mahurat_Paper.pdf": "360d1051e73cbedab54b6d608bcbe930b1e13a012112f305841c72432ebb4dfc",
     "research/paper/Research_Quality_Report.pdf": "4bdc9beb57c43bd3442c0da4bb7980b22d50bc71b858e16c30588baa4c71a4ca",
-    "research/figures/final/Research_Figures.pdf": "e5fefd523f0c201e4e3c57fbe02ce2355d3d721a4701d0cefb03f78994e853b3",
-    "research/figures/final/01_primary_contrasts.png": "51c6c35c0b7b95f4a1ab70b968cc529c32dba0beb99353662a33177aa2f038b2",
-    "research/figures/final/02_primary_timing.png": "a8ecec6c347ba2f8c223b476c9f5fdcc11fef8c8c5292407cbc9e2f84e9b361b",
-    "research/figures/final/03_model_replication.png": "ab47dd8f78fe6ea954bdeb37a0ebdbc3480bd9dce4430e30f1f0a1365d8ccd9d",
-    "research/figures/final/04_timing_controls.png": "96fd95055fad919dfec9571155b1b36ab63f01878ac1b6cc11143f4389d23be7",
-    "research/figures/final/05_seed_stability.png": "2c31cd2583a01551f8458f6026c2abd366c63c6f685074c9fc6ec555b7d816f7",
-    "research/figures/final/06_sampling_variation.png": "2afdad598037c2cc5c60ae836c9cc1229b88f4d0a492092343da046d944fecb0",
-    "research/figures/final/07_language_festival.png": "b8c6c2f55b89b72fbed12bd0f8dc4cd772861a01fc208e762b40f0f567f2ef98",
-    "research/figures/final/08_transfer_scenarios.png": "809b03b5fa4929d44f69c0c588273d7ab13af0716f85456d8549763914b11e8f",
-    "research/figures/final/09_transfer_timing.png": "d432f54ea8d51437d5b59bb2f94892177c670ce27ddd0641b44d1f92419edde6",
-    "research/figures/final/10_finqa_benchmark.png": "ca88093e0be2f149ce2326f3c1972c98467660640418fe05f17c575ed0c9c480",
-    "research/figures/final/11_financial_compliance.png": "8be484e0f6839954f7a4d484a7c9839896912046ed3f8c982fe029c16b7dab62",
-    "research/figures/final/12_finqa_reference_length.png": "87ae2ce5d46aee9874e93886764759b85bf7b5c1c1d1dd0df5aba919966c935e",
-    "research/figures/diagrams/00_graphical_abstract.png": "c37cfdbac27090da88061350464ef04ad1846a08c1ecd9cd1d1ca1b927600614",
-    "research/figures/diagrams/13_study_design.png": "bb0a41da6c8eac5b3aba1121803309fee0182f8d173fd61fceb133545bc67861",
-    "research/figures/diagrams/14_baseline_comparison.png": "6418049bfe523451c7fbc63542aeac9fdb8413774d7287cc463f3454d3fad196",
-    "research/figures/diagrams/15_reproducibility_pipeline.png": "17b7b62b2aa173f1e5c93003fa6847130083dee37747c0e96842be5567ae84a0"
+    "research/figures/final/Research_Figures.pdf": "4c434cef841449bd4398a2ac78eb2b1fa7d21eb075d4cde3dee24f2f6bc14612",
+    "research/figures/final/01_primary_contrasts.png": "160700ba7842135915076a1de5115d5fa5fadb3d0124cf4f6e9c566847bbe825",
+    "research/figures/final/02_primary_timing.png": "aab9438bdbc9d12fab83c10b94b47bff79361f9e0ba545dfcd73913868a22b5d",
+    "research/figures/final/03_model_replication.png": "38b49a5efedd02b0cb3d5e7ed91ad55023b1f0097e306228984297ec1657ab67",
+    "research/figures/final/04_timing_controls.png": "3e789b9e1d3baf80d44a5c5610153fe4775b9b7cf9fe08a25625c5077b929fb6",
+    "research/figures/final/05_seed_stability.png": "dab9136f4cc8fb42df424617e42b455845ea32dad33a7b330e67b365405d2731",
+    "research/figures/final/06_sampling_variation.png": "b42e1992390d8916bcb7f22231b729f6e9e61fcf09e03b5661faf42f19bf6cef",
+    "research/figures/final/07_language_festival.png": "10a80fb19b768806577f87d4e1df1d6bb6880364144e237bb4f6fbcfac0413c6",
+    "research/figures/final/08_transfer_scenarios.png": "a86b8feddbad485903f6e9f5cf02751a86ebaa47b923f5825b0cff150cb20efb",
+    "research/figures/final/09_transfer_timing.png": "42cbad53101bad0b6cebaf8212ae00d83201acd0752fd81a1186757a883cbddd",
+    "research/figures/final/10_finqa_benchmark.png": "29c71f212f21ff2b35e76ed71dcdd8860da94aa3ebb63c5b61ee71be64fbf2fa",
+    "research/figures/final/11_financial_compliance.png": "1bc219a155c40249adb5caba1e88206a235036e384d3a84988bcba4a81f26ad8",
+    "research/figures/final/12_finqa_reference_length.png": "83ef19698030d45c60c4d3cc342de3583d5b5087fc3f9795a5942cc0feb9b3d5",
+    "research/figures/diagrams/00_graphical_abstract.png": "901a447b3ff128046d939dc06ea3c1eb8934264ef0cddf205e0c7c98b7b54b96",
+    "research/figures/diagrams/13_study_design.png": "9748da709f7ec59922b7424aa924a9f93efff3bb28d371dc0b39fc999489bda1",
+    "research/figures/diagrams/14_baseline_comparison.png": "21fa2cb73e824f0650abcca3ad4ed45d11611f75518922285915ee018d1676ac",
+    "research/figures/diagrams/15_reproducibility_pipeline.png": "fed2ce611888efdd158624abd4bc18a13da9c268b4bf5763df58c64cb9317acf"
   },
-  "checks": "Readability at paper size, plot axes/units, exact control labels, color/text encoding, complete legends, scenario row alignment, captions and retained interpretive limits. All sixteen figure previews inspected; representative pages inspected in the compiled paper."
+  "reviewed_preview_hashes_unchanged_after_final_rebuild": true,
+  "checks": "Legibility at publication size; all sixteen figure PNGs inspected individually. Checked explicit units, legends, model marker shapes, annotated zeros, common timing color scales, scenario row alignment, schematic word wrapping, captions, two-column tables and references. Automatic page/column geometry checked separately in TWO_COLUMN_LAYOUT.json."
 }

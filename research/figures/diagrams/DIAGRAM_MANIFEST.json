@@ -1,7 +1,7 @@
 {
   "analysis_manifest_sha256": "8b1858ad01b072c2ecd0465d41bd4b363cc465cabce3b29670298037801339aa",
-  "generator_sha256": "0fe3861db707f498f35b0c80a0fb68451b89f963ce40ae2cdeb57dab1929ff4f",
-  "numeric_figure_manifest_sha256": "ad21d486b0e9f91b7aa918323e4de8dcbecff0bf424d2fa64aecf8938ade43b5",
+  "generator_sha256": "715913fd936da5ba63aa447be3ef7a08227a94f7f3c30d4bc399a22c895f34a7",
+  "numeric_figure_manifest_sha256": "c48855e5124b9d0d29e012daa50a26dfe930d110817ab921ad765c8f524360ad",
   "diagrams": [
     {
       "name": "00_graphical_abstract"
@@ -17,7 +17,7 @@
     }
   ],
   "figure_book_pages": 16,
-  "figure_book_sha256": "e5fefd523f0c201e4e3c57fbe02ce2355d3d721a4701d0cefb03f78994e853b3",
+  "figure_book_sha256": "4c434cef841449bd4398a2ac78eb2b1fa7d21eb075d4cde3dee24f2f6bc14612",
   "versions": {
     "SciencePlots": "2.2.2",
     "seaborn": "0.13.2",
@@ -28,24 +28,24 @@
   },
   "graphviz_runtime": "dot - graphviz version 2.43.0 (0)",
   "files": {
-    "00_graphical_abstract.pdf": "b70a8e8e94bae058ad16acafa06f9ba273d4cf39a578c225bef03266dffeff6f",
-    "00_graphical_abstract.png": "c37cfdbac27090da88061350464ef04ad1846a08c1ecd9cd1d1ca1b927600614",
-    "00_graphical_abstract.svg": "a7ffddd7dd0c97eb3c626befd32461b9baad15901b32fa58e799b40b7c7bccd7",
-    "13_study_design.pdf": "ded9644aed18c12d5c172aab1e36c6488e5215e239baabc0c83e75f730c93ab3",
-    "13_study_design.png": "bb0a41da6c8eac5b3aba1121803309fee0182f8d173fd61fceb133545bc67861",
-    "13_study_design.svg": "51e6da1077c4e67f2f7a2f20f1939e84c86189b56870823ddb6932e4e586ca17",
-    "13_study_design.tex": "5e01e6338229cd804af532865894982dc0742f3ea92617f0966147a5e4fa2335",
-    "13_study_design.tikz": "ea68a65f39d3413bb247066c4ce73920f811ace1a194b3f250b9a59d2c3dd2b1",
+    "00_graphical_abstract.pdf": "dc6aa07335551bba97a496d90ddd10031bf07e88dba7c1aba251b3c102a27b3c",
+    "00_graphical_abstract.png": "901a447b3ff128046d939dc06ea3c1eb8934264ef0cddf205e0c7c98b7b54b96",
+    "00_graphical_abstract.svg": "414a8610428a1f405e7aa6b07f6bbbcf4a6fe9f168df685764c17a76052b6dd6",
+    "13_study_design.pdf": "fdd27bfa953645be8c276383c170b3106fa93fdd93607ead2b361dd6219f0fa0",
+    "13_study_design.png": "9748da709f7ec59922b7424aa924a9f93efff3bb28d371dc0b39fc999489bda1",
+    "13_study_design.svg": "18ad66e5f8e5ae8a3a4821ab594b4d95ac64ad4b948624d406501da75e6be0d2",
+    "13_study_design.tex": "a2981d84529ccf44fd32f783d02db0ef621743a211b52ff0fc890cfe76f93f1b",
+    "13_study_design.tikz": "d0180bc25d4843fbc87a3c6a5df69508e328608268bf3d8acf1b435f9bded322",
     "14_baseline_comparison.dat": "30b293563059378c16a4f603d782c7f50428ca322c10eb7cbdee6d5ebb4f767d",
-    "14_baseline_comparison.pdf": "52c01da2bcc6293d64cf1a15e9cc426cb467fa1097f049df0d3200e2441d7858",
-    "14_baseline_comparison.png": "6418049bfe523451c7fbc63542aeac9fdb8413774d7287cc463f3454d3fad196",
-    "14_baseline_comparison.svg": "bb8b7f0cf50e87c03a9824215b7323e617862439ecfb5b8964952aacda95baf5",
-    "14_baseline_comparison.tex": "dfc39b314ed0b7aad10937e8d4055ec6d33e73d2974a59b61cfe5f8e23dcfb9c",
-    "14_baseline_comparison.tikz": "476852ce9e95b8b211ab9b3d27adbbe6c28bbfef6b77467b905ec79000cf2a2f",
-    "15_reproducibility_pipeline.gv": "7c7be3f49bf1b035d3fcc427e0adfd58230bbd9a59b089c9f22176d4cd351cc5",
-    "15_reproducibility_pipeline.pdf": "17827824d1006092646ccd2ca470919618cc98f4003c95f4130449f749b89201",
-    "15_reproducibility_pipeline.png": "17b7b62b2aa173f1e5c93003fa6847130083dee37747c0e96842be5567ae84a0",
-    "15_reproducibility_pipeline.svg": "971e34453544cc652732f82afc32a013478a2e71663ef00a11891d4014fb83c5",
+    "14_baseline_comparison.pdf": "f658bd179051df84db9caeb05e1dc84c3deb40fbe65bed18b4ffeb10ea156b40",
+    "14_baseline_comparison.png": "21fa2cb73e824f0650abcca3ad4ed45d11611f75518922285915ee018d1676ac",
+    "14_baseline_comparison.svg": "2fe1227936893d971dcde584636191de8d61ef7c325bf1d6464d337b039ed68f",
+    "14_baseline_comparison.tex": "d8cacd9700cd5008ec5ee60489c91a69529d9dcabdeee47081e5aed637039007",
+    "14_baseline_comparison.tikz": "47ce020434f47bd53b948cb0e3159bf8077aa83a28c1d26c6a37d7e9d0764061",
+    "15_reproducibility_pipeline.gv": "a3964f0a7adae25bb3b7a4066ac11ed134c2fd0d5d1f6af1ac6d13a85fb303c6",
+    "15_reproducibility_pipeline.pdf": "02b6e9c9d0a4946d2975b670e5c1ca078f49121e893ac07183aa4981c81ca2c6",
+    "15_reproducibility_pipeline.png": "fed2ce611888efdd158624abd4bc18a13da9c268b4bf5763df58c64cb9317acf",
+    "15_reproducibility_pipeline.svg": "f6bd0fd154be0b326de029b5329efef32dbd0a644b36bd179bd8acf4888ae87f",
     "VISUAL_DATA_TRACE.json": "d4a48d7d9d68a5d6bd788bec2c158f3a16347d16f7541c21a9a7ace276ac3bcc"
   }
 }

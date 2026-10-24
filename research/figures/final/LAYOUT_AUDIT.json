@@ -1,50 +1,74 @@
 [
   {
     "figure": "01_primary_contrasts",
+    "width_inches": 7.0,
+    "height_inches": 2.45,
     "text_outside_canvas": []
   },
   {
     "figure": "02_primary_timing",
+    "width_inches": 7.0,
+    "height_inches": 2.55,
     "text_outside_canvas": []
   },
   {
     "figure": "09_transfer_timing",
+    "width_inches": 7.0,
+    "height_inches": 2.55,
     "text_outside_canvas": []
   },
   {
     "figure": "03_model_replication",
+    "width_inches": 7.0,
+    "height_inches": 2.35,
     "text_outside_canvas": []
   },
   {
     "figure": "04_timing_controls",
+    "width_inches": 7.0,
+    "height_inches": 2.6,
     "text_outside_canvas": []
   },
   {
     "figure": "05_seed_stability",
+    "width_inches": 7.0,
+    "height_inches": 2.05,
     "text_outside_canvas": []
   },
   {
     "figure": "06_sampling_variation",
+    "width_inches": 3.35,
+    "height_inches": 2.15,
     "text_outside_canvas": []
   },
   {
     "figure": "07_language_festival",
+    "width_inches": 7.0,
+    "height_inches": 2.95,
     "text_outside_canvas": []
   },
   {
     "figure": "08_transfer_scenarios",
+    "width_inches": 7.0,
+    "height_inches": 4.8,
     "text_outside_canvas": []
   },
   {
     "figure": "10_finqa_benchmark",
+    "width_inches": 3.35,
+    "height_inches": 2.35,
     "text_outside_canvas": []
   },
   {
     "figure": "11_financial_compliance",
+    "width_inches": 7.0,
+    "height_inches": 2.55,
     "text_outside_canvas": []
   },
   {
     "figure": "12_finqa_reference_length",
+    "width_inches": 7.0,
+    "height_inches": 2.2,
     "text_outside_canvas": []
   }
 ]

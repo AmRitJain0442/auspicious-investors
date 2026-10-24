@@ -1,14 +1,14 @@
-\begin{tikzpicture}
-\begin{axis}[at={(4.6cm,0cm)},anchor=south west,scale only axis,width=10.7cm,height=4.4cm,xbar,bar width=11pt,
+\begin{tikzpicture}[font=\sffamily\footnotesize]
+\begin{axis}[at={(4.6cm,0cm)},anchor=south west,scale only axis,width=10.7cm,height=3.3cm,xbar,bar width=7pt,
  xmin=-15,xmax=40,ymin=-.6,ymax=2.6,y dir=reverse,
  ytick={0,1,2},yticklabels={Event $-$ ordinary day,Event $-$ no calendar,Ordinary day $-$ no calendar},
- xlabel={Immediate-implementation difference (percentage points)},
+ xlabel={Immediate implementation difference (percentage points)},
  axis x line*=bottom,axis y line*=left,xtick={-10,0,10,20,30,40},
  xmajorgrids,grid style={gray!18},tick align=outside,ytick style={draw=none},
  enlargelimits=false,clip=false,unbounded coords=discard,
  nodes near coords,point meta=x,
- every node near coord/.append style={font=\small,/pgf/number format/fixed,/pgf/number format/precision=2,/pgf/number format/showpos},
- yticklabel style={font=\small},label style={font=\small},tick label style={font=\small}]
+ every node near coord/.append style={font=\sffamily\footnotesize,/pgf/number format/fixed,/pgf/number format/precision=2,/pgf/number format/showpos},
+ yticklabel style={font=\sffamily\footnotesize},label style={font=\sffamily\footnotesize},tick label style={font=\sffamily\footnotesize}]
 \addplot[fill=mahuratBlue,draw=none] table[x=contrast_pp,y=row] {../figures/diagrams/14_baseline_comparison.dat};
 \draw[gray,densely dashed] (axis cs:0,-.45) -- (axis cs:0,2.45);
 \end{axis}\end{tikzpicture}
