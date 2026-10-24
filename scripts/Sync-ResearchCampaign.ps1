@@ -11,17 +11,19 @@ catch { Write-Output 'Another research sync owns the local lock.'; exit 0 }
 try {
     Start-Transcript -Path (Join-Path $repoDir 'runs\research-sync.log') -Append | Out-Null
     $campaign = Get-Content -LiteralPath (Join-Path $repoDir 'research\campaign.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+    $accessToken = ((gcloud auth print-access-token) -join '').Trim()
+    if ($LASTEXITCODE -ne 0 -or -not $accessToken) { throw 'Cannot authenticate checkpoint reads' }
+    $authHeaders = @{Authorization=('Bearer ' + $accessToken)}
     $runIds = @($campaign.original_run_id) + @($campaign.runs | ForEach-Object { $_.run_id })
     foreach ($runId in $runIds) {
         if ($runId -notmatch '^[a-zA-Z0-9][a-zA-Z0-9_-]{0,100}$') { throw 'Unsafe campaign run ID' }
         $runCache = Join-Path $cacheDir $runId
         New-Item -ItemType Directory -Path $runCache -Force | Out-Null
         $prefix = 'gs://' + $campaign.bucket + '/runs/' + $runId
-        try { $statusText = gcloud storage cat ($prefix + '/status.json') --project=$($campaign.project) 2>$null }
+        $baseUrl = 'https://storage.googleapis.com/' + $campaign.bucket + '/runs/' + $runId
+        try { $status = Invoke-RestMethod -Uri ($baseUrl + '/status.json') -Headers $authHeaders -Method Get }
         catch { Write-Output ($runId + ': status not published yet'); continue }
-        if ($LASTEXITCODE -ne 0) { Write-Output ($runId + ': not started or status unavailable'); continue }
-        $status = ($statusText -join "`n") | ConvertFrom-Json
-        $statusText | Set-Content -LiteralPath (Join-Path $runCache 'status.json') -Encoding UTF8
+        $status | ConvertTo-Json -Depth 12 | Set-Content -LiteralPath (Join-Path $runCache 'status.json') -Encoding UTF8
         $runDir = Join-Path $resultsDir $runId
         $donePath = Join-Path $runDir 'download-complete.json'
         if ($status.state -in @('completed','completed_with_errors','budget_exhausted','failed')) {
@@ -37,11 +39,9 @@ try {
             }
             if (Test-Path -LiteralPath $donePath) { Write-Output ($runId + ': verified terminal export available'); continue }
         }
-        try { $progressText = gcloud storage cat ($prefix + '/progress.json') --project=$($campaign.project) 2>$null }
+        try { $progress = Invoke-RestMethod -Uri ($baseUrl + '/progress.json') -Headers $authHeaders -Method Get }
         catch { Write-Output ($runId + ': progress not published yet'); continue }
-        if ($LASTEXITCODE -ne 0) { Write-Output ($runId + ': checkpoint not published yet'); continue }
-        $progress = ($progressText -join "`n") | ConvertFrom-Json
-        $progressText | Set-Content -LiteralPath (Join-Path $runCache 'progress.json') -Encoding UTF8
+        $progress | ConvertTo-Json -Depth 8 | Set-Content -LiteralPath (Join-Path $runCache 'progress.json') -Encoding UTF8
         $oldPath = Join-Path $repoDir ('research\evidence\' + $runId + '\snapshot.json')
         $oldCount = if (Test-Path -LiteralPath $oldPath) { (Get-Content -LiteralPath $oldPath -Raw | ConvertFrom-Json).recorded_trials } else { 0 }
         if ($progress.stored -le $oldCount) { continue }
@@ -50,8 +50,25 @@ try {
             gcloud storage cp ($prefix + '/inputs/trials.jsonl') (Join-Path $runCache 'trials.jsonl') --project=$($campaign.project)
             if ($LASTEXITCODE -ne 0) { throw ('Cannot retrieve immutable roster: ' + $runId) }
         }
-        gcloud storage cp ($prefix + '/checkpoint.sqlite') (Join-Path $runCache 'checkpoint.sqlite') --project=$($campaign.project)
-        if ($LASTEXITCODE -ne 0) { throw ('Cannot retrieve checkpoint: ' + $runId) }
+        $temporaryCheckpoint = Join-Path $runCache '.checkpoint-download.sqlite'
+        $download = $null
+        for ($attempt = 1; $attempt -le 3; $attempt++) {
+            try {
+                $download = Invoke-WebRequest -UseBasicParsing -Uri ($baseUrl + '/checkpoint.sqlite') -Headers $authHeaders -OutFile $temporaryCheckpoint -PassThru -TimeoutSec 300
+                break
+            } catch { Write-Output ($runId + ': transient checkpoint read, attempt ' + $attempt); Start-Sleep -Seconds $attempt }
+        }
+        if (-not $download) { Write-Output ($runId + ': preserving the last verified checkpoint'); continue }
+        $hashHeader = [string]$download.Headers['x-goog-hash']
+        if ($hashHeader -notmatch 'crc32c=([^, ]+)') { throw 'GCS checkpoint response lacks a CRC32C header' }
+        $crc = $Matches[1]
+        $byteCount = [long]$download.Headers['Content-Length']
+        $wslPath = '/mnt/c/Users/amrit/research-papers/mahurat/auspicious-research/runs/live-cache/' + $runId + '/.checkpoint-download.sqlite'
+        wsl -d Ubuntu --cd /mnt/c/Users/amrit/research-papers/mahurat/auspicious-research --exec /home/amrit/.cache/auspicious-review-fixes-569c7f7/bin/python3 -B scripts/verify_checkpoint_download.py --file $wslPath --crc32c $crc --size $byteCount
+        if ($LASTEXITCODE -ne 0) { throw ('Checkpoint verification failed: ' + $runId) }
+        $resolvedCheckpoint = [IO.Path]::GetFullPath($temporaryCheckpoint)
+        if (-not $resolvedCheckpoint.StartsWith([IO.Path]::GetFullPath($cacheDir) + [IO.Path]::DirectorySeparatorChar,[StringComparison]::OrdinalIgnoreCase)) { throw 'Checkpoint target escapes workspace cache' }
+        Move-Item -LiteralPath $temporaryCheckpoint -Destination (Join-Path $runCache 'checkpoint.sqlite') -Force
         Write-Output ($runId + ': downloaded checkpoint after ' + $progress.stored + ' recorded trials')
     }
     wsl -d Ubuntu --cd /mnt/c/Users/amrit/research-papers/mahurat/auspicious-research --exec /home/amrit/.cache/auspicious-review-fixes-569c7f7/bin/python3 -B scripts/archive_research_evidence.py --results-root /mnt/c/Users/amrit/research-papers/mahurat/auspicious-investors/results --output-root research/evidence --cache-root runs/live-cache

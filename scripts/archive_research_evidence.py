@@ -54,6 +54,7 @@ def archive(run_dir,output_root,cache_root):
     if source is None:return None
     expected={t['trial_id']:hashlib.sha256(canonical(t).encode()).hexdigest() for t in jsonl(roster)}
     out=Path(output_root)/name;out.mkdir(parents=True,exist_ok=True)
+    old=json.loads((out/'snapshot.json').read_text()) if (out/'snapshot.json').exists() else {}
     connection=None
     if source.suffix=='.sqlite':
         connection=sqlite3.connect(f'file:{source.resolve()}?mode=ro',uri=True)
@@ -75,12 +76,14 @@ def archive(run_dir,output_root,cache_root):
                 for k in ['promptTokenCount','candidatesTokenCount','thoughtsTokenCount','totalTokenCount']:
                     usage[k]+=result.get('usage',{}).get(k,0)
                 raw=(canonical(record)+'\n').encode();raw_hash.update(raw);z.write(raw)
+        if len(seen)<old.get('recorded_trials',0):
+            print('Preserving newer verified evidence instead of regressing:',name,flush=True)
+            return old
         os.replace(tmp,out/'records.jsonl.gz')
     finally:
         if connection is not None:connection.close()
         if os.path.exists(tmp):os.unlink(tmp)
     roster_sha=sha(roster)
-    old=json.loads((out/'snapshot.json').read_text()) if (out/'snapshot.json').exists() else {}
     if old.get('original_roster_sha256')!=roster_sha or not (out/'trials.jsonl.gz').exists():
         compress(roster,out/'trials.jsonl.gz')
     summary={'run_id':name,'planned_trials':len(expected),'recorded_trials':len(seen),'roster_complete':len(seen)==len(expected),
@@ -127,6 +130,8 @@ def main():
     rows=[]
     for name in a.run_id or sorted(d.name for d in root.iterdir() if d.is_dir()):
         result=archive(root/name,out,a.cache_root)
+        if result is None and (out/name/'snapshot.json').exists():
+            result=json.loads((out/name/'snapshot.json').read_text())
         if result:rows.append(result);print(name,result['recorded_trials'],'/',result['planned_trials'],result['counts'],flush=True)
     (out/'INDEX.json').write_text(json.dumps(rows,indent=2)+'\n',encoding='utf-8')
 
