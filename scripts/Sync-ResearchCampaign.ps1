@@ -86,6 +86,8 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'Raw checkpoint integrity/roster verification failed' }
     git -C $repoDir add -- research/evidence
     if ($LASTEXITCODE -ne 0) { throw 'Could not stage local research evidence' }
+    git -C $repoDir add --renormalize -- research/evidence
+    if ($LASTEXITCODE -ne 0) { throw 'Could not preserve exact checksum-bound evidence bytes in Git' }
     git -C $repoDir diff --cached --quiet -- research/evidence
     if ($LASTEXITCODE -eq 1) {
         git -C $repoDir commit --only -m ('Checkpoint verified research generations ' + (Get-Date).ToUniversalTime().ToString('yyyy-MM-dd HH:mm') + ' UTC') -- research/evidence
