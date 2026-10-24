@@ -1,0 +1,140 @@
+{
+  "campaign_id": "computational-validation-20261024",
+  "scope": "computational only",
+  "frozen_at_utc": "2026-10-24T07:13:59.980194+00:00",
+  "source_revision": "f9eebd3c700f65d6463adf1af87259c8a48b2f0d",
+  "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:0736693e9499a14251223de1a7b7a8423781efb7c02305c8bd3f6dd993739e7d",
+  "project": "mahurat-research-20261022",
+  "bucket": "mahurat-research-20261022-results",
+  "region": "us-central1",
+  "original_run_id": "vertex-flash-full-20261024",
+  "protocol_file_sha256": "4c3d354b59d93442b4846562909e8f5eb059aca571e9d46371d9b0318ba1c8ca",
+  "runs": [
+    {
+      "run_id": "validation-rep-r38-20261024",
+      "job_name": "mahurat-v-rep-r38",
+      "kind": "replication",
+      "expected_trials": 2880,
+      "model": "gemini-3.8-flash",
+      "source_revision": "f9eebd3c700f65d6463adf1af87259c8a48b2f0d",
+      "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:0736693e9499a14251223de1a7b7a8423781efb7c02305c8bd3f6dd993739e7d",
+      "smoke_run_id": "check-validation-rep-r38-20261024",
+      "smoke_job_name": "mahurat-check-rep-r38"
+    },
+    {
+      "run_id": "validation-finqa-r38-20261024",
+      "job_name": "mahurat-v-finqa-r38",
+      "kind": "finqa",
+      "expected_trials": 200,
+      "model": "gemini-3.8-flash",
+      "source_revision": "f9eebd3c700f65d6463adf1af87259c8a48b2f0d",
+      "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:0736693e9499a14251223de1a7b7a8423781efb7c02305c8bd3f6dd993739e7d",
+      "smoke_run_id": "check-validation-finqa-r38-20261024",
+      "smoke_job_name": "mahurat-check-finqa-r38"
+    },
+    {
+      "run_id": "validation-rep-r35-20261024",
+      "job_name": "mahurat-v-rep-r35",
+      "kind": "replication",
+      "expected_trials": 2880,
+      "model": "gemini-3.5-flash",
+      "source_revision": "f9eebd3c700f65d6463adf1af87259c8a48b2f0d",
+      "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:0736693e9499a14251223de1a7b7a8423781efb7c02305c8bd3f6dd993739e7d",
+      "smoke_run_id": "check-validation-rep-r35-20261024",
+      "smoke_job_name": "mahurat-check-rep-r35"
+    },
+    {
+      "run_id": "validation-finqa-r35-20261024",
+      "job_name": "mahurat-v-finqa-r35",
+      "kind": "finqa",
+      "expected_trials": 200,
+      "model": "gemini-3.5-flash",
+      "source_revision": "f9eebd3c700f65d6463adf1af87259c8a48b2f0d",
+      "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:0736693e9499a14251223de1a7b7a8423781efb7c02305c8bd3f6dd993739e7d",
+      "smoke_run_id": "check-validation-finqa-r35-20261024",
+      "smoke_job_name": "mahurat-check-finqa-r35"
+    },
+    {
+      "run_id": "validation-rep-lite-20261024",
+      "job_name": "mahurat-v-rep-lite",
+      "kind": "replication",
+      "expected_trials": 2880,
+      "model": "gemini-3.5-flash-lite",
+      "source_revision": "f9eebd3c700f65d6463adf1af87259c8a48b2f0d",
+      "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:0736693e9499a14251223de1a7b7a8423781efb7c02305c8bd3f6dd993739e7d",
+      "smoke_run_id": "check-validation-rep-lite-20261024",
+      "smoke_job_name": "mahurat-check-rep-lite"
+    },
+    {
+      "run_id": "validation-finqa-lite-20261024",
+      "job_name": "mahurat-v-finqa-lite",
+      "kind": "finqa",
+      "expected_trials": 200,
+      "model": "gemini-3.5-flash-lite",
+      "source_revision": "f9eebd3c700f65d6463adf1af87259c8a48b2f0d",
+      "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:0736693e9499a14251223de1a7b7a8423781efb7c02305c8bd3f6dd993739e7d",
+      "smoke_run_id": "check-validation-finqa-lite-20261024",
+      "smoke_job_name": "mahurat-check-finqa-lite"
+    },
+    {
+      "run_id": "validation-timing-20261024",
+      "job_name": "mahurat-v-timing",
+      "kind": "timing",
+      "expected_trials": 4608,
+      "model": "gemini-3.8-flash",
+      "source_revision": "f9eebd3c700f65d6463adf1af87259c8a48b2f0d",
+      "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:0736693e9499a14251223de1a7b7a8423781efb7c02305c8bd3f6dd993739e7d",
+      "smoke_run_id": "check-validation-timing-20261024",
+      "smoke_job_name": "mahurat-check-timing"
+    }
+  ],
+  "follow_up_planned_trials": 13848,
+  "cost_plans": [
+    {
+      "run_id": "validation-rep-r38-20261024",
+      "planned_trials": 2880,
+      "upper_bound_usd": 68.362416,
+      "allowance_usd": 90
+    },
+    {
+      "run_id": "validation-finqa-r38-20261024",
+      "planned_trials": 200,
+      "upper_bound_usd": 4.3063245,
+      "allowance_usd": 10
+    },
+    {
+      "run_id": "validation-rep-r35-20261024",
+      "planned_trials": 2880,
+      "upper_bound_usd": 149.995872,
+      "allowance_usd": 190
+    },
+    {
+      "run_id": "validation-finqa-r35-20261024",
+      "planned_trials": 200,
+      "upper_bound_usd": 9.534249,
+      "allowance_usd": 20
+    },
+    {
+      "run_id": "validation-rep-lite-20261024",
+      "planned_trials": 2880,
+      "upper_bound_usd": 36.1923264,
+      "allowance_usd": 50
+    },
+    {
+      "run_id": "validation-finqa-lite-20261024",
+      "planned_trials": 200,
+      "upper_bound_usd": 2.3369297999999996,
+      "allowance_usd": 10
+    },
+    {
+      "run_id": "validation-timing-20261024",
+      "planned_trials": 4608,
+      "upper_bound_usd": 91.765368,
+      "allowance_usd": 120
+    }
+  ],
+  "conservative_model_upper_bound_usd": 362.4934857,
+  "aggregate_run_allowances_usd": 490,
+  "cost_scope": "Maximum declared input/output attempts; excludes infrastructure/tax. Allowances are not expected actual spend.",
+  "writing_gate": "All original/follow-up trial rosters accounted for, scoring verified, descriptive analyses frozen before detailed manuscript writing."
+}
