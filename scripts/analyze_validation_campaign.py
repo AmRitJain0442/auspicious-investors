@@ -187,6 +187,8 @@ def get_frame(folder,expected):
             observed[item['trial']['trial_id']]=m
         items.append({'trial':compact(item['trial']),'condition':item['trial']['condition'],'metrics':m,'status':item['result']['status'],
                       'elapsed_seconds':item['result'].get('elapsed_seconds'),
+                      'error':item['result'].get('error'),'finish_reason':item['result'].get('finish_reason'),
+                      'sampling_seed':item['result'].get('sampling_seed'),
                       'rationale':item['result'].get('payload',{}).get('rationale') if item['result'].get('payload') else None})
     conditions={t['condition'] for t in roster}
     contrasts=[c for c,(a,b) in CONTRASTS.items() if a in conditions and b in conditions]
@@ -219,6 +221,11 @@ def result_row(dataset,split,contrast,metric,ps,**extras):
 
 def derive(frame,dataset,tables):
     f=frame;roster=f['roster']
+    for item in f['items']:
+        if item['metrics'] is None:
+            tables['failure_audit'].append({'dataset':dataset,**{k:item['trial'].get(k) for k in TASK},
+                'trial_id':item['trial']['trial_id'],'condition':item['condition'],'status':item['status'],
+                'error':item['error'],'finish_reason':item['finish_reason'],'sampling_seed':item['sampling_seed']})
     for split in sorted({t['split'] for t in roster}):
         for c,all_ps in f['pairs'].items():
             ps=[p for p in all_ps if p['a']['split']==split]
