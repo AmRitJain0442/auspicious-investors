@@ -20,4 +20,12 @@ research/paper/*.out
 research/paper/*.toc
 research/paper/*.fls
 research/paper/*.fdb_latexmk
+research/submission/*.aux
+research/submission/*.bbl
+research/submission/*.blg
+research/submission/*.log
+research/submission/*.out
+research/submission/*.toc
+research/submission/*.fls
+research/submission/*.fdb_latexmk
 [Rr][Ee][Ss][Ee][Aa][Rr][Cc][Hh]_[Rr][Ee][Vv][Ii][Ee][Ww].md

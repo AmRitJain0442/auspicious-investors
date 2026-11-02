@@ -2,9 +2,13 @@
 *.json text eol=lf
 *.md text eol=lf
 *.tex text eol=lf
+*.bib text eol=lf
+*.sty text eol=lf
+*.bst text eol=lf
 auspicious/*.py text eol=lf
 scripts/*.py text eol=lf
 scripts/*.ps1 text eol=lf
+tests/*.py text eol=lf
 research/reproducibility/requirements-analysis.txt text eol=lf
 research/protocols/*.json text eol=lf
 research/protocols/runs/*.json text eol=lf
@@ -27,6 +31,9 @@ research/tables/** -text whitespace=cr-at-eol
 research/figures/** -text whitespace=cr-at-eol
 research/validation/** -text whitespace=cr-at-eol
 research/paper/generated/** -text whitespace=cr-at-eol
+research/review-response/inputs/** -text whitespace=cr-at-eol
+research/review-response/evidence/** -text whitespace=cr-at-eol
+research/submission/generated/** -text whitespace=cr-at-eol
 research/logs/final-offline-tests.txt -text whitespace=cr-at-eol
 research/logs/repository-publication-tests.txt -text whitespace=cr-at-eol
 # Matplotlib's SVG path whitespace is generated, valid XML and hash-bound.
