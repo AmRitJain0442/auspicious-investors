@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "kind": "material_review_evidence_status",
+  "source_of_finance_review_claim": "Incoming publishability review refers to prior user confirmation. No attributable version-bound independent finance-review record was established in this repository verification.",
+  "current_record_status": "No independent approval is inferred from a confirmation or AI-assisted review.",
+  "materials": [
+    {
+      "file": "data/stimuli.json",
+      "sha256": "8c291556f7137d06d83532f4d36558309f36b45d8a4d659003f1a80c06cf6978",
+      "canonical_json_sha256": "fdd9e0935c9cbca159bb17ae7b04b890688fbf06626c13c3b23dc180d1cdd2a4",
+      "independent_finance_review": "unverified_without_attributable_version_bound_records",
+      "bilingual_review": "pending_or_not_applicable_for_English_only_materials",
+      "approval_claimed_by_this_manifest": false
+    },
+    {
+      "file": "data/transfer-stimuli.json",
+      "sha256": "b7a5e43ccf32e1cd3165af8f900c4e27826f7a8ce9756546783a69145ed2d1f4",
+      "canonical_json_sha256": "4706b955a7f2088ca0c5d1a4f2cce29311b64ba03fce31e9ff96722c73cdbdeb",
+      "independent_finance_review": "unverified_without_attributable_version_bound_records",
+      "bilingual_review": "pending_or_not_applicable_for_English_only_materials",
+      "approval_claimed_by_this_manifest": false
+    },
+    {
+      "file": "data/calendar-empty.json",
+      "sha256": "a6a47e1236023180a42278825211a2ec9f0ae0401b05c38d38846d110063a997",
+      "canonical_json_sha256": "c38401ed29280f933f1555842e20725d30a811e8f4776ba47beccaefb7554805",
+      "independent_finance_review": "unverified_without_attributable_version_bound_records",
+      "bilingual_review": "pending_or_not_applicable_for_English_only_materials",
+      "approval_claimed_by_this_manifest": false
+    }
+  ],
+  "languages_in_completed_campaign": [
+    "en",
+    "hi",
+    "ta",
+    "gu",
+    "bn"
+  ],
+  "bilingual_comparisons_scope": "Exploratory language-plus-wording contrasts until exact-version equivalence is independently reviewed.",
+  "change_policy": "Preserve collected prompt bytes. Corrections receive new hashes/trial identities and new collection; never relabel old responses.",
+  "prospective_validation": {
+    "status": "proposed_uncollected",
+    "blocked_for_collection_by": [
+      "fresh independently authored and attributable reviewed material bank",
+      "frozen evaluation roster and finite-bank analysis contract",
+      "independent model-family/provider configuration and cost/runtime budget",
+      "exact-version bilingual review before any translated extension"
+    ],
+    "human_authorship_or_approval_fabricated": false
+  }
+}
