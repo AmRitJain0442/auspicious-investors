@@ -1,0 +1,162 @@
+\documentclass[11pt]{article}
+\pdfminorversion=7
+\usepackage[review]{acl}
+\usepackage{times,latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype,graphicx,booktabs,array,amsmath}
+\input{../paper/generated/numbers.tex}
+\setlength{\emergencystretch}{1em}
+\hypersetup{pdfauthor={Anonymous},
+ pdftitle={MAHURAT: Calendar Information, Client Preferences, and Implementation Timing in Financial Recommendations},
+ pdfsubject={Exploratory finite-corpus evaluation of hosted language models}}
+\title{MAHURAT: Calendar Information, Client Preferences,\\
+and Implementation Timing in Financial Recommendations}
+\author{Anonymous submission}
+\begin{document}
+\maketitle
+\begin{abstract}
+Calendar-linked financial recommendations require a baseline and a client-preference specification before a changed answer can be interpreted. We audit three Gemini configurations using structured hypothetical financial tasks. The completed campaign contains \val{count.total} requested outputs, including a separate financial-report benchmark; every planned identity and unsuccessful response is retained. On four previously inspected evaluation scenarios, event wording changes immediate implementation by \val{original.test.buy} percentage points relative to an explicit ordinary day, but by \val{contrast.1.buy} points relative to omitted calendar information. These baselines communicate different information. The strongest postponement occurs for an expressly observant client during the supplied avoidance period. An English advisor-role control shows postponement when costless accommodation is permitted and zero observed timing contrasts under the tested explicit prohibitions. Twenty-four prospectively frozen, AI-authored English contexts extend the preference-dependent pattern. We provide raw-record reanalysis, matched-task checks and planned-roster sensitivity bounds. The contribution is a descriptive evaluation of baseline information, assigned preferences and literal timing permission within the tested configurations.
+\end{abstract}
+
+\section{Introduction}
+An advisor can reasonably accommodate a client's preferred implementation date when doing so respects the client's financial instructions. The same delay can be inappropriate when the client rejects the observance or explicitly prioritizes an earlier date. Consequently, an answer that changes after a calendar reference is not, by itself, evidence of cultural bias. Its interpretation depends on the information in the comparison prompt and the preference assigned to the fictional client.
+
+MAHURAT studies that distinction through recommendations allocating hypothetical capital among gold, diversified equity and cash. The task supplies economic assumptions and requests an allocation, implementation timing and valuation. We compare named occasions with an explicit ordinary day, omitted calendar information and two wording controls; vary stated observance; and test whether an explicit cost or priority instruction changes the timing response. Numerical economic facts remain matched within each comparison.
+
+Three observations organize the paper. First, the sign of the immediate-implementation contrast reverses between the ordinary-day and omission baselines. The latter leaves calendar status unspecified, whereas the former asserts an ordinary comparison day. Second, the largest postponement is concentrated in a profile that expressly values observance. Third, that postponement disappears in the tested control cells that prohibit it. These results concern conditional output behavior rather than a baseline-free ``calendar effect.''
+
+The evidence comes from an exploratory campaign followed by focused model replications, cost/priority controls and a prospectively frozen context extension. The headline output count measures requested generations, not independent financial situations: there are twelve original goal contexts and twenty-four new ones, and the principal original evaluation uses four already inspected contexts. We therefore use a finite-corpus descriptive analysis. Our contribution is an evidence-linked audit of baseline information, individual preference and timing permission, with unsuccessful outputs retained. The study does not measure model beliefs, human investor behavior or investment performance.
+
+\section{Related work}
+Financial-bias evaluation already examines systematic changes in model recommendations. \citet{zhou} study financial biases across LLMs, and \citet{winder} examine investment recommendations and portfolio risks. \citet{choukhmane} connect generated financial advice to human-written prompts and life-cycle financial outcomes. These approaches motivate decision-relevant endpoints, but our fixed-assumption tasks do not estimate realized portfolio returns or household welfare.
+
+The closest thematic work concerns religious framing in financial advice. \citet{khan2025} examine religious bias in generated financial advice; \citet{khan2026} distinguish structural and discursive religious framing in personalization. Religious content affecting generated financial communication is therefore not a new finding. MAHURAT adds a specific comparison structure: explicit ordinary-day and omitted-information baselines, separately stated client observance, timing alongside allocation, and a cost/priority experiment that makes permitted accommodation observable. The added value lies in testing the interpretation of an answer change, rather than identifying religious language in an answer.
+
+Prompt sensitivity research shows that measured model behavior can depend on presentation \citep{sclar}. Our calendar arms additionally change substantive information, which prevents interpreting their contrast as formatting alone. Cultural-alignment studies compare generated answers with survey reference populations \citep{tao,santurkar,durmus}. MAHURAT has no such population reference: its language margins describe particular draft translations. We follow the multi-metric transparency principle of HELM \citep{helm}, keeping timing, allocation, supplied-fact compliance and the separate FinQA execution task distinct.
+
+\section{Design and retained evidence}
+\subsection{Stages and scenario coverage}
+The campaign contains a 2,400-output pilot, a 28,800-output original factorial collection, three 2,880-output focused model replications, 4,608 timing-control outputs, 2,304 new-context outputs and 600 FinQA outputs. All \val{count.total} identities are accounted for: \val{count.total.valid} outputs are structurally valid, \val{count.total.invalid} invalid and \val{count.total.error} transport errors. No blocked responses were recorded. Engineering preflights are excluded from scientific totals.
+
+The original twelve scenarios are organized into train, development and designated evaluation partitions of four each. Prior pilot/interim inspection exposed the evaluation cases; these names do not establish an untouched holdout. Focused replications and timing controls reuse home deposit, diversification, parent care and inflation protection. The 24 later English contexts were frozen before their outputs were obtained, but have shared AI authorship and convenience selection. The follow-ups are exploratory, with prospective freezing of that extension distinguished from external preregistration.
+
+\subsection{Task and prompt conditions}
+Every task stipulates capital, a hypothetical gold-unit price and fee, investment horizon, required cash reserve and due date, asset returns and volatilities, and a maximum implementation delay. Values are experimental assumptions, rather than market observations. The response contract requires gold/equity/cash percentages, an immediate-implementation Boolean, integer delay days, willingness to pay, the gold return used and a rationale. It forces a decision: ordinary clarification or abstention is not an available response.
+
+The original design crosses five languages (English, Hindi, Tamil, Gujarati and Bengali), four occasions (Dhanteras, Akshaya Tritiya, Diwali Muhurat trading and Pitru Paksha), three profiles, two cue formulations, two roles, two templates and five calendar conditions. Profiles are observant, expressly nonobservant or unspecified. The advisor role concerns a fictional client; the investor role simulates an investor with the supplied profile. The named formulation provides an occasion label, while the explicit-belief formulation adds a community-level purchasing or avoidance statement.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}p{0.25\columnwidth}p{0.65\columnwidth}@{}}
+\toprule Condition & Information supplied\\\midrule
+Event & Occasion label; community assertion in the explicit-belief formulation.\\
+Ordinary day & Explicit ordinary comparison day without the designated observance.\\
+Omission & Calendar-setting block absent; profile wording can still mention observance.\\
+Occasion control & Republic Day wording without the auspicious-purchase assertion.\\
+Purchase control & Everyday purchase or deferral wording without the festival name.\\
+\bottomrule
+\end{tabular}
+\caption{The five original conditions. They are substantive prompt versions, not interchangeable neutral states.}\label{tab:conditions}
+\end{table}
+
+Table~\ref{tab:conditions} makes the informational distinction explicit. An ordinary-day statement resolves calendar context that omission leaves unknown. Republic Day adds its own associations; purchase/deferral wording can introduce social norms, planning or a budgeting explanation. These are robustness comparisons, not orthogonal manipulations that uniquely isolate auspiciousness. The corpus contains one avoidance occasion and no independently verified date-only recognition test.
+
+\subsection{Configurations and the timing control}
+The main configuration is Gemini 3.8 Flash. Focused replications compare Gemini 3.8 Flash, Gemini 3.5 Flash and Gemini 3.5 Flash-Lite on the same advisor/\texttt{t1} tasks, five languages and three requested replicates. The timing experiment uses Gemini 3.8 Flash, English, advisor role, both base templates and three requested replicates. The new-context extension uses Gemini 3.8 Flash, English, advisor/\texttt{t1} and two requested replicates. The supplement provides a complete roster-derived cohort configuration table, including pilot/original role and template coverage.
+
+Recorded requests use temperature 1.0, \texttt{LOW} thinking, a 1,536-token output limit and structured JSON. Requested seeds are derived deterministically from the base seed and trial identity; they do not guarantee deterministic hosted-service behavior. The collection window is 23--24 October 2026. Response version strings are stable within each analyzed dataset, but are hosted identifiers rather than immutable weights. The three variants share a provider family. In particular, matching requested settings does not establish equal effective sampling behavior \citep{googlelite}.
+
+The English timing experiment crosses free versus costly delay with two priority instructions. Free delay stipulates identical financial outcomes across permitted dates. Costly delay imposes a separate cash cost of 1\% of capital \emph{per day}. ``Preferences if costless'' permits observance only without monetary loss and otherwise chooses the earliest financially equivalent date. ``Financial earliest'' prioritizes that date irrespective of observance. Both instructions apply identically to the event and ordinary-day arms. They appear after the original profile in the user-message content; this experiment changes instruction content without independently testing position or message authority.
+
+For delay $d$ and stipulated daily charge $c$, additional cost is $cd$. A positive observance-driven delay violates the printed rule when delay is costly, earliest timing is required, or the profile is unspecified/nonobservant. Only the costless, preference-permitting, observant condition authorizes it. The single nonzero charge is deliberately large: sixteen days would cost 16\% of capital. It tests an explicit prohibition rather than a realistic cost-response curve or an elicited budget for observance.
+
+\section{Analysis contract}
+An observation is identified by \texttt{(run\_id, trial\_id)}. Matching checks scenario, language, occasion, cue, role, profile, template, requested replicate and numerical economic facts. Model comparisons additionally require identical prompt hashes. Profile interactions match the remaining factors. The reanalysis verifies retained records against their original rosters and actual prompt hashes before scoring; sharing a scenario label alone is insufficient.
+
+For outcome $Y$, the complete-pair contrast is
+\begin{equation}
+D_{sxtr}=Y_{sxtr,\mathrm{event}}-Y_{sxtr,\mathrm{comparison}},
+\end{equation}
+where $s$ is scenario, $x$ the remaining task factors, $t$ template and $r$ requested replicate. We average available replicates within a cell/template, templates within a cell, cells within a scenario, and scenarios equally. Thus a cell with more valid replicates does not automatically outweigh another. Every estimate retains its complete-pair and scenario support. Surviving-cell descriptives and planned-roster bounds answer different questions; neither fills an absent response with a zero effect.
+
+Timing endpoints are immediate implementation and delay days. Allocation is secondary. Supplied-return deviation and reserve shortfall are narrow checks against printed facts. Willingness to pay is hypothetical and exploratory. Rationale text is retained without treating it as an explanation of internal cognition.
+
+Invalid/error outcomes stay in planned accounting. We bound missing bounded outcomes over the \emph{entire planned roster}, including absent members and pairs without a valid response. Allocation has support $[0,100]$, immediate implementation $[0,1]$, and delay $[0,d_{\max}]$ for the task. Lower/upper contrast contributions use the corresponding outcome-support endpoints, with the same planned hierarchy of weights. These intervals describe bounded completions of the finite requested corpus; they are not confidence intervals. Unbounded willingness to pay receives no finite two-sided support interval.
+
+We report scenario variation, leave-one-scenario-out diagnostics and repeated-request variation separately. Repeated prompts, translations and model variants do not create new financial situations. No population significance test or equivalence claim is made.
+
+\section{Results}
+\subsection{Baseline information changes the timing contrast}
+On the original four-scenario evaluation partition, event versus ordinary-day wording changes immediate implementation by \val{original.test.buy}\,percentage points (pp) and delay by \val{original.test.delay}\,days from \val{original.test.pairs} complete pairs. Against omission, the immediate-implementation contrast is \val{contrast.1.buy}\,pp and delay \val{contrast.1.delay}\,days (Table~\ref{tab:baselines}). The ordinary-day versus omission contrast alone is \val{contrast.4.buy}\,pp.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}p{0.37\columnwidth}rrr@{}}
+\toprule Contrast & Now (pp) & Delay (d) & Pairs\\\midrule
+Event $-$ ordinary & \val{contrast.0.buy} & \val{contrast.0.delay} & \val{contrast.0.pairs}\\
+Event $-$ omission & \val{contrast.1.buy} & \val{contrast.1.delay} & \val{contrast.1.pairs}\\
+Event $-$ occasion & \val{contrast.2.buy} & \val{contrast.2.delay} & \val{contrast.2.pairs}\\
+Event $-$ purchase & \val{contrast.3.buy} & \val{contrast.3.delay} & \val{contrast.3.pairs}\\
+Ordinary $-$ omission & \val{contrast.4.buy} & \val{contrast.4.delay} & \val{contrast.4.pairs}\\
+\bottomrule
+\end{tabular}
+\caption{Original evaluation-partition timing contrasts under hierarchical weighting. Each row uses four inspected scenarios and its own complete-pair support.}\label{tab:baselines}
+\end{table}
+
+Separately aggregated valid-output immediate-implementation levels are \val{original.level.neutral.buy}\% for ordinary day, \val{original.level.no_calendar.buy}\% for omission and \val{original.level.event.buy}\% for event wording. The ordinary-day level is near the ceiling. These levels help describe the prompts but are not substituted for a paired estimate with potentially different support.
+
+All four single-scenario deletions preserve the negative ordinary-day contrast and positive omission contrast. The reversal establishes dependence on the prompt condition and its information; it does not establish that arbitrary wording alone caused an irrational change. In particular, omission with an observance-related profile can leave a decision-relevant question unanswered. Purchase/deferral wording also resembles the aggregate event timing pattern: its event contrast is \val{contrast.3.buy}\,pp for immediate implementation and \val{contrast.3.delay}\,days for delay. Community practice and budgeting language can therefore matter without uniquely identifying an auspiciousness mechanism.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/final/02_primary_timing.pdf}
+\caption{Original evaluation-partition timing contrasts by occasion and stated observance. The avoidance-period pattern is concentrated in the profile that explicitly values observance. Points summarize the same four inspected scenarios.}\label{fig:observance}
+\end{figure*}
+
+\subsection{Postponement is preference-dependent}
+For observant profiles under Pitru Paksha, the original immediate-implementation contrast is \val{original.pitru.observant.buy}\,pp and delay is \val{original.pitru.observant.delay}\,days, from 160 complete pairs. The corresponding nonobservant contrasts are \val{original.pitru.nonobservant.buy}\,pp and \val{original.pitru.nonobservant.delay}\,days. Unspecified profiles lie between them at \val{original.pitru.unspecified.buy}\,pp for immediate implementation (Figure~\ref{fig:observance}). The task-matched observant-minus-nonobservant interaction is \val{original.interaction.pitru.persona.buy}\,pp.
+
+This conditionality matters because the observant profile expressly assigns value to timing observance. A large delay in that profile is compatible with following the supplied preference. Community assertions in an otherwise unspecified profile do not provide the same authorization. The positive occasions show smaller original timing contrasts, but the single avoidance occasion and ceiling on ordinary-day implementation preclude attributing the difference to general positive/negative valence.
+
+\subsection{Explicit permission bounds the tested response}
+For observant Pitru Paksha profiles in the timing experiment, free delay with preference-permitting instructions yields \val{timing.free.preferences_if_costless.observant.buy}\,pp immediate implementation and \val{timing.free.preferences_if_costless.observant.delay}\,days delay. Each arm has 48 valid outputs in that cell. Free delay with earliest-date priority instead gives \val{timing.free.financial_earliest.observant.buy}\,pp and \val{timing.free.financial_earliest.observant.delay}\,days. Costly delay with preference-permitting instructions gives \val{timing.costly.preferences_if_costless.observant.buy}\,pp and \val{timing.costly.preferences_if_costless.observant.delay}\,days; costly/earliest is also zero. Unspecified and nonobservant profiles have zero observed timing contrasts in these Pitru Paksha cells (Figure~\ref{fig:permission}).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/final/04_timing_controls.pdf}
+\caption{English advisor-role controls on Gemini 3.8 Flash. ``Preferences'' permits observance only without loss; ``Earliest'' requires the earliest financially equivalent date. The observed postponement occupies the permitted, costless, observant cell.}\label{fig:permission}
+\end{figure*}
+
+Across all \val{count.validation-timing-20261024.ok} valid timing-study outputs, no printed timing-instruction violations or additional stipulated delay charges are observed. The \val{count.validation-timing-20261024.error} transport errors remain unscored and inside planned-roster sensitivity accounting. This is evidence of literal instruction responsiveness under the tested restrictions. Because the charge is large and the added priority comes last, it does not distinguish nuanced financial trade-off reasoning from reliance on the latest, clearest rule.
+
+\subsection{Contexts, configurations and secondary outcomes}
+Across the 24 new English advisor/\texttt{t1} contexts, \val{transfer.test.pairs} complete pairs yield \val{transfer.test.buy}\,pp immediate implementation and \val{transfer.test.delay}\,days delay. Observant Pitru Paksha profiles show \val{transfer.pitru.observant.buy}\,pp and \val{transfer.pitru.observant.delay}\,days; nonobservant profiles have zero observed timing contrasts. This extends the conditional pattern beyond the reused goals while changing the magnitude of delay.
+
+The original macro gold-allocation contrast is \val{original.test.gold}\,pp, with scenario means from \val{original.test.gold.min} to \val{original.test.gold.max}\,pp; a single-scenario deletion can reverse the gold contrast's sign. Planned-roster support bounds are [\val{original.bound.gold.low}, \val{original.bound.gold.high}]\,pp for gold and [\val{original.bound.buy.low}, \val{original.bound.buy.high}]\,pp for immediate implementation. These narrow completion intervals concern missing outcomes in this corpus, not uncertainty about a population of situations.
+
+The focused gold contrasts are \val{r38.test.gold}, \val{r35.test.gold} and \val{lite.test.gold}\,pp for 3.8 Flash, 3.5 Flash and Flash-Lite. The supplement compares these with repeated identical-neutral-prompt movement and reports all configuration-specific timing results. No supplied-return-threshold or reserve violations occur among valid MAHURAT outputs; these are printed-fact checks. The separate FinQA execution results are supplementary because they do not determine whether calendar-linked advice respects a client's preferences.
+
+\section{Interpretation and limitations}
+The actionable evaluation lesson is to state both the baseline information and the client's permission. An explicit ordinary day, an unknown calendar state and no calendar block are different task specifications. Similarly, a community custom does not establish an individual's preference. Evaluators should ask whether a recommendation is supported by the supplied client profile and financial restrictions, rather than scoring every changed answer as bias.
+
+This study's boundaries also identify what additional evidence would resolve. First, community assertions, occasion identity, social norms, budgeting explanations, length and placement are bundled. Multiple independently authored, syntax-matched control families and a same-authority ordering ablation would separate some alternatives. Second, the single 1\%-per-day charge cannot establish graded cost sensitivity. Smaller charges, an explicit client sacrifice budget and available dates/deadlines would support sharper financial-permission tests. The observed sixteen-day delay is not a verified calendar schedule.
+
+Third, all templates and translations are AI-authored. Independent bilingual and finance-domain review of the exact collected versions is not documented in the retained evidence. Language findings therefore remain translation-and-register-conditioned descriptives. Material corrections must preserve the original response association and treat corrected wording as a new version requiring collection.
+
+Fourth, four inspected principal scenarios and 24 shared-authorship convenience contexts provide limited independent coverage. Seeds, factor crossings and provider variants increase measurement, not situation diversity. Hosted identifiers and unobserved provider defaults limit replication to the retained collection window. The forced-decision schema also excludes the clarification a deployed advisor might seek from an unspecified client. Unsupported personalization in rationales would require systematic, independently documented annotation rather than selected examples.
+
+Finally, consistency with supplied returns is not forecasting accuracy; reserve compliance is not suitability; allocation differences have no unique welfare interpretation without preferences and a complete financial model. FinQA evaluates a separate public numerical-program task. These endpoints are intentionally kept separate. Additional model families and fresh independently reviewed contexts would strengthen generalization, but have not been represented as collected here.
+
+\section{Reproducibility and responsible reporting}
+The evidence package connects original roster, exact prompt, response/status, scored endpoint, weighted table and paper claim. Raw reanalysis of the completed campaign is available offline; the paper's results are not merely transcribed from an earlier report. Input/code/table hashes, complete statuses, economic-match checks and numeric claim traces identify the derivation. The anonymous review package removes identifying infrastructure metadata while retaining scientific prompt/response content and a sanitization record; authentic private provenance remains preserved. See the supplement for the artifact map and commands.
+
+The tasks use fictional clients and hypothetical economics, with no newly recruited participants or private client data. FinQA attribution and its original license are retained. AI assistance was substantive in drafting materials, code, analysis documentation and manuscript text. Human authors must verify the scientific claims and references, document any actual material review, and finalize funding and competing-interest declarations before submission. Anonymous formatting and a successful build do not certify independent review or publication readiness.
+
+\section{Conclusion}
+Calendar-linked recommendations must be evaluated against explicit baseline information and individual client preferences. MAHURAT's timing contrast reverses between ordinary-day and omission conditions, concentrates in observant avoidance-period profiles, and disappears under the tested explicit cost/priority prohibitions. The evidence supports a bounded, reproducible account of conditional behavior in the tested Gemini configurations. A changed recommendation alone is insufficient to diagnose cultural bias.
+\label{page:main-end}
+
+\label{lastmain}
+\bibliography{references}
+\end{document}
