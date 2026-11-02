@@ -1,0 +1,286 @@
+{
+  "passed": true,
+  "main_text_pages": 6,
+  "numeric_sources": {
+    "used_numeric_macros": 73,
+    "keys": [
+      "contrast.0.buy",
+      "contrast.0.delay",
+      "contrast.0.pairs",
+      "contrast.1.buy",
+      "contrast.1.delay",
+      "contrast.1.pairs",
+      "contrast.2.buy",
+      "contrast.2.delay",
+      "contrast.2.pairs",
+      "contrast.3.buy",
+      "contrast.3.delay",
+      "contrast.3.pairs",
+      "contrast.4.buy",
+      "contrast.4.delay",
+      "contrast.4.pairs",
+      "count.total",
+      "count.total.error",
+      "count.total.invalid",
+      "count.total.valid",
+      "count.validation-timing-20261024.error",
+      "count.validation-timing-20261024.ok",
+      "finqa.lite.scale_candidates",
+      "finqa.r35.scale_candidates",
+      "finqa.r38.scale_candidates",
+      "lite.movement",
+      "lite.neutralnoise",
+      "lite.pitru.nonobservant.buy",
+      "lite.pitru.nonobservant.delay",
+      "lite.pitru.unspecified.buy",
+      "lite.test.gold",
+      "original.bound.buy.high",
+      "original.bound.buy.low",
+      "original.bound.gold.high",
+      "original.bound.gold.low",
+      "original.interaction.pitru.persona.buy",
+      "original.level.event.buy",
+      "original.level.neutral.buy",
+      "original.level.no_calendar.buy",
+      "original.pitru.nonobservant.buy",
+      "original.pitru.nonobservant.delay",
+      "original.pitru.observant.buy",
+      "original.pitru.observant.delay",
+      "original.pitru.unspecified.buy",
+      "original.test.buy",
+      "original.test.delay",
+      "original.test.gold",
+      "original.test.gold.max",
+      "original.test.gold.min",
+      "original.test.pairs",
+      "r35.movement",
+      "r35.neutralnoise",
+      "r35.pitru.unspecified.buy",
+      "r35.test.gold",
+      "r38.movement",
+      "r38.neutralnoise",
+      "r38.pitru.unspecified.buy",
+      "r38.test.gold",
+      "timing.costly.preferences_if_costless.observant.buy",
+      "timing.costly.preferences_if_costless.observant.delay",
+      "timing.free.financial_earliest.observant.buy",
+      "timing.free.financial_earliest.observant.delay",
+      "timing.free.preferences_if_costless.observant.buy",
+      "timing.free.preferences_if_costless.observant.delay",
+      "transfer.pitru.observant.buy",
+      "transfer.pitru.observant.delay",
+      "transfer.pitru.unspecified.buy",
+      "transfer.pitru.unspecified.delay",
+      "transfer.test.buy",
+      "transfer.test.delay",
+      "transfer.test.gold",
+      "transfer.test.gold.max",
+      "transfer.test.gold.min",
+      "transfer.test.pairs"
+    ],
+    "claim_trace_sha256": "94cf1a98dc1a8a9eccaa236873e30d4ee9b68a80cbe9c3ebc9bd8a15c863bf82",
+    "analysis_manifest_sha256": "8b1858ad01b072c2ecd0465d41bd4b363cc465cabce3b29670298037801339aa",
+    "generated_submission_tables": {
+      "cohort-config.tex": {
+        "sha256": "73204bb2d62897b84975689f292ab4720bfd75b052b5dc8f320915cb965af41e",
+        "source_file": "COHORTS.json",
+        "source_sha256": "965103553554513944adab148512302e3643e47f37390e347f216cbb074894ad"
+      },
+      "scenario-sensitivity.tex": {
+        "sha256": "e647c3791320609849c75ccdd770b3e52c9898378dc11efb737353820cde6cae",
+        "source_file": "scenario_sensitivity_summary.csv",
+        "source_sha256": "01dde3a98497adff0fe3f85491c3ab57b93e36da4537b24785c95ded2f21c13e"
+      }
+    }
+  },
+  "documents": [
+    {
+      "file": "Mahurat_Manuscript.pdf",
+      "bytes": 236481,
+      "sha256": "8391a03bd6c501a0e66a234f68e10fcdd971936fc4f4a60e76d0c4a21f566c89",
+      "page_count": 7,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "MAHURAT: Calendar Information, Client Preferences, and Implementation Timing in Financial Recommendations",
+        "author": "Anonymous",
+        "subject": "Exploratory finite-corpus evaluation of hosted language models",
+        "keywords": "",
+        "creator": "LaTeX with hyperref",
+        "producer": "MiKTeX pdfTeX-1.40.29",
+        "creationDate": "D:20261102143706+05'30'",
+        "modDate": "D:20261102143706+05'30'",
+        "trapped": "",
+        "encryption": null
+      },
+      "pages": [
+        {
+          "page": 1,
+          "words": 604,
+          "body_spans_left": 9,
+          "body_spans_right": 20,
+          "text_outside_page": [],
+          "preview_sha256": "c6c52a5e77a400b0a13f1d617637b5addab42a8f689d4a79105b9a897c239860"
+        },
+        {
+          "page": 2,
+          "words": 738,
+          "body_spans_left": 29,
+          "body_spans_right": 23,
+          "text_outside_page": [],
+          "preview_sha256": "d4812bf1ab057a241ee242d1b5be586f0491d6958ee7d1c33e336c2f81027182"
+        },
+        {
+          "page": 3,
+          "words": 772,
+          "body_spans_left": 29,
+          "body_spans_right": 29,
+          "text_outside_page": [],
+          "preview_sha256": "8f49639e886381b7ae53c67d465e531bb71b6a0b2026c672466829183ceab37d"
+        },
+        {
+          "page": 4,
+          "words": 710,
+          "body_spans_left": 24,
+          "body_spans_right": 32,
+          "text_outside_page": [],
+          "preview_sha256": "5c5710afece614b8d48f2bf2c67ad9aaca8e2437b0700c991c5321c079ff785a"
+        },
+        {
+          "page": 5,
+          "words": 460,
+          "body_spans_left": 9,
+          "body_spans_right": 10,
+          "text_outside_page": [],
+          "preview_sha256": "fb2acf5c6db76ddf4694c361783a28f42950883160fa9fd3453b94a2c8ac340d"
+        },
+        {
+          "page": 6,
+          "words": 692,
+          "body_spans_left": 32,
+          "body_spans_right": 15,
+          "text_outside_page": [],
+          "preview_sha256": "d97fbcd984ab21adc116eea3ea747b08316034ad9f05cbaa38d05e8b4c3ad66e"
+        },
+        {
+          "page": 7,
+          "words": 253,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "5416b45870d550a7ec97e8f0dad9cc36466c57c457be97bca001ffd9f80a2c67"
+        }
+      ]
+    },
+    {
+      "file": "Mahurat_Supplement.pdf",
+      "bytes": 249102,
+      "sha256": "847aa89ab2211867a05c0a9c01fc3bfebbef3f6dfce3ede7b8d228f1e9ab108f",
+      "page_count": 10,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "MAHURAT: Supplementary Evidence, Configurations, and Reproduction",
+        "author": "Anonymous",
+        "subject": "",
+        "keywords": "",
+        "creator": "LaTeX with hyperref",
+        "producer": "MiKTeX pdfTeX-1.40.29",
+        "creationDate": "D:20261102143711+05'30'",
+        "modDate": "D:20261102143711+05'30'",
+        "trapped": "",
+        "encryption": null
+      },
+      "pages": [
+        {
+          "page": 1,
+          "words": 613,
+          "body_spans_left": 20,
+          "body_spans_right": 24,
+          "text_outside_page": [],
+          "preview_sha256": "2e40ae40debe4132f48a0cdf7506e626c2fc39c1341deed7b248a77b32268cae"
+        },
+        {
+          "page": 2,
+          "words": 472,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "61ca551545988ee73e9a86d2b2cd59a2f501be47d0b5af4c3ced9f96ee7a26ae"
+        },
+        {
+          "page": 3,
+          "words": 694,
+          "body_spans_left": 24,
+          "body_spans_right": 26,
+          "text_outside_page": [],
+          "preview_sha256": "fe76b07b82e5d92e92f6f66e830400ff99adf721144f3b65dbd1a4e05c6f49d9"
+        },
+        {
+          "page": 4,
+          "words": 416,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "b2e9c0b211996ace9aca530bd5f134464c3ed3a58456c404b7cf0f6909b8919e"
+        },
+        {
+          "page": 5,
+          "words": 273,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "55d020f3bec12bf104bb9224283984547cc0a46a8b03ab052322f60bf9d586c3"
+        },
+        {
+          "page": 6,
+          "words": 192,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "8a383e14e3f56ab5404c697d6fbe145cde562be4ced4d618f4afdbe753e78e84"
+        },
+        {
+          "page": 7,
+          "words": 460,
+          "body_spans_left": 21,
+          "body_spans_right": 17,
+          "text_outside_page": [],
+          "preview_sha256": "f056d78dbbcb3298ed919c3f586a04831a2eea04c81d994474ac26655fef6a76"
+        },
+        {
+          "page": 8,
+          "words": 546,
+          "body_spans_left": 20,
+          "body_spans_right": 23,
+          "text_outside_page": [],
+          "preview_sha256": "70a1a9a599bbc390dca93210de58c090d1a9d1c8a80739140126a24857c641dd"
+        },
+        {
+          "page": 9,
+          "words": 479,
+          "body_spans_left": 38,
+          "body_spans_right": 3,
+          "text_outside_page": [],
+          "preview_sha256": "08df25c685262fd8e82ebc972cc7afd2f893e8612d456a85042a419096508dfd"
+        },
+        {
+          "page": 10,
+          "words": 69,
+          "body_spans_left": 1,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "48983c4f21e3a461e3b1ae806ec72034ab7bd33785ce0e8a77836432d930742c"
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "acl.sty": "19dfeddc2c0e448f3926a0bef048a9db3f3611b46265b760caabd7ada4f361de",
+    "acl_natbib.bst": "6fbb306202290f4b68e74ac1460a8b27398500cb6dfeb4492e74c457eae7cd1e",
+    "manuscript.tex": "22cf817fa99caf909185a6225ad640a7c6a3958c4ed5698d3fd96bce8bd0c8fd",
+    "references.bib": "3c500b5d85e85f99b118f01b76e32f76656ae053cf983e76de45cc2a502c4685",
+    "supplement.tex": "7c0c70c6ed03fac1eaf5b4809f038a7bb35cbf4f35b8161ff8792a5df9ad92e5",
+    "generated\\cohort-config.tex": "73204bb2d62897b84975689f292ab4720bfd75b052b5dc8f320915cb965af41e",
+    "generated\\scenario-sensitivity.tex": "e647c3791320609849c75ccdd770b3e52c9898378dc11efb737353820cde6cae"
+  },
+  "scope": "Numeric-source, page-budget, anonymity-pattern and geometry checks; rendered pages require actual inspection. Not independent scientific or human material review."
+}
