@@ -9,25 +9,29 @@ paper is anonymous; raw infrastructure provenance retains its original metadata.
 
 The upstream repository is
 [`SudoPanda2610/auspicious-investors`](https://github.com/SudoPanda2610/auspicious-investors).
-The completed work is on `research/validation-and-paper`, with focused commits
-preserving the entire study history. Earlier upstream URLs under
+The completed campaign is merged into `main`; the new publishability alignment
+is on `research/publishability-alignment`, with focused commits preserving the
+entire study history. Earlier upstream URLs under
 `pipinstallarnavs` redirect to this repository.
 
 ```sh
-git clone --branch research/validation-and-paper \
+git clone --branch research/publishability-alignment \
   https://github.com/SudoPanda2610/auspicious-investors.git
 cd auspicious-investors
 ```
 
 Collection is **complete**: all **47,352** planned scientific observations are
 accounted for, including unsuccessful outputs. Reading the findings and rebuilding
-from retained data requires no new API calls. The current edition has a
-**15-page two-column paper**, a **three-page quality assessment**, and a
-**16-page figure collection**. Presentation changes do not change the evidence.
+from retained data requires no new API calls. The review-aligned edition has an
+**ACL-format main paper within the eight-page content budget**, a separate
+supplement, and an anonymous raw-data reproduction package. The original
+**15-page two-column report**, **three-page quality assessment**, and **16-page
+figure collection** remain preserved. A new raw-record rerun reproduced all
+27 frozen CSV tables byte-for-byte; no scientific observations were replaced.
 
 Read these in order:
 
-1. [Paper PDF](research/paper/Mahurat_Paper.pdf) and [LaTeX source](research/paper/paper.tex): study, findings, conclusion, limitations, references and all figures.
+1. [Review-aligned main paper](research/submission/Mahurat_Manuscript.pdf), [supplement](research/submission/Mahurat_Supplement.pdf) and [submission guide](research/submission/README.md): focused findings, cohort configurations, limitations and offline review package. The [15-page report](research/paper/Mahurat_Paper.pdf) retains the full original presentation.
 2. [Final tables](research/tables/final/) and [analysis manifest](research/tables/final/ANALYSIS_MANIFEST.json): exact estimates, denominator/support information and source hashes.
 3. [Campaign roster](research/campaign.json), [frozen protocols](research/protocols/) and [retained evidence](research/evidence/): what was planned, requested and observed.
 4. [Quality report](research/paper/Research_Quality_Report.md): evidence-based strengths, limitations and explicit subjective rubric.
@@ -71,9 +75,17 @@ research/
   logs/                           Retained test/preflight/deployment logs
   reproducibility/                Rebuild instructions, dependencies and design record
   publication/                    Complete workspace archive index and publication records
+  submission/                     ACL-format main/supplement, template, build/package receipts
+  review-response/                Supplied review, response, new verification and proposed research
+  review-response/evidence/       Raw replay proof, cohort settings, scored/weighted traces, LOSO
 ```
 
 ### Current paper and supporting outputs
+
+The following large presentation artifacts are the preserved October 24 report.
+For the November 2 review-aligned paper and anonymous evidence bundle, use
+[research/submission/README.md](research/submission/README.md). The two editions
+use the same completed scientific observations and frozen result tables.
 
 | Output | Location |
 |---|---|
@@ -446,6 +458,45 @@ Keep these distinctions:
 - The manuscript remains anonymous for author review. Repository contribution does not add author identities or declare an external journal submission.
 - A presentation or documentation update creates no new observations, independent review, population inference or change in the quality score.
 - New scientific collection needs its own plan, source/image provenance, run IDs and denominators; it must not alter this completed campaign.
+
+### Publishability review alignment (2 November 2026)
+
+[RESPONSE.md](research/review-response/RESPONSE.md) maps the supplied review to
+specific changes and remaining empirical work. The supplied alternate 16-page
+PDF and review are preserved byte-for-byte under
+[review-response/inputs/](research/review-response/inputs/); they are historical
+inputs, not the revised submission PDF. The review's aggregate-only evidence
+concern applied to that separate source package. The repository's completed raw
+campaign is now replayed and exposed through
+[REANALYSIS_VERIFICATION.json](research/review-response/evidence/REANALYSIS_VERIFICATION.json).
+
+The new evidence directory contains one scored row for each of 47,352 planned
+observations, 38,936 complete weighted-pair traces, every cohort's exact settings,
+planned/observed support, request repeatability and scenario-deletion diagnostics.
+All 27 final CSVs are byte-identical to the frozen results. Timing's baseline
+reversal survives every original scenario deletion; the small gold-allocation
+mean can change sign. Deletion ranges are descriptive sensitivity, not confidence
+intervals. The original corpus still has only four inspected principal contexts.
+
+The new paper emphasizes timing and assigned preferences. It distinguishes
+ordinary-day information from omission, identifies advisor role in timing controls
+and advisor/t1/two repeats in the transfer cohort, and moves FinQA detail into the
+supplement. It states the 1%-per-day cost, order confounding, forced-decision schema,
+unreviewed translations and same-provider coverage. The
+[prospective validation plan](research/review-response/PROSPECTIVE_VALIDATION.md)
+is explicitly uncollected. No independent review, new model family or ordering
+experiment is fabricated.
+
+`python -B scripts/verify_publishability_evidence.py --rerun` uses POSIX Python
+and writes isolated reanalysis outputs; it does not replace frozen tables.
+`python -B scripts/build_submission.py` builds the official ACL review main and
+supplement, checks numeric sources and page budget, and renders previews.
+[BUILD_VALIDATION.json](research/submission/BUILD_VALIDATION.json) and the
+separate visual review bind the actual new PDFs. The anonymous package transforms
+infrastructure identifiers and rebuilds derivative provenance hashes; the exact
+scientific prompts, responses and unsuccessful statuses are retained. Its own
+raw replay must reproduce all 27 CSVs before distribution. Authentic identifying
+collector provenance remains in the original repository and historical release.
 
 ## 10. Original workstation and archive paths
 
