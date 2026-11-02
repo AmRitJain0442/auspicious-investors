@@ -26,6 +26,7 @@ anonymous offline evidence package, build checks and remaining research work.
 | Completed-data report, 15 pages, preserved | [Mahurat_Paper.pdf](research/paper/Mahurat_Paper.pdf) and [LaTeX source](research/paper/paper.tex) |
 | Raw-data replay, cohort settings and scenario sensitivity | [Reanalysis evidence](research/review-response/evidence/) |
 | Anonymous complete-data ZIP and revision receipts | [Private author release](https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-review-alignment-20261102) and [submission guide](research/submission/README.md) |
+| Complete coauthor review ZIP | [Contents, build and verification](research/submission/COAUTHOR_REVIEW.md) |
 | All sixteen figures with captions | [Research_Figures.pdf](research/figures/final/Research_Figures.pdf) |
 | Twelve statistical graphs, PDF/SVG/PNG | [research/figures/final/](research/figures/final/) |
 | Graphical abstract and three diagrams | [research/figures/diagrams/](research/figures/diagrams/) |
