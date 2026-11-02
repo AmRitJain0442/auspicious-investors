@@ -9,13 +9,15 @@ paper is anonymous; raw infrastructure provenance retains its original metadata.
 
 The upstream repository is
 [`SudoPanda2610/auspicious-investors`](https://github.com/SudoPanda2610/auspicious-investors).
-The completed campaign is merged into `main`; the new publishability alignment
-is on `research/publishability-alignment`, with focused commits preserving the
-entire study history. Earlier upstream URLs under
+Use `main` for the completed campaign and publishability revision. The focused
+research commits and their branches preserve the entire study history;
+[PR #5](https://github.com/SudoPanda2610/auspicious-investors/pull/5) records the
+publishability integration. Read the [final handoff](research/review-response/FINAL_HANDOFF.md).
+Earlier upstream URLs under
 `pipinstallarnavs` redirect to this repository.
 
 ```sh
-git clone --branch research/publishability-alignment \
+git clone --branch main \
   https://github.com/SudoPanda2610/auspicious-investors.git
 cd auspicious-investors
 ```

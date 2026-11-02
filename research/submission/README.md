@@ -3,6 +3,8 @@
 This is the revision responding to the supplied publishability review, not a new
 empirical campaign. Read [the point-by-point response](../review-response/RESPONSE.md)
 and [completed-data verification](../review-response/evidence/README.md).
+Use `main` for current work; the [final handoff](../review-response/FINAL_HANDOFF.md)
+links the integration record and immutable release.
 
 | Artifact | Location and purpose |
 |---|---|

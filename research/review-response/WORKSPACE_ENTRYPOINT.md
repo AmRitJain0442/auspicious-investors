@@ -1,7 +1,7 @@
 # MAHURAT workspace entrypoint
 
 The current research repository is **`auspicious-research/`**, on branch
-`research/publishability-alignment`.
+`main`.
 
 Start with the [new-agent repository guide](auspicious-research/GUIDE.md). It
 maps the result files, raw data, source code, paper, reproduction commands,

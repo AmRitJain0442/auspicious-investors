@@ -64,11 +64,13 @@ have the limitations detailed in the [guide](GUIDE.md) and paper. Structured
 validity is not benchmark accuracy. The four reused scenarios were already
 inspected; the new contexts share AI authorship and lack independent review.
 
-The research is published on the `research/validation-and-paper` branch of
+The current research is maintained on `main` in
 `SudoPanda2610/auspicious-investors`; focused commits preserve the collection,
 analysis, validation, presentation, and documentation history. Oversized
 historical artifacts are included as checksummed release assets, with every
-workspace file location recorded in the archive index.
+workspace file location recorded in the archive index. Read the
+[final handoff](research/review-response/FINAL_HANDOFF.md) for the completed
+revision, fixed release and remaining empirical work.
 
 ## Reusable framework and CLI
 
