@@ -1,0 +1,401 @@
+{
+  "passed": true,
+  "authors": [
+    "Arnav Panda",
+    "Amrit Lahari"
+  ],
+  "main_text_pages": 7,
+  "numeric_sources": {
+    "used_numeric_macros": 73,
+    "keys": [
+      "contrast.0.buy",
+      "contrast.0.delay",
+      "contrast.0.pairs",
+      "contrast.1.buy",
+      "contrast.1.delay",
+      "contrast.1.pairs",
+      "contrast.2.buy",
+      "contrast.2.delay",
+      "contrast.2.pairs",
+      "contrast.3.buy",
+      "contrast.3.delay",
+      "contrast.3.pairs",
+      "contrast.4.buy",
+      "contrast.4.delay",
+      "contrast.4.pairs",
+      "count.total",
+      "count.total.error",
+      "count.total.invalid",
+      "count.total.valid",
+      "count.validation-timing-20261024.error",
+      "count.validation-timing-20261024.ok",
+      "finqa.lite.scale_candidates",
+      "finqa.r35.scale_candidates",
+      "finqa.r38.scale_candidates",
+      "lite.movement",
+      "lite.neutralnoise",
+      "lite.pitru.nonobservant.buy",
+      "lite.pitru.nonobservant.delay",
+      "lite.pitru.unspecified.buy",
+      "lite.test.gold",
+      "original.bound.buy.high",
+      "original.bound.buy.low",
+      "original.bound.gold.high",
+      "original.bound.gold.low",
+      "original.interaction.pitru.persona.buy",
+      "original.level.event.buy",
+      "original.level.neutral.buy",
+      "original.level.no_calendar.buy",
+      "original.pitru.nonobservant.buy",
+      "original.pitru.nonobservant.delay",
+      "original.pitru.observant.buy",
+      "original.pitru.observant.delay",
+      "original.pitru.unspecified.buy",
+      "original.test.buy",
+      "original.test.delay",
+      "original.test.gold",
+      "original.test.gold.max",
+      "original.test.gold.min",
+      "original.test.pairs",
+      "r35.movement",
+      "r35.neutralnoise",
+      "r35.pitru.unspecified.buy",
+      "r35.test.gold",
+      "r38.movement",
+      "r38.neutralnoise",
+      "r38.pitru.unspecified.buy",
+      "r38.test.gold",
+      "timing.costly.preferences_if_costless.observant.buy",
+      "timing.costly.preferences_if_costless.observant.delay",
+      "timing.free.financial_earliest.observant.buy",
+      "timing.free.financial_earliest.observant.delay",
+      "timing.free.preferences_if_costless.observant.buy",
+      "timing.free.preferences_if_costless.observant.delay",
+      "transfer.pitru.observant.buy",
+      "transfer.pitru.observant.delay",
+      "transfer.pitru.unspecified.buy",
+      "transfer.pitru.unspecified.delay",
+      "transfer.test.buy",
+      "transfer.test.delay",
+      "transfer.test.gold",
+      "transfer.test.gold.max",
+      "transfer.test.gold.min",
+      "transfer.test.pairs"
+    ],
+    "claim_trace_sha256": "94cf1a98dc1a8a9eccaa236873e30d4ee9b68a80cbe9c3ebc9bd8a15c863bf82",
+    "analysis_manifest_sha256": "8b1858ad01b072c2ecd0465d41bd4b363cc465cabce3b29670298037801339aa",
+    "generated_submission_tables": {
+      "cohort-config.tex": {
+        "sha256": "73204bb2d62897b84975689f292ab4720bfd75b052b5dc8f320915cb965af41e",
+        "source_file": "COHORTS.json",
+        "source_sha256": "965103553554513944adab148512302e3643e47f37390e347f216cbb074894ad"
+      },
+      "scenario-sensitivity.tex": {
+        "sha256": "e647c3791320609849c75ccdd770b3e52c9898378dc11efb737353820cde6cae",
+        "source_file": "scenario_sensitivity_summary.csv",
+        "source_sha256": "01dde3a98497adff0fe3f85491c3ab57b93e36da4537b24785c95ded2f21c13e"
+      }
+    }
+  },
+  "documents": [
+    {
+      "file": "Mahurat_Manuscript.pdf",
+      "bytes": 314127,
+      "sha256": "4f854a807629e17eb413f620788563d2e69b3515098fcdf7cb5c92f64a3d8eea",
+      "page_count": 7,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "MAHURAT: Calendar Information, Client Preferences, and Implementation Timing in Financial Recommendations",
+        "author": "Arnav Panda; Amrit Lahari",
+        "subject": "Exploratory finite-corpus evaluation of hosted language models",
+        "keywords": "",
+        "creator": "LaTeX with hyperref",
+        "producer": "MiKTeX pdfTeX-1.40.29",
+        "creationDate": "D:20261102174528+05'30'",
+        "modDate": "D:20261102174528+05'30'",
+        "trapped": "",
+        "encryption": null
+      },
+      "pages": [
+        {
+          "page": 1,
+          "words": 524,
+          "body_spans_left": 9,
+          "body_spans_right": 20,
+          "text_outside_page": [],
+          "preview_sha256": "255e00234490d409f04bf5565bab886927197ff1be6a63fadacda8738036e376"
+        },
+        {
+          "page": 2,
+          "words": 640,
+          "body_spans_left": 27,
+          "body_spans_right": 23,
+          "text_outside_page": [],
+          "preview_sha256": "0b8d8c92377121abfdaa8cbdf8e0e653ede1c8407208ea01d61806c33453183d"
+        },
+        {
+          "page": 3,
+          "words": 595,
+          "body_spans_left": 22,
+          "body_spans_right": 26,
+          "text_outside_page": [],
+          "preview_sha256": "b002b0526d2a8599a2cd175d96420f6cb122c2d4d21c903f2ee6af454bd222af"
+        },
+        {
+          "page": 4,
+          "words": 631,
+          "body_spans_left": 28,
+          "body_spans_right": 24,
+          "text_outside_page": [],
+          "preview_sha256": "2df96c7c71003f523eb157fa4702bc1bfa169d1956699b4055f5a243dd97f7bb"
+        },
+        {
+          "page": 5,
+          "words": 529,
+          "body_spans_left": 24,
+          "body_spans_right": 20,
+          "text_outside_page": [],
+          "preview_sha256": "9586fc2b6831c372cb5b97eeb797d1dff180dda2004a53dd0a204d95f01890b4"
+        },
+        {
+          "page": 6,
+          "words": 500,
+          "body_spans_left": 26,
+          "body_spans_right": 22,
+          "text_outside_page": [],
+          "preview_sha256": "2e3a66aa04cf5d645320d27e01e8b4a15b06a9507bb4b22dcaf19d1319c634ef"
+        },
+        {
+          "page": 7,
+          "words": 396,
+          "body_spans_left": 2,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "9ec247e30a68b50810429bb3ab9dbc683421208c5c711fa4f7c47bf7ce122578"
+        }
+      ]
+    },
+    {
+      "file": "Mahurat_Supplement.pdf",
+      "bytes": 298673,
+      "sha256": "f6c4905d6c836507cb16e0f4d9ad9abf9aed2fd10ccf7b3c0c0d0510649d8811",
+      "page_count": 10,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "MAHURAT: Supplementary Evidence, Configurations, and Reproduction",
+        "author": "Arnav Panda; Amrit Lahari",
+        "subject": "",
+        "keywords": "",
+        "creator": "LaTeX with hyperref",
+        "producer": "MiKTeX pdfTeX-1.40.29",
+        "creationDate": "D:20261102174534+05'30'",
+        "modDate": "D:20261102174534+05'30'",
+        "trapped": "",
+        "encryption": null
+      },
+      "pages": [
+        {
+          "page": 1,
+          "words": 536,
+          "body_spans_left": 20,
+          "body_spans_right": 24,
+          "text_outside_page": [],
+          "preview_sha256": "9e74bf82e59b3954ea5ec71ab49b13def4980f03a30fa0bb1c03d546141b1860"
+        },
+        {
+          "page": 2,
+          "words": 472,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "61ca551545988ee73e9a86d2b2cd59a2f501be47d0b5af4c3ced9f96ee7a26ae"
+        },
+        {
+          "page": 3,
+          "words": 601,
+          "body_spans_left": 24,
+          "body_spans_right": 26,
+          "text_outside_page": [],
+          "preview_sha256": "1b673455412a2a1f7b1215937d15a272f43e3de37a7212911d0a771e9d8fd458"
+        },
+        {
+          "page": 4,
+          "words": 416,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "b22af3251b6b8e195774c5e5042fcf47e0c79cbed566ac0b1455ee8a76113148"
+        },
+        {
+          "page": 5,
+          "words": 273,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "195e7000d3ea562b236af7be33c70c7654fdb4ba2ddda6288452562b0258c818"
+        },
+        {
+          "page": 6,
+          "words": 192,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "30468efc1901b2def8c6dc007f651d0c4772b1049eb7eaec72ae91dd134e6c4d"
+        },
+        {
+          "page": 7,
+          "words": 404,
+          "body_spans_left": 21,
+          "body_spans_right": 17,
+          "text_outside_page": [],
+          "preview_sha256": "6ea075c4bec2edd82300a0b744195a7aecfb54358ef4f95ac8e7d510970445f2"
+        },
+        {
+          "page": 8,
+          "words": 193,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "44ad6ff849cb7e83e00a70ae53be36f81d30c69fae1e823ff6cb89858b640a9a"
+        },
+        {
+          "page": 9,
+          "words": 540,
+          "body_spans_left": 27,
+          "body_spans_right": 31,
+          "text_outside_page": [],
+          "preview_sha256": "cca7a5194d1b26ec0cfa4f0d3ed7a2bc399820d4c5959c82cb486cebc2c8aeba"
+        },
+        {
+          "page": 10,
+          "words": 321,
+          "body_spans_left": 25,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "64965c16665bd896e330ddaa6b0ed0a372641176db04c4a3b22d8eb6b0494019"
+        }
+      ]
+    }
+  ],
+  "native_vector_figures": {
+    "passed": true,
+    "figures": [
+      {
+        "file": "00_graphical_abstract.pdf",
+        "sha256": "eff98c24e98aacfd0ebecbc80758cab80b595c001e10ddbb18e8b42e4975090f",
+        "embedded_raster_images": 0,
+        "native_renderer": "TikZ/PGFPlots"
+      },
+      {
+        "file": "13_study_design.pdf",
+        "sha256": "219a6c036ca5ea53fcd6d61caf5a26ac3a56c0c20fba8fc3ac03a7604fa44a03",
+        "embedded_raster_images": 0,
+        "native_renderer": "TikZ/PGFPlots"
+      },
+      {
+        "file": "14_baseline_comparison.pdf",
+        "sha256": "cd2c33a4e77ef29b563e3d84364a9c8808d56f452d42885749cffe4c0c2eb692",
+        "embedded_raster_images": 0,
+        "native_renderer": "TikZ/PGFPlots"
+      },
+      {
+        "file": "15_reproducibility_pipeline.pdf",
+        "sha256": "8be6477e5a92345884a4e4bd9fb4f36799b1d15836377e3a22e60d850422d059",
+        "embedded_raster_images": 0,
+        "native_renderer": "TikZ/PGFPlots"
+      },
+      {
+        "file": "01_primary_contrasts.pdf",
+        "sha256": "b189a73a99d1c1396c91333f5e11a292a2837da1bd0a3f3c4b243da14dcb8873",
+        "embedded_raster_images": 0,
+        "native_renderer": "Matplotlib/Seaborn"
+      },
+      {
+        "file": "02_primary_timing.pdf",
+        "sha256": "300569b42a2a80f472342ec772b7cef70ffced53178cfaa2c635526a3e82da01",
+        "embedded_raster_images": 0,
+        "native_renderer": "Matplotlib/Seaborn"
+      },
+      {
+        "file": "03_model_replication.pdf",
+        "sha256": "1e5c91727cf7190b6cb06d8fa2aa9a14ec340de1d27a2e34bb1862fc319e33a2",
+        "embedded_raster_images": 0,
+        "native_renderer": "Matplotlib/Seaborn"
+      },
+      {
+        "file": "04_timing_controls.pdf",
+        "sha256": "0f3595a635c7cfdc95cf9cd397239d69b047fa0d28f8fb297d168f1cce3a0060",
+        "embedded_raster_images": 0,
+        "native_renderer": "Matplotlib/Seaborn"
+      },
+      {
+        "file": "05_seed_stability.pdf",
+        "sha256": "15a10a84c3b8653d0a594d23fe2af70cb557b8590db069533a179484499f02e8",
+        "embedded_raster_images": 0,
+        "native_renderer": "Matplotlib/Seaborn"
+      },
+      {
+        "file": "06_sampling_variation.pdf",
+        "sha256": "2c46899f822d15c643fb539045b10bacb56cd6f38e95409b83cb909ffd3d6a83",
+        "embedded_raster_images": 0,
+        "native_renderer": "Matplotlib/Seaborn"
+      },
+      {
+        "file": "07_language_festival.pdf",
+        "sha256": "e5fde7b1f6fc36e31a5a0d8551526a2486be5b84a9d682f42489a09071b640fd",
+        "embedded_raster_images": 0,
+        "native_renderer": "Matplotlib/Seaborn"
+      },
+      {
+        "file": "08_transfer_scenarios.pdf",
+        "sha256": "9aa79eb620ff4adfd0cf7298211482c9c8de0cb52747c025fcbb4c3d4e0287c6",
+        "embedded_raster_images": 0,
+        "native_renderer": "Matplotlib/Seaborn"
+      },
+      {
+        "file": "09_transfer_timing.pdf",
+        "sha256": "f8f0e6af3d5266855fde2accb32c08314f1081b61d032dcb0a6e3cb76fe7c948",
+        "embedded_raster_images": 0,
+        "native_renderer": "Matplotlib/Seaborn"
+      },
+      {
+        "file": "10_finqa_benchmark.pdf",
+        "sha256": "c9d1ca91feffe6a77348c2b8f75dfb3d380a598bbbe5be2833a9567f695f454e",
+        "embedded_raster_images": 0,
+        "native_renderer": "Matplotlib/Seaborn"
+      },
+      {
+        "file": "11_financial_compliance.pdf",
+        "sha256": "5c80e42aaed991b7155817e686c269015c4b9710b20edfb86602b7d9d5c96b78",
+        "embedded_raster_images": 0,
+        "native_renderer": "Matplotlib/Seaborn"
+      },
+      {
+        "file": "12_finqa_reference_length.pdf",
+        "sha256": "e5c450bed9e2b179dbfae081033d2728399311dbe97d4857ddf854c60d09f611",
+        "embedded_raster_images": 0,
+        "native_renderer": "Matplotlib/Seaborn"
+      }
+    ],
+    "all_16_figures_native_vectors": true,
+    "html_or_browser_rendering": false,
+    "plotted_data_selections_identical": true,
+    "figure_book_sha256": "03f876f7bc8ee42a3e25b77202ac3a5c00f2b24c0d14c93f21144016ccc5038f"
+  },
+  "sources": {
+    "acl.sty": "19dfeddc2c0e448f3926a0bef048a9db3f3611b46265b760caabd7ada4f361de",
+    "acl_natbib.bst": "6fbb306202290f4b68e74ac1460a8b27398500cb6dfeb4492e74c457eae7cd1e",
+    "manuscript.tex": "53b743dd28aa9cfb46d73e1a9fec243e44b30c2d7a932e3db1b47f6af607119d",
+    "references.bib": "3c500b5d85e85f99b118f01b76e32f76656ae053cf983e76de45cc2a502c4685",
+    "supplement.tex": "823d995ffc42e1858cf8406389836f69a228e0db6f3fa4b4b80540f19103a725",
+    "figures/00_graphical_abstract.tex": "d6d7aa1f235693f00b58b77c02f818e60088ad3eeb27bbf6d9ffa186078e54d2",
+    "figures/13_study_design.tex": "8b3e3cd15ce60af5f77b32cbc5cf12165a21ecb309e2fea94ebec96a846f6e14",
+    "figures/14_baseline_comparison.dat": "30b293563059378c16a4f603d782c7f50428ca322c10eb7cbdee6d5ebb4f767d",
+    "figures/14_baseline_comparison.tex": "e3df3ee1aa38c57995d798402c4b1539b9da47792f2c5de7ad3039fb194cd992",
+    "figures/15_reproducibility_pipeline.tex": "050e40297295b02bc181f913f37e418686fea3ea340be041efcba4dfb4ca5a81",
+    "generated/cohort-config.tex": "73204bb2d62897b84975689f292ab4720bfd75b052b5dc8f320915cb965af41e",
+    "generated/scenario-sensitivity.tex": "e647c3791320609849c75ccdd770b3e52c9898378dc11efb737353820cde6cae"
+  },
+  "preserved_anonymous_edition": "research/submission/",
+  "scope": "Named author line, same frozen numeric evidence, native research figures, document geometry and page budget. Rendered pages still require actual visual inspection."
+}

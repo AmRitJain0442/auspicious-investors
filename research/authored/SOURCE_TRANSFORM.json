@@ -1,0 +1,19 @@
+{
+  "files": {
+    "manuscript.tex": {
+      "preserved_review_source_sha256": "22cf817fa99caf909185a6225ad640a7c6a3958c4ed5698d3fd96bce8bd0c8fd",
+      "author_source_sha256": "53b743dd28aa9cfb46d73e1a9fec243e44b30c2d7a932e3db1b47f6af607119d"
+    },
+    "supplement.tex": {
+      "preserved_review_source_sha256": "7c0c70c6ed03fac1eaf5b4809f038a7bb35cbf4f35b8161ff8792a5df9ad92e5",
+      "author_source_sha256": "823d995ffc42e1858cf8406389836f69a228e0db6f3fa4b4b80540f19103a725"
+    }
+  },
+  "changes": [
+    "ACL preprint option displays supplied names",
+    "Named PDF author metadata",
+    "New native vector figures",
+    "Matched design and data-lineage schematic insertions"
+  ],
+  "scientific_numbers_or_observations_changed": false
+}

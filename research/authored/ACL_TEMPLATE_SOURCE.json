@@ -1,0 +1,23 @@
+{
+  "upstream": "https://github.com/acl-org/acl-style-files",
+  "revision": "d5adc823ff0f80f98c80405ca0ab66c68e684409",
+  "retrieved_on": "2026-11-02",
+  "scope": "Unmodified official ACL review formatting; authors must confirm the final chosen venue call.",
+  "files": [
+    {
+      "file": "acl.sty",
+      "source_url": "https://raw.githubusercontent.com/acl-org/acl-style-files/d5adc823ff0f80f98c80405ca0ab66c68e684409/acl.sty",
+      "sha256": "19dfeddc2c0e448f3926a0bef048a9db3f3611b46265b760caabd7ada4f361de"
+    },
+    {
+      "file": "acl_natbib.bst",
+      "source_url": "https://raw.githubusercontent.com/acl-org/acl-style-files/d5adc823ff0f80f98c80405ca0ab66c68e684409/acl_natbib.bst",
+      "sha256": "6fbb306202290f4b68e74ac1460a8b27398500cb6dfeb4492e74c457eae7cd1e"
+    },
+    {
+      "file": "ACL_TEMPLATE_README.md",
+      "source_url": "https://raw.githubusercontent.com/acl-org/acl-style-files/d5adc823ff0f80f98c80405ca0ab66c68e684409/README.md",
+      "sha256": "f5e4fe5096e8bc045b586a2351409f29ce6d55e0268a434602a06011f571d882"
+    }
+  ]
+}

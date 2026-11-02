@@ -1,0 +1,50 @@
+{
+  "reviewed_at_utc": "2026-11-02T12:20:28.058846+00:00",
+  "review_type": "AI-assisted inspection of named-author edition; not independent human material review",
+  "authors": [
+    "Arnav Panda",
+    "Amrit Lahari"
+  ],
+  "documents": [
+    {
+      "file": "Mahurat_Manuscript.pdf",
+      "sha256": "4f854a807629e17eb413f620788563d2e69b3515098fcdf7cb5c92f64a3d8eea",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "file": "Mahurat_Supplement.pdf",
+      "sha256": "f6c4905d6c836507cb16e0f4d9ad9abf9aed2fd10ccf7b3c0c0d0510649d8811",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "figures_reviewed": 16,
+  "all_figures_native_vector": true,
+  "no_html_or_browser_rendering": true,
+  "checks": [
+    "All seventeen document page previews inspected",
+    "Author spelling and order checked on both title pages and PDF metadata",
+    "All sixteen figure previews inspected, including full-size conceptual diagrams",
+    "Fixed overlapping labels and restored baseline row labels",
+    "Plot data selections identical to the preserved edition; all frozen CSV hashes checked"
+  ],
+  "scope": "Original diagrams follow documented primary-paper style references; no reference artwork, data or affiliation is reused. Original scientific outputs and anonymous artifacts unchanged."
+}
