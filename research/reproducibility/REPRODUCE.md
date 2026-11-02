@@ -1,6 +1,15 @@
 # Reproduce the computational study
 
-The current presentation is the **15-page two-column edition**. It retains the
+For the November 2 review-aligned edition, start with
+[the submission guide](../submission/README.md). Its anonymous package contains
+the complete scientific raw evidence and supports offline replay of all 27 tables.
+`python -B scripts/verify_publishability_evidence.py --rerun` regenerates the
+completed analysis into an isolated directory and exposes additional trace and
+scenario-sensitivity artifacts. `python -B scripts/build_submission.py` builds
+the new ACL-format main/supplement. Both leave the frozen October 24 edition
+below intact. New experiments in the prospective validation plan are uncollected.
+
+The preserved October 24 presentation is the **15-page two-column edition**. It retains the
 completed analysis and all sixteen figures; the previous 31-page delivery remains
 preserved in `research-deliverables/publication-edition/` in the parent workspace.
 The current standalone delivery is `research-deliverables/two-column-edition/`.

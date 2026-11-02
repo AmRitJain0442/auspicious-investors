@@ -2,8 +2,14 @@
 
 For the complete file map and handoff, read the [new-agent guide](../GUIDE.md).
 
-This branch (`research/validation-and-paper`) contains the complete computational
-study, evidence checkpoints, analyses, and 15-page anonymous two-column paper.
+The `main` branch contains the complete
+computational study and a [review-aligned ACL manuscript and supplement](submission/README.md).
+The preserved 15-page two-column report, evidence checkpoints and original
+analyses remain unchanged. The [publishability response](review-response/RESPONSE.md)
+and [raw-data reanalysis](review-response/evidence/) document all 27 frozen tables
+reproduced byte-for-byte, exact cohort configurations and scenario sensitivity.
+The [final handoff](review-response/FINAL_HANDOFF.md) identifies the fixed release
+and the additional empirical work that remains uncollected.
 Start with repository-relative paths in [GUIDE.md](../GUIDE.md); large historical
 working data and every local deliverable are preserved through the
 [workspace release archive](publication/README.md).

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-11-02T11:08:12.760342+00:00",
+  "status": "Implemented manuscript/evidence corrections verified; additional empirical validation remains explicit",
+  "scientific_hosted_model_requests": 0,
+  "planned_observations": 47352,
+  "original_csvs_byte_identical": 27,
+  "original_results_and_delivery_files_unchanged": true,
+  "scored_observation_traces": 47352,
+  "complete_weighted_pairs": 38936,
+  "independently_authored_scenario_claim": false,
+  "main_text_pages": 6,
+  "main_pdf_pages": 7,
+  "supplement_pdf_pages": 10,
+  "offline_tests_passed": 234,
+  "anonymous_extraction_replay_passed": true,
+  "anonymous_zip_sources_rebuild_both_documents": true,
+  "direct_identifier_scan_passed": true,
+  "published_release": "https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-review-alignment-20261102",
+  "release_source_commit": "c65825a984c2a6a6067c8d5cc1775bcf44782045",
+  "source_baseline_commit": "30450bc5df3b31a7d047b28a4a01ea28d267a2fd",
+  "artifacts": {
+    "research/submission/Mahurat_Manuscript.pdf": "8391a03bd6c501a0e66a234f68e10fcdd971936fc4f4a60e76d0c4a21f566c89",
+    "research/submission/Mahurat_Supplement.pdf": "847aa89ab2211867a05c0a9c01fc3bfebbef3f6dfce3ede7b8d228f1e9ab108f",
+    "research/submission/BUILD_VALIDATION.json": "e80b816888379cbd53685d47a0232f6dc253a72d66263e3b0d4731d982cd68ff",
+    "research/submission/VISUAL_REVIEW.json": "08b4f8dff8caf03c61cd459e28ce9bfd65112678a30499accb2d936e8586cf42",
+    "research/submission/OFFLINE_TESTS.json": "31855d22a41b9e513c30aecc14154b3b3b7819680ea35bdcddea709d943bc99d",
+    "research/submission/ANONYMOUS_PACKAGE.json": "62df54a6f2c69f387d12d3ff007a25827d286c3fa37292ad3f9755a32754763a",
+    "research/submission/ANONYMOUS_REPLAY.json": "33bf28254afd206ffa2d799616943e2ce94cb6e47e2f0ccbe94679ee348ce260",
+    "research/submission/ANONYMOUS_REPLAY_VALIDATION.json": "a7b1ef7950039d3ca81880c543d477dfebc8dd0961bccfa98e05a49b7bb5e82c",
+    "research/review-response/ANONYMOUS_RENDER.json": "1be35334509774da9a29c26360bbd9367f282c21d3a47f9e6d618c58b84e108f",
+    "research/review-response/evidence/REANALYSIS_VERIFICATION.json": "5f392c995354f6940ae23887797237c574e130d54606033e73459541feaf197e"
+  },
+  "additional_work_not_claimed_complete": [
+    "Attributable version-bound independent finance/bilingual material review",
+    "Fresh independently authored evaluation contexts and a justified precision target",
+    "Same-authority order ablation and graded costs with explicit monetary permission",
+    "Another independently trained model family and human coding of unsupported personalization"
+  ],
+  "scope": "Author-review draft plus raw-data-complete anonymous derivative. No external submission, peer-review acceptance, independent human approval, population inference or original-data replacement."
+}

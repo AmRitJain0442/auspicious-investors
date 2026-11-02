@@ -1,0 +1,45 @@
+{
+  "reviewed_at_utc": "2026-11-02T09:26:32.561136+00:00",
+  "review_type": "AI-assisted visual inspection; not independent human material review or peer review",
+  "documents": [
+    {
+      "file": "Mahurat_Manuscript.pdf",
+      "sha256": "8391a03bd6c501a0e66a234f68e10fcdd971936fc4f4a60e76d0c4a21f566c89",
+      "reviewed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "page_count": 7
+    },
+    {
+      "file": "Mahurat_Supplement.pdf",
+      "sha256": "847aa89ab2211867a05c0a9c01fc3bfebbef3f6dfce3ede7b8d228f1e9ab108f",
+      "reviewed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "page_count": 10
+    }
+  ],
+  "checks": [
+    "Inspected contact sheets covering all main/supplement pages",
+    "Inspected main page 5 timing heatmaps at full size",
+    "Inspected supplement page 2 complete configuration table at full size",
+    "Checked two-column body, captions, table margins, heatmap labels and absence of visible clipping"
+  ],
+  "scientific_result_changes": false,
+  "scope": "Visual review of the exact PDFs below plus separate numeric/layout checks; no independent material validation or revised quality rating."
+}

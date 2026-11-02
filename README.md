@@ -11,10 +11,21 @@ model calls.
 
 ## Read the completed study
 
+The [publishability review response](research/review-response/RESPONSE.md) adds a
+focused [ACL-format manuscript](research/submission/Mahurat_Manuscript.pdf) and
+[supplement](research/submission/Mahurat_Supplement.pdf). A fresh raw-record rerun
+reproduces all 27 final CSVs byte-for-byte. The main paper fits the eight-page
+content budget and centers baseline information, client preference and timing
+permission. See the [submission guide](research/submission/README.md) for the
+anonymous offline evidence package, build checks and remaining research work.
+
 | Resource | Location |
 |---|---|
 | Researcher and AI-agent roadmap | [GUIDE.md](GUIDE.md) |
-| Anonymous paper, 15 pages, two columns | [Mahurat_Paper.pdf](research/paper/Mahurat_Paper.pdf) and [LaTeX source](research/paper/paper.tex) |
+| Review-aligned main paper and supplement | [Main PDF](research/submission/Mahurat_Manuscript.pdf), [supplement PDF](research/submission/Mahurat_Supplement.pdf), [source/build guide](research/submission/README.md) |
+| Completed-data report, 15 pages, preserved | [Mahurat_Paper.pdf](research/paper/Mahurat_Paper.pdf) and [LaTeX source](research/paper/paper.tex) |
+| Raw-data replay, cohort settings and scenario sensitivity | [Reanalysis evidence](research/review-response/evidence/) |
+| Anonymous complete-data ZIP and revision receipts | [Private author release](https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-review-alignment-20261102) and [submission guide](research/submission/README.md) |
 | All sixteen figures with captions | [Research_Figures.pdf](research/figures/final/Research_Figures.pdf) |
 | Twelve statistical graphs, PDF/SVG/PNG | [research/figures/final/](research/figures/final/) |
 | Graphical abstract and three diagrams | [research/figures/diagrams/](research/figures/diagrams/) |
@@ -53,11 +64,13 @@ have the limitations detailed in the [guide](GUIDE.md) and paper. Structured
 validity is not benchmark accuracy. The four reused scenarios were already
 inspected; the new contexts share AI authorship and lack independent review.
 
-The research is published on the `research/validation-and-paper` branch of
+The current research is maintained on `main` in
 `SudoPanda2610/auspicious-investors`; focused commits preserve the collection,
 analysis, validation, presentation, and documentation history. Oversized
 historical artifacts are included as checksummed release assets, with every
-workspace file location recorded in the archive index.
+workspace file location recorded in the archive index. Read the
+[final handoff](research/review-response/FINAL_HANDOFF.md) for the completed
+revision, fixed release and remaining empirical work.
 
 ## Reusable framework and CLI
 

@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "source_archive": "Mahurat_Anonymous_Review_Final.zip",
+  "source_archive_sha256": "5cd0d762a433de123b0475ac0b27f5b72ddafe0b9868722a1d31b1c06a6c78e3",
+  "documents": [
+    {
+      "document": "Mahurat_Manuscript.pdf",
+      "pages": 7,
+      "extracted_archive_sources_compile": true,
+      "text_identical_to_reviewed_pdf": true,
+      "rebuilt_pdf_sha256": "9e43434dda5af047903cc33ee4c66b6d4f0db0aad32a70421bda3609c0dd126e"
+    },
+    {
+      "document": "Mahurat_Supplement.pdf",
+      "pages": 10,
+      "extracted_archive_sources_compile": true,
+      "text_identical_to_reviewed_pdf": true,
+      "rebuilt_pdf_sha256": "ab69511a0c13a3dd9a48d9fd323ce7c2875fbd032555f8835a9847815482a7c3"
+    }
+  ],
+  "scope": "Actual pdfLaTeX/BibTeX build using only scientific TeX/figure assets extracted from the final anonymous ZIP. Rendered text equals reviewed PDFs; PDF metadata bytes can differ."
+}

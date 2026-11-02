@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "anonymous_manifest_sha256": "621c0944d580d118f9c26d2b8751a9c085f5fe213ab263dbba9dadc103120d24",
+  "scanner_sha256": "e0c49002e1a927bbcd663f1093ffe19dcae76bcaf5cfa39380e5e9abe985a6b9",
+  "privacy_policy_module_sha256": "8eaece5f4163012f440e2f4bf1897a9fbfe4838782e09863c2a72d28e7a88a37",
+  "learned_first_party_identifier_count": 10,
+  "scanned": {
+    "files": 216,
+    "text_files": 174,
+    "gzip_files": 22,
+    "gzip_nonempty_lines": 180992,
+    "pdf_files": 20,
+    "pdf_pages": 61,
+    "pdf_links": 78
+  },
+  "direct_identifier_hits": [],
+  "pdf_decoder": {
+    "library": "PyMuPDF",
+    "version": "1.23.8"
+  },
+  "scope": "Known first-party account/project/collector identities, local home paths and email contacts in all shipped decoded text, decompressed gzip lines, PDF text/metadata and hyperlink annotations. Official template support contact is permitted. No scientific content or artifact bytes were edited; distinctive study content may remain linkable. Human author review remains necessary."
+}

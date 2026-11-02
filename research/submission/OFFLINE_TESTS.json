@@ -1,0 +1,12 @@
+{
+  "tested_at_utc": "2026-11-02T09:26:32.543072+00:00",
+  "command": "python -B -m unittest discover -s tests",
+  "environment": "POSIX Python 3.12 in WSL Ubuntu",
+  "tests_run": 234,
+  "seconds": 42.436,
+  "passed": true,
+  "log_file": "research/logs/publishability-offline-tests.txt",
+  "log_sha256": "a1539ba2f99da46a3cc47d77079d69f30141f0c54c69d26ecf4e6f6a934faf78",
+  "scope": "Offline synthetic/unit/integration software checks, including exact weighting, roster traces, privacy transformation, tamper rejection and real tiny decoder paths. No new scientific generations or independent human review.",
+  "source_scope": "Final package implementation, including nested protocol inventory and canonical-material byte rebinding regressions"
+}

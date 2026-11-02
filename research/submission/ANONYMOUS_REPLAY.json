@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "files_checked": 215,
+  "anonymous_manifest_sha256": "621c0944d580d118f9c26d2b8751a9c085f5fe213ab263dbba9dadc103120d24",
+  "scientific_observations_checked": 47352,
+  "scientific_runs_checked": 10,
+  "raw_reanalysis_performed": true,
+  "frozen_csvs_byte_identical": 27,
+  "numeric_claim_trace_verified": true,
+  "derivative_trace_regenerated": true
+}

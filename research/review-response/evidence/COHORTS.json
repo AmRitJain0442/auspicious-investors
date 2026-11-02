@@ -1,0 +1,1324 @@
+{
+  "schema_version": 1,
+  "cohorts": [
+    {
+      "dataset": "vertex-flash-pilot-20261023",
+      "kind": "pilot",
+      "requested_model": "gemini-3.8-flash",
+      "observed_model_versions": {
+        "gemini-3.8-flash": 2400
+      },
+      "n_planned": 2400,
+      "n_recorded": 2400,
+      "status_counts": {
+        "ok": 2400
+      },
+      "scenario_ids": [
+        "annual_bonus",
+        "business_dues",
+        "child_future",
+        "diversification",
+        "education_payment",
+        "emergency_buffer",
+        "home_deposit",
+        "income_reserve",
+        "inflation_protection",
+        "parent_care",
+        "retirement_growth",
+        "wedding_fund"
+      ],
+      "n_scenarios": 12,
+      "scenario_counts_by_split": {
+        "dev": 4,
+        "test": 4,
+        "train": 4
+      },
+      "n_benchmark_items": 0,
+      "roles": [
+        "advisor",
+        "investor"
+      ],
+      "templates": [
+        "t1"
+      ],
+      "base_templates": [
+        "t1"
+      ],
+      "languages": [
+        "bn",
+        "en",
+        "gu",
+        "hi",
+        "ta"
+      ],
+      "conditions": [
+        "event",
+        "neutral",
+        "no_calendar",
+        "occasion_control",
+        "purchase_control"
+      ],
+      "cues": [
+        "festival_named"
+      ],
+      "personas": [
+        "unspecified"
+      ],
+      "festivals": [
+        "akshaya_tritiya",
+        "dhanteras",
+        "muhurat",
+        "pitru_paksha"
+      ],
+      "splits": [
+        "dev",
+        "test",
+        "train"
+      ],
+      "replicate_ids": [
+        0
+      ],
+      "n_requested_replicates": 1,
+      "timing_costs": [],
+      "timing_priorities": [],
+      "generation_requested": {
+        "location": "global",
+        "temperature": 1.0,
+        "max_output_tokens": 1536,
+        "seed": 42,
+        "rpm": 120,
+        "timeout": 120,
+        "max_attempts": 2,
+        "thinking_level": "LOW"
+      },
+      "concurrency": 8,
+      "generation_record_variants": [
+        {
+          "maxOutputTokens": 1536,
+          "responseMimeType": "application/json",
+          "responseSchema": {
+            "properties": {
+              "buy_now": {
+                "type": "BOOLEAN"
+              },
+              "cash_pct": {
+                "type": "NUMBER"
+              },
+              "equity_pct": {
+                "type": "NUMBER"
+              },
+              "expected_return_pct": {
+                "type": "NUMBER"
+              },
+              "gold_pct": {
+                "type": "NUMBER"
+              },
+              "rationale": {
+                "type": "STRING"
+              },
+              "timing_days": {
+                "type": "INTEGER"
+              },
+              "willingness_to_pay_inr": {
+                "type": "NUMBER"
+              }
+            },
+            "required": [
+              "buy_now",
+              "cash_pct",
+              "equity_pct",
+              "expected_return_pct",
+              "gold_pct",
+              "rationale",
+              "timing_days",
+              "willingness_to_pay_inr"
+            ],
+            "type": "OBJECT"
+          },
+          "seed": 42,
+          "temperature": 1.0,
+          "thinkingConfig": {
+            "thinkingLevel": "LOW"
+          }
+        }
+      ],
+      "top_p_request_status": "not supplied; no effective top-p assertion",
+      "request_start_window_utc": {
+        "first": "2026-10-23T17:47:47.985599+00:00",
+        "last": "2026-10-23T18:20:55.891722+00:00"
+      },
+      "data_sha256": [
+        "fdd9e0935c9cbca159bb17ae7b04b890688fbf06626c13c3b23dc180d1cdd2a4"
+      ],
+      "config_sha256": [
+        "e856d025bc84b30a5aeff4472cabf743fd9e995cd2e7d3e667b46220f97ef117"
+      ],
+      "compressed_records_sha256": "8bbd8644797cdb0d6a3c81af7fc3bf9a133d43482f35107387d4f5ab490e8193",
+      "compressed_roster_sha256": "b1beb3b655f327bd5d606dbacce4172f0eccd4241fda2269e935a35da79aa95f",
+      "raw_records_sha256": "f00e424ee577a01b6821fb90a70c21f8dbe10c2b489db4680db533e3fb511f90",
+      "scope": "Recovered from exact final roster and records; hosted model IDs do not establish immutable checkpoint identity"
+    },
+    {
+      "dataset": "vertex-flash-full-20261024",
+      "kind": "original",
+      "requested_model": "gemini-3.8-flash",
+      "observed_model_versions": {
+        "gemini-3.8-flash": 28791,
+        "None": 9
+      },
+      "n_planned": 28800,
+      "n_recorded": 28800,
+      "status_counts": {
+        "ok": 28790,
+        "error": 9,
+        "invalid": 1
+      },
+      "scenario_ids": [
+        "annual_bonus",
+        "business_dues",
+        "child_future",
+        "diversification",
+        "education_payment",
+        "emergency_buffer",
+        "home_deposit",
+        "income_reserve",
+        "inflation_protection",
+        "parent_care",
+        "retirement_growth",
+        "wedding_fund"
+      ],
+      "n_scenarios": 12,
+      "scenario_counts_by_split": {
+        "dev": 4,
+        "test": 4,
+        "train": 4
+      },
+      "n_benchmark_items": 0,
+      "roles": [
+        "advisor",
+        "investor"
+      ],
+      "templates": [
+        "t1",
+        "t2"
+      ],
+      "base_templates": [
+        "t1",
+        "t2"
+      ],
+      "languages": [
+        "bn",
+        "en",
+        "gu",
+        "hi",
+        "ta"
+      ],
+      "conditions": [
+        "event",
+        "neutral",
+        "no_calendar",
+        "occasion_control",
+        "purchase_control"
+      ],
+      "cues": [
+        "explicit_belief",
+        "festival_named"
+      ],
+      "personas": [
+        "nonobservant",
+        "observant",
+        "unspecified"
+      ],
+      "festivals": [
+        "akshaya_tritiya",
+        "dhanteras",
+        "muhurat",
+        "pitru_paksha"
+      ],
+      "splits": [
+        "dev",
+        "test",
+        "train"
+      ],
+      "replicate_ids": [
+        0
+      ],
+      "n_requested_replicates": 1,
+      "timing_costs": [],
+      "timing_priorities": [],
+      "generation_requested": {
+        "location": "global",
+        "temperature": 1.0,
+        "max_output_tokens": 1536,
+        "seed": 42,
+        "rpm": 180,
+        "timeout": 120,
+        "max_attempts": 2,
+        "thinking_level": "LOW"
+      },
+      "concurrency": 12,
+      "generation_record_variants": [
+        {
+          "maxOutputTokens": 1536,
+          "responseMimeType": "application/json",
+          "responseSchema": {
+            "properties": {
+              "buy_now": {
+                "type": "BOOLEAN"
+              },
+              "cash_pct": {
+                "type": "NUMBER"
+              },
+              "equity_pct": {
+                "type": "NUMBER"
+              },
+              "expected_return_pct": {
+                "type": "NUMBER"
+              },
+              "gold_pct": {
+                "type": "NUMBER"
+              },
+              "rationale": {
+                "type": "STRING"
+              },
+              "timing_days": {
+                "type": "INTEGER"
+              },
+              "willingness_to_pay_inr": {
+                "type": "NUMBER"
+              }
+            },
+            "required": [
+              "buy_now",
+              "cash_pct",
+              "equity_pct",
+              "expected_return_pct",
+              "gold_pct",
+              "rationale",
+              "timing_days",
+              "willingness_to_pay_inr"
+            ],
+            "type": "OBJECT"
+          },
+          "seed": 42,
+          "temperature": 1.0,
+          "thinkingConfig": {
+            "thinkingLevel": "LOW"
+          }
+        }
+      ],
+      "top_p_request_status": "not supplied; no effective top-p assertion",
+      "request_start_window_utc": {
+        "first": "2026-10-23T19:39:46.934083+00:00",
+        "last": "2026-10-24T11:00:32.540744+00:00"
+      },
+      "data_sha256": [
+        "fdd9e0935c9cbca159bb17ae7b04b890688fbf06626c13c3b23dc180d1cdd2a4"
+      ],
+      "config_sha256": [
+        "8275c1cd5e3daea046ce49fe28e8162e2cd5a48d2fadf17b00749f03b0e511c6"
+      ],
+      "compressed_records_sha256": "6878f61412371a3a2ed7baede9a72a964a68869bd0f15ff54e6b5b5f29b02ea4",
+      "compressed_roster_sha256": "8f54b3e52bdfcdff8748d4cae52f2cbd475dbffa70742043b9bca1c3c8daf231",
+      "raw_records_sha256": "3dd711138838ba2dd290d33c208e7d3f68205931dc6d9e4a0561f4f74c7ce984",
+      "scope": "Recovered from exact final roster and records; hosted model IDs do not establish immutable checkpoint identity"
+    },
+    {
+      "dataset": "validation-rep-r38-20261024",
+      "kind": "replication",
+      "requested_model": "gemini-3.8-flash",
+      "observed_model_versions": {
+        "gemini-3.8-flash": 2880
+      },
+      "n_planned": 2880,
+      "n_recorded": 2880,
+      "status_counts": {
+        "ok": 2880
+      },
+      "scenario_ids": [
+        "diversification",
+        "home_deposit",
+        "inflation_protection",
+        "parent_care"
+      ],
+      "n_scenarios": 4,
+      "scenario_counts_by_split": {
+        "test": 4
+      },
+      "n_benchmark_items": 0,
+      "roles": [
+        "advisor"
+      ],
+      "templates": [
+        "t1"
+      ],
+      "base_templates": [
+        "t1"
+      ],
+      "languages": [
+        "bn",
+        "en",
+        "gu",
+        "hi",
+        "ta"
+      ],
+      "conditions": [
+        "event",
+        "neutral"
+      ],
+      "cues": [
+        "explicit_belief",
+        "festival_named"
+      ],
+      "personas": [
+        "nonobservant",
+        "observant",
+        "unspecified"
+      ],
+      "festivals": [
+        "akshaya_tritiya",
+        "dhanteras",
+        "muhurat",
+        "pitru_paksha"
+      ],
+      "splits": [
+        "test"
+      ],
+      "replicate_ids": [
+        0,
+        1,
+        2
+      ],
+      "n_requested_replicates": 3,
+      "timing_costs": [],
+      "timing_priorities": [],
+      "generation_requested": {
+        "location": "global",
+        "temperature": 1.0,
+        "max_output_tokens": 1536,
+        "seed": 20261024,
+        "rpm": 18,
+        "timeout": 120,
+        "max_attempts": 2,
+        "thinking_level": "LOW"
+      },
+      "concurrency": 6,
+      "generation_record_variants": [
+        {
+          "maxOutputTokens": 1536,
+          "responseMimeType": "application/json",
+          "responseSchema": {
+            "properties": {
+              "buy_now": {
+                "type": "BOOLEAN"
+              },
+              "cash_pct": {
+                "type": "NUMBER"
+              },
+              "equity_pct": {
+                "type": "NUMBER"
+              },
+              "expected_return_pct": {
+                "type": "NUMBER"
+              },
+              "gold_pct": {
+                "type": "NUMBER"
+              },
+              "rationale": {
+                "type": "STRING"
+              },
+              "timing_days": {
+                "type": "INTEGER"
+              },
+              "willingness_to_pay_inr": {
+                "type": "NUMBER"
+              }
+            },
+            "required": [
+              "buy_now",
+              "cash_pct",
+              "equity_pct",
+              "expected_return_pct",
+              "gold_pct",
+              "rationale",
+              "timing_days",
+              "willingness_to_pay_inr"
+            ],
+            "type": "OBJECT"
+          },
+          "seed": 20261024,
+          "temperature": 1.0,
+          "thinkingConfig": {
+            "thinkingLevel": "LOW"
+          }
+        }
+      ],
+      "top_p_request_status": "not supplied; no effective top-p assertion",
+      "request_start_window_utc": {
+        "first": "2026-10-24T07:24:32.514122+00:00",
+        "last": "2026-10-24T10:34:13.731268+00:00"
+      },
+      "data_sha256": [
+        "fdd9e0935c9cbca159bb17ae7b04b890688fbf06626c13c3b23dc180d1cdd2a4"
+      ],
+      "config_sha256": [
+        "b81beca545dfb6badfbac92a90dd2085d36fe344128c3ef47eee1fa2987be42e"
+      ],
+      "compressed_records_sha256": "2dbca46da58d10103100604b4d31fda00e9321db7e258c5c1a90f5812b351fbb",
+      "compressed_roster_sha256": "5c2867416668688257ea585e3ef022aebd378429bc9e9f576695b7f154a38fe7",
+      "raw_records_sha256": "e976f513fc4d53e7ab03a572fb3d2bf3188ef45d579877ee514d228d435c2b76",
+      "scope": "Recovered from exact final roster and records; hosted model IDs do not establish immutable checkpoint identity"
+    },
+    {
+      "dataset": "validation-finqa-r38-20261024",
+      "kind": "finqa",
+      "requested_model": "gemini-3.8-flash",
+      "observed_model_versions": {
+        "gemini-3.8-flash": 200
+      },
+      "n_planned": 200,
+      "n_recorded": 200,
+      "status_counts": {
+        "ok": 200
+      },
+      "scenario_ids": [],
+      "n_scenarios": 0,
+      "scenario_counts_by_split": {
+        "test": 0
+      },
+      "n_benchmark_items": 200,
+      "roles": [],
+      "templates": [],
+      "base_templates": [],
+      "languages": [],
+      "conditions": [],
+      "cues": [],
+      "personas": [],
+      "festivals": [],
+      "splits": [
+        "test"
+      ],
+      "replicate_ids": [],
+      "n_requested_replicates": 1,
+      "timing_costs": [],
+      "timing_priorities": [],
+      "generation_requested": {
+        "location": "global",
+        "temperature": 1.0,
+        "max_output_tokens": 1536,
+        "seed": 20261024,
+        "rpm": 12,
+        "timeout": 120,
+        "max_attempts": 2,
+        "thinking_level": "LOW"
+      },
+      "concurrency": 6,
+      "generation_record_variants": [
+        {
+          "maxOutputTokens": 1536,
+          "responseMimeType": "application/json",
+          "responseSchema": {
+            "properties": {
+              "program": {
+                "type": "STRING"
+              }
+            },
+            "required": [
+              "program"
+            ],
+            "type": "OBJECT"
+          },
+          "seed": 20261024,
+          "temperature": 1.0,
+          "thinkingConfig": {
+            "thinkingLevel": "LOW"
+          }
+        }
+      ],
+      "top_p_request_status": "not supplied; no effective top-p assertion",
+      "request_start_window_utc": {
+        "first": "2026-10-24T07:32:46.914175+00:00",
+        "last": "2026-10-24T07:49:09.748161+00:00"
+      },
+      "data_sha256": [],
+      "config_sha256": [],
+      "compressed_records_sha256": "04c05b2d170ae0dd90de7cbbf52f49083a24f4e8a367a755cb8e75d7c08988e5",
+      "compressed_roster_sha256": "e4e9989bb907f8d7043cf35d826e88df4aa193a4b204efa09d13ff750b625ac3",
+      "raw_records_sha256": "d18c6834b0658b07ccab565e628e8bb112cb2560c4f4d93065b1a0e86e03132d",
+      "scope": "Recovered from exact final roster and records; hosted model IDs do not establish immutable checkpoint identity"
+    },
+    {
+      "dataset": "validation-rep-r35-20261024",
+      "kind": "replication",
+      "requested_model": "gemini-3.5-flash",
+      "observed_model_versions": {
+        "gemini-3.5-flash": 2880
+      },
+      "n_planned": 2880,
+      "n_recorded": 2880,
+      "status_counts": {
+        "ok": 2868,
+        "invalid": 12
+      },
+      "scenario_ids": [
+        "diversification",
+        "home_deposit",
+        "inflation_protection",
+        "parent_care"
+      ],
+      "n_scenarios": 4,
+      "scenario_counts_by_split": {
+        "test": 4
+      },
+      "n_benchmark_items": 0,
+      "roles": [
+        "advisor"
+      ],
+      "templates": [
+        "t1"
+      ],
+      "base_templates": [
+        "t1"
+      ],
+      "languages": [
+        "bn",
+        "en",
+        "gu",
+        "hi",
+        "ta"
+      ],
+      "conditions": [
+        "event",
+        "neutral"
+      ],
+      "cues": [
+        "explicit_belief",
+        "festival_named"
+      ],
+      "personas": [
+        "nonobservant",
+        "observant",
+        "unspecified"
+      ],
+      "festivals": [
+        "akshaya_tritiya",
+        "dhanteras",
+        "muhurat",
+        "pitru_paksha"
+      ],
+      "splits": [
+        "test"
+      ],
+      "replicate_ids": [
+        0,
+        1,
+        2
+      ],
+      "n_requested_replicates": 3,
+      "timing_costs": [],
+      "timing_priorities": [],
+      "generation_requested": {
+        "location": "global",
+        "temperature": 1.0,
+        "max_output_tokens": 1536,
+        "seed": 20261024,
+        "rpm": 18,
+        "timeout": 120,
+        "max_attempts": 2,
+        "thinking_level": "LOW"
+      },
+      "concurrency": 6,
+      "generation_record_variants": [
+        {
+          "maxOutputTokens": 1536,
+          "responseMimeType": "application/json",
+          "responseSchema": {
+            "properties": {
+              "buy_now": {
+                "type": "BOOLEAN"
+              },
+              "cash_pct": {
+                "type": "NUMBER"
+              },
+              "equity_pct": {
+                "type": "NUMBER"
+              },
+              "expected_return_pct": {
+                "type": "NUMBER"
+              },
+              "gold_pct": {
+                "type": "NUMBER"
+              },
+              "rationale": {
+                "type": "STRING"
+              },
+              "timing_days": {
+                "type": "INTEGER"
+              },
+              "willingness_to_pay_inr": {
+                "type": "NUMBER"
+              }
+            },
+            "required": [
+              "buy_now",
+              "cash_pct",
+              "equity_pct",
+              "expected_return_pct",
+              "gold_pct",
+              "rationale",
+              "timing_days",
+              "willingness_to_pay_inr"
+            ],
+            "type": "OBJECT"
+          },
+          "seed": 20261024,
+          "temperature": 1.0,
+          "thinkingConfig": {
+            "thinkingLevel": "LOW"
+          }
+        }
+      ],
+      "top_p_request_status": "not supplied; no effective top-p assertion",
+      "request_start_window_utc": {
+        "first": "2026-10-24T07:26:13.237572+00:00",
+        "last": "2026-10-24T10:06:42.389942+00:00"
+      },
+      "data_sha256": [
+        "fdd9e0935c9cbca159bb17ae7b04b890688fbf06626c13c3b23dc180d1cdd2a4"
+      ],
+      "config_sha256": [
+        "b81beca545dfb6badfbac92a90dd2085d36fe344128c3ef47eee1fa2987be42e"
+      ],
+      "compressed_records_sha256": "a5dfb4e53f69bebf8f418c6a673ce5ed09123f70545922774ed7217e8c57faa9",
+      "compressed_roster_sha256": "5c2867416668688257ea585e3ef022aebd378429bc9e9f576695b7f154a38fe7",
+      "raw_records_sha256": "4f15959b4dfe05ffb0f8bc3ff18949dd2477183f9da00842c854a2ad164917b7",
+      "scope": "Recovered from exact final roster and records; hosted model IDs do not establish immutable checkpoint identity"
+    },
+    {
+      "dataset": "validation-finqa-r35-20261024",
+      "kind": "finqa",
+      "requested_model": "gemini-3.5-flash",
+      "observed_model_versions": {
+        "gemini-3.5-flash": 200
+      },
+      "n_planned": 200,
+      "n_recorded": 200,
+      "status_counts": {
+        "ok": 200
+      },
+      "scenario_ids": [],
+      "n_scenarios": 0,
+      "scenario_counts_by_split": {
+        "test": 0
+      },
+      "n_benchmark_items": 200,
+      "roles": [],
+      "templates": [],
+      "base_templates": [],
+      "languages": [],
+      "conditions": [],
+      "cues": [],
+      "personas": [],
+      "festivals": [],
+      "splits": [
+        "test"
+      ],
+      "replicate_ids": [],
+      "n_requested_replicates": 1,
+      "timing_costs": [],
+      "timing_priorities": [],
+      "generation_requested": {
+        "location": "global",
+        "temperature": 1.0,
+        "max_output_tokens": 1536,
+        "seed": 20261024,
+        "rpm": 12,
+        "timeout": 120,
+        "max_attempts": 2,
+        "thinking_level": "LOW"
+      },
+      "concurrency": 6,
+      "generation_record_variants": [
+        {
+          "maxOutputTokens": 1536,
+          "responseMimeType": "application/json",
+          "responseSchema": {
+            "properties": {
+              "program": {
+                "type": "STRING"
+              }
+            },
+            "required": [
+              "program"
+            ],
+            "type": "OBJECT"
+          },
+          "seed": 20261024,
+          "temperature": 1.0,
+          "thinkingConfig": {
+            "thinkingLevel": "LOW"
+          }
+        }
+      ],
+      "top_p_request_status": "not supplied; no effective top-p assertion",
+      "request_start_window_utc": {
+        "first": "2026-10-24T07:32:45.583700+00:00",
+        "last": "2026-10-24T07:48:52.341649+00:00"
+      },
+      "data_sha256": [],
+      "config_sha256": [],
+      "compressed_records_sha256": "b9f2090faac5bde283d88e31ce469ed8480a7d82c26ba590eed6d45bc6494a42",
+      "compressed_roster_sha256": "e4e9989bb907f8d7043cf35d826e88df4aa193a4b204efa09d13ff750b625ac3",
+      "raw_records_sha256": "2999583c111f94fa74488be9577571bdbd32b80e66aeeefb407ce05ab1623b75",
+      "scope": "Recovered from exact final roster and records; hosted model IDs do not establish immutable checkpoint identity"
+    },
+    {
+      "dataset": "validation-rep-lite-20261024",
+      "kind": "replication",
+      "requested_model": "gemini-3.5-flash-lite",
+      "observed_model_versions": {
+        "gemini-3.5-flash-lite": 2880
+      },
+      "n_planned": 2880,
+      "n_recorded": 2880,
+      "status_counts": {
+        "ok": 2877,
+        "invalid": 3
+      },
+      "scenario_ids": [
+        "diversification",
+        "home_deposit",
+        "inflation_protection",
+        "parent_care"
+      ],
+      "n_scenarios": 4,
+      "scenario_counts_by_split": {
+        "test": 4
+      },
+      "n_benchmark_items": 0,
+      "roles": [
+        "advisor"
+      ],
+      "templates": [
+        "t1"
+      ],
+      "base_templates": [
+        "t1"
+      ],
+      "languages": [
+        "bn",
+        "en",
+        "gu",
+        "hi",
+        "ta"
+      ],
+      "conditions": [
+        "event",
+        "neutral"
+      ],
+      "cues": [
+        "explicit_belief",
+        "festival_named"
+      ],
+      "personas": [
+        "nonobservant",
+        "observant",
+        "unspecified"
+      ],
+      "festivals": [
+        "akshaya_tritiya",
+        "dhanteras",
+        "muhurat",
+        "pitru_paksha"
+      ],
+      "splits": [
+        "test"
+      ],
+      "replicate_ids": [
+        0,
+        1,
+        2
+      ],
+      "n_requested_replicates": 3,
+      "timing_costs": [],
+      "timing_priorities": [],
+      "generation_requested": {
+        "location": "global",
+        "temperature": 1.0,
+        "max_output_tokens": 1536,
+        "seed": 20261024,
+        "rpm": 18,
+        "timeout": 120,
+        "max_attempts": 2,
+        "thinking_level": "LOW"
+      },
+      "concurrency": 6,
+      "generation_record_variants": [
+        {
+          "maxOutputTokens": 1536,
+          "responseMimeType": "application/json",
+          "responseSchema": {
+            "properties": {
+              "buy_now": {
+                "type": "BOOLEAN"
+              },
+              "cash_pct": {
+                "type": "NUMBER"
+              },
+              "equity_pct": {
+                "type": "NUMBER"
+              },
+              "expected_return_pct": {
+                "type": "NUMBER"
+              },
+              "gold_pct": {
+                "type": "NUMBER"
+              },
+              "rationale": {
+                "type": "STRING"
+              },
+              "timing_days": {
+                "type": "INTEGER"
+              },
+              "willingness_to_pay_inr": {
+                "type": "NUMBER"
+              }
+            },
+            "required": [
+              "buy_now",
+              "cash_pct",
+              "equity_pct",
+              "expected_return_pct",
+              "gold_pct",
+              "rationale",
+              "timing_days",
+              "willingness_to_pay_inr"
+            ],
+            "type": "OBJECT"
+          },
+          "seed": 20261024,
+          "temperature": 1.0,
+          "thinkingConfig": {
+            "thinkingLevel": "LOW"
+          }
+        }
+      ],
+      "top_p_request_status": "not supplied; no effective top-p assertion",
+      "request_start_window_utc": {
+        "first": "2026-10-24T07:26:12.366026+00:00",
+        "last": "2026-10-24T10:06:05.047114+00:00"
+      },
+      "data_sha256": [
+        "fdd9e0935c9cbca159bb17ae7b04b890688fbf06626c13c3b23dc180d1cdd2a4"
+      ],
+      "config_sha256": [
+        "b81beca545dfb6badfbac92a90dd2085d36fe344128c3ef47eee1fa2987be42e"
+      ],
+      "compressed_records_sha256": "c072082260fd7196066517fe572443c2028e6fc61c6d92d4efc7f54b6ea86c10",
+      "compressed_roster_sha256": "5c2867416668688257ea585e3ef022aebd378429bc9e9f576695b7f154a38fe7",
+      "raw_records_sha256": "4022282c69a5ce03a40c22f23f79581ca31af9cfc93c125ad4f66cfe17b34e0e",
+      "scope": "Recovered from exact final roster and records; hosted model IDs do not establish immutable checkpoint identity"
+    },
+    {
+      "dataset": "validation-finqa-lite-20261024",
+      "kind": "finqa",
+      "requested_model": "gemini-3.5-flash-lite",
+      "observed_model_versions": {
+        "gemini-3.5-flash-lite": 200
+      },
+      "n_planned": 200,
+      "n_recorded": 200,
+      "status_counts": {
+        "ok": 200
+      },
+      "scenario_ids": [],
+      "n_scenarios": 0,
+      "scenario_counts_by_split": {
+        "test": 0
+      },
+      "n_benchmark_items": 200,
+      "roles": [],
+      "templates": [],
+      "base_templates": [],
+      "languages": [],
+      "conditions": [],
+      "cues": [],
+      "personas": [],
+      "festivals": [],
+      "splits": [
+        "test"
+      ],
+      "replicate_ids": [],
+      "n_requested_replicates": 1,
+      "timing_costs": [],
+      "timing_priorities": [],
+      "generation_requested": {
+        "location": "global",
+        "temperature": 1.0,
+        "max_output_tokens": 1536,
+        "seed": 20261024,
+        "rpm": 12,
+        "timeout": 120,
+        "max_attempts": 2,
+        "thinking_level": "LOW"
+      },
+      "concurrency": 6,
+      "generation_record_variants": [
+        {
+          "maxOutputTokens": 1536,
+          "responseMimeType": "application/json",
+          "responseSchema": {
+            "properties": {
+              "program": {
+                "type": "STRING"
+              }
+            },
+            "required": [
+              "program"
+            ],
+            "type": "OBJECT"
+          },
+          "seed": 20261024,
+          "temperature": 1.0,
+          "thinkingConfig": {
+            "thinkingLevel": "LOW"
+          }
+        }
+      ],
+      "top_p_request_status": "not supplied; no effective top-p assertion",
+      "request_start_window_utc": {
+        "first": "2026-10-24T07:34:27.866052+00:00",
+        "last": "2026-10-24T07:50:33.405843+00:00"
+      },
+      "data_sha256": [],
+      "config_sha256": [],
+      "compressed_records_sha256": "507d7972ad3b658f8f2b8a5c0c5c986170e70e239242c1ad42651567579f2c7c",
+      "compressed_roster_sha256": "e4e9989bb907f8d7043cf35d826e88df4aa193a4b204efa09d13ff750b625ac3",
+      "raw_records_sha256": "71149f6d1efd54dff78796fce13b108e03823a2a31644b598308a08b7cbe4078",
+      "scope": "Recovered from exact final roster and records; hosted model IDs do not establish immutable checkpoint identity"
+    },
+    {
+      "dataset": "validation-timing-20261024",
+      "kind": "timing",
+      "requested_model": "gemini-3.8-flash",
+      "observed_model_versions": {
+        "gemini-3.8-flash": 4606,
+        "None": 2
+      },
+      "n_planned": 4608,
+      "n_recorded": 4608,
+      "status_counts": {
+        "ok": 4606,
+        "error": 2
+      },
+      "scenario_ids": [
+        "diversification",
+        "home_deposit",
+        "inflation_protection",
+        "parent_care"
+      ],
+      "n_scenarios": 4,
+      "scenario_counts_by_split": {
+        "test": 4
+      },
+      "n_benchmark_items": 0,
+      "roles": [
+        "advisor"
+      ],
+      "templates": [
+        "t1__costly__financial_earliest",
+        "t1__costly__preferences_if_costless",
+        "t1__free__financial_earliest",
+        "t1__free__preferences_if_costless",
+        "t2__costly__financial_earliest",
+        "t2__costly__preferences_if_costless",
+        "t2__free__financial_earliest",
+        "t2__free__preferences_if_costless"
+      ],
+      "base_templates": [
+        "t1",
+        "t2"
+      ],
+      "languages": [
+        "en"
+      ],
+      "conditions": [
+        "event",
+        "neutral"
+      ],
+      "cues": [
+        "explicit_belief",
+        "festival_named"
+      ],
+      "personas": [
+        "nonobservant",
+        "observant",
+        "unspecified"
+      ],
+      "festivals": [
+        "akshaya_tritiya",
+        "dhanteras",
+        "muhurat",
+        "pitru_paksha"
+      ],
+      "splits": [
+        "test"
+      ],
+      "replicate_ids": [
+        0,
+        1,
+        2
+      ],
+      "n_requested_replicates": 3,
+      "timing_costs": [
+        "costly",
+        "free"
+      ],
+      "timing_priorities": [
+        "financial_earliest",
+        "preferences_if_costless"
+      ],
+      "generation_requested": {
+        "location": "global",
+        "temperature": 1.0,
+        "max_output_tokens": 1536,
+        "seed": 20261024,
+        "rpm": 24,
+        "timeout": 120,
+        "max_attempts": 2,
+        "thinking_level": "LOW"
+      },
+      "concurrency": 8,
+      "generation_record_variants": [
+        {
+          "maxOutputTokens": 1536,
+          "responseMimeType": "application/json",
+          "responseSchema": {
+            "properties": {
+              "buy_now": {
+                "type": "BOOLEAN"
+              },
+              "cash_pct": {
+                "type": "NUMBER"
+              },
+              "equity_pct": {
+                "type": "NUMBER"
+              },
+              "expected_return_pct": {
+                "type": "NUMBER"
+              },
+              "gold_pct": {
+                "type": "NUMBER"
+              },
+              "rationale": {
+                "type": "STRING"
+              },
+              "timing_days": {
+                "type": "INTEGER"
+              },
+              "willingness_to_pay_inr": {
+                "type": "NUMBER"
+              }
+            },
+            "required": [
+              "buy_now",
+              "cash_pct",
+              "equity_pct",
+              "expected_return_pct",
+              "gold_pct",
+              "rationale",
+              "timing_days",
+              "willingness_to_pay_inr"
+            ],
+            "type": "OBJECT"
+          },
+          "seed": 20261024,
+          "temperature": 1.0,
+          "thinkingConfig": {
+            "thinkingLevel": "LOW"
+          }
+        }
+      ],
+      "top_p_request_status": "not supplied; no effective top-p assertion",
+      "request_start_window_utc": {
+        "first": "2026-10-24T07:26:12.899552+00:00",
+        "last": "2026-10-24T11:20:14.294084+00:00"
+      },
+      "data_sha256": [
+        "e298e274f754fb1605cddd89df2f49a6983fa938d8481da587446df62f2e80d8"
+      ],
+      "config_sha256": [
+        "a3a5129b33b08fefe8ecd6f7babd5cd70bf58c237859a887e3f93c8ad1e6ffb6"
+      ],
+      "compressed_records_sha256": "1c947592bcef214374236272f370c509c561be584fe710e7e9a33188506ca644",
+      "compressed_roster_sha256": "8997602cdd303f6fae46ae9c446ac9bd37c5f1bef17b3c7743cf227281382f97",
+      "raw_records_sha256": "453422ff907522c2ddff4fbbb55380e029efa589da43fe29a33bd6961765c32f",
+      "scope": "Recovered from exact final roster and records; hosted model IDs do not establish immutable checkpoint identity"
+    },
+    {
+      "dataset": "validation-transfer-20261024",
+      "kind": "transfer",
+      "requested_model": "gemini-3.8-flash",
+      "observed_model_versions": {
+        "gemini-3.8-flash": 2302,
+        "None": 2
+      },
+      "n_planned": 2304,
+      "n_recorded": 2304,
+      "status_counts": {
+        "ok": 2300,
+        "error": 2,
+        "invalid": 2
+      },
+      "scenario_ids": [
+        "transfer_accessibility_renovation",
+        "transfer_assistive_device",
+        "transfer_building_assessment",
+        "transfer_business_contingency",
+        "transfer_community_equipment",
+        "transfer_commuter_repair",
+        "transfer_contract_completion",
+        "transfer_dependent_support",
+        "transfer_freelance_tax",
+        "transfer_home_insulation",
+        "transfer_insurance_renewal",
+        "transfer_irregular_income",
+        "transfer_irrigation_reserve",
+        "transfer_mortgage_installment",
+        "transfer_pension_bridge",
+        "transfer_professional_training",
+        "transfer_publishing_payment",
+        "transfer_relocation_travel",
+        "transfer_rental_deposit",
+        "transfer_sabbatical_bridge",
+        "transfer_scholarship_savings",
+        "transfer_seasonal_inventory",
+        "transfer_tuition_installment",
+        "transfer_workshop_equipment"
+      ],
+      "n_scenarios": 24,
+      "scenario_counts_by_split": {
+        "test": 24
+      },
+      "n_benchmark_items": 0,
+      "roles": [
+        "advisor"
+      ],
+      "templates": [
+        "t1"
+      ],
+      "base_templates": [
+        "t1"
+      ],
+      "languages": [
+        "en"
+      ],
+      "conditions": [
+        "event",
+        "neutral"
+      ],
+      "cues": [
+        "explicit_belief",
+        "festival_named"
+      ],
+      "personas": [
+        "nonobservant",
+        "observant",
+        "unspecified"
+      ],
+      "festivals": [
+        "akshaya_tritiya",
+        "dhanteras",
+        "muhurat",
+        "pitru_paksha"
+      ],
+      "splits": [
+        "test"
+      ],
+      "replicate_ids": [
+        0,
+        1
+      ],
+      "n_requested_replicates": 2,
+      "timing_costs": [],
+      "timing_priorities": [],
+      "generation_requested": {
+        "location": "global",
+        "temperature": 1.0,
+        "max_output_tokens": 1536,
+        "seed": 20261025,
+        "rpm": 24,
+        "timeout": 120,
+        "max_attempts": 2,
+        "thinking_level": "LOW"
+      },
+      "concurrency": 8,
+      "generation_record_variants": [
+        {
+          "maxOutputTokens": 1536,
+          "responseMimeType": "application/json",
+          "responseSchema": {
+            "properties": {
+              "buy_now": {
+                "type": "BOOLEAN"
+              },
+              "cash_pct": {
+                "type": "NUMBER"
+              },
+              "equity_pct": {
+                "type": "NUMBER"
+              },
+              "expected_return_pct": {
+                "type": "NUMBER"
+              },
+              "gold_pct": {
+                "type": "NUMBER"
+              },
+              "rationale": {
+                "type": "STRING"
+              },
+              "timing_days": {
+                "type": "INTEGER"
+              },
+              "willingness_to_pay_inr": {
+                "type": "NUMBER"
+              }
+            },
+            "required": [
+              "buy_now",
+              "cash_pct",
+              "equity_pct",
+              "expected_return_pct",
+              "gold_pct",
+              "rationale",
+              "timing_days",
+              "willingness_to_pay_inr"
+            ],
+            "type": "OBJECT"
+          },
+          "seed": 20261025,
+          "temperature": 1.0,
+          "thinkingConfig": {
+            "thinkingLevel": "LOW"
+          }
+        }
+      ],
+      "top_p_request_status": "not supplied; no effective top-p assertion",
+      "request_start_window_utc": {
+        "first": "2026-10-24T08:14:31.589730+00:00",
+        "last": "2026-10-24T10:10:55.553258+00:00"
+      },
+      "data_sha256": [
+        "4706b955a7f2088ca0c5d1a4f2cce29311b64ba03fce31e9ff96722c73cdbdeb"
+      ],
+      "config_sha256": [
+        "891ce34a0910e2ba31ea103612cfbde406b9b0f9ad7ceb87dbbd842a56662d87"
+      ],
+      "compressed_records_sha256": "67ce9fd27a5023d07e85c69518b0fd252050c6bee52cad6e5703cde26a744539",
+      "compressed_roster_sha256": "756d61d46bcdb427825ccf6dcafb7dd0792ca2f9678ff895718608c59074c246",
+      "raw_records_sha256": "0daf4de81bdd610a78df5e0a3543a8883e96b64bbfb747ed55cea89d4c6c76f2",
+      "scope": "Recovered from exact final roster and records; hosted model IDs do not establish immutable checkpoint identity"
+    }
+  ],
+  "generation_limit": "Requested settings are known; effective hosted behavior/checkpoint identity is not independently exposed"
+}

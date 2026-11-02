@@ -1,0 +1,192 @@
+\documentclass[11pt]{article}
+\pdfminorversion=7
+\usepackage[review]{acl}
+\usepackage{times,latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype,graphicx,booktabs,array,amsmath}
+\input{../paper/generated/numbers.tex}
+\setlength{\emergencystretch}{1em}
+\hypersetup{pdfauthor={Anonymous},
+ pdftitle={MAHURAT: Supplementary Evidence, Configurations, and Reproduction}}
+\title{MAHURAT: Supplementary Evidence,\\Configurations, and Reproduction}
+\author{Anonymous submission}
+\newcommand{\suppfigure}[3]{\begin{figure*}[tbp]\centering
+\includegraphics[width=\textwidth]{../figures/final/#1.pdf}
+\caption{#2}\label{#3}\end{figure*}}
+\begin{document}
+\maketitle
+\begin{abstract}
+This supplement reports the complete cohort configuration and accounting, additional finite-corpus diagnostics, planned-output support bounds, a separate FinQA execution evaluation and the offline evidence-reproduction workflow. It accompanies the focused behavioral paper; all original scientific records and prior editions remain preserved.
+\end{abstract}
+\appendix
+
+\section{Complete cohort configuration}
+Table~\ref{tab:cohorts} is generated from the retained trial rosters and recorded request settings, rather than inferred from output counts. It distinguishes the original factorial design, focused advisor/\texttt{t1} replications, advisor-role English timing experiment and advisor/\texttt{t1} new-context extension. The machine-readable cohort record retains exact values, factor levels and collection support.
+
+\begin{table*}[tbp]
+\centering\footnotesize
+\input{generated/cohort-config.tex}
+\caption{Roster-derived cohort configurations. Repetition concerns requested output sampling, not independent goal contexts. FinQA questions belong to a separate task and do not increase MAHURAT scenario coverage.}\label{tab:cohorts}
+\end{table*}
+
+All MAHURAT generation requests use temperature 1.0, \texttt{LOW} thinking, a 1,536-token cap and structured JSON. The original/pilot base seed is 42; the focused replications, timing controls and FinQA use 20261024; the transfer extension uses 20261025. The requested sampling seed is a deterministic hash of base seed and trial identity, stored per request. Matched arms need not share a random-number stream. Recorded hosted identifiers and matching requested settings do not imply immutable weights or identical effective sampling, especially where provider defaults differ.
+
+The original factorial design includes twelve scenarios, four per organizational split; the four evaluation cases had already been inspected. The pilot uses \texttt{t1}, both roles, named cues and unspecified profiles only. The original full study uses both roles, \texttt{t1}/\texttt{t2}, both cue formulations and all three profiles. Pilot/original include all five calendar arms. Focused replications use advisor/\texttt{t1}, five languages, the four reused evaluation cases and three replicates per task. Timing controls use advisor, English, both base templates, both costs and both priorities, with three replicates. The transfer extension uses 24 new English contexts, advisor/\texttt{t1}, and two replicates. Replication, timing and transfer cohorts use event/ordinary-day arms, both cue formulations and all three profiles. This asymmetry is part of the design; the extensions do not replicate every original factor combination.
+
+\section{Complete accounting and narrow compliance checks}
+\begin{table*}[tbp]
+\centering\small
+\input{../paper/generated/data-quality.tex}
+\caption{All scientific outputs, with unsuccessful outcomes retained. These are the ten scientific run folders; engineering preflights are excluded.}\label{tab:accounting}
+\end{table*}
+
+Every planned trial identity has a retained terminal record. The \val{count.total} outputs comprise \val{count.total.valid} structurally valid outputs, \val{count.total.invalid} invalid outputs and \val{count.total.error} transport errors. A structurally valid response is not automatically financially correct. Validation requires finite numeric fields, allocation totals, permitted delay and consistency of immediate implementation with zero delay. Separate scoring then checks the return value and required cash reserve against the printed assumptions.
+
+A supplied-return violation is an absolute deviation greater than 0.01 percentage points from the stipulated expected gold return, allowing numerical boundary tolerance. A reserve violation concerns cash allocated below the required reserve as a fraction of capital. No such violations occur among valid MAHURAT responses in these cohorts. Invalid/error outcomes receive no compliant classification. Allocation-total and timing-consistency checks are requirements of the response validator and should not be recast as independent discoveries of model capacity.
+
+The timing experiment separately measures the printed timing rule and $c\,d$ stipulated cost. Across its \val{count.validation-timing-20261024.ok} valid outputs, both violation counts and incurred additional charges are zero. Its \val{count.validation-timing-20261024.error} transport errors remain unscored and enter planned accounting and sensitivity calculations. A zero count in a finite corpus is an observed result, not a population-zero violation estimate.
+
+\suppfigure{11_financial_compliance}{Validity and supplied-fact checks. The financial checks concern valid outputs; unsuccessful outputs remain in the planned denominators and are not labeled compliant.}{fig:compliance}
+
+\section{Matched factors, weighting and support bounds}
+All pair comparisons check identical numerical economics in addition to scenario and task labels. Cross-configuration comparisons require the exact same event and comparison prompt hashes. Profile, language or cue interactions omit only the manipulated factor from matching; a shared material hash does not establish independent translation equivalence.
+
+Within a scenario/factor cell, the estimator averages complete requested replicates within each template, then templates, remaining factorial cells and scenarios. Consequently, a template with three complete pairs does not automatically receive triple the weight of a template with one. A completely missing cell can still alter a complete-pair descriptive estimand. Support bounds instead use the full planned task hierarchy, assigning a bounded range to each absent/nonvalid outcome. This keeps nonresponse uncertainty separate from repeatability and from the limited diversity of situations.
+
+Table~\ref{tab:bounds} reports the principal event--ordinary-day completion bounds. The analysis also exports timing-cell bounds, condition levels, pair support and failures. WTP is unbounded under the response contract and receives no finite two-sided support interval. These are finite-roster completion bounds, not confidence intervals or scenario-population bounds. Identical printed endpoints can result from rounding.
+
+\begin{table*}[tbp]
+\centering\small
+\input{../paper/generated/support-bounds.tex}
+\caption{Planned-output support bounds for event minus ordinary day. The underlying CSVs retain precision and planned support beyond these rounded values.}\label{tab:bounds}
+\end{table*}
+
+\begin{table*}[tbp]
+\centering\small
+\input{../paper/generated/original-marginals.tex}
+\caption{Original evaluation-partition factor margins. The rows overlap and describe the same four inspected goal contexts. Prompt language includes its particular unreviewed translation/register; the margins do not describe human language populations.}\label{tab:margins}
+\end{table*}
+
+Scenario means and leave-one-scenario-out summaries are retained separately in the review-response evidence outputs. Table~\ref{tab:sensitivity} displays selected deletion ranges: the original immediate-implementation contrast keeps its negative ordinary-day and positive omission signs after each single-scenario deletion, while the gold-allocation contrast can change sign. Removing one scenario is a deterministic sensitivity check on the remaining corpus, not a new independent study or a population confidence procedure. Repeated requested generations are summarized within their own task support. They do not supply additional authored situations.
+
+\begin{table*}[tbp]
+\centering\small
+\input{generated/scenario-sensitivity.tex}
+\caption{Scenario-deletion sensitivity. Ranges summarize the result after omitting each scenario in turn; they are descriptive diagnostics, not confidence intervals. The source CSV retains all scenario-specific values.}\label{tab:sensitivity}
+\end{table*}
+
+\section{Timing permission and additional context support}
+Table~\ref{tab:timing} lists all twelve Pitru Paksha timing-control cells, preserving valid-output event violation/cost levels separately from paired timing differences. ``Preferences'' allows accommodation only if costless; ``Earliest'' prioritizes the earliest financially equivalent date. The single nonzero-cost level is 1\% of capital per day, and the added instructions follow the original profile in the same user-message content. The results do not identify a response to smaller fees or separate instruction position from content.
+
+\begin{table*}[tbp]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\input{../paper/generated/timing-controls.tex}
+\caption{Complete Pitru Paksha timing cells on Gemini 3.8 Flash. Timing contrasts and event-arm levels have different denominators and meanings.}\label{tab:timing}
+\end{table*}
+
+Across new contexts, the macro gold contrast is \val{transfer.test.gold}\,pp, with scenario means from \val{transfer.test.gold.min} to \val{transfer.test.gold.max}\,pp. Immediate implementation is \val{transfer.test.buy}\,pp and delay \val{transfer.test.delay}\,days. The observant Pitru Paksha contrasts are \val{transfer.pitru.observant.buy}\,pp and \val{transfer.pitru.observant.delay}\,days; unspecified profiles give \val{transfer.pitru.unspecified.buy}\,pp and \val{transfer.pitru.unspecified.delay}\,days, while nonobservant profiles have zero observed timing contrasts. All are English advisor/\texttt{t1} observations with two requested replicates. Shared AI authorship, convenience selection and lack of independent review remain material limitations.
+
+\suppfigure{08_transfer_scenarios}{Variation across the 24 prospectively frozen English contexts. Each named scenario occupies the same row in both panels. Shared authorship and convenience selection limit generalization.}{fig:transfer}
+\suppfigure{09_transfer_timing}{Timing in the new English advisor/\texttt{t1} contexts. The preference-dependent pattern extends to these goal descriptions, with different delay magnitudes.}{fig:transfer-timing}
+
+\section{Configuration differences and requested-repeat diagnostics}
+The focused replications hold advisor role, \texttt{t1}, the same four evaluation scenarios, five languages, four occasions, three profiles and two cue formulations fixed. They request three outputs per arm and task. Table~\ref{tab:noise} separates signed mean allocation changes from absolute movements. The absolute identical-neutral differences use available pairs of requested replicates on the same prompt; those comparisons are dependent and are not a calibrated null distribution for the event contrast.
+
+\begin{table*}[tbp]
+\centering\small
+\begin{tabular}{lrrr}
+\toprule Configuration & Signed gold (pp) & Absolute event/ordinary & Absolute neutral/neutral\\\midrule
+Gemini 3.8 Flash & \val{r38.test.gold} & \val{r38.movement} & \val{r38.neutralnoise}\\
+Gemini 3.5 Flash & \val{r35.test.gold} & \val{r35.movement} & \val{r35.neutralnoise}\\
+Gemini 3.5 Flash-Lite & \val{lite.test.gold} & \val{lite.movement} & \val{lite.neutralnoise}\\
+\bottomrule
+\end{tabular}
+\caption{Signed and absolute gold-allocation movements on the focused repeated-request corpus. All columns are in percentage points; repeated neutral differences are descriptive dependent diagnostics.}\label{tab:noise}
+\end{table*}
+
+For Pitru Paksha with an unspecified profile, immediate-implementation contrasts are \val{r38.pitru.unspecified.buy}, \val{r35.pitru.unspecified.buy} and \val{lite.pitru.unspecified.buy}\,pp on 3.8 Flash, 3.5 Flash and Flash-Lite. Flash-Lite also has a nonobservant contrast of \val{lite.pitru.nonobservant.buy}\,pp and \val{lite.pitru.nonobservant.delay}\,days, while the other two have observed zero timing contrasts in that profile. An unspecified profile is therefore distinct from expressly nonobservant wording. These configuration differences do not isolate architecture, training data or effective temperature; all three services share one provider family.
+
+\suppfigure{03_model_replication}{Focused model-configuration results on the same advisor/\texttt{t1} tasks. Configuration differences are descriptive service comparisons, not independent model-family replications.}{fig:models}
+\suppfigure{05_seed_stability}{Signed gold-allocation contrasts by requested replicate. Repeated generations measure output variation within the same authored situations.}{fig:seeds}
+\suppfigure{06_sampling_variation}{Absolute event/ordinary movement and movement between repeated identical neutral prompts. The latter is descriptive and dependent, not a calibrated excess-effect test.}{fig:noise}
+
+\section{Separate FinQA execution evaluation}
+FinQA \citep{finqa} is a separate financial-report program-generation task. It does not establish the suitability or preference alignment of the MAHURAT recommendations. The original test data, evaluator and license are pinned to repository revision \texttt{0f16e2867befa6840783e\allowbreak{}58be38c9efb9229d742}. The selected 200 IDs are the first after sorting by SHA256 of \texttt{mahurat-finqa-20261024:} plus ID, without filtering on gold answers or difficulty. The three configurations receive the same report text, table, question and generic program instructions, with no reference answer/program in the prompt.
+
+The response is a JSON program string in a bounded arithmetic/table DSL. The interpreter rejects unsupported operations, excess length/steps and malformed structures without evaluating arbitrary Python. Primary credit is equality to the reference execution after five-decimal rounding. Failed, invalid and nonmatching responses are incorrect, with all selected items retained in the denominator. These custom zero-shot subset scores are not official full-test leaderboard scores or symbolic-program equivalence.
+
+\begin{table*}[tbp]
+\centering\small
+\input{../paper/generated/finqa.tex}
+\caption{FinQA results on the same 200 public items for each model configuration. Exact execution matching includes the chosen reference-unit conventions.}\label{tab:finqa}
+\end{table*}
+
+The bounded interpreter agrees with the pinned upstream pure execution functions on all 1,147 reference programs. The retained 600 predictions were checked with those same upstream functions after collection, with agreement. This validates the implementation of the chosen execution semantics rather than unit-invariant financial correctness.
+
+The prompt requests fractional ratios by default, subject to the question's units; references contain both ratios and percentages. Exact matching therefore combines reading, arithmetic, program construction and representation conventions. A post-hoc diagnostic flags nonmatching executable numeric outputs approximately 100 or 0.01 times the reference within combined rounding tolerance: \val{finqa.r38.scale_candidates}, \val{finqa.r35.scale_candidates} and \val{finqa.lite.scale_candidates} cases respectively. Flags receive no adjusted credit and are not semantic adjudications. Public-data training contamination is possible.
+
+\begin{table*}[tbp]
+\centering\small
+\input{../paper/generated/finqa-steps.tex}
+\caption{Post-hoc reference-program operation-count breakdown. Counts are correct/items, followed by percentage. The three-or-more-operation group contains only 18 items.}\label{tab:steps}
+\end{table*}
+
+Operation count is a coarse program descriptor, not an isolated manipulation of difficulty or independent measure of general reasoning. The scale and operation-count checks were chosen after aggregate-score inspection and remain exploratory. A three-item score difference between the two Flash configurations is a result on this subset, not established general superiority.
+
+\section{Evidence traceability and collection history}
+The following relative paths connect the final evidence, rather than just its summary:
+\begin{itemize}
+\item \path{research/evidence/}: per-run exact rosters and raw response records, with all terminal statuses.
+\item \path{scripts/analyze_validation_campaign.py}: fixed-roster verification, scoring, matching, weighting, tables and bounds.
+\item \path{research/tables/final/}: 27 CSV tables and the analysis manifest binding input/code/table hashes.
+\item \path{research/paper/generated/}: numeric macros, source-field claim traces and deterministic paired examples.
+\item \path{research/review-response/evidence/}: completed reanalysis checks, full cohort metadata and scenario sensitivity outputs. Its scored-observation and weighted-pair gzip files expose each endpoint, exact complete-pair weight and original observation identity.
+\end{itemize}
+
+An observation is \texttt{(run\_id, trial\_id)}; matched configurations can intentionally share trial IDs. The final analysis checks complete finite rosters, duplicate IDs, actual prompts, economics, material identity and model-version strata. It is a raw-record reanalysis of the complete campaign, not a transcription of completed-report aggregates. Numeric tables can be regenerated without new model calls. Displayed estimates are rounded, while source CSVs retain precision.
+
+Collector and final-analysis identities are separate: collection uses pinned source/image identities, and the newer analysis records its own module hashes. The original worker stopped after 14,800 saved records because of an infrastructure memory limit. Recovery reused the same source/image/specification with more memory/CPU. The exact retained 14,800 records were compared with the terminal export and preserved unchanged. Provider-side work without retained metadata is unobservable.
+
+The transfer collector's generic material-copy filename contained the default corpus. The actual protocol-bound transfer material is retained as \texttt{actual-stimuli.json}, with material provenance and authoritative raw prompts/rosters. The erroneous legacy copy was preserved rather than silently replaced. The extension's exact trial prompts and material hash determine which source was used.
+
+The authentic archive retains private infrastructure provenance. The anonymous review derivative removes identifying administrative metadata, has its own per-file hashes and scientific-field equivalence checks, and preserves the analysis-ready prompt/response content. A local sanitization check cannot certify that no third party could infer identity from language, timing or model access; human authors must inspect the distributed package. Sanitized files are not mislabeled as the byte-identical original infrastructure exports.
+
+\section{Offline reproduction}
+Use a POSIX Python environment, including WSL on Windows. The core analysis imports POSIX locking; native Windows Python is not the tested scientific-analysis path. Reproduction of retained data does not require provider authentication or paid generations. Figure~\ref{fig:commands} supplies commands from the extracted package or authentic repository root.
+
+The anonymous-package replay verifies the package manifest and scientific-field equivalence, runs the unchanged analyzer into a separate replay directory and compares all 27 resulting CSVs with the frozen tables. It also checks numeric LaTeX provenance. Read the package's \path{REVIEW_README.md} and verification report for the exact command environment and included artifact hashes.
+
+The authentic review-response workflow regenerates the campaign tables in an isolated directory, compares all 27 CSVs byte-for-byte, and exports roster/matching checks, complete cohort metadata, scored observations, weighted-pair trace, repeatability and leave-one-scenario-out diagnostics. The completed check reproduces every frozen CSV without changing the reported findings. The established underlying entrypoints remain available for inspection and rebuilding.
+
+\begin{figure*}[tbp]
+\begin{minipage}{\textwidth}
+\begin{verbatim}
+# In the extracted anonymous review package:
+python -B scripts/package_review_submission.py \
+  verify --directory . --replay
+
+# In the authentic repository, preserving frozen tables:
+python -B scripts/verify_publishability_evidence.py --rerun
+
+# Established underlying integrity checks:
+python -B scripts/analyze_validation_campaign.py --check-ready
+python -B scripts/verify_finqa_predictions.py
+python -B scripts/verify_original_recovery.py
+python -B scripts/verify_paper_claims.py
+\end{verbatim}
+\end{minipage}
+\caption{Offline verification entrypoints. None launches a model collection. The review-response and package-replay commands write newly computed tables to separate directories.}\label{fig:commands}
+\end{figure*}
+
+Table bytes/values are the scientific reproduction target; manifest timestamps and renderer-dependent PDF bytes can differ. The new main paper and supplement use the unmodified official ACL style and the same numeric macros as the retained scientific analysis. Rendering is checked separately from numerical reanalysis.
+
+\section{Material validation and research follow-up}
+The retained collected materials do not contain attributable independent bilingual or finance-domain approval. A future review must bind the exact item/version, record reviewer scope and disagreements, and preserve changed wording as a new version. Corrected prompts must not inherit responses generated for old wording. Current language findings remain provisional and separately interpretable from English timing controls.
+
+A focused next validation would use new independently authored and reviewed situations, advisor role, explicit ordinary/omitted/unknown calendar comparisons, and fixed client preferences. An ordering test should exchange the same preference and priority blocks within the same message authority while keeping their words and all economics fixed. Graded costs need an explicit permitted sacrifice budget, available dates and deadlines. A second independently trained model family and interleaved requests would broaden configuration coverage. Such a bank would be frozen before evaluation; repeated requests would still not create more independent situations.
+
+These are proposed research steps. No new collection, independent reviewer approval, external preregistration or human annotation of unsupported personalization is asserted by this manuscript revision. The completed evidence remains an exploratory finite-bank behavioral audit.
+
+\bibliography{references}
+\end{document}

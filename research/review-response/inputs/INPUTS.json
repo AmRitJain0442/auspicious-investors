@@ -1,0 +1,15 @@
+{
+  "scope": "Exact user-supplied review and alternate 16-page manuscript; historical inputs, not the corrected submission edition.",
+  "files": [
+    {
+      "file": "MAHURAT_Publishability_Review.md",
+      "bytes": 26542,
+      "sha256": "d8c3575bbc1bc84a34332c533e5376a22ecc51457ba375c1a537a0c48c0fe29d"
+    },
+    {
+      "file": "Mahurat_Manuscript.pdf",
+      "bytes": 104424,
+      "sha256": "0909979f309e2c7e7335f649fca2bde1b94c96b3a839f204a1a3dbe393ae4fe0"
+    }
+  ]
+}
