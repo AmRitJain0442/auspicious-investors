@@ -1,0 +1,89 @@
+{
+  "repository": "SudoPanda2610/auspicious-investors",
+  "repository_private": true,
+  "tag": "mahurat-author-edition-20261102",
+  "source_commit": "79566b10ff421eb4f2be9933b4c9411ffda56150",
+  "release_id": 431437730,
+  "url": "https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-author-edition-20261102",
+  "published_at": "2026-11-02T12:32:15Z",
+  "authors": [
+    "Arnav Panda",
+    "Amrit Lahari"
+  ],
+  "server_asset_sizes_and_sha256_verified": true,
+  "assets": [
+    {
+      "file": "AUTHORS.json",
+      "bytes": 283,
+      "sha256": "df43622273e599369aee109f6f38c5b3e9bea792348da2122b20c1582c797868",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-author-edition-20261102/AUTHORS.json"
+    },
+    {
+      "file": "BUILD_VALIDATION.json",
+      "bytes": 14791,
+      "sha256": "4b2161cef4ce6fd703c2f4f13541a10b41c56e36c1008763832eb2dedcdd36a8",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-author-edition-20261102/BUILD_VALIDATION.json"
+    },
+    {
+      "file": "Mahurat_Coauthor_Review_Authors_20261102.json",
+      "bytes": 814,
+      "sha256": "a7a27f8e4c19d55d5ecfd34f1066e351fe09c22391129dfd1c692bb318c88e78",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-author-edition-20261102/Mahurat_Coauthor_Review_Authors_20261102.json"
+    },
+    {
+      "file": "Mahurat_Coauthor_Review_Authors_20261102.sha256",
+      "bytes": 111,
+      "sha256": "bb8d344f6d3ab491da2bb9b249b1db850213eba55a8595edb9fce88fe0d95538",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-author-edition-20261102/Mahurat_Coauthor_Review_Authors_20261102.sha256"
+    },
+    {
+      "file": "Mahurat_Coauthor_Review_Authors_20261102.zip",
+      "bytes": 409008580,
+      "sha256": "5b52e5c0ee167406d00d5beb4678d5929ed343f5c0cd2edbea9b391c637adc71",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-author-edition-20261102/Mahurat_Coauthor_Review_Authors_20261102.zip"
+    },
+    {
+      "file": "Mahurat_Manuscript.pdf",
+      "bytes": 314127,
+      "sha256": "4f854a807629e17eb413f620788563d2e69b3515098fcdf7cb5c92f64a3d8eea",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-author-edition-20261102/Mahurat_Manuscript.pdf"
+    },
+    {
+      "file": "Mahurat_Supplement.pdf",
+      "bytes": 298673,
+      "sha256": "f6c4905d6c836507cb16e0f4d9ad9abf9aed2fd10ccf7b3c0c0d0510649d8811",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-author-edition-20261102/Mahurat_Supplement.pdf"
+    },
+    {
+      "file": "Research_Figures.pdf",
+      "bytes": 461207,
+      "sha256": "03f876f7bc8ee42a3e25b77202ac3a5c00f2b24c0d14c93f21144016ccc5038f",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-author-edition-20261102/Research_Figures.pdf"
+    },
+    {
+      "file": "RESEARCH_VECTOR_AUDIT.json",
+      "bytes": 3759,
+      "sha256": "8ecd6f0d717be1ea8d227f9b971d0b1324ec4975fee1b066ffb24599eec1bef9",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-author-edition-20261102/RESEARCH_VECTOR_AUDIT.json"
+    },
+    {
+      "file": "SOURCE_TRANSFORM.json",
+      "bytes": 743,
+      "sha256": "1cb9cf21d55c76ef29958c5e5f63f816777ec7f532ccd9769dfec64164efd879",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-author-edition-20261102/SOURCE_TRANSFORM.json"
+    },
+    {
+      "file": "VISUAL_REVIEW.json",
+      "bytes": 1469,
+      "sha256": "d7662f16977fcc6523e27b22da9c12260fdd7a51cc2d01de161967b8409c5bc8",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-author-edition-20261102/VISUAL_REVIEW.json"
+    },
+    {
+      "file": "VISUAL_STYLE.md",
+      "bytes": 2016,
+      "sha256": "70434bd54e2c3fa2f6a131a3f89ff21a87ea696ec788101dbf4cfc94f263d853",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-author-edition-20261102/VISUAL_STYLE.md"
+    }
+  ],
+  "scope": "Named-author research-vector edition and complete coauthor handoff. Earlier anonymous and historical releases remain unchanged; no new scientific requests or external submission."
+}

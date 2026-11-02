@@ -66,6 +66,8 @@ Lahari and use this edition's native research figures. The earlier anonymous
 review files remain separately preserved in the same complete source snapshot.
 The [private author release](https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-author-edition-20261102)
 retains this ZIP and the standalone PDFs/verification records.
+The [publication receipt](PUBLICATION.json) records all twelve final asset URLs,
+sizes and verified server SHA256 hashes.
 
 Material validation and proposed new experiments retain the status in the paper
 and [final handoff](../review-response/FINAL_HANDOFF.md). The author names do not
