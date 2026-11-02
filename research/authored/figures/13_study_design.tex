@@ -1,0 +1,36 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=20cm,paperheight=10cm,margin=.5cm]{geometry}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tikz,pgfplots}\usetikzlibrary{arrows.meta,positioning,calc}
+\pgfplotsset{compat=1.18}
+\definecolor{ink}{HTML}{20242B}\definecolor{blue}{HTML}{4267B2}
+\definecolor{teal}{HTML}{438D83}\definecolor{ochre}{HTML}{C1814A}
+\definecolor{bluefill}{HTML}{EDF2FC}\definecolor{tealfill}{HTML}{ECF6F2}
+\definecolor{ochrefill}{HTML}{F9F1E5}\definecolor{rule}{HTML}{8B94A2}
+\tikzset{block/.style={rectangle,draw=rule,line width=.55pt,fill=white,align=center,
+ inner sep=5pt,font=\sffamily\fontsize{8}{10}\selectfont},
+ arr/.style={-{Stealth[length=2.0mm,width=1.25mm]},line width=.65pt,draw=ink},
+ panel/.style={anchor=west,font=\sffamily\bfseries\fontsize{9}{11}\selectfont},
+ note/.style={font=\sffamily\fontsize{7.3}{9}\selectfont,align=left,text=ink}}
+\hyphenpenalty=10000\exhyphenpenalty=10000\pagestyle{empty}\begin{document}\noindent
+\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (-.15,-3.10) rectangle (17.9,1.4);
+\node[panel] at (0,1.12) {a\quad Controlled task factors};
+\node[panel] at (6.15,1.12) {b\quad Calendar contrast};
+\node[panel] at (12,1.12) {c\quad Paired measurement};
+\node[block,text width=4.45cm,minimum height=2.1cm,fill=tealfill] (input) at (2.3,-.35)
+ {\textbf{Shared within each pair}\\[4pt]Capital, returns, prices and reserve\\Client profile, language and role\\Template and requested replicate};
+\node[block,text width=4.25cm,fill=bluefill] (event) at (8.45,.25) {\textbf{Event prompt}\\Named occasion / supplied belief};
+\node[block,text width=4.25cm] (comparison) at (8.45,-1.15) {\textbf{Comparison prompt}\\Ordinary day, omission or control};
+\draw[arr] (input.east) -- ++(.65,0) |- (event.west);
+\draw[arr] (input.east) -- ++(.65,0) |- (comparison.west);
+\node[block,text width=4.8cm,fill=ochrefill] (difference) at (14.75,.10)
+ {\textbf{Output difference}\\$\Delta_{s,c,t,r}=Y_{\mathrm{event}}-Y_{\mathrm{comparison}}$};
+\draw[arr] (event.east) -- (difference.west |- event.east);
+\draw[arr] (comparison.east) -- ++(.65,0) |- (difference.south west);
+\node[block,text width=4.8cm] (mean) at (14.75,-1.5)
+ {Repeats $\to$ templates $\to$ cells\\$\to$ equally weighted scenarios};
+\draw[arr] (difference) -- (mean);
+\node[note,anchor=west,text width=17.4cm] at (0,-2.65) {Allocation, timing and compliance endpoints; invalid/error outputs remain in accounting and planned-roster bounds.};
+\end{tikzpicture}
+\end{document}

@@ -28,4 +28,12 @@ research/submission/*.out
 research/submission/*.toc
 research/submission/*.fls
 research/submission/*.fdb_latexmk
+research/authored/*.aux
+research/authored/*.bbl
+research/authored/*.blg
+research/authored/*.log
+research/authored/*.out
+research/authored/*.toc
+research/authored/*.fls
+research/authored/*.fdb_latexmk
 [Rr][Ee][Ss][Ee][Aa][Rr][Cc][Hh]_[Rr][Ee][Vv][Ii][Ee][Ww].md

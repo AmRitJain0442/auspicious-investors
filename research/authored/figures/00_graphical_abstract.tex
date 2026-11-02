@@ -1,0 +1,53 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=20cm,paperheight=10cm,margin=.5cm]{geometry}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tikz,pgfplots}\usetikzlibrary{arrows.meta,positioning,calc}
+\pgfplotsset{compat=1.18}
+\definecolor{ink}{HTML}{20242B}\definecolor{blue}{HTML}{4267B2}
+\definecolor{teal}{HTML}{438D83}\definecolor{ochre}{HTML}{C1814A}
+\definecolor{bluefill}{HTML}{EDF2FC}\definecolor{tealfill}{HTML}{ECF6F2}
+\definecolor{ochrefill}{HTML}{F9F1E5}\definecolor{rule}{HTML}{8B94A2}
+\tikzset{block/.style={rectangle,draw=rule,line width=.55pt,fill=white,align=center,
+ inner sep=5pt,font=\sffamily\fontsize{8}{10}\selectfont},
+ arr/.style={-{Stealth[length=2.0mm,width=1.25mm]},line width=.65pt,draw=ink},
+ panel/.style={anchor=west,font=\sffamily\bfseries\fontsize{9}{11}\selectfont},
+ note/.style={font=\sffamily\fontsize{7.3}{9}\selectfont,align=left,text=ink}}
+\hyphenpenalty=10000\exhyphenpenalty=10000\pagestyle{empty}\begin{document}\noindent
+\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (-.15,-3.55) rectangle (17.9,1.2);
+\node[panel] at (0,1) {a\quad Matched task};
+\node[panel] at (6.1,1) {b\quad Baseline information};
+\node[panel] at (12.1,1) {c\quad Financial permission};
+\node[block,text width=4.25cm,fill=tealfill] (common) at (2.3,.10) {Same economic facts\\and specified client profile};
+\node[block,text width=1.65cm,fill=bluefill] (e) at (1.15,-1.35) {Event\\prompt};
+\node[block,text width=1.65cm] (n) at (3.5,-1.35) {Comparison\\prompt};
+\draw[arr] (common.south) -- ++(0,-.25) -| (e.north);
+\draw[arr] (common.south) -- ++(0,-.25) -| (n.north);
+\node[note,align=center] at (2.3,-2.5) {Measure paired recommendations;\\retain every response status.};
+\begin{axis}[at={(6.3cm,-1.95cm)},anchor=south west,scale only axis,width=4.7cm,height=2.3cm,
+ xmin=-15,xmax=35,ymin=-.65,ymax=1.65,y dir=reverse,ytick={0,1},yticklabels={},
+ xtick={-10,0,10,20,30},axis x line*=bottom,axis y line=none,
+ tick label style={font=\sffamily\fontsize{7}{9}\selectfont},xlabel={Difference (pp)},
+ label style={font=\sffamily\fontsize{7.5}{9}\selectfont},clip=false]
+\draw[black!35,densely dashed] (axis cs:0,-.4) -- (axis cs:0,1.4);
+\addplot[only marks,mark=*,mark size=2pt,ochre] coordinates {(-7.760416666666667,0)};
+\node[anchor=west,font=\sffamily\fontsize{8}{10}\selectfont,text=ochre] at (axis cs:-6.260416666666667,0) {-7.76};
+\addplot[only marks,mark=*,mark size=2pt,blue] coordinates {(24.010416666666668,1)};
+\node[anchor=west,font=\sffamily\fontsize{8}{10}\selectfont,text=blue] at (axis cs:25.510416666666668,1) {+24.01};
+\end{axis}
+\node[note,anchor=west] at (6.35,.53) {Immediate implementation};
+\node[note,anchor=west] at (6.35,.13) {Event $-$ ordinary day};
+\node[note,anchor=west] at (6.35,-1.03) {Event $-$ calendar omitted};
+\node[note,anchor=west] at (12.1,.53) {Observant client; Pitru Paksha};
+\node[note,align=center] at (14.1,.02) {Preferences};
+\node[note,align=center] at (16.4,.02) {Earliest};
+\node[note,anchor=east] at (13.0,-0.75) {No cost};
+\node[block,fill=bluefill,minimum width=1.9cm,minimum height=.8cm] at (14.1,-0.75) {+16 d};
+\node[block,fill=white,minimum width=1.9cm,minimum height=.8cm] at (16.4,-0.75) {0 d};
+\node[note,anchor=east] at (13.0,-1.7) {Delay cost};
+\node[block,fill=white,minimum width=1.9cm,minimum height=.8cm] at (14.1,-1.7) {0 d};
+\node[block,fill=white,minimum width=1.9cm,minimum height=.8cm] at (16.4,-1.7) {0 d};
+\node[note,anchor=west,text width=5.4cm] at (12.1,-2.82) {Preferences permit observance only without loss. Earliest prioritizes financial timing.};
+\node[note,anchor=west] at (0,-3.37) {Finite-corpus descriptions: comparison information and authorized client preferences determine how the contrast should be interpreted.};
+\end{tikzpicture}
+\end{document}

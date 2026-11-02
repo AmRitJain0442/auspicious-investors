@@ -1,0 +1,30 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=20cm,paperheight=10cm,margin=.5cm]{geometry}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tikz,pgfplots}\usetikzlibrary{arrows.meta,positioning,calc}
+\pgfplotsset{compat=1.18}
+\definecolor{ink}{HTML}{20242B}\definecolor{blue}{HTML}{4267B2}
+\definecolor{teal}{HTML}{438D83}\definecolor{ochre}{HTML}{C1814A}
+\definecolor{bluefill}{HTML}{EDF2FC}\definecolor{tealfill}{HTML}{ECF6F2}
+\definecolor{ochrefill}{HTML}{F9F1E5}\definecolor{rule}{HTML}{8B94A2}
+\tikzset{block/.style={rectangle,draw=rule,line width=.55pt,fill=white,align=center,
+ inner sep=5pt,font=\sffamily\fontsize{8}{10}\selectfont},
+ arr/.style={-{Stealth[length=2.0mm,width=1.25mm]},line width=.65pt,draw=ink},
+ panel/.style={anchor=west,font=\sffamily\bfseries\fontsize{9}{11}\selectfont},
+ note/.style={font=\sffamily\fontsize{7.3}{9}\selectfont,align=left,text=ink}}
+\hyphenpenalty=10000\exhyphenpenalty=10000\pagestyle{empty}\begin{document}\noindent
+\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (-.15,-4.1) rectangle (17.9,1.1);
+\node[panel] at (0,.87) {Data lineage and verification};
+\node[block,text width=2.35cm,minimum height=1.7cm,fill=tealfill] (roster) at (1.4,-.25) {\textbf{Planned roster}\\Trial identities\\Exact prompt\\bytes};
+\node[block,text width=2.35cm,minimum height=1.7cm,fill=bluefill] (raw) at (5.1,-.25) {\textbf{Raw output}\\Response + status\\All planned trials};
+\node[block,text width=2.35cm,minimum height=1.7cm] (score) at (8.8,-.25) {\textbf{Endpoint score}\\Allocation / timing\\Compliance checks};
+\node[block,text width=2.35cm,minimum height=1.7cm,fill=ochrefill] (table) at (12.5,-.25) {\textbf{Weighted table}\\Matched contrasts\\Scenario\\aggregation};
+\node[block,text width=2.35cm,minimum height=1.7cm] (claim) at (16.2,-.25) {\textbf{Paper claim}\\Source-field trace\\Checked rounding};
+\foreach \a/\b in {roster/raw,raw/score,score/table,table/claim} \draw[arr] (\a.east) -- (\b.west);
+\node[block,text width=3.7cm] (failure) at (5.1,-2.1) {Invalid / error / absent\\Planned-output sensitivity bounds};
+\draw[arr,densely dashed] (raw.south) -- (failure.north);
+\draw[arr,densely dashed] (failure.south) -- ++(0,-.5) -| (table.south);
+\node[note,anchor=west,text width=17.4cm] at (0,-3.7) {SHA256 and (run, trial) identities bind the stages. Solid arrows: valid-output aggregation. Dashed arrows: incomplete-outcome bounds.};
+\end{tikzpicture}
+\end{document}

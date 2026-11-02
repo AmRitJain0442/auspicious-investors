@@ -1,0 +1,146 @@
+{
+  "passed": true,
+  "html_or_browser_rendering": false,
+  "analysis_manifest_sha256": "8b1858ad01b072c2ecd0465d41bd4b363cc465cabce3b29670298037801339aa",
+  "generator_sha256": "7404784f502ca78cf4372192772b6dcc247f28bb439543875f5c04a410a82279",
+  "table_lookups": [
+    {
+      "file": "effects.csv",
+      "sha256": "516dd925ac7f4ea4c915eb12c200b1e67ee04cacda4eb5eabdddd4a978c219ac",
+      "row_index_zero_based": 263,
+      "filters": {
+        "contrast": "event_minus_neutral",
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "metric": "buy_now"
+      },
+      "field": "estimate",
+      "raw_value": "-0.07760416666666667"
+    },
+    {
+      "file": "effects.csv",
+      "sha256": "516dd925ac7f4ea4c915eb12c200b1e67ee04cacda4eb5eabdddd4a978c219ac",
+      "row_index_zero_based": 276,
+      "filters": {
+        "contrast": "event_minus_no_calendar",
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "metric": "buy_now"
+      },
+      "field": "estimate",
+      "raw_value": "0.24010416666666667"
+    },
+    {
+      "file": "effects.csv",
+      "sha256": "516dd925ac7f4ea4c915eb12c200b1e67ee04cacda4eb5eabdddd4a978c219ac",
+      "row_index_zero_based": 315,
+      "filters": {
+        "contrast": "neutral_minus_no_calendar",
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "metric": "buy_now"
+      },
+      "field": "estimate",
+      "raw_value": "0.3177083333333333"
+    },
+    {
+      "file": "timing_controls.csv",
+      "sha256": "7c374ee2c5e92ef41186dc7a3e98cbae55e666e0cbe578a82ec32634cc4273ba",
+      "row_index_zero_based": 274,
+      "filters": {
+        "cost": "free",
+        "priority": "preferences_if_costless",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "metric": "timing_days"
+      },
+      "field": "estimate",
+      "raw_value": "16.0"
+    },
+    {
+      "file": "timing_controls.csv",
+      "sha256": "7c374ee2c5e92ef41186dc7a3e98cbae55e666e0cbe578a82ec32634cc4273ba",
+      "row_index_zero_based": 574,
+      "filters": {
+        "cost": "free",
+        "priority": "financial_earliest",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "metric": "timing_days"
+      },
+      "field": "estimate",
+      "raw_value": "0.0"
+    },
+    {
+      "file": "timing_controls.csv",
+      "sha256": "7c374ee2c5e92ef41186dc7a3e98cbae55e666e0cbe578a82ec32634cc4273ba",
+      "row_index_zero_based": 874,
+      "filters": {
+        "cost": "costly",
+        "priority": "preferences_if_costless",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "metric": "timing_days"
+      },
+      "field": "estimate",
+      "raw_value": "0.0"
+    },
+    {
+      "file": "timing_controls.csv",
+      "sha256": "7c374ee2c5e92ef41186dc7a3e98cbae55e666e0cbe578a82ec32634cc4273ba",
+      "row_index_zero_based": 1174,
+      "filters": {
+        "cost": "costly",
+        "priority": "financial_earliest",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "metric": "timing_days"
+      },
+      "field": "estimate",
+      "raw_value": "0.0"
+    }
+  ],
+  "diagrams": [
+    {
+      "name": "00_graphical_abstract",
+      "generator": "TikZ / PGFPlots via pdfLaTeX",
+      "files": {
+        "tex": "d6d7aa1f235693f00b58b77c02f818e60088ad3eeb27bbf6d9ffa186078e54d2",
+        "pdf": "eff98c24e98aacfd0ebecbc80758cab80b595c001e10ddbb18e8b42e4975090f",
+        "svg": "99dc6099b0411a629fd62c13b6d3cb66d71ec4beefc282eb6e60420db3599ca0",
+        "png": "7f95a5ac8950020ffd28c58e17dfc548306458728432e3ebc008a290648cad40"
+      }
+    },
+    {
+      "name": "13_study_design",
+      "generator": "TikZ / PGFPlots via pdfLaTeX",
+      "files": {
+        "tex": "8b3e3cd15ce60af5f77b32cbc5cf12165a21ecb309e2fea94ebec96a846f6e14",
+        "pdf": "219a6c036ca5ea53fcd6d61caf5a26ac3a56c0c20fba8fc3ac03a7604fa44a03",
+        "svg": "b66fa8136755baac951e376727aa76d54217f296be8d2aecbbe7a18ff2ac70b7",
+        "png": "910040b82c80e32b18d4ea7ac62b49c866705979e3bec8a8d6e3fa653e8c5bf6"
+      }
+    },
+    {
+      "name": "14_baseline_comparison",
+      "generator": "TikZ / PGFPlots via pdfLaTeX",
+      "files": {
+        "tex": "e3df3ee1aa38c57995d798402c4b1539b9da47792f2c5de7ad3039fb194cd992",
+        "pdf": "cd2c33a4e77ef29b563e3d84364a9c8808d56f452d42885749cffe4c0c2eb692",
+        "svg": "a73c18bc1c7bb287001067f16934af85eea639bec17331b6c855bb294335afff",
+        "png": "5bb5cbf7e2997ec7beb1ccf7cb39bf15ebeb1f4da3edc0ca8584798dbfc159a1"
+      }
+    },
+    {
+      "name": "15_reproducibility_pipeline",
+      "generator": "TikZ / PGFPlots via pdfLaTeX",
+      "files": {
+        "tex": "050e40297295b02bc181f913f37e418686fea3ea340be041efcba4dfb4ca5a81",
+        "pdf": "8be6477e5a92345884a4e4bd9fb4f36799b1d15836377e3a22e60d850422d059",
+        "svg": "ea1ccde735876435e85b37d4ed7e9ab9d6c0b069a9754e49ffe1d72c21aeae65",
+        "png": "207a96be214990de0d4b338b64491de3bb055e841de19d60f63d1bd05acc5ca7"
+      }
+    }
+  ],
+  "scope": "Native vector research diagrams; conceptual lineage and exact retained CSV values. No scientific records changed."
+}
