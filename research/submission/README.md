@@ -86,7 +86,7 @@ python -B scripts/package_review_submission.py build \
   --receipt research/submission/ANONYMOUS_PACKAGE.json
 python -B scripts/package_review_submission.py seal-traces \
   --directory runs/review-submission-build/package \
-  --archive runs/review-submission-build/Mahurat_Anonymous_Review_Complete.zip \
+  --archive runs/review-submission-build/Mahurat_Anonymous_Review_Final.zip \
   --receipt research/submission/ANONYMOUS_PACKAGE.json
 python -B scripts/package_review_submission.py verify \
   --directory runs/review-submission-build/package --replay \
