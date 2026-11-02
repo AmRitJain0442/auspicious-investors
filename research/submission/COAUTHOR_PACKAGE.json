@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "archive": "Mahurat_Coauthor_Review_20261102.zip",
+  "bytes": 405478487,
+  "sha256": "8ab2c8dff514fbbe1ee756a2d963c3a852c84a129e962acc287ac1c4bd56b7ae",
+  "verification": {
+    "passed": true,
+    "files_checked": 609,
+    "repository_files_checked": 604,
+    "source_commit": "4e72e8e6a1b0f8d568d7ca247e7efaf3f76b2f81",
+    "manifest_sha256": "331b0ee770f07996df07486fb1867d5cb28ae241cca54731d0717714bc9bf47c",
+    "scope": "Every ZIP member read and matched by size and SHA256; ZIP CRC also checked during decompression."
+  },
+  "new_model_calls": 0,
+  "scientific_files_edited": false,
+  "credential_material_scan_passed": true
+}

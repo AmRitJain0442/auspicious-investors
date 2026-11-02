@@ -7,6 +7,8 @@ Start with the [new-agent repository guide](auspicious-research/GUIDE.md). It
 maps the result files, raw data, source code, paper, reproduction commands,
 private cloud backups, key findings, and interpretation limits.
 
+Complete coauthor handoff: [Mahurat_Coauthor_Review_20261102.zip](research-deliverables/coauthor-review-20261102/Mahurat_Coauthor_Review_20261102.zip), about 405 MB. It contains all 604 repository files at its recorded source commit, the final PDFs, exact scientific data/code and the verified anonymous ZIP. Read `README_START_HERE.md` after extraction. A copy is also in Downloads.
+
 Latest review-aligned deliverables (2 November 2026):
 
 - [ACL-format main paper (seven pages including references)](research-deliverables/review-aligned-edition-20261102/Mahurat_Manuscript.pdf)

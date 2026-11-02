@@ -36,3 +36,20 @@ python repository/scripts/package_coauthor_review.py verify --archive PATH_TO_ZI
 Scientific reanalysis and document builds remain separate; see the submission
 and reproduction guides. Author declarations and independent material validation
 retain the status documented in the manuscript and final handoff.
+
+## Current verified download
+
+[Private coauthor release](https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-coauthor-review-20261102)
+contains `Mahurat_Coauthor_Review_20261102.zip` and its verification receipt/checksum.
+The ZIP is 405,478,487 bytes (about 405 MB), SHA256
+`8ab2c8dff514fbbe1ee756a2d963c3a852c84a129e962acc287ac1c4bd56b7ae`.
+It preserves all 604 tracked files at source commit
+`4e72e8e6a1b0f8d568d7ca247e7efaf3f76b2f81`, three convenient PDF copies, the fixed
+anonymous submission ZIP and a coauthor start page. All 609 payload files were
+read and verified against their SHA256/size and ZIP CRC.
+
+The original workstation also has the ZIP in Downloads and under
+`research-deliverables/coauthor-review-20261102/` in the parent workspace. The
+[package receipt](COAUTHOR_PACKAGE.json) is recorded after sealing; it is not a
+new scientific collection. Git/release publication records added afterward do
+not change the captured source snapshot or any original observations.
