@@ -5,6 +5,16 @@ The current named-author manuscript and native research figures credit
 The packager selects its validated PDFs automatically. Earlier coauthor archives
 and the frozen anonymous submission ZIP remain preserved separately.
 
+## Current named-author download
+
+Use [Mahurat_Coauthor_Review_Authors_20261102.zip](https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-author-edition-20261102/Mahurat_Coauthor_Review_Authors_20261102.zip)
+from the private author release. Its [receipt](../authored/COAUTHOR_PACKAGE.json)
+records the 409,008,580-byte archive and SHA256. All 686 repository files at its
+source commit and 691 payload files are verified. The top-level paper,
+supplement and figure book credit **Arnav Panda and Amrit Lahari**, with native
+TikZ/PGFPlots and Matplotlib research figures. A copy is also in Downloads on the
+original workstation. The earlier archive below remains an historical delivery.
+
 The coauthor package is a snapshot of every tracked repository file at its
 recorded source commit, plus the exact verified anonymous submission ZIP. It
 includes editable sources, raw scientific data, every final table, all figures,

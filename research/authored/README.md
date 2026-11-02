@@ -57,6 +57,16 @@ top-level `Manuscript.pdf`, `Supplement.pdf` and `Figures.pdf`, while retaining
 every tracked source/evidence file and the unchanged nested anonymous ZIP.
 See [coauthor packaging](../submission/COAUTHOR_REVIEW.md) for the current download.
 
+The current named-author archive is `Mahurat_Coauthor_Review_Authors_20261102.zip`,
+409,008,580 bytes, SHA256
+`5b52e5c0ee167406d00d5beb4678d5929ed343f5c0cd2edbea9b391c637adc71`.
+Its [receipt](COAUTHOR_PACKAGE.json) confirms all 686 source files and 691 total
+payload files were verified. Its top-level PDFs credit Arnav Panda and Amrit
+Lahari and use this edition's native research figures. The earlier anonymous
+review files remain separately preserved in the same complete source snapshot.
+The [private author release](https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-author-edition-20261102)
+retains this ZIP and the standalone PDFs/verification records.
+
 Material validation and proposed new experiments retain the status in the paper
 and [final handoff](../review-response/FINAL_HANDOFF.md). The author names do not
 certify completion of independent bilingual/finance review or external submission.

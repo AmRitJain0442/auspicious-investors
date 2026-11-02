@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "archive": "Mahurat_Coauthor_Review_Authors_20261102.zip",
+  "bytes": 409008580,
+  "sha256": "5b52e5c0ee167406d00d5beb4678d5929ed343f5c0cd2edbea9b391c637adc71",
+  "verification": {
+    "passed": true,
+    "files_checked": 691,
+    "repository_files_checked": 686,
+    "source_commit": "79566b10ff421eb4f2be9933b4c9411ffda56150",
+    "manifest_sha256": "58fbffcc991afe95ef9bd9785e0a4ec4fc7b5dd13f20af97b2d7159e859736d9",
+    "scope": "Every ZIP member read and matched by size and SHA256; ZIP CRC also checked during decompression."
+  },
+  "new_model_calls": 0,
+  "scientific_files_edited": false,
+  "credential_material_scan_passed": true,
+  "paper_edition": "research/authored",
+  "authors": [
+    "Arnav Panda",
+    "Amrit Lahari"
+  ],
+  "main_pdf_pages": 7,
+  "supplement_pdf_pages": 10
+}
