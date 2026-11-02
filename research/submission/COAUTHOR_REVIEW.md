@@ -53,3 +53,5 @@ The original workstation also has the ZIP in Downloads and under
 [package receipt](COAUTHOR_PACKAGE.json) is recorded after sealing; it is not a
 new scientific collection. Git/release publication records added afterward do
 not change the captured source snapshot or any original observations.
+The [publication receipt](COAUTHOR_PUBLICATION.json) records the three uploaded
+assets, final download URLs and verified server SHA256 values.

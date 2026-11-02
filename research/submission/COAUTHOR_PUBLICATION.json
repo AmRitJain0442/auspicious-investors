@@ -1,0 +1,31 @@
+{
+  "repository": "SudoPanda2610/auspicious-investors",
+  "repository_private": true,
+  "tag": "mahurat-coauthor-review-20261102",
+  "release_id": 431387086,
+  "source_commit": "4e72e8e6a1b0f8d568d7ca247e7efaf3f76b2f81",
+  "published_at": "2026-11-02T11:36:04Z",
+  "url": "https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-coauthor-review-20261102",
+  "all_asset_sizes_and_server_sha256_verified": true,
+  "assets": [
+    {
+      "file": "Mahurat_Coauthor_Review_20261102.json",
+      "bytes": 655,
+      "sha256": "86873a1124dc5651e78ae651bb821661a88c8f87dbdb36429b5d450e4181bf59",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-coauthor-review-20261102/Mahurat_Coauthor_Review_20261102.json"
+    },
+    {
+      "file": "Mahurat_Coauthor_Review_20261102.sha256",
+      "bytes": 103,
+      "sha256": "d7fcf4a15b5c033b8bdc4b8c84e917e6dbd4752019a9b8ce85564f409f069e28",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-coauthor-review-20261102/Mahurat_Coauthor_Review_20261102.sha256"
+    },
+    {
+      "file": "Mahurat_Coauthor_Review_20261102.zip",
+      "bytes": 405478487,
+      "sha256": "8ab2c8dff514fbbe1ee756a2d963c3a852c84a129e962acc287ac1c4bd56b7ae",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-coauthor-review-20261102/Mahurat_Coauthor_Review_20261102.zip"
+    }
+  ],
+  "scope": "Complete private coauthor handoff; authentic provenance included. No new scientific observations or external submission."
+}
