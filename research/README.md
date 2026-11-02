@@ -4,6 +4,9 @@ For the complete file map and handoff, read the [new-agent guide](../GUIDE.md).
 
 The `main` branch contains the complete
 computational study and a [review-aligned ACL manuscript and supplement](submission/README.md).
+The current [named-author edition](authored/README.md) credits **Arnav Panda and
+Amrit Lahari**, with native TikZ/PGFPlots and Matplotlib research figures. The
+anonymous review edition and its release remain preserved separately.
 The preserved 15-page two-column report, evidence checkpoints and original
 analyses remain unchanged. The [publishability response](review-response/RESPONSE.md)
 and [raw-data reanalysis](review-response/evidence/) document all 27 frozen tables

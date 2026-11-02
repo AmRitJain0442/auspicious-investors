@@ -9,6 +9,8 @@ private cloud backups, key findings, and interpretation limits.
 
 Complete coauthor handoff: [Mahurat_Coauthor_Review_20261102.zip](research-deliverables/coauthor-review-20261102/Mahurat_Coauthor_Review_20261102.zip), about 405 MB. It contains all 604 repository files at its recorded source commit, the final PDFs, exact scientific data/code and the verified anonymous ZIP. Read `README_START_HERE.md` after extraction. A copy is also in Downloads.
 
+Current named-author edition: **Arnav Panda and Amrit Lahari**. [Paper](research-deliverables/author-edition-20261102/Mahurat_Manuscript.pdf), [supplement](research-deliverables/author-edition-20261102/Mahurat_Supplement.pdf), and [all sixteen native research figures](research-deliverables/author-edition-20261102/Research_Figures.pdf). Sources and style references are in [research/authored](auspicious-research/research/authored/README.md).
+
 Latest review-aligned deliverables (2 November 2026):
 
 - [ACL-format main paper (seven pages including references)](research-deliverables/review-aligned-edition-20261102/Mahurat_Manuscript.pdf)

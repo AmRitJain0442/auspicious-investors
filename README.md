@@ -11,9 +11,13 @@ model calls.
 
 ## Read the completed study
 
-The [publishability review response](research/review-response/RESPONSE.md) adds a
-focused [ACL-format manuscript](research/submission/Mahurat_Manuscript.pdf) and
-[supplement](research/submission/Mahurat_Supplement.pdf). A fresh raw-record rerun
+The current [named-author paper](research/authored/Mahurat_Manuscript.pdf) and
+[supplement](research/authored/Mahurat_Supplement.pdf) credit **Arnav Panda and
+Amrit Lahari**. Their [native research figures](research/authored/figures/Research_Figures.pdf)
+use TikZ/PGFPlots and Matplotlib, with the style references and checks in the
+[author-edition guide](research/authored/README.md). The
+[publishability review response](research/review-response/RESPONSE.md) remains
+bound to the preserved anonymous edition. A fresh raw-record rerun
 reproduces all 27 final CSVs byte-for-byte. The main paper fits the eight-page
 content budget and centers baseline information, client preference and timing
 permission. See the [submission guide](research/submission/README.md) for the
@@ -22,12 +26,13 @@ anonymous offline evidence package, build checks and remaining research work.
 | Resource | Location |
 |---|---|
 | Researcher and AI-agent roadmap | [GUIDE.md](GUIDE.md) |
-| Review-aligned main paper and supplement | [Main PDF](research/submission/Mahurat_Manuscript.pdf), [supplement PDF](research/submission/Mahurat_Supplement.pdf), [source/build guide](research/submission/README.md) |
+| Current named-author paper and supplement | [Main PDF](research/authored/Mahurat_Manuscript.pdf), [supplement PDF](research/authored/Mahurat_Supplement.pdf), [source/build guide](research/authored/README.md) |
+| Preserved anonymous review edition | [Main PDF](research/submission/Mahurat_Manuscript.pdf), [supplement PDF](research/submission/Mahurat_Supplement.pdf), [reproduction guide](research/submission/README.md) |
 | Completed-data report, 15 pages, preserved | [Mahurat_Paper.pdf](research/paper/Mahurat_Paper.pdf) and [LaTeX source](research/paper/paper.tex) |
 | Raw-data replay, cohort settings and scenario sensitivity | [Reanalysis evidence](research/review-response/evidence/) |
 | Anonymous complete-data ZIP and revision receipts | [Private author release](https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-review-alignment-20261102) and [submission guide](research/submission/README.md) |
 | Complete coauthor review ZIP | [Contents, build and verification](research/submission/COAUTHOR_REVIEW.md) |
-| All sixteen figures with captions | [Research_Figures.pdf](research/figures/final/Research_Figures.pdf) |
+| Current sixteen native research figures with captions | [Research_Figures.pdf](research/authored/figures/Research_Figures.pdf), [PDF/SVG/PNG and TeX sources](research/authored/figures/) |
 | Twelve statistical graphs, PDF/SVG/PNG | [research/figures/final/](research/figures/final/) |
 | Graphical abstract and three diagrams | [research/figures/diagrams/](research/figures/diagrams/) |
 | Final results, 27 CSV tables | [research/tables/final/](research/tables/final/) |

@@ -104,16 +104,37 @@ def build(repo, anonymous, output):
     print(f'Credential scan passed; packaging all {len(tracked)} tracked files.', flush=True)
     output.parent.mkdir(parents=True, exist_ok=True)
     entries = {}
+    edition = 'research/authored' if (repo / 'research/authored/BUILD_VALIDATION.json').exists() else 'research/submission'
+    validation = json.loads((repo / edition / 'BUILD_VALIDATION.json').read_text(encoding='utf-8'))
+    if not validation.get('passed'):
+        raise ValueError('The selected paper edition has not passed its build checks')
+    documents = {d['file']: d for d in validation['documents']}
+    for name in ['Mahurat_Manuscript.pdf', 'Mahurat_Supplement.pdf']:
+        if sha(repo / edition / name) != documents[name]['sha256']:
+            raise ValueError('Paper differs from its selected-edition build receipt: ' + name)
+    names = validation.get('authors', [])
+    if edition == 'research/authored' and names != ['Arnav Panda', 'Amrit Lahari']:
+        raise ValueError('Named author edition does not match the supplied author order')
+    main_pages = documents['Mahurat_Manuscript.pdf']['page_count']
+    supplement_pages = documents['Mahurat_Supplement.pdf']['page_count']
+    author_line = 'Authors: **' + ' and '.join(names) + '**.\n\n' if names else ''
+    figures_path = edition + '/figures/Research_Figures.pdf' if edition == 'research/authored' else 'research/figures/final/Research_Figures.pdf'
+    if edition == 'research/authored':
+        audit = validation['native_vector_figures']
+        if not audit['all_16_figures_native_vectors'] or sha(repo / figures_path) != audit['figure_book_sha256']:
+            raise ValueError('The named research figure book differs from its vector audit')
     sources = [('repository/' + name, repo / name, 'Exact tracked repository file') for name in tracked]
     sources += [(name, repo / source, 'Convenience copy; canonical source is also retained in repository/') for name, source in [
-        ('Manuscript.pdf', 'research/submission/Mahurat_Manuscript.pdf'),
-        ('Supplement.pdf', 'research/submission/Mahurat_Supplement.pdf'),
-        ('Figures.pdf', 'research/figures/final/Research_Figures.pdf')]]
+        ('Manuscript.pdf', edition + '/Mahurat_Manuscript.pdf'),
+        ('Supplement.pdf', edition + '/Mahurat_Supplement.pdf'),
+        ('Figures.pdf', figures_path)]]
     sources.append((anonymous.name, anonymous, 'Exact fixed anonymous submission artifact'))
     readme = f'''# MAHURAT: complete coauthor review package
 
-Start with **Manuscript.pdf** (seven pages including references), then
-**Supplement.pdf** (ten pages). **Figures.pdf** contains all sixteen figures.
+{author_line}Start with **Manuscript.pdf** ({main_pages} pages including references), then
+**Supplement.pdf** ({supplement_pages} pages). **Figures.pdf** contains all sixteen figures.
+These convenience PDFs come from `{edition}/`. The named research edition uses
+native TikZ/PGFPlots and Matplotlib vector figures; no HTML or browser rendering.
 
 ## What is included
 
@@ -139,7 +160,7 @@ anonymous ZIP. Existing results and prior deliveries were preserved.
 Please review the baseline-information interpretation, assigned client
 preferences and timing permission; exact cohort restrictions; contribution
 relative to prior work; and the stated limitations. Language findings remain
-provisional. Independent material-review records, author details, affiliations,
+provisional. Independent material-review records, affiliations,
 funding/conflicts and AI-assistance declarations still need author sign-off.
 Ordering/graded-cost/fresh-context/additional-family experiments are proposed,
 not reported as completed. No external submission or acceptance is implied.
@@ -190,6 +211,7 @@ cannot contain its own final checksum.
         manifest = {'schema_version': 1, 'kind': 'Complete coauthor review; authentic private provenance included',
                     'source_commit': head, 'created_at_utc': dt.datetime.now(dt.timezone.utc).isoformat(),
                     'repository_file_count': len(tracked), 'scientific_observations': 47352,
+                    'paper_edition': edition, 'authors': names,
                     'frozen_csvs': 27, 'files': entries,
                     'excluded': ['Git administrative database', 'installed environments and caches', 'ignored transient builds', 'duplicate sibling/historical bulk workspaces; retained in the separate workspace release']}
         bundle.writestr(PREFIX + '/MANIFEST.json', json.dumps(manifest, ensure_ascii=False, indent=2).encode('utf-8') + b'\n')
@@ -202,7 +224,9 @@ cannot contain its own final checksum.
     checked = verify(output)
     report = {'passed': True, 'archive': output.name, 'bytes': output.stat().st_size,
               'sha256': sha(output), 'verification': checked, 'new_model_calls': 0,
-              'scientific_files_edited': False, 'credential_material_scan_passed': True}
+              'scientific_files_edited': False, 'credential_material_scan_passed': True,
+              'paper_edition': edition, 'authors': names,
+              'main_pdf_pages': main_pages, 'supplement_pdf_pages': supplement_pages}
     write_json(output.with_suffix('.json'), report)
     output.with_suffix('.sha256').write_text(report['sha256'] + '  ' + output.name + '\n', encoding='utf-8', newline='\n')
     return report

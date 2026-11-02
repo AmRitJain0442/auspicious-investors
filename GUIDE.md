@@ -3,7 +3,8 @@
 Read this before using the completed calendar-wording/client-observance study.
 All paths and links below are relative to a fresh repository clone unless an
 original workspace or private cloud location is explicitly named. The final
-paper is anonymous; raw infrastructure provenance retains its original metadata.
+named-author paper credits **Arnav Panda and Amrit Lahari**. The earlier anonymous
+review copy remains preserved; raw infrastructure provenance retains its original metadata.
 
 ## 1. Start here
 
@@ -33,7 +34,7 @@ figure collection** remain preserved. A new raw-record rerun reproduced all
 
 Read these in order:
 
-1. [Review-aligned main paper](research/submission/Mahurat_Manuscript.pdf), [supplement](research/submission/Mahurat_Supplement.pdf) and [submission guide](research/submission/README.md): focused findings, cohort configurations, limitations and offline review package. The [15-page report](research/paper/Mahurat_Paper.pdf) retains the full original presentation.
+1. [Named-author main paper](research/authored/Mahurat_Manuscript.pdf), [supplement](research/authored/Mahurat_Supplement.pdf) and [author-edition guide](research/authored/README.md): Arnav Panda and Amrit Lahari, native research diagrams/plots, focused findings and complete cohort configurations. The [anonymous copy](research/submission/README.md) and [15-page report](research/paper/Mahurat_Paper.pdf) retain their original editions.
 2. [Final tables](research/tables/final/) and [analysis manifest](research/tables/final/ANALYSIS_MANIFEST.json): exact estimates, denominator/support information and source hashes.
 3. [Campaign roster](research/campaign.json), [frozen protocols](research/protocols/) and [retained evidence](research/evidence/): what was planned, requested and observed.
 4. [Quality report](research/paper/Research_Quality_Report.md): evidence-based strengths, limitations and explicit subjective rubric.
@@ -78,6 +79,8 @@ research/
   reproducibility/                Rebuild instructions, dependencies and design record
   publication/                    Complete workspace archive index and publication records
   submission/                     ACL-format main/supplement, template, build/package receipts
+  authored/                       Current Arnav Panda / Amrit Lahari paper, supplement and sources
+  authored/figures/                Sixteen native TikZ/PGFPlots/Matplotlib research figures
   review-response/                Supplied review, response, new verification and proposed research
   review-response/evidence/       Raw replay proof, cohort settings, scored/weighted traces, LOSO
 ```
@@ -457,7 +460,7 @@ Keep these distinctions:
 - Exact raw scientific files and all their original checksum manifests are preserved. Some redundant bulk downloads have different verification scopes; read the receipts.
 - `.gitattributes` preserves exact bytes of hash-bound evidence, tables, figures and generated paper assets. Do not normalize those files to remove whitespace.
 - Repository publication of the completed work is authorized. Preserve focused commits, use normal pushes to the upstream research branch, and keep researcher review visible. Do not rewrite or squash the provenance history.
-- The manuscript remains anonymous for author review. Repository contribution does not add author identities or declare an external journal submission.
+- The named author edition uses the explicitly supplied Arnav Panda and Amrit Lahari names. The anonymous review edition remains preserved. No affiliation or contribution roles are inferred, and no external journal submission is declared.
 - A presentation or documentation update creates no new observations, independent review, population inference or change in the quality score.
 - New scientific collection needs its own plan, source/image provenance, run IDs and denominators; it must not alter this completed campaign.
 

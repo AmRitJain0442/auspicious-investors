@@ -7,6 +7,8 @@ available.
 
 ## Deliverables
 
+- Current [named-author main paper](../authored/Mahurat_Manuscript.pdf), [supplement](../authored/Mahurat_Supplement.pdf) and [research figure book](../authored/figures/Research_Figures.pdf): **Arnav Panda and Amrit Lahari**. The [edition guide](../authored/README.md) records exact source/numeric/vector checks and the style references.
+- The following anonymous artifacts are preserved as the original review edition:
 - [Main paper](../submission/Mahurat_Manuscript.pdf): six content pages plus references, seven PDF pages.
 - [Supplement](../submission/Mahurat_Supplement.pdf): ten pages, including cohort configurations, sensitivity analyses and FinQA.
 - [Submission and reproduction guide](../submission/README.md), [complete repository guide](../../GUIDE.md), and [point-by-point review response](RESPONSE.md).

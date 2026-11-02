@@ -1,5 +1,10 @@
 # Complete coauthor ZIP
 
+The current named-author manuscript and native research figures credit
+**Arnav Panda and Amrit Lahari**; see [the author edition](../authored/README.md).
+The packager selects its validated PDFs automatically. Earlier coauthor archives
+and the frozen anonymous submission ZIP remain preserved separately.
+
 The coauthor package is a snapshot of every tracked repository file at its
 recorded source commit, plus the exact verified anonymous submission ZIP. It
 includes editable sources, raw scientific data, every final table, all figures,
@@ -37,7 +42,7 @@ Scientific reanalysis and document builds remain separate; see the submission
 and reproduction guides. Author declarations and independent material validation
 retain the status documented in the manuscript and final handoff.
 
-## Current verified download
+## Preserved earlier coauthor download
 
 [Private coauthor release](https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-coauthor-review-20261102)
 contains `Mahurat_Coauthor_Review_20261102.zip` and its verification receipt/checksum.
