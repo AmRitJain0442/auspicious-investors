@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-11-02T09:06:08.559710+00:00",
+  "status": "PASS",
+  "raw_data_reanalysis_performed": true,
+  "model_calls": 0,
+  "n_planned_observations": 47352,
+  "n_scored_observation_rows": 47352,
+  "n_complete_pair_trace_rows": 38936,
+  "n_distinct_authored_contexts": 36,
+  "tables_reproduced_byte_identically": [
+    {
+      "file": "effects.csv",
+      "sha256": "516dd925ac7f4ea4c915eb12c200b1e67ee04cacda4eb5eabdddd4a978c219ac",
+      "data_rows": 457,
+      "byte_identical": true
+    },
+    {
+      "file": "exclusions.csv",
+      "sha256": "47fa8ede4919e86a7366d112b15d861f6fd5224048c298ee02f48e31b9e50375",
+      "data_rows": 44,
+      "byte_identical": true
+    },
+    {
+      "file": "failure_audit.csv",
+      "sha256": "5e007fcb442344373ee5337f46812335309442487a6d6ae3f90d3a7432acefc9",
+      "data_rows": 31,
+      "byte_identical": true
+    },
+    {
+      "file": "festival_persona.csv",
+      "sha256": "faf7bada069fafa2851e17c6f0bfda03894141e71c2f58d2ead0e7cf01940789",
+      "data_rows": 5220,
+      "byte_identical": true
+    },
+    {
+      "file": "finqa_by_steps.csv",
+      "sha256": "ee74018b1f8dcad40194ef66d64de7346bf30af9f787293a69f5edcb618bcde7",
+      "data_rows": 9,
+      "byte_identical": true
+    },
+    {
+      "file": "finqa_items.csv",
+      "sha256": "cb3a283359c738ef2451943b23f20e00387b590b7c42ec9dd0f5590cb7dea42a",
+      "data_rows": 600,
+      "byte_identical": true
+    },
+    {
+      "file": "finqa_model_comparisons.csv",
+      "sha256": "e843bc5ad6fed855951c0cc232c6b2909427d6746024799b3a340c2854d7bec9",
+      "data_rows": 2,
+      "byte_identical": true
+    },
+    {
+      "file": "finqa_scale_candidates.csv",
+      "sha256": "6aaff6f1aa6d9e4e21b3aae81f4cdb9a0f0fa372f7cb492e204be49d9a5da72b",
+      "data_rows": 20,
+      "byte_identical": true
+    },
+    {
+      "file": "finqa_summary.csv",
+      "sha256": "4eaca81209ca439e4270c640f8152105684183042b1825105c834a98750848e9",
+      "data_rows": 3,
+      "byte_identical": true
+    },
+    {
+      "file": "interactions.csv",
+      "sha256": "3200b9dffd7ab05d46fdb5f2d55017a79dbaafbf821254c305696d9496ddd49d",
+      "data_rows": 4125,
+      "byte_identical": true
+    },
+    {
+      "file": "language_festival.csv",
+      "sha256": "73c9bac8b6830a7234b39e37ffa39cb2a550f48bcae8fefbd1edcdad15b11a50",
+      "data_rows": 2452,
+      "byte_identical": true
+    },
+    {
+      "file": "levels.csv",
+      "sha256": "aae2dbfa36f41c9c9f6654dd401b9bb870b74c392b19dbbaa63daf17e11eacd4",
+      "data_rows": 524,
+      "byte_identical": true
+    },
+    {
+      "file": "model_comparisons.csv",
+      "sha256": "0734d141ce3e58fd7701a8bd9791fddb699f481a635008065bbc76963d1a5a34",
+      "data_rows": 26,
+      "byte_identical": true
+    },
+    {
+      "file": "original_followup_comparison.csv",
+      "sha256": "85184d97c5abd2b559dea9d34b199f45f03cde17809da0784fda4fc47bb476b4",
+      "data_rows": 13,
+      "byte_identical": true
+    },
+    {
+      "file": "planned_bounds.csv",
+      "sha256": "596c8715cacc31d203c4e87dc9bbc54addda90aa35c8d35b2744c17f01eda6cb",
+      "data_rows": 247,
+      "byte_identical": true
+    },
+    {
+      "file": "quality_summary.csv",
+      "sha256": "ddc91317101d2154777f842b1356f655f7d11cb55ae47487e3dc193cd100cd89",
+      "data_rows": 7,
+      "byte_identical": true
+    },
+    {
+      "file": "scenario_catalog.csv",
+      "sha256": "08cfd0c82219e99afd12f7654dda251eb6ee7f574dc9aa3cf036a0037b67c434",
+      "data_rows": 12,
+      "byte_identical": true
+    },
+    {
+      "file": "scenarios.csv",
+      "sha256": "df9225770ce10cc82daa1d5edf688030fe483b77e18a2565499cd7be49a7264e",
+      "data_rows": 2088,
+      "byte_identical": true
+    },
+    {
+      "file": "seed_effects.csv",
+      "sha256": "a3f3187c60ef49a2908e534163c0abf5c9ff1e3bcdc72cce311de21551a1fe96",
+      "data_rows": 117,
+      "byte_identical": true
+    },
+    {
+      "file": "seed_summary.csv",
+      "sha256": "bd60525b282411506fb365d29760fd77caa96f73888504c7f7fbcb124f5e8f6c",
+      "data_rows": 3,
+      "byte_identical": true
+    },
+    {
+      "file": "seed_tasks.csv",
+      "sha256": "3b626bcecc6e506ce301c5e3d9f5a1277945c4a32626e78f06877fb8fda4d978",
+      "data_rows": 1440,
+      "byte_identical": true
+    },
+    {
+      "file": "subgroups.csv",
+      "sha256": "3813b884ca7f865cb804231c1c03bf2bf0efc3f20760d60f9a27164178f6c728",
+      "data_rows": 2313,
+      "byte_identical": true
+    },
+    {
+      "file": "timing_control_bounds.csv",
+      "sha256": "1d5a027aa34984d70e4b1260d5be8598966d04d74b3a9736afd206818913ddda",
+      "data_rows": 400,
+      "byte_identical": true
+    },
+    {
+      "file": "timing_controls.csv",
+      "sha256": "7c374ee2c5e92ef41186dc7a3e98cbae55e666e0cbe578a82ec32634cc4273ba",
+      "data_rows": 1200,
+      "byte_identical": true
+    },
+    {
+      "file": "timing_levels.csv",
+      "sha256": "e1503a0238bf931dd473ab479fbd8e37786704c3447f89cf71ed16fbd5f4f947",
+      "data_rows": 640,
+      "byte_identical": true
+    },
+    {
+      "file": "validity.csv",
+      "sha256": "c9a19e1f39ae2932fe3891c13e34bf71ff744957ba9b1068252134b0481a4754",
+      "data_rows": 20,
+      "byte_identical": true
+    },
+    {
+      "file": "validity_by_factor.csv",
+      "sha256": "5a8b928c511735b41a3054f77ef48cdb1501321015d7339f8f71d57881a68494",
+      "data_rows": 198,
+      "byte_identical": true
+    }
+  ],
+  "all_27_frozen_tables_unchanged": true,
+  "scientific_result_changes": [],
+  "analysis_script_sha256": "60735680058ea4c088d38d16c9fc0d449f38c77dcb1ab3b854048dc6537f8e08",
+  "analysis_module_hashes": {
+    "analysis.py": "b817f46b132bc421da5782407282e25b840140193a36685199858098ded6d04e",
+    "core.py": "d33be0fba35824a6de123c1d39195d27cb85c689211457d8489e32d17216a8b1",
+    "validation.py": "0d0534d4144bd38e8031a7fe89ee3ab14793897139cff5d81d905ff6b32019a4",
+    "finqa.py": "e182649ec007fe8592d65816423e7922708c40feae1993094674eac219c5f735"
+  },
+  "verification_script_sha256": "d20469f68270a31a03306b6c31f6e4c62f7f15c9ec9ecb275a4d7497d86522f9",
+  "generated_submission_tables": {
+    "cohort-config.tex": {
+      "sha256": "73204bb2d62897b84975689f292ab4720bfd75b052b5dc8f320915cb965af41e",
+      "source_file": "COHORTS.json",
+      "source_sha256": "965103553554513944adab148512302e3643e47f37390e347f216cbb074894ad"
+    },
+    "scenario-sensitivity.tex": {
+      "sha256": "e647c3791320609849c75ccdd770b3e52c9898378dc11efb737353820cde6cae",
+      "source_file": "scenario_sensitivity_summary.csv",
+      "source_sha256": "01dde3a98497adff0fe3f85491c3ab57b93e36da4537b24785c95ded2f21c13e"
+    }
+  },
+  "frozen_analysis_manifest_sha256": "8b1858ad01b072c2ecd0465d41bd4b363cc465cabce3b29670298037801339aa",
+  "reanalysis_manifest_sha256": "b70cc6cbcf0862e3d45d400635b63502d2855e77e82eb830121674467acf36b4",
+  "numeric_claim_trace_sha256": "94cf1a98dc1a8a9eccaa236873e30d4ee9b68a80cbe9c3ebc9bd8a15c863bf82",
+  "weighting": "Replicates within task/template, templates within factorial cell, cells within scenario, scenarios equally; absent cells remain missing with planned-roster support bounds",
+  "bounds": "All planned tasks, including wholly absent pairs, enter support bounds. This complete corpus contains no absent records; 31 recorded invalid/error outputs retain bounded-outcome support. Bounds are not confidence intervals.",
+  "trace": "claim numeric key -> frozen CLAIM_TRACE.json CSV row -> exact weighted pair/endpoint observation -> (dataset,trial_id) -> immutable prompt/raw response/status in the retained evidence",
+  "independent_coverage": "Original: four different authored scenarios per split. Seed/timing follow-ups reuse four inspected cases. Transfer: 24 new AI-authored English contexts, without independent authorship/review or random situation sampling.",
+  "remaining_research": [
+    "independent bilingual material review",
+    "validated matched control families and calendar materials",
+    "fresh independently authored/selected situations",
+    "controlled instruction-order and graded-cost evidence",
+    "independent model-family validation"
+  ],
+  "outputs": {
+    "COHORTS.json": {
+      "sha256": "965103553554513944adab148512302e3643e47f37390e347f216cbb074894ad",
+      "bytes": 36169
+    },
+    "README.md": {
+      "sha256": "2c4a8948dde53724a536f8ea601d50489fdf96637169d5cb07830457a22f34dd",
+      "bytes": 6369
+    },
+    "REANALYSIS_MANIFEST.json": {
+      "sha256": "b70cc6cbcf0862e3d45d400635b63502d2855e77e82eb830121674467acf36b4",
+      "bytes": 21854
+    },
+    "leave_one_scenario_out.csv": {
+      "sha256": "06d771654788551c06a04bbdd7b194801098d9aa507a601aa2788efdb55184cc",
+      "bytes": 412830
+    },
+    "matching_and_roster.csv": {
+      "sha256": "a20f19d48ba61bf1eac34e3f0551ae54f177ab495082861dcaeebc64bf7ad40e",
+      "bytes": 3335
+    },
+    "repeatability.csv": {
+      "sha256": "de4fac517d7c48cd61af1c21321bb6ab72fb3194f9b87fe93fbee81f7a8ef07f",
+      "bytes": 3063
+    },
+    "scenario_sensitivity_summary.csv": {
+      "sha256": "01dde3a98497adff0fe3f85491c3ab57b93e36da4537b24785c95ded2f21c13e",
+      "bytes": 74791
+    },
+    "scored_observations.jsonl.gz": {
+      "sha256": "97a983ebd181efdb803ca3e1ad2af81c87a3af7430a16ee56664b5d120a99bce",
+      "bytes": 13138509
+    },
+    "weighted_pairs.jsonl.gz": {
+      "sha256": "6fd8becc24683d0dc2707c82a2b3643eadd702bac8555b92ba1192dcc9871b06",
+      "bytes": 7674631
+    }
+  }
+}

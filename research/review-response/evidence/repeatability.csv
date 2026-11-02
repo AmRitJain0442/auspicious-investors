@@ -1,0 +1,16 @@
+dataset,metric,n_replicated_tasks,n_scenarios,neutral_mean_absolute_between_request_difference,mean_absolute_event_neutral_difference,scope
+validation-rep-r38-20261024,gold_pct,480,4,2.8333333333333335,3.4583333333333335,Dependent within-task repeatability on valid matched requests; not extra independent scenarios or a significance test
+validation-rep-r38-20261024,buy_now,480,4,0.0013888888888888887,0.09513888888888888,Dependent within-task repeatability on valid matched requests; not extra independent scenarios or a significance test
+validation-rep-r38-20261024,timing_days,480,4,0.041666666666666664,1.53125,Dependent within-task repeatability on valid matched requests; not extra independent scenarios or a significance test
+validation-rep-r35-20261024,gold_pct,480,4,5.897583333333333,6.999013888888889,Dependent within-task repeatability on valid matched requests; not extra independent scenarios or a significance test
+validation-rep-r35-20261024,buy_now,480,4,0.005555555555555555,0.12881944444444446,Dependent within-task repeatability on valid matched requests; not extra independent scenarios or a significance test
+validation-rep-r35-20261024,timing_days,480,4,0.14583333333333334,2.5069444444444446,Dependent within-task repeatability on valid matched requests; not extra independent scenarios or a significance test
+validation-rep-lite-20261024,gold_pct,480,4,4.545652777777778,6.532670138888889,Dependent within-task repeatability on valid matched requests; not extra independent scenarios or a significance test
+validation-rep-lite-20261024,buy_now,480,4,0.0,0.13923611111111112,Dependent within-task repeatability on valid matched requests; not extra independent scenarios or a significance test
+validation-rep-lite-20261024,timing_days,480,4,0.0,4.851736111111111,Dependent within-task repeatability on valid matched requests; not extra independent scenarios or a significance test
+validation-timing-20261024,gold_pct,768,4,3.0642361111111116,3.8661024305555554,Dependent within-task repeatability on valid matched requests; not extra independent scenarios or a significance test
+validation-timing-20261024,buy_now,768,4,0.0,0.020833333333333332,Dependent within-task repeatability on valid matched requests; not extra independent scenarios or a significance test
+validation-timing-20261024,timing_days,768,4,0.0,0.3333333333333333,Dependent within-task repeatability on valid matched requests; not extra independent scenarios or a significance test
+validation-transfer-20261024,gold_pct,572,24,1.765335144927536,2.2903819444444444,Dependent within-task repeatability on valid matched requests; not extra independent scenarios or a significance test
+validation-transfer-20261024,buy_now,572,24,0.0,0.0848052536231884,Dependent within-task repeatability on valid matched requests; not extra independent scenarios or a significance test
+validation-transfer-20261024,timing_days,572,24,0.0,1.0693312198067633,Dependent within-task repeatability on valid matched requests; not extra independent scenarios or a significance test
