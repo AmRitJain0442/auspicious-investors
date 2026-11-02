@@ -300,6 +300,26 @@ def rebind_metadata(package, snapshots, privacy):
         if isinstance(cohorts, dict):
             cohorts["privacy_derivative"] = True
         write_json(cohorts_path, cohorts)
+    rebind_material_metadata(package)
+
+
+def rebind_material_metadata(package):
+    path = Path(package) / "research/review-response/MATERIAL_REVIEW_STATUS.json"
+    if not path.exists():
+        return
+    status = json.loads(path.read_text())
+    for material in status["materials"]:
+        file = Path(package) / material["file"]
+        value = json.loads(file.read_text(encoding="utf-8-sig"))
+        canonical_hash = hashlib.sha256(canonical(value).encode()).hexdigest()
+        if canonical_hash != material["canonical_json_sha256"]:
+            raise ValueError("Privacy transformation changed actual material content: " + material["file"])
+        material.setdefault("original_file_sha256", material["sha256"])
+        material["sha256"] = sha(file)
+        material["privacy_derivative_byte_binding"] = True
+    status["privacy_derivative"] = True
+    status["material_binding_scope"] = "sha256 binds derivative file bytes; original_file_sha256 binds unchanged private source bytes; canonical JSON content is identical. No independent review approval is inferred."
+    write_json(path, status)
 
 
 def check_pdf(path, privacy):
@@ -546,6 +566,7 @@ def seal_traces(directory, archive, receipt=None):
     shipped_script = root / "scripts/package_review_submission.py"
     if current_script != shipped_script:
         shutil.copyfile(current_script, shipped_script)
+    rebind_material_metadata(root)
     manifest["derivative_trace"] = {
         "raw_reanalysis_performed": True,
         "frozen_csvs_byte_identical": first_replay["frozen_csvs_byte_identical"],
@@ -572,6 +593,8 @@ def seal_traces(directory, archive, receipt=None):
     for name, row in report.get("source_to_derivative", {}).items():
         if name in manifest["files"]:
             row["derivative_sha256"] = manifest["files"][name]["sha256"]
+    if "scripts/package_review_submission.py" in report.get("source_to_derivative", {}):
+        report["source_to_derivative"]["scripts/package_review_submission.py"]["original_sha256"] = sha(current_script)
     if receipt:
         write_json(receipt, report)
     return report

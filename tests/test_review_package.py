@@ -116,6 +116,23 @@ class ReviewPrivacyTests(unittest.TestCase):
         rebound = json.loads(trace.read_text())
         self.assertEqual(rebound["analysis_manifest_sha256"], package.sha(manifest))
         self.assertEqual(rebound["values"]["count"]["source"]["sha256"], package.sha(manifest))
+        material = self.root / "data/material.json"
+        material.parent.mkdir(parents=True, exist_ok=True)
+        original_bytes = b'{"x": 1}\n'
+        original_hash = hashlib.sha256(original_bytes).hexdigest()
+        package.write_json(material, {"x": 1})
+        self.assertNotEqual(package.sha(material), original_hash)
+        status_path = self.root / "research/review-response/MATERIAL_REVIEW_STATUS.json"
+        package.write_json(status_path, {"materials": [{
+            "file": "data/material.json", "sha256": original_hash,
+            "canonical_json_sha256": hashlib.sha256(package.canonical({"x": 1}).encode()).hexdigest()}]})
+        package.rebind_material_metadata(self.root)
+        binding = json.loads(status_path.read_text())["materials"][0]
+        self.assertEqual(binding["sha256"], package.sha(material))
+        self.assertEqual(binding["original_file_sha256"], original_hash)
+        package.write_json(material, {"x": 2})
+        with self.assertRaisesRegex(ValueError, "changed actual material content"):
+            package.rebind_material_metadata(self.root)
 
 
 if __name__ == "__main__":
