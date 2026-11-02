@@ -76,3 +76,7 @@ review and new empirical work remain visible rather than being closed by prose.
 - [Reference/format verification](REFERENCES.md) and [pinned ACL source](../submission/ACL_TEMPLATE_SOURCE.json).
 - [Submission README](../submission/README.md) for build, anonymous artifact and reanalysis commands.
 - [Repository guide](../../GUIDE.md) for the unchanged complete historical evidence.
+
+[WORKSPACE_ENTRYPOINT.md](WORKSPACE_ENTRYPOINT.md) preserves the updated parent
+workspace guide verbatim. Its relative links are interpreted from the original
+`mahurat/` workspace root; clone users should use the repository guide above.

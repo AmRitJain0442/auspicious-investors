@@ -83,10 +83,14 @@ Build into a new empty output directory, then verify it independently:
 ```sh
 python -B scripts/package_review_submission.py build \
   --destination runs/review-submission-build/package \
-  --archive runs/review-submission-build/Mahurat_Anonymous_Review.zip \
+  --receipt research/submission/ANONYMOUS_PACKAGE.json
+python -B scripts/package_review_submission.py seal-traces \
+  --directory runs/review-submission-build/package \
+  --archive runs/review-submission-build/Mahurat_Anonymous_Review_Complete.zip \
   --receipt research/submission/ANONYMOUS_PACKAGE.json
 python -B scripts/package_review_submission.py verify \
-  --directory runs/review-submission-build/package --replay
+  --directory runs/review-submission-build/package --replay \
+  --receipt research/submission/ANONYMOUS_REPLAY.json
 ```
 
 Inside a newly extracted package, run:
@@ -98,7 +102,10 @@ python -B scripts/package_review_submission.py verify --directory . --replay
 The package's own `REVIEW_README.md` supplies the self-contained environment and
 LaTeX instructions. Its checker verifies file hashes, scientific-field digests,
 all 27 raw-replayed CSVs, numeric claim provenance and regenerated derivative
-traces. Original build receipts are not copied into a transformed package as
+traces. The `seal-traces` step first regenerates scored/weighted observation
+traces from the anonymous records and includes them at the manuscript's cited
+paths before sealing the final ZIP. Build, sealing and replay use POSIX Python.
+Original build receipts are not copied into a transformed package as
 though their original hashes still applied. The canonical receipt records the
 original-to-derivative mapping outside the anonymous package.
 
