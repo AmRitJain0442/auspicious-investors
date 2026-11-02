@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "repository": "SudoPanda2610/auspicious-investors",
+  "repository_private": true,
+  "release_id": 431360291,
+  "tag": "mahurat-review-alignment-20261102",
+  "source_commit": "c65825a984c2a6a6067c8d5cc1775bcf44782045",
+  "published_at": "2026-11-02T11:07:18Z",
+  "url": "https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-review-alignment-20261102",
+  "prerelease": true,
+  "assets": [
+    {
+      "file": "ANONYMOUS_PACKAGE.json",
+      "bytes": 45212,
+      "sha256": "62df54a6f2c69f387d12d3ff007a25827d286c3fa37292ad3f9755a32754763a",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-review-alignment-20261102/ANONYMOUS_PACKAGE.json"
+    },
+    {
+      "file": "ANONYMOUS_RENDER.json",
+      "bytes": 916,
+      "sha256": "1be35334509774da9a29c26360bbd9367f282c21d3a47f9e6d618c58b84e108f",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-review-alignment-20261102/ANONYMOUS_RENDER.json"
+    },
+    {
+      "file": "ANONYMOUS_REPLAY.json",
+      "bytes": 373,
+      "sha256": "33bf28254afd206ffa2d799616943e2ce94cb6e47e2f0ccbe94679ee348ce260",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-review-alignment-20261102/ANONYMOUS_REPLAY.json"
+    },
+    {
+      "file": "ANONYMOUS_REPLAY_VALIDATION.json",
+      "bytes": 1057,
+      "sha256": "a7b1ef7950039d3ca81880c543d477dfebc8dd0961bccfa98e05a49b7bb5e82c",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-review-alignment-20261102/ANONYMOUS_REPLAY_VALIDATION.json"
+    },
+    {
+      "file": "BUILD_VALIDATION.json",
+      "bytes": 10101,
+      "sha256": "e80b816888379cbd53685d47a0232f6dc253a72d66263e3b0d4731d982cd68ff",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-review-alignment-20261102/BUILD_VALIDATION.json"
+    },
+    {
+      "file": "Mahurat_Anonymous_Review_Final.zip",
+      "bytes": 157978945,
+      "sha256": "5cd0d762a433de123b0475ac0b27f5b72ddafe0b9868722a1d31b1c06a6c78e3",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-review-alignment-20261102/Mahurat_Anonymous_Review_Final.zip"
+    },
+    {
+      "file": "Mahurat_Manuscript.pdf",
+      "bytes": 236481,
+      "sha256": "8391a03bd6c501a0e66a234f68e10fcdd971936fc4f4a60e76d0c4a21f566c89",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-review-alignment-20261102/Mahurat_Manuscript.pdf"
+    },
+    {
+      "file": "Mahurat_Supplement.pdf",
+      "bytes": 249102,
+      "sha256": "847aa89ab2211867a05c0a9c01fc3bfebbef3f6dfce3ede7b8d228f1e9ab108f",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-review-alignment-20261102/Mahurat_Supplement.pdf"
+    },
+    {
+      "file": "OFFLINE_TESTS.json",
+      "bytes": 747,
+      "sha256": "31855d22a41b9e513c30aecc14154b3b3b7819680ea35bdcddea709d943bc99d",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-review-alignment-20261102/OFFLINE_TESTS.json"
+    },
+    {
+      "file": "REANALYSIS_VERIFICATION.json",
+      "bytes": 9376,
+      "sha256": "5f392c995354f6940ae23887797237c574e130d54606033e73459541feaf197e",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-review-alignment-20261102/REANALYSIS_VERIFICATION.json"
+    },
+    {
+      "file": "RESPONSE.md",
+      "bytes": 8530,
+      "sha256": "6856444a1042a04e1237365165981e71bbea8f9e6274598ded4601fdde2e2ca5",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-review-alignment-20261102/RESPONSE.md"
+    },
+    {
+      "file": "VISUAL_REVIEW.json",
+      "bytes": 1273,
+      "sha256": "08b4f8dff8caf03c61cd459e28ce9bfd65112678a30499accb2d936e8586cf42",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-review-alignment-20261102/VISUAL_REVIEW.json"
+    }
+  ],
+  "asset_count": 12,
+  "all_server_sizes_and_sha256_verified": true,
+  "scope": "Private author archive, not anonymous reviewer hosting, external submission or peer-review acceptance. Download the anonymous ZIP and distribute through a venue supplement/anonymous host."
+}

@@ -15,6 +15,9 @@ and [completed-data verification](../review-response/evidence/README.md).
 | Actual visual inspection | [VISUAL_REVIEW.json](VISUAL_REVIEW.json), bound to the inspected PDFs |
 | Anonymous complete-data package receipt | [ANONYMOUS_PACKAGE.json](ANONYMOUS_PACKAGE.json); archive size/hash and transformation proof |
 | Anonymous raw replay proof | [ANONYMOUS_REPLAY.json](ANONYMOUS_REPLAY.json); all 27 CSVs must match |
+| Decoded identifier scan | [ANONYMOUS_REPLAY_VALIDATION.json](ANONYMOUS_REPLAY_VALIDATION.json); all text, gzip records, PDF metadata and links |
+| Rebuild using only ZIP sources | [ANONYMOUS_RENDER.json](../review-response/ANONYMOUS_RENDER.json); both PDFs compile with identical text |
+| Final alignment receipt | [FINAL_ALIGNMENT.json](FINAL_ALIGNMENT.json); checks, artifact hashes and uncollected research |
 
 The main paper uses the official ACL anonymous review style, 11 pt text and A4
 pages, within FinNLP's eight-page main-text limit excluding references. The
@@ -111,7 +114,11 @@ original-to-derivative mapping outside the anonymous package.
 
 The large ZIP is retained as a repository release asset rather than an ordinary
 Git blob. The revision's release and hashes are recorded in
-[PUBLICATION.json](PUBLICATION.json). Distribute the ZIP through the venue's
+[PUBLICATION.json](PUBLICATION.json) and the
+[private author release](https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-review-alignment-20261102).
+The final ZIP is 157,978,945 bytes, SHA256
+`5cd0d762a433de123b0475ac0b27f5b72ddafe0b9868722a1d31b1c06a6c78e3`.
+Distribute the ZIP through the venue's
 supplementary mechanism or an anonymous host. The identifying private GitHub
 release is an author archive, not an anonymous reviewer URL. No external
 submission or public release has been made by preparing these files.
