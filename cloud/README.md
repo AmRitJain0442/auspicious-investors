@@ -140,3 +140,36 @@ Cloud checkpoints continue without the PC. The downloader supports both complete
 budget-stopped runs, preserves the exact inputs and raw responses, and verifies their
 SHA-256 checksums. A local scheduled task can download at five-minute intervals and the
 next sign-in, then remove itself after successful terminal download.
+
+## Block-order and graded-permission study
+
+`examples/permission-study.json` with `examples/permission-extension-draft.json` replaces the
+extreme 1%-per-day timing control with the prospective design: the four original evaluation
+contexts, all four occasions, three profiles, both cues, both templates, three requests,
+`event`/`neutral`/`no_calendar`, both block orders, 0/0.1/1 bp-per-day delay costs and two client
+priorities: **20,736 trials**. Every task offers day 0 or day 16 before a day-20 deadline, so a
+16-day delay costs 0, 1.6 or 16 bp against the 8 bp permission budget.
+
+```sh
+python -B scripts/prepare_permission_run.py --run-id permission-YYYYMMDD --project YOUR_PROJECT \
+  --source-revision COMMIT_IN_IMAGE --image YOUR_IMAGE_DIGEST
+```
+
+The script builds both rosters locally, makes no model calls, and writes
+`runs/permission-preparation/check-<run-id>/run.json` (216-trial engineering smoke,
+`collection_plan.engineering_smoke: true`) and, only when the collection gate passes,
+`runs/permission-preparation/<run-id>/run.json`. Otherwise it lists the missing approvals and
+exits 2. Opening the gate requires `review_path` in the design (approved `auspicious review-export`
+manifest) and approved `finance` and `english_clarity` entries in the extension's `reviews`, each
+binding the printed `extension_sha256`. Keep the design, review manifest and extension under
+`examples/` or `data/`: the image copies only those material directories, so rebuild the image
+after adding them. At the template prices the conservative bound is about US$418 (allowance
+US$530); recorded pilot usage suggests actual spend is a small fraction of that bound. Prices in
+`cloud/run-template.json` expire on 31 December 2026, after which the worker refuses the
+specification until they are re-verified.
+
+Upload and execute each `run.json` exactly as above, smoke first. The worker rebuilds the roster,
+applies the same gate before reserving budget, and writes `permission-analysis/` (contrasts with
+leave-one-scenario-out ranges and planned-roster bounds, levels, order effects and
+`accounting.json`, whose `empirical_use_permitted` is false for smoke runs) next to the standard
+`analysis/`.

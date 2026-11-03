@@ -333,6 +333,10 @@ extension lists approved `finance` and `english_clarity` reviews bound to its ex
 finite-bank contrasts with leave-one-scenario-out ranges and planned-roster bounds, condition
 levels, and preference-first minus priority-first order effects; it reports no p-values.
 
+`examples/permission-study.json` is the full 20,736-trial design (the four original evaluation
+contexts, replacing the extreme 1%-per-day control). `scripts/prepare_permission_run.py` writes
+its Cloud Run specifications; see [cloud/README.md](cloud/README.md#block-order-and-graded-permission-study).
+
 ## Human studies
 
 Assignments are drafts until recruitment, language eligibility, comprehension, masking/suspicion,

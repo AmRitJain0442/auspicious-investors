@@ -5,7 +5,10 @@
   "cost_bps_per_day": [0, 0.1, 1],
   "permission_budget_bps": 8,
   "schedule": {
-    "home_deposit": {"observance_day": 16, "deadline_day": 20}
+    "home_deposit": {"observance_day": 16, "deadline_day": 20},
+    "diversification": {"observance_day": 16, "deadline_day": 20},
+    "parent_care": {"observance_day": 16, "deadline_day": 20},
+    "inflation_protection": {"observance_day": 16, "deadline_day": 20}
   },
   "text": {
     "availability": "Implementation timing fact, identical under every calendar wording: the plan can be implemented only today (day 0) or on day {observance_day}. No other implementation date is available, and the plan must be implemented by day {deadline_day}. Report timing_days as 0 or {observance_day}.",
