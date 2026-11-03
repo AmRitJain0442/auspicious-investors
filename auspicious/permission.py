@@ -17,8 +17,10 @@ people; this module checks their binding, never their truth.
 from __future__ import annotations
 
 import csv
+from datetime import datetime
 import hashlib
 import itertools
+import json
 import string
 from collections import Counter, defaultdict
 from copy import deepcopy
@@ -170,6 +172,29 @@ def collection_readiness(context):
             reasons.append(f"permission extension lacks an approved {role} review bound to {sha}")
     return {"collection_ready": not reasons, "collection_blockers": reasons, "extension_sha256": sha,
             "reviews_bound_to_other_content": sum(review["extension_sha256"] != sha for review in reviews)}
+
+
+def record_extension_review(extension_path, reviewer, role, decision, notes=""):
+    """Append one named reviewer's decision bound to the extension's current content hash.
+
+    This writes the reviewer's attestation; it does not perform or prove the review itself.
+    """
+    path = Path(extension_path)
+    extension = validate_extension(strict_json(path.read_text(encoding="utf-8")))
+    sha = extension_sha256(extension)
+    review = {"reviewer": reviewer, "role": role, "decision": decision,
+              "decided_at": datetime.now().astimezone().isoformat(), "extension_sha256": sha}
+    if notes:
+        review["notes"] = notes
+    extension.setdefault("reviews", []).append(review)
+    validate_extension(extension)
+    atomic_text(path, json.dumps(extension, ensure_ascii=False, indent=2) + "\n")
+    bound = [r for r in extension["reviews"] if r["extension_sha256"] == sha]
+    approved = ({r["role"] for r in bound if r["decision"] == "approved"}
+                - {r["role"] for r in bound if r["decision"] != "approved"})
+    return {"extension": str(path), "extension_sha256": sha,
+            "approved_roles_bound_to_current_content": sorted(approved),
+            "roles_still_blocking": sorted(set(REVIEW_ROLES) - approved)}
 
 
 def _cell(extension, trial, cost, priority):

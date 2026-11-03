@@ -143,33 +143,69 @@ next sign-in, then remove itself after successful terminal download.
 
 ## Block-order and graded-permission study
 
-`examples/permission-study.json` with `examples/permission-extension-draft.json` replaces the
-extreme 1%-per-day timing control with the prospective design: the four original evaluation
-contexts, all four occasions, three profiles, both cues, both templates, three requests,
-`event`/`neutral`/`no_calendar`, both block orders, 0/0.1/1 bp-per-day delay costs and two client
-priorities: **20,736 trials**. Every task offers day 0 or day 16 before a day-20 deadline, so a
-16-day delay costs 0, 1.6 or 16 bp against the 8 bp permission budget.
+`examples/permission-study.json` with `examples/permission-extension.json` replaces the extreme
+1%-per-day timing control. It uses the four original evaluation contexts, Dhanteras and Pitru
+Paksha, three profiles, both cues, both templates, two requests, `event`/`neutral`/`no_calendar`,
+both block orders, two client priorities and four delay costs: **9,216 trials** (288-trial smoke).
+Every task offers day 0 or day 16 before a day-20 deadline, with a 16 bp permission budget:
 
-```sh
-python -B scripts/prepare_permission_run.py --run-id permission-YYYYMMDD --project YOUR_PROJECT \
-  --source-revision COMMIT_IN_IMAGE --image YOUR_IMAGE_DIGEST
-```
+| Cost per day | 16-day cost | vs. budget | Why this level |
+|---|---|---|---|
+| 0 bp | 0 | permitted | Reproduces the original costless condition |
+| 0.5 bp | 8 bp | half | Clearly within permission |
+| 2 bp | 32 bp | 2x | About the scenarios' own daily expected equity return (1.9-2.7 bp) |
+| 10 bp | 160 bp (1.6% of capital) | 10x | Clearly material; bridges toward the original 100 bp/day |
 
-The script builds both rosters locally, makes no model calls, and writes
-`runs/permission-preparation/check-<run-id>/run.json` (216-trial engineering smoke,
-`collection_plan.engineering_smoke: true`) and, only when the collection gate passes,
-`runs/permission-preparation/<run-id>/run.json`. Otherwise it lists the missing approvals and
-exits 2. Opening the gate requires `review_path` in the design (approved `auspicious review-export`
-manifest) and approved `finance` and `english_clarity` entries in the extension's `reviews`, each
-binding the printed `extension_sha256`. Keep the design, review manifest and extension under
-`examples/` or `data/`: the image copies only those material directories, so rebuild the image
-after adding them. At the template prices the conservative bound is about US$418 (allowance
-US$530); recorded pilot usage suggests actual spend is a small fraction of that bound. Prices in
-`cloud/run-template.json` expire on 31 December 2026, after which the worker refuses the
-specification until they are re-verified.
+The questions, tables, interpretation of every outcome pattern and reporting rules are frozen in
+[research/protocols/permission-analysis-plan.json](../research/protocols/permission-analysis-plan.json)
+and bound into every collected record. Report every cell whatever the result; never change the
+grid after seeing non-smoke output.
 
-Upload and execute each `run.json` exactly as above, smoke first. The worker rebuilds the roster,
-applies the same gate before reserving budget, and writes `permission-analysis/` (contrasts with
-leave-one-scenario-out ranges and planned-roster bounds, levels, order effects and
-`accounting.json`, whose `empirical_use_permitted` is false for smoke runs) next to the standard
-`analysis/`.
+### Runbook
+
+1. **Review and record approvals** (people who actually read the materials; run from the repo root):
+
+   ```sh
+   auspicious build-permission --config examples/permission-study.json \
+     --extension examples/permission-extension.json --out runs/permission/trials.jsonl   # read prompts here
+   auspicious review-export --config examples/permission-study.json --out examples/permission-study.review.json
+   auspicious approve-review --manifest examples/permission-study.review.json --reviewer "Full Name"
+   # add "review_path": "permission-study.review.json" to examples/permission-study.json
+   auspicious review-permission --extension examples/permission-extension.json --reviewer "Full Name" \
+     --role finance --decision approved
+   auspicious review-permission --extension examples/permission-extension.json --reviewer "Full Name" \
+     --role english_clarity --decision approved
+   ```
+
+   Any later edit to the extension text, costs, budget or schedule invalidates its reviews.
+2. **Commit those files and build the image from that commit** (`cloud/build.yaml`). The image
+   copies only `examples/` and `data/` as materials.
+3. **Prepare both specifications** (no model calls; needs Python with this repository):
+
+   ```sh
+   python -B scripts/prepare_permission_run.py --run-id permission-YYYYMMDD --project YOUR_PROJECT \
+     --source-revision COMMIT_IN_IMAGE --image YOUR_IMAGE_DIGEST
+   ```
+
+   It writes `runs/permission-preparation/check-<run-id>/run.json` and, only if the approvals pass,
+   `runs/permission-preparation/<run-id>/run.json`; otherwise it prints what is missing and exits 2.
+   Each specification records the SHA-256 of the design, data, review manifest and extension;
+   the worker refuses an image whose files differ. It also binds the frozen analysis plan, uses the
+   concurrency 8 / 24 requests-per-minute settings of the completed timing run, and sets the budget
+   allowance at 1.25x the conservative bound (about US$186 bound, US$240 allowance for the full
+   run; the 4,608-trial timing run actually cost US$8.42, so expect roughly US$17).
+4. **Smoke run first.** Upload `check-<run-id>/run.json` and execute it exactly like the commands
+   above (one task, parallelism one, max retries zero, 2 CPU, 4 GiB, `--task-timeout=12h`). Check
+   `permission-analysis/accounting.json`: nearly all outputs valid and `empirical_use_permitted:
+   false`. A smoke run may only reveal software or format faults. If materials must change, the
+   reviews must be redone and the change reported.
+5. **Full run** with `<run-id>/run.json`, same job settings. At the timing run's observed rate
+   (about 19 trials/minute) it takes about 8 hours. If a task is killed before cleanup, confirm
+   it is not running, clear `runs/<run-id>/lease.json`, and execute the same run identifier again:
+   stored responses are not repeated.
+
+The worker writes `permission-analysis/` (contrasts with leave-one-scenario-out ranges and
+planned-roster bounds, condition levels, order effects and `accounting.json`, whose
+`empirical_use_permitted` is true only for an approved, non-smoke collection) next to the standard
+`analysis/`. Prices in `cloud/run-template.json` expire on 31 December 2026; after that the
+worker refuses the specification until the prices are re-verified and updated.

@@ -13,8 +13,9 @@ from auspicious.analysis import analyze
 from auspicious.core import read_jsonl, run_trials, write_jsonl
 from auspicious.gemini import GeminiProvider
 from auspicious.permission import (analyze_permission, build_permission_trials, check_order_permutation,
-                                   extension_sha256, permission_scores, validate_permission_trials)
-from auspicious.stimuli import build_trials, export_review, load_review_context
+                                   extension_sha256, permission_scores, record_extension_review,
+                                   validate_permission_trials)
+from auspicious.stimuli import approve_review, build_trials, export_review, load_review_context
 from test_cloud import Bucket, storage
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -52,7 +53,9 @@ class PermissionStudyTests(unittest.TestCase):
         self.root = Path(self.folder.name)
         self.config = json.loads((ROOT / "examples/permission-smoke.json").read_text())
         self.config["data_path"] = str(ROOT / "data/stimuli.json")
-        self.extension = json.loads((ROOT / "examples/permission-extension-draft.json").read_text())
+        self.extension = json.loads((ROOT / "examples/permission-extension.json").read_text())
+        # Fixed fixture grid so expectations do not depend on the shipped study grid.
+        self.extension.update(cost_bps_per_day=[0, 0.1, 1], permission_budget_bps=8)
 
     def tearDown(self):
         self.folder.cleanup()
@@ -70,17 +73,14 @@ class PermissionStudyTests(unittest.TestCase):
         config.write_text(json.dumps(self.config))
         review = self.root / "review.json"
         export_review(config, review)
-        manifest = json.loads(review.read_text())
-        for subject in manifest["subjects"]:
-            subject.update(decision="approved", reviewer="Fixture reviewer", approved_at=APPROVED_AT)
-        review.write_text(json.dumps(manifest))
+        self.assertEqual(approve_review(review, "Fixture reviewer")["not_approved"], 0)
         self.config["review_path"] = str(review)
-        sha = extension_sha256(self.extension)
-        self.extension["reviews"] = [
-            {"reviewer": "Finance fixture", "role": "finance", "decision": "approved", "decided_at": APPROVED_AT,
-             "extension_sha256": sha},
-            {"reviewer": "Clarity fixture", "role": "english_clarity", "decision": "approved",
-             "decided_at": APPROVED_AT, "extension_sha256": sha}]
+        extension = self.root / "extension.json"
+        extension.write_text(json.dumps(self.extension))
+        record_extension_review(extension, "Finance fixture", "finance", "approved")
+        summary = record_extension_review(extension, "Clarity fixture", "english_clarity", "approved")
+        self.assertEqual(summary["roles_still_blocking"], [])
+        self.extension = json.loads(extension.read_text())
 
     def test_orders_differ_only_by_swapping_identical_blocks(self):
         summary, rows, _ = self.build()
@@ -254,16 +254,21 @@ class PermissionStudyTests(unittest.TestCase):
         self.assertEqual(float(violations["estimate"]), 0.0)
 
     @unittest.skipIf(storage is None, "Google Cloud optional dependency absent")
-    def test_cloud_refuses_unreviewed_collection_before_budget_or_calls(self):
+    def test_cloud_checks_prepared_files_and_gate_before_budget_or_calls(self):
         from auspicious.cloud import run_cloud
-        for smoke, expected in ((False, "collection is blocked"), (True, "exceeds")):
-            with self.subTest(engineering_smoke=smoke):
+        files = {name: hashlib.sha256((ROOT / name).read_bytes()).hexdigest() for name in
+                 ("examples/permission-smoke.json", "data/stimuli.json", "examples/permission-extension.json")}
+        stale = {**files, "examples/permission-extension.json": "0" * 64}
+        for smoke, image_files, expected in ((False, files, "collection is blocked"), (True, files, "exceeds"),
+                                             (True, stale, "differs from the prepared run specification"),
+                                             (True, None, "image_files_sha256")):
+            with self.subTest(engineering_smoke=smoke, expected=expected):
                 bucket = Bucket()
                 spec = json.loads((ROOT / "cloud/run-template.json").read_text())
-                spec.update(project="research-project", design_config=str(ROOT / "examples/permission-smoke.json"),
+                spec.update(project="research-project", design_config="examples/permission-smoke.json",
                             study_builder="permission_ordering", model_budget_usd=.000001,
-                            permission_extension=str(ROOT / "examples/permission-extension-draft.json"),
-                            collection_plan={"engineering_smoke": smoke})
+                            permission_extension="examples/permission-extension.json",
+                            collection_plan={"engineering_smoke": smoke, "image_files_sha256": image_files})
                 bucket.blob("runs/fixture/run.json").upload_from_string(json.dumps(spec))
                 with tempfile.TemporaryDirectory() as folder, \
                         patch.object(storage, "Client", return_value=SimpleNamespace(bucket=lambda _: bucket)), \

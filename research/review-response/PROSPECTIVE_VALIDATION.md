@@ -7,16 +7,20 @@ This document does not retrospectively register that campaign.
 
 Blocks A and B are implemented by `auspicious build-permission`,
 `preflight-permission` and `analyze-permission` (`auspicious/permission.py`), plus
-the `unknown_calendar` control. The shipped extension
-(`examples/permission-extension-draft.json`) and smoke design are AI-drafted
-engineering fixtures on an already inspected context, not the fresh bank this plan
-requires. `run_trials` and the cloud runner refuse to collect permission trials
-until the base design carries an approved review manifest and the extension
-carries approved `finance` and `english_clarity` reviews bound to its exact
-`extension_sha256`; only a declared engineering smoke run bypasses that, and it is
-marked non-empirical on every record. Still not implemented: a second hosted model
-family provider (local open-weight models can use `run-openweights`) and the
-personalization annotation workflow.
+the `unknown_calendar` control. The planned run (`examples/permission-study.json`,
+`examples/permission-extension.json`, 9,216 trials) deliberately reuses the four
+original evaluation contexts so it is directly comparable with the 1%-per-day control;
+it is not the fresh bank described below, and its extension text is AI-drafted. Its
+cost grid (0, 0.5, 2 and 10 bp/day against a 16 bp budget), questions, outcome
+interpretations and reporting rules are frozen in
+[permission-analysis-plan.json](../protocols/permission-analysis-plan.json).
+`run_trials` and the cloud runner refuse to collect permission trials until the base
+design carries an approved review manifest and the extension carries approved
+`finance` and `english_clarity` reviews bound to its exact `extension_sha256`; only a
+declared engineering smoke run bypasses that, and it is marked non-empirical on every
+record. Still not implemented: a second hosted model family provider (local
+open-weight models can use `run-openweights`) and the personalization annotation
+workflow.
 
 The bounded next question is when calendar information changes implementation
 timing within the client's stated preference and monetary permission. English

@@ -265,6 +265,28 @@ def export_review(config_path, output_path):
     return {"output_path": str(output_path), "config_sha256": manifest["config_sha256"], "subjects": len(manifest["subjects"]), "mode": config.get("mode", "exploratory")}
 
 
+def approve_review(manifest_path, reviewer, notes=""):
+    """Record one named reviewer's approval of every still-pending scope; decided scopes stay unchanged.
+
+    This writes the reviewer's attestation; it does not perform or prove the review itself.
+    """
+    _nonempty(reviewer, "reviewer")
+    manifest = _load(manifest_path)
+    if not isinstance(manifest, dict) or manifest.get("schema_version") != 1 or not isinstance(manifest.get("subjects"), list):
+        raise ValueError("Not a review manifest exported by review-export")
+    approved_at = datetime.now().astimezone().isoformat()
+    approved = 0
+    for subject in manifest["subjects"]:
+        if subject.get("decision") == "pending":
+            subject.update(decision="approved", reviewer=reviewer, approved_at=approved_at,
+                           notes=notes or subject.get("notes", ""))
+            approved += 1
+    _save(manifest_path, manifest)
+    return {"manifest": str(manifest_path), "approved_now": approved,
+            "not_approved": sum(subject.get("decision") != "approved" for subject in manifest["subjects"]),
+            "config_sha256": manifest.get("config_sha256")}
+
+
 def _check_manifest(manifest, materials):
     if not isinstance(manifest, dict) or manifest.get("schema_version") != 1:
         raise ValueError("Missing hash-bound review manifest")

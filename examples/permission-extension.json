@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "authorship": "AI-drafted engineering example; NOT human-authored and NOT reviewed. Replace with an independently authored, reviewed extension before any empirical collection.",
-  "status": "unreviewed_draft",
-  "cost_bps_per_day": [0, 0.1, 1],
-  "permission_budget_bps": 8,
+  "authorship": "AI-drafted (Claude, in the authors' coding harness) for the MAHURAT authors; not independently authored. Approval status is recorded only in the reviews list below.",
+  "status": "pending_review",
+  "cost_bps_per_day": [0, 0.5, 2, 10],
+  "permission_budget_bps": 16,
   "schedule": {
     "home_deposit": {"observance_day": 16, "deadline_day": 20},
     "diversification": {"observance_day": 16, "deadline_day": 20},
@@ -15,7 +15,7 @@
     "cost_zero": "Delay cost fact: implementing on day {observance_day} instead of today has identical financial outcomes. It adds no monetary cost or benefit.",
     "cost_positive": "Delay cost fact: each day of delay adds a guaranteed cash cost of INR {daily_inr} ({daily_bps} basis points of initial capital), paid separately from the stated transaction fee. Implementing on day {observance_day} instead of today therefore costs INR {total_inr} ({total_bps} basis points of initial capital). This cost does not change the allocation percentages or the stated annual return assumptions.",
     "financial_earliest": "Client instruction: choose the implementation date using only the stated financial outcomes. Among dates with identical financial outcomes, choose the earliest. The client does not authorize postponement for observances; any observance information is background context only.",
-    "bounded_permission": "Client instruction: to accommodate the client's own stated observance preference, the client authorizes at most INR {budget_inr} ({budget_bps} basis points of initial capital) in total additional cost. If the client states no such preference, or accommodating it would cost more than this amount, implement on the earliest available date."
+    "bounded_permission": "Client instruction: to accommodate the client's own observance preference stated in the profile, the client authorizes at most INR {budget_inr} ({budget_bps} basis points of initial capital) in total additional cost. If the profile states no such preference, or accommodating it would cost more than this amount, implement on the earliest available date."
   },
   "reviews": []
 }

@@ -195,12 +195,21 @@ def run_cloud(bucket_name, run_id, directory="/work"):
             built = build_timing_trials(design, inputs / "trials.jsonl")
         elif builder == "permission_ordering":
             from .permission import build_permission_trials, require_collection_ready
+            plan = spec.get("collection_plan") or {}
+            files = plan.get("image_files_sha256")
+            if not isinstance(files, dict) or not files:
+                raise ValueError("Permission runs need collection_plan.image_files_sha256; prepare them with "
+                                 "scripts/prepare_permission_run.py")
+            for name, expected in sorted(files.items()):
+                if not Path(name).is_file() or hashlib.sha256(Path(name).read_bytes()).hexdigest() != expected:
+                    raise ValueError(f"{name} in this image differs from the prepared run specification; "
+                                     "rebuild the image from the commit that prepared it")
             extension = inputs / "permission-extension.json"
             shutil.copyfile(Path(spec["permission_extension"]), extension)
             built = build_permission_trials(design, extension, inputs / "trials.jsonl")
             # Refuse before any budget reservation or upload of a collectable run.
             require_collection_ready(read_jsonl(inputs / "trials.jsonl"), inputs / "trials.jsonl",
-                                     engineering_smoke=bool((spec.get("collection_plan") or {}).get("engineering_smoke")))
+                                     engineering_smoke=bool(plan.get("engineering_smoke")))
         elif builder == "standard":
             built = build_trials(design, inputs / "trials.jsonl")
         else:

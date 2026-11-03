@@ -315,7 +315,7 @@ template supplies `unknown_calendar` text.
 
 ```sh
 auspicious build-permission --config examples/permission-smoke.json \
-  --extension examples/permission-extension-draft.json --out runs/permission/trials.jsonl
+  --extension examples/permission-extension.json --out runs/permission/trials.jsonl
 auspicious preflight-permission --trials runs/permission/trials.jsonl
 auspicious run --trials runs/permission/trials.jsonl --out runs/permission/smoke --model "$MODEL" \
   --engineering-smoke
@@ -323,19 +323,22 @@ auspicious analyze-permission --records runs/permission/smoke/records.jsonl \
   --trials runs/permission/trials.jsonl --out runs/permission/analysis
 ```
 
-The shipped extension and smoke design are AI-drafted engineering fixtures on an already inspected
-context. Collection is refused unless the base design has an approved review manifest and the
-extension lists approved `finance` and `english_clarity` reviews bound to its exact
-`extension_sha256`; any dissenting or edited-after-review state blocks it again. A declared
-`--engineering-smoke` run (or `collection_plan.engineering_smoke` with `study_builder:
-"permission_ordering"` in a cloud spec) is the only exception, is recorded on every record, and
-`analyze-permission` reports `empirical_use_permitted: false` for it. The analysis writes
-finite-bank contrasts with leave-one-scenario-out ranges and planned-roster bounds, condition
-levels, and preference-first minus priority-first order effects; it reports no p-values.
+The extension text is AI-drafted and the study reuses the four original evaluation contexts.
+Collection is refused unless the base design has an approved review manifest (`review-export`, then
+`approve-review`) and the extension lists approved `finance` and `english_clarity` reviews
+(`review-permission`) bound to its exact `extension_sha256`; any dissenting or edited-after-review
+state blocks it again. A declared `--engineering-smoke` run (or `collection_plan.engineering_smoke`
+with `study_builder: "permission_ordering"` in a cloud spec) is the only exception, is recorded on
+every record, and `analyze-permission` reports `empirical_use_permitted: false` for it. The analysis
+writes finite-bank contrasts with leave-one-scenario-out ranges and planned-roster bounds,
+condition levels, and preference-first minus priority-first order effects; it reports no p-values.
 
-`examples/permission-study.json` is the full 20,736-trial design (the four original evaluation
-contexts, replacing the extreme 1%-per-day control). `scripts/prepare_permission_run.py` writes
-its Cloud Run specifications; see [cloud/README.md](cloud/README.md#block-order-and-graded-permission-study).
+`examples/permission-study.json` is the full 9,216-trial design, replacing the extreme
+1%-per-day control with 0, 0.5, 2 and 10 bp/day against a 16 bp budget. Its questions, outcome
+interpretations and reporting rules are frozen in
+[research/protocols/permission-analysis-plan.json](research/protocols/permission-analysis-plan.json).
+`scripts/prepare_permission_run.py` writes the Cloud Run specifications; follow the
+[runbook](cloud/README.md#runbook).
 
 ## Human studies
 

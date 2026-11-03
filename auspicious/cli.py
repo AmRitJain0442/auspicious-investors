@@ -64,6 +64,18 @@ def parser():
     permission_analysis.add_argument("--records", required=True)
     permission_analysis.add_argument("--trials", required=True)
     permission_analysis.add_argument("--out", required=True)
+    approve = commands.add_parser("approve-review",
+                                  help="Record a named reviewer's approval of every pending scope in a review manifest")
+    approve.add_argument("--manifest", required=True)
+    approve.add_argument("--reviewer", required=True)
+    approve.add_argument("--notes", default="")
+    extension_review = commands.add_parser("review-permission",
+                                           help="Record a named reviewer's decision on a permission extension")
+    extension_review.add_argument("--extension", required=True)
+    extension_review.add_argument("--reviewer", required=True)
+    extension_review.add_argument("--role", required=True, choices=("finance", "english_clarity"))
+    extension_review.add_argument("--decision", required=True, choices=("approved", "rejected", "changes_requested"))
+    extension_review.add_argument("--notes", default="")
     validate = commands.add_parser("validate", help="Check pair integrity, hashes, and optional review approvals")
     validate.add_argument("--trials", required=True)
     validate.add_argument("--confirmatory", action="store_true")
@@ -204,6 +216,12 @@ def dispatch(args):
     if args.command == "analyze-permission":
         from .permission import analyze_permission
         return analyze_permission(args.records, args.trials, args.out)
+    if args.command == "approve-review":
+        from .stimuli import approve_review
+        return approve_review(args.manifest, args.reviewer, notes=args.notes)
+    if args.command == "review-permission":
+        from .permission import record_extension_review
+        return record_extension_review(args.extension, args.reviewer, args.role, args.decision, notes=args.notes)
     if args.command == "validate":
         trials = read_jsonl(args.trials)
         validate_trials(trials, confirmatory=args.confirmatory,
