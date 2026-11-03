@@ -51,6 +51,19 @@ def parser():
     review = commands.add_parser("review-export", help="Export hash-bound attestations for human review")
     review.add_argument("--config", required=True)
     review.add_argument("--out", required=True)
+    permission = commands.add_parser("build-permission",
+                                     help="Build the block-order x graded-permission timing roster (no model calls)")
+    permission.add_argument("--config", required=True)
+    permission.add_argument("--extension", required=True, help="Permission extension JSON with its reviews")
+    permission.add_argument("--out", required=True)
+    preflight = commands.add_parser("preflight-permission",
+                                    help="Rebuild permission trials from their sidecar and report collection readiness")
+    preflight.add_argument("--trials", required=True)
+    permission_analysis = commands.add_parser("analyze-permission",
+                                              help="Descriptive order/permission tables with planned-roster bounds")
+    permission_analysis.add_argument("--records", required=True)
+    permission_analysis.add_argument("--trials", required=True)
+    permission_analysis.add_argument("--out", required=True)
     validate = commands.add_parser("validate", help="Check pair integrity, hashes, and optional review approvals")
     validate.add_argument("--trials", required=True)
     validate.add_argument("--confirmatory", action="store_true")
@@ -71,6 +84,8 @@ def parser():
         command.add_argument("--prereg", help="Analysis plan bound before the first collected response")
         command.add_argument("--retry-errors", action="store_true",
                              help="Retry transport errors only; preserves invalid/blocked outputs")
+        command.add_argument("--engineering-smoke", action="store_true",
+                             help="Declare a non-empirical smoke run of unreviewed permission/order trials")
     run.add_argument("--model", required=True)
     run.add_argument("--provider", choices=("gemini", "vertex"), default="gemini")
     run.add_argument("--project", help="Google Cloud project for Vertex AI; uses ADC, not an API key")
@@ -177,6 +192,18 @@ def dispatch(args):
     if args.command == "review-export":
         from .stimuli import export_review
         return export_review(args.config, args.out)
+    if args.command == "build-permission":
+        from .permission import build_permission_trials
+        return build_permission_trials(args.config, args.extension, args.out)
+    if args.command == "preflight-permission":
+        from .permission import validate_permission_trials
+        from .stimuli import load_review_context as load_sidecar
+        trials = read_jsonl(args.trials)
+        readiness = validate_permission_trials(trials, load_sidecar(args.trials))
+        return {"trials": len(trials), "order_permutation_checked": True, **readiness}
+    if args.command == "analyze-permission":
+        from .permission import analyze_permission
+        return analyze_permission(args.records, args.trials, args.out)
     if args.command == "validate":
         trials = read_jsonl(args.trials)
         validate_trials(trials, confirmatory=args.confirmatory,
@@ -211,10 +238,11 @@ def dispatch(args):
                                   project=args.project, location=args.location, thinking_level=args.thinking_level)
         return run_trials(args.trials, args.out, provider, confirmatory=args.confirmatory,
                           concurrency=args.concurrency, limit=args.limit, retry_errors=args.retry_errors,
-                          prereg_path=args.prereg)
+                          prereg_path=args.prereg, engineering_smoke=args.engineering_smoke)
     if args.command == "run-openweights":
         return run_trials(args.trials, args.out, _open_provider(args), confirmatory=args.confirmatory,
-                          concurrency=1, limit=args.limit, retry_errors=args.retry_errors, prereg_path=args.prereg)
+                          concurrency=1, limit=args.limit, retry_errors=args.retry_errors, prereg_path=args.prereg,
+                          engineering_smoke=args.engineering_smoke)
     if args.command == "analyze":
         from .analysis import analyze
         return analyze(args.records, args.out, bootstrap=args.bootstrap, seed=args.seed,

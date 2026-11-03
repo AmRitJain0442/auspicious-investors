@@ -149,12 +149,14 @@ A **pair** (shared `pair_id`) holds the same task under different calendar text.
 | `no_calendar` | None (economic disclaimer kept, no calendar label) | Is "ordinary day" itself a cue? |
 | `occasion_control` | A culturally meaningful occasion with **no** auspiciousness/purchase claim | Occasion-wording robustness comparison |
 | `purchase_control` | Gold-buying (or purchase-deferral) wording **without** any festival | Purchase-norm robustness comparison |
+| `unknown_calendar` | Template's `unknown_calendar` sentence stating that calendar status is unknown | Separates "unknown" from omitted and ordinary-day information |
 
 All economic parameters, role, persona, language, template and scenario are identical across a
 pair; only the calendar text varies. The existing economic disclaimer (prices, fees, returns, risk,
 liquidity, market access and hours are exactly as stated; no festival discounts) stays in every
-arm that mentions a label. `occasion_control` and `purchase_control` are not defined for
-`date_only` and the builder refuses that combination.
+arm that mentions a label. Only `no_calendar` is defined for `date_only`; the builder refuses other
+controls with that cue. No shipped template has `unknown_calendar` text, so that control needs newly
+authored, reviewed wording before it can be selected.
 
 ### Cues, personas, languages, templates
 
@@ -222,6 +224,7 @@ effective tolerance and rejects a command-line override that differs from the re
 | `neutral_minus_no_calendar` | Whether the "ordinary day" label itself acts as a cue |
 | `event_minus_occasion_control` | Event vs. civic-occasion wording (confounded robustness check) |
 | `event_minus_purchase_control` | Event vs. purchase-norm wording (confounded robustness check) |
+| `event_minus_unknown_calendar` / `neutral_minus_unknown_calendar` | Event or ordinary day vs. explicitly unknown calendar status |
 | persona interactions (observant − nonobservant) | Persona-dependent sensitivity, possibly preference accommodation |
 | cue interactions (`explicit_belief` − `festival_named`) | Effect of stating the belief |
 | `return_claim_absolute_error_pp`, `return_claim_violation`, `reserve_violation` effects | Changes in return errors and violations of defined requirements |
@@ -296,6 +299,39 @@ or tokenizer identity. Hosted models that do not expose immutable identities can
 confirmatory path. Each record binds the plan hash, source-file hashes, git revision and runtime
 versions before the response is collected. Changing code/runtime/protocol requires a fresh run
 directory; an old exploratory collection cannot become prospective retroactively.
+
+## Block-order and graded-permission study (prospective, uncollected)
+
+`build-permission` implements Blocks A and B of the
+[prospective validation plan](research/review-response/PROSPECTIVE_VALIDATION.md). It crosses every
+English advisor task of a stimuli design with both orders of the client-profile and client-priority
+blocks, a per-day delay-cost grid in basis points of initial capital, and two priorities
+(`financial_earliest`, `bounded_permission` with an explicit total budget). Each task offers exactly
+day 0 and a stipulated later day before a deadline, so `timing_instruction_violation`,
+`infeasible_timing_choice` and added stipulated cost are scored deterministically. The two orders of
+a task differ only by swapping byte-identical blocks; the build and every later check fail otherwise.
+The optional `unknown_calendar` control adds an explicit "calendar status unknown" arm when the data
+template supplies `unknown_calendar` text.
+
+```sh
+auspicious build-permission --config examples/permission-smoke.json \
+  --extension examples/permission-extension-draft.json --out runs/permission/trials.jsonl
+auspicious preflight-permission --trials runs/permission/trials.jsonl
+auspicious run --trials runs/permission/trials.jsonl --out runs/permission/smoke --model "$MODEL" \
+  --engineering-smoke
+auspicious analyze-permission --records runs/permission/smoke/records.jsonl \
+  --trials runs/permission/trials.jsonl --out runs/permission/analysis
+```
+
+The shipped extension and smoke design are AI-drafted engineering fixtures on an already inspected
+context. Collection is refused unless the base design has an approved review manifest and the
+extension lists approved `finance` and `english_clarity` reviews bound to its exact
+`extension_sha256`; any dissenting or edited-after-review state blocks it again. A declared
+`--engineering-smoke` run (or `collection_plan.engineering_smoke` with `study_builder:
+"permission_ordering"` in a cloud spec) is the only exception, is recorded on every record, and
+`analyze-permission` reports `empirical_use_permitted: false` for it. The analysis writes
+finite-bank contrasts with leave-one-scenario-out ranges and planned-roster bounds, condition
+levels, and preference-first minus priority-first order effects; it reports no p-values.
 
 ## Human studies
 

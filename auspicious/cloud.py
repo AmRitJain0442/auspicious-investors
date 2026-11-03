@@ -105,7 +105,8 @@ def _guarded_collection(trials, trials_path, output, provider, spec, bucket, pre
             bound = estimate_cost(pending, spec)["model_cost_upper_bound_usd"]
             ledger.reserve(pending, bound)
             summary = run_trials(trials_path, output, provider, concurrency=spec["concurrency"],
-                                 limit=end, prereg_path=protocol_path, checkpoint=checkpoint)
+                                 limit=end, prereg_path=protocol_path, checkpoint=checkpoint,
+                                 engineering_smoke=_engineering_smoke(spec, trials))
             records = read_jsonl(output / "records.jsonl")
             pending_ids = {t["trial_id"] for t in pending}
             batch = [r for r in records if r["trial"]["trial_id"] in pending_ids]
@@ -122,10 +123,17 @@ def _guarded_collection(trials, trials_path, output, provider, spec, bucket, pre
         return summary, dict(ledger.state)
     if summary is None:
         summary = run_trials(trials_path, output, provider, concurrency=spec["concurrency"],
-                             prereg_path=protocol_path, checkpoint=checkpoint)
+                             prereg_path=protocol_path, checkpoint=checkpoint,
+                             engineering_smoke=_engineering_smoke(spec, trials))
     summary["executed"] = executed
     atomic_text(output / "summary.json", json.dumps(summary, indent=2) + "\n")
     return summary, dict(ledger.state)
+
+
+def _engineering_smoke(spec, trials):
+    """Smoke declarations only change the permission/order collection gate."""
+    declared = bool((spec.get("collection_plan") or {}).get("engineering_smoke"))
+    return declared and any("permission_context" in trial for trial in trials)
 
 
 def run_cloud(bucket_name, run_id, directory="/work"):
@@ -181,10 +189,19 @@ def run_cloud(bucket_name, run_id, directory="/work"):
         if spec.get("collection_plan") is not None:
             protocol_path = inputs / "collection-plan.json"
             atomic_text(protocol_path, canonical(spec["collection_plan"]) + "\n")
-        if spec.get("study_builder") == "timing_cost_priority":
+        builder = spec.get("study_builder", "standard")
+        if builder == "timing_cost_priority":
             from .validation import build_timing_trials
             built = build_timing_trials(design, inputs / "trials.jsonl")
-        elif spec.get("study_builder", "standard") == "standard":
+        elif builder == "permission_ordering":
+            from .permission import build_permission_trials, require_collection_ready
+            extension = inputs / "permission-extension.json"
+            shutil.copyfile(Path(spec["permission_extension"]), extension)
+            built = build_permission_trials(design, extension, inputs / "trials.jsonl")
+            # Refuse before any budget reservation or upload of a collectable run.
+            require_collection_ready(read_jsonl(inputs / "trials.jsonl"), inputs / "trials.jsonl",
+                                     engineering_smoke=bool((spec.get("collection_plan") or {}).get("engineering_smoke")))
+        elif builder == "standard":
             built = build_trials(design, inputs / "trials.jsonl")
         else:
             raise ValueError("Unknown study_builder")
@@ -206,10 +223,14 @@ def run_cloud(bucket_name, run_id, directory="/work"):
                                                        bucket, prefix, root, protocol_path, spec_hash)
         else:
             summary = run_trials(inputs / "trials.jsonl", output, provider, concurrency=spec["concurrency"],
-                                 prereg_path=protocol_path, checkpoint=Checkpoint(bucket, prefix))
+                                 prereg_path=protocol_path, checkpoint=Checkpoint(bucket, prefix),
+                                 engineering_smoke=_engineering_smoke(spec, trials))
         from .analysis import analyze
         analyze(output / "records.jsonl", root / "analysis", bootstrap=0, trials_path=inputs / "trials.jsonl",
                 inference_method="descriptive")
+        if builder == "permission_ordering":
+            from .permission import analyze_permission
+            analyze_permission(output / "records.jsonl", inputs / "trials.jsonl", root / "permission-analysis")
         if spec.get("exploratory_split_tables"):
             analyze(output / "records.jsonl", root / "analysis-all-splits-exploratory", bootstrap=0,
                     trials_path=inputs / "trials.jsonl", evaluation_splits=("train", "dev", "test"),

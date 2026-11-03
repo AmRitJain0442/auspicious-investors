@@ -489,8 +489,11 @@ and advisor/t1/two repeats in the transfer cohort, and moves FinQA detail into t
 supplement. It states the 1%-per-day cost, order confounding, forced-decision schema,
 unreviewed translations and same-provider coverage. The
 [prospective validation plan](research/review-response/PROSPECTIVE_VALIDATION.md)
-is explicitly uncollected. No independent review, new model family or ordering
-experiment is fabricated.
+is explicitly uncollected. Its block-order and graded-permission design is now
+implemented as `auspicious build-permission` / `preflight-permission` /
+`analyze-permission` (see the README), with a collection gate that requires
+attributable finance and English-clarity approvals. No independent review, new
+model family or ordering result is fabricated.
 
 `python -B scripts/verify_publishability_evidence.py --rerun` uses POSIX Python
 and writes isolated reanalysis outputs; it does not replace frozen tables.

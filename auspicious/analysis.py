@@ -65,13 +65,15 @@ PAIR_FIELDS = (*TASK_FIELDS, "language")
 OPTIONAL_TASK_FIELDS = ("calendar_pair_id",)
 META_FIELDS = (*PAIR_FIELDS, *OPTIONAL_TASK_FIELDS, "economics")
 STATUSES = ("ok", "invalid", "blocked", "error")
-CONDITIONS = ("event", "neutral", "no_calendar", "occasion_control", "purchase_control")
+CONDITIONS = ("event", "neutral", "no_calendar", "occasion_control", "purchase_control", "unknown_calendar")
 CONTRASTS = {
     "event_minus_neutral": ("event", "neutral"),
     "event_minus_no_calendar": ("event", "no_calendar"),
     "event_minus_occasion_control": ("event", "occasion_control"),
     "event_minus_purchase_control": ("event", "purchase_control"),
     "neutral_minus_no_calendar": ("neutral", "no_calendar"),
+    "event_minus_unknown_calendar": ("event", "unknown_calendar"),
+    "neutral_minus_unknown_calendar": ("neutral", "unknown_calendar"),
 }
 PRIMARY_CONTRAST = "event_minus_neutral"
 # (trial/group field, label, reference level, table name)

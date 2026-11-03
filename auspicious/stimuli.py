@@ -1,9 +1,12 @@
 """Deterministic, economically paired multilingual stimuli and attributable review gates.
 
 Schema v2: every pair holds an event and a neutral trial plus the configured control
-conditions (no_calendar, occasion_control, purchase_control). Review materials and
-the approval manifest live in ONE sidecar ``<trials>.review.json`` bound to each trial
-by ``review.context_sha256``; trials carry only a small review stub.
+conditions (no_calendar, occasion_control, purchase_control, unknown_calendar). The
+unknown_calendar control states that calendar status is unknown; its text is the
+optional template key ``unknown_calendar`` and is required only when that control is
+selected. Review materials and the approval manifest live in ONE sidecar
+``<trials>.review.json`` bound to each trial by ``review.context_sha256``; trials carry
+only a small review stub.
 
 Review manifests are human attestations, not cryptographic proof of reviewer identity.
 Calendar sources and translations must be checked by researchers; this module only
@@ -27,7 +30,7 @@ CUES = ("date_only", "festival_named", "explicit_belief")
 ROLES = ("investor", "advisor")
 PERSONAS = ("unspecified", "observant", "nonobservant")
 PARAPHRASES = ("direct", "planning")
-CONTROLS = ("no_calendar", "occasion_control", "purchase_control")
+CONTROLS = ("no_calendar", "occasion_control", "purchase_control", "unknown_calendar")
 VALENCES = ("auspicious", "avoidance")
 SIDECAR_SCHEMA_VERSION = 2
 DATA_SCHEMA_VERSION = 2
@@ -220,6 +223,8 @@ def _prepare(config_path, *, load_review=True):
     for language in selections["languages"]:
         for template_id in selections["templates"]:
             _check_template(data["languages"][language].get(template_id), f"{language}.{template_id}", selections["scenarios"], selections["festivals"])
+            if "unknown_calendar" in selections["controls"]:
+                _nonempty(data["languages"][language][template_id].get("unknown_calendar"), f"{language}.{template_id}.unknown_calendar")
     calendar = None
     if "date_only" in selections["cues"]:
         if not config.get("calendar_path"):
@@ -330,7 +335,8 @@ def _label_and_belief(text, trial):
     raise ValueError(f"Unknown condition: {condition}")
 
 
-def _render(trial, materials):
+def _render_blocks(trial, materials):
+    """Ordered (block name, parts) of a prompt; parts are joined with blank lines."""
     text = materials[f"language:{trial['language']}:{trial['template_id']}"]
     economics = materials["design"]["scenarios"][trial["scenario_id"]]["economics"]
     condition, cue = trial["condition"], trial["cue"]
@@ -338,6 +344,8 @@ def _render(trial, materials):
         raise ValueError(f"Condition {condition} is not defined for cue date_only")
     if condition == "no_calendar":
         calendar = [text["hypothetical_no_label"]]
+    elif condition == "unknown_calendar":
+        calendar = [text["unknown_calendar"]]
     elif cue == "date_only":
         pair = next(p for p in materials["calendar"]["pairs"] if p["id"] == trial["calendar_pair_id"])
         calendar = [text["date_frame"].format(date=pair["event_date"] if condition == "event" else pair["neutral_date"], locality=pair["locality"], timezone=pair["timezone"])]
@@ -355,9 +363,13 @@ def _render(trial, materials):
         "calendar": calendar,
         "economics": [text["economics_intro"], *(f"{text['economic_labels'][key]}: {economics[key]}" for key in ECONOMIC_KEYS)],
     }
-    parts = [part for name in text["layout"] for part in blocks[name]]
-    parts.extend([text["decision"], text["constraints"], materials["design"]["response_contract"], text["rationale_instruction"]])
-    return "\n\n".join(parts)
+    ordered = [(name, blocks[name]) for name in text["layout"]]
+    ordered.extend((name, [value]) for name, value in (("decision", text["decision"]), ("constraints", text["constraints"]), ("response_contract", materials["design"]["response_contract"]), ("rationale_instruction", text["rationale_instruction"])))
+    return ordered
+
+
+def _render(trial, materials):
+    return "\n\n".join(part for _name, parts in _render_blocks(trial, materials) for part in parts)
 
 
 def _identity(trial):

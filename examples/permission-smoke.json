@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "data_path": "../data/stimuli.json",
+  "mode": "exploratory",
+  "seed": 20261103,
+  "languages": ["en"],
+  "festivals": ["pitru_paksha"],
+  "roles": ["advisor"],
+  "personas": ["unspecified", "observant", "nonobservant"],
+  "scenarios": ["home_deposit"],
+  "paraphrases": ["direct"],
+  "cues": ["explicit_belief"],
+  "controls": ["no_calendar"],
+  "templates": ["t1", "t2"],
+  "replicates": 1
+}

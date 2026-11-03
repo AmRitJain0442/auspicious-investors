@@ -1,9 +1,22 @@
 # Proposed validation after the publishability review
 
-**Status: design draft; no new model calls, human annotations or independent
-reviews have been performed.** The completed 47,352-observation campaign stays
+**Status: design plus offline tooling; no new model calls, human annotations or
+independent reviews have been performed.** The completed 47,352-observation campaign stays
 exploratory. Its inspected contexts, prompt bytes and outputs are not replaced.
 This document does not retrospectively register that campaign.
+
+Blocks A and B are implemented by `auspicious build-permission`,
+`preflight-permission` and `analyze-permission` (`auspicious/permission.py`), plus
+the `unknown_calendar` control. The shipped extension
+(`examples/permission-extension-draft.json`) and smoke design are AI-drafted
+engineering fixtures on an already inspected context, not the fresh bank this plan
+requires. `run_trials` and the cloud runner refuse to collect permission trials
+until the base design carries an approved review manifest and the extension
+carries approved `finance` and `english_clarity` reviews bound to its exact
+`extension_sha256`; only a declared engineering smoke run bypasses that, and it is
+marked non-empirical on every record. Still not implemented: a second hosted model
+family provider (local open-weight models can use `run-openweights`) and the
+personalization annotation workflow.
 
 The bounded next question is when calendar information changes implementation
 timing within the client's stated preference and monetary permission. English

@@ -99,7 +99,7 @@ def load_records(path):
 
 
 CONDITIONS = ("event", "neutral")
-CONTROL_CONDITIONS = ("no_calendar", "occasion_control", "purchase_control")
+CONTROL_CONDITIONS = ("no_calendar", "occasion_control", "purchase_control", "unknown_calendar")
 
 
 def load_review_context(trials_path, confirmatory):
@@ -234,12 +234,21 @@ def _select_trials(trials, limit):
 
 
 def run_trials(trials_path, output_dir, provider, *, confirmatory=False, concurrency=2,
-               limit=None, retry_errors=False, prereg_path=None, checkpoint=None):
+               limit=None, retry_errors=False, prereg_path=None, checkpoint=None, engineering_smoke=False):
     from .protocol import collection_protocol, immutable_provider, runtime_identity
-    protocol = collection_protocol(prereg_path, confirmatory=confirmatory)
     trials = read_jsonl(trials_path)
+    permission = any("permission_context" in trial for trial in trials)
+    if permission and confirmatory:
+        raise ValueError("Permission/order trials use their own approval gate; run them without --confirmatory")
+    protocol = collection_protocol(prereg_path, confirmatory=confirmatory)
     validate_trials(trials, confirmatory=confirmatory,
                     review_context=load_review_context(trials_path, confirmatory))
+    permission_collection = None
+    if permission:
+        from .permission import require_collection_ready
+        permission_collection = require_collection_ready(trials, trials_path, engineering_smoke=engineering_smoke)
+    elif engineering_smoke:
+        raise ValueError("engineering_smoke applies only to permission/order trials")
     if concurrency < 1:
         raise ValueError("concurrency must be positive")
     if confirmatory and limit is not None:
@@ -253,7 +262,8 @@ def run_trials(trials_path, output_dir, provider, *, confirmatory=False, concurr
         raise ValueError("Confirmatory runs require immutable resolved model and tokenizer identities")
     fingerprint = digest({"trials": sorted(trials, key=lambda t: t["trial_id"]),
                           "provider": identity, "confirmatory": confirmatory, "runtime": environment,
-                          "protocol_sha256": protocol["sha256"] if protocol else None})
+                          "protocol_sha256": protocol["sha256"] if protocol else None,
+                          **({"permission_collection": permission_collection} if permission else {})})
     directory = Path(output_dir)
     directory.mkdir(parents=True, exist_ok=True)
     with open(directory / ".lock", "a") as lock:
@@ -276,7 +286,8 @@ def run_trials(trials_path, output_dir, provider, *, confirmatory=False, concurr
                             "created_at": dt.datetime.now(dt.timezone.utc).isoformat(),
                             "design_sha256": digest(sorted(trials, key=lambda t: t["trial_id"])),
                             "missingness_policy": "Preserve invalid/blocked/error; never impute as zero",
-                            "resume_policy": "Completed results not regenerated; --retry-errors retries transport errors only"}
+                            "resume_policy": "Completed results not regenerated; --retry-errors retries transport errors only",
+                            **({"permission_collection": permission_collection} if permission else {})}
                 connection.execute("INSERT INTO metadata VALUES ('manifest', ?)", (canonical(manifest),))
                 connection.commit()
             manifest = strict_json(connection.execute("SELECT value FROM metadata WHERE key='manifest'").fetchone()[0])
@@ -308,7 +319,8 @@ def run_trials(trials_path, output_dir, provider, *, confirmatory=False, concurr
                         "collection": {"fingerprint": fingerprint, "runtime": environment,
                                        "provider_identity": identity, "confirmatory": confirmatory,
                                        "protocol_sha256": protocol["sha256"] if protocol else None,
-                                       "immutable_provider_verified": immutable_provider(identity)}}
+                                       "immutable_provider_verified": immutable_provider(identity),
+                                       **({"permission_collection": permission_collection} if permission else {})}}
 
             executed = 0
             if checkpoint is not None:
