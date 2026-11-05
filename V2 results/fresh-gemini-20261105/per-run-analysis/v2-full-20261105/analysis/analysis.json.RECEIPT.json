@@ -1,0 +1,8 @@
+{
+ "original_file": "analysis.json",
+ "original_bytes": 138819572,
+ "original_sha256": "e7c402c319e9697fe39631b98dd01fdd2703b1cf5956839ce83d65630635a9ed",
+ "compressed_file": "analysis.json.gz",
+ "compressed_sha256": "c79fb0119269829bf75e14e8287f86b1c298d78e88b6b1abc0ee3ed5dcef3271",
+ "reason": "The uncompressed cloud-generated analysis.json exceeds the 100 MB GitHub file limit; it is git-ignored and retained byte-exactly as gzip (mtime 0). The original remains in gs://mahurat-research-20261022-results/runs/v2-full-20261105/analysis/ and the local collected cache."
+}
