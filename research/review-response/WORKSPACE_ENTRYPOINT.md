@@ -7,6 +7,18 @@ Start with the [new-agent repository guide](auspicious-research/GUIDE.md). It
 maps the result files, raw data, source code, paper, reproduction commands,
 private cloud backups, key findings, and interpretation limits.
 
+Latest regeneration (5 November 2026): [V2 results](<V2 results/README.md>) and
+[V2 outputs](<V2 outputs/README.md>). The same canonical folders are committed
+inside `auspicious-research/`. Start with the regenerated
+[paper](<V2 outputs/Manuscript.pdf>), [supplement](<V2 outputs/Supplement.pdf>) and
+[native research figures](<V2 outputs/Research_Figures.pdf>). Authors are Arnav
+Panda and Amrit Lahari. The latest-code replay reproduces all 27 tables exactly
+from 47,352 observations, with 244 passing tests. The new permission/order study
+has planned rosters and a design diagram, but zero collected responses and
+pending base-material, finance and English-clarity approvals. Full commands,
+checksums and source evidence are in the V2 folders. Earlier fixed deliveries
+below remain preserved.
+
 Current named-author coauthor ZIP: [Mahurat_Coauthor_Review_Authors_20261102.zip](research-deliverables/author-edition-20261102/Mahurat_Coauthor_Review_Authors_20261102.zip), about 409 MB. It contains all 686 repository files at its recorded source commit, the Arnav Panda / Amrit Lahari PDFs, all sixteen native research figures, exact scientific data/code and the preserved anonymous ZIP. Read `README_START_HERE.md` after extraction. A copy is also in Downloads.
 
 Current named-author edition: **Arnav Panda and Amrit Lahari**. [Paper](research-deliverables/author-edition-20261102/Mahurat_Manuscript.pdf), [supplement](research-deliverables/author-edition-20261102/Mahurat_Supplement.pdf), and [all sixteen native research figures](research-deliverables/author-edition-20261102/Research_Figures.pdf). Sources and style references are in [research/authored](auspicious-research/research/authored/README.md).

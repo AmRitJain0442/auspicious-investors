@@ -8,6 +8,41 @@ review copy remains preserved; raw infrastructure provenance retains its origina
 
 ## 1. Start here
 
+### Latest regeneration: V2, 5 November 2026
+
+The latest source replay uses teammate revision
+`7ffc1c125ea4e96090f09dd6f7e5e6777d32a6d6`, including the new block-order,
+graded-permission and Cloud Run tooling. Start with these two folders:
+
+| Folder | Exact contents |
+|---|---|
+| [V2 results](<V2 results/README.md>) | 27 regenerated CSV tables, fresh analysis manifest, scored observations/weighted-pair traces, audit results, planned permission rosters and collection readiness |
+| [V2 outputs](<V2 outputs/README.md>) | Named and anonymous two-column PDFs and portable sources, all sixteen native PDF/SVG/PNG research figures, planned-design diagram, quality report, rendered pages, commands/logs, source snapshot and checksums |
+
+The current named paper is [Manuscript.pdf](<V2 outputs/Manuscript.pdf>), with
+[Supplement.pdf](<V2 outputs/Supplement.pdf>) and
+[Research_Figures.pdf](<V2 outputs/Research_Figures.pdf>). Authors remain
+**Arnav Panda and Amrit Lahari**. All 47,352 completed observations were replayed;
+all 27 CSVs match the preserved edition byte-for-byte, so the completed findings
+and conditional conclusion below remain unchanged. All **244 offline tests**
+pass. Read [SOURCE_UPDATE.md](<V2 outputs/verification/SOURCE_UPDATE.md>),
+[V2_SUMMARY.json](<V2 results/V2_SUMMARY.json>) and
+[FINAL_VALIDATION.json](<V2 outputs/verification/FINAL_VALIDATION.json>) for evidence.
+
+The new permission study is **uncollected**: 9,216 planned full trials and 288
+planned engineering-smoke trials, with zero recorded responses. Real hash-bound
+base-material approval plus attributable finance and English-clarity approvals
+are still absent. The software collection gate enforces these requirements;
+[COLLECTION_STATUS.json](<V2 results/permission-study/COLLECTION_STATUS.json>)
+records them. Planned counts and cost levels are not observed findings. No new
+hosted-model calls were made. Prior editions, raw data and release receipts are
+preserved. The older paths in the sections below describe those retained files.
+
+For the original multi-worktree workstation, exact copies of both V2 folders are
+also delivered beside `auspicious-research/` in the workspace root. Repository
+paths above are canonical and work in a fresh clone. Use the V2 README for the
+isolated regeneration and portable PDF build commands.
+
 The upstream repository is
 [`SudoPanda2610/auspicious-investors`](https://github.com/SudoPanda2610/auspicious-investors).
 Use `main` for the completed campaign and publishability revision. The focused
