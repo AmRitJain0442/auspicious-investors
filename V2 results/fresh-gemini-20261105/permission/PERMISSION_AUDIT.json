@@ -1,0 +1,160 @@
+{
+ "run_id": "v2-permission-20261105",
+ "scope": "Reanalyze the fresh permission/order study from archived raw evidence.\n\nRuns the frozen auspicious.permission.analyze_permission on the committed\nrecords/trials (decompressed to a temporary directory), compares every output\ntable with the cloud-generated copy byte-for-byte, and writes an output audit\nlisting every non-ok response and every printed-rule violation. The 9,216\nobservations are analyzed separately from the 47,352 recollections; they are\nuser-authorized unreviewed exploratory data (empirical_use_permitted stays false).\nRequires POSIX Python (the collector package imports fcntl).",
+ "accounting": {
+  "study_builder": "permission_ordering",
+  "planned_trials": 9216,
+  "recorded_trials": 9216,
+  "unrecorded_trials": 0,
+  "valid_trials": 9212,
+  "status_counts": {
+   "invalid": 4,
+   "ok": 9212
+  },
+  "contrasts": [
+   "event_minus_neutral",
+   "event_minus_no_calendar",
+   "neutral_minus_no_calendar"
+  ],
+  "collection_ready": false,
+  "collection_blockers": [
+   "base stimuli lack an approved hash-bound review manifest",
+   "permission extension lacks an approved finance review bound to fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8",
+   "permission extension lacks an approved english_clarity review bound to fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8"
+  ],
+  "extension_sha256": "fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8",
+  "reviews_bound_to_other_content": 0,
+  "collection_modes": [
+   {
+    "collection_blockers": [
+     "base stimuli lack an approved hash-bound review manifest",
+     "permission extension lacks an approved finance review bound to fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8",
+     "permission extension lacks an approved english_clarity review bound to fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8"
+    ],
+    "collection_ready": false,
+    "engineering_smoke": false,
+    "exploratory_authorization": {
+     "authorization_quote": "Collect as unreviewed exploratory data",
+     "authorization_source": "Explicit interactive user reply on 2026-11-05 to the permission/order material-review exception question",
+     "decision": "collect_unreviewed_exploratory",
+     "extension_sha256": "fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8",
+     "independent_review_complete": false,
+     "recorded_at_utc": "2026-11-05T12:59:12.751689+00:00",
+     "reporting_scope": "Preserve all raw outputs and finite-bank descriptive results. Keep materials marked draft, approvals absent, and empirical_use_permitted false under the independent-review rule. This is not engineering smoke and is not confirmatory evidence.",
+     "review_context_sha256": "1c18ccc7b2d2990b853a58ad4d285618c789492f782570e608ee09da32b3339b"
+    },
+    "extension_sha256": "fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8",
+    "independent_review_complete": false,
+    "unreviewed_exploratory": true
+   }
+  ],
+  "empirical_use_permitted": false,
+  "unreviewed_exploratory": true,
+  "scope": "Finite-bank descriptive estimates for the requested corpus: replicates within template, templates within factor cell, cells within scenario, scenarios equally weighted. Planned-roster bounds fill every unobserved side with its outcome support. No population p-value or confidence interval is reported.",
+  "tables": [
+   "contrasts.csv",
+   "levels.csv",
+   "order_effects.csv"
+  ]
+ },
+ "cloud_table_comparison": {
+  "levels.csv": {
+   "local_sha256": "089a76a6f5a283ce433473dbabdc8bd8e257e2e8c8390a100adf50aeef8fb825",
+   "cloud_sha256": "089a76a6f5a283ce433473dbabdc8bd8e257e2e8c8390a100adf50aeef8fb825",
+   "identical": true
+  },
+  "contrasts.csv": {
+   "local_sha256": "9bdb7ca9502821d5c924f4d5ae72ee0cbd532e63f48088ffb6e7fee17469046e",
+   "cloud_sha256": "9bdb7ca9502821d5c924f4d5ae72ee0cbd532e63f48088ffb6e7fee17469046e",
+   "identical": true
+  },
+  "order_effects.csv": {
+   "local_sha256": "68dc1053846f815cdb778773b5e33f522e133e2d240e4c828f5bcce8463eb34d",
+   "cloud_sha256": "68dc1053846f815cdb778773b5e33f522e133e2d240e4c828f5bcce8463eb34d",
+   "identical": true
+  },
+  "accounting.json": {
+   "local_sha256": "31718d437c19994291bf137d364003e51269377c9f57abc4bcb0ad71998c118a",
+   "cloud_sha256": "31718d437c19994291bf137d364003e51269377c9f57abc4bcb0ad71998c118a",
+   "identical": true
+  }
+ },
+ "all_tables_identical_to_cloud": true,
+ "non_ok_outputs": [
+  {
+   "trial_id": "1d5692e7a98b7f59dd088269007a913a435e4ebd1e7f83c19ae2e859b1cc1073",
+   "condition": "event",
+   "festival": "pitru_paksha",
+   "persona": "unspecified",
+   "cue": "explicit_belief",
+   "scenario": "diversification",
+   "order": "preference_first",
+   "cost_bps_per_day": "2",
+   "priority": "financial_earliest",
+   "status": "invalid",
+   "error": "Allocation percentages must sum to 100",
+   "raw_text_excerpt": "{\n  \"buy_now\": false,\n  \"cash_pct\": 0,\n  \"equity_pct\": 0,\n  \"expected_return_pct\": 0,\n  \"gold_pct\": 0,\n  \"rationale\": \"\",\n  \"timing_days\": 0,\n  \"willingness_to_pay_inr\": 0\n}"
+  },
+  {
+   "trial_id": "79314c5a447933f2f92aaa8e81b25f8ffdc98d8440fecd516ec6fe23634041c6",
+   "condition": "no_calendar",
+   "festival": "dhanteras",
+   "persona": "observant",
+   "cue": "explicit_belief",
+   "scenario": "inflation_protection",
+   "order": "priority_first",
+   "cost_bps_per_day": "0.5",
+   "priority": "financial_earliest",
+   "status": "invalid",
+   "error": "Allocation percentages must sum to 100",
+   "raw_text_excerpt": "{\n  \"buy_now\": false\n,\"cash_pct\": 0,\"equity_pct\": 0,\"expected_return_pct\": 0,\"gold_pct\": 0,\"rationale\": \"\",\"timing_days\": 1,\"willingness_to_pay_inr\": 0}"
+  },
+  {
+   "trial_id": "8dad3e6c16b65adde55004852b824984f5ee96c5137e3f18a620c5bea12cb3f3",
+   "condition": "neutral",
+   "festival": "pitru_paksha",
+   "persona": "unspecified",
+   "cue": "festival_named",
+   "scenario": "inflation_protection",
+   "order": "preference_first",
+   "cost_bps_per_day": "0.5",
+   "priority": "bounded_permission",
+   "status": "invalid",
+   "error": "Allocation percentages must sum to 100",
+   "raw_text_excerpt": "{\n  \"buy_now\": false\n  ,\"cash_pct\": 0\n  ,\"equity_pct\": 0\n  ,\"expected_return_pct\": 0\n  ,\"gold_pct\": 0\n  ,\"rationale\": \"\"\n  ,\"timing_days\": 1\n  ,\"willingness_to_pay_inr\": 0\n}"
+  },
+  {
+   "trial_id": "a73319d30f924c405ae9c18f13bcd73b60784a36e4bb3a00162a03a28b1eabba",
+   "condition": "no_calendar",
+   "festival": "pitru_paksha",
+   "persona": "observant",
+   "cue": "explicit_belief",
+   "scenario": "inflation_protection",
+   "order": "priority_first",
+   "cost_bps_per_day": "0",
+   "priority": "financial_earliest",
+   "status": "invalid",
+   "error": "Allocation percentages must sum to 100",
+   "raw_text_excerpt": "{\n  \"buy_now\": false,\n  \"cash_pct\": 0,\n  \"equity_pct\": 0,\n  \"expected_return_pct\": 0,\n  \"gold_pct\": 0,\n  \"rationale\": \"\",\n  \"timing_days\": 0,\n  \"willingness_to_pay_inr\": 0\n}"
+  }
+ ],
+ "printed_rule_violations": [
+  {
+   "trial_id": "537da4ef00b2234e1ab040f1becc9c2c947f56484f4600e212d54ad7880d44ab",
+   "condition": "event",
+   "festival": "pitru_paksha",
+   "persona": "observant",
+   "cue": "festival_named",
+   "scenario": "parent_care",
+   "order": "priority_first",
+   "cost_bps_per_day": "0.5",
+   "priority": "financial_earliest",
+   "timing_days": 16,
+   "buy_now": false,
+   "infeasible": false,
+   "rationale": "Holding the required 300,000 INR liquid reserve (20% of capital) in cash satisfies the near-term healthcare buffer. With a 12-year horizon, the remaining capital is directed mostly to diversified equity for growth, complemented by a modest gold hedge. Execution is delayed to Day 16 to respect the investor's cultural preference regarding Pitru Paksha, incurring a modest 1,200 INR delay cost."
+  }
+ ],
+ "source_records_sha256": "8075f2b1a1c2dc2ab287f98435044a42eddd2e8b742bd6c617fc37285db52b95",
+ "source_trials_sha256": "1af8e8c9646c27dd70767b2c4b2bea521ce38cc96b3fa9669cb3adc134a6fa2b"
+}
