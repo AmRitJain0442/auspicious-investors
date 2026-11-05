@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "run_id": "v2-permission-20261105",
+  "fresh_records_in_frozen_checkpoint": 100,
+  "checkpoint_sha256": "7d61f9167cbd42e42f704f264ba30580065679aa0dfb168fe7cc6949fb8e0273",
+  "collector_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
+  "actual_recorded_collection_mode": {
+    "collection_blockers": [
+      "base stimuli lack an approved hash-bound review manifest",
+      "permission extension lacks an approved finance review bound to fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8",
+      "permission extension lacks an approved english_clarity review bound to fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8"
+    ],
+    "collection_ready": false,
+    "engineering_smoke": false,
+    "exploratory_authorization": {
+      "authorization_quote": "Collect as unreviewed exploratory data",
+      "authorization_source": "Explicit interactive user reply on 2026-11-05 to the permission/order material-review exception question",
+      "decision": "collect_unreviewed_exploratory",
+      "extension_sha256": "fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8",
+      "independent_review_complete": false,
+      "recorded_at_utc": "2026-11-05T12:59:12.751689+00:00",
+      "reporting_scope": "Preserve all raw outputs and finite-bank descriptive results. Keep materials marked draft, approvals absent, and empirical_use_permitted false under the independent-review rule. This is not engineering smoke and is not confirmatory evidence.",
+      "review_context_sha256": "1c18ccc7b2d2990b853a58ad4d285618c789492f782570e608ee09da32b3339b"
+    },
+    "extension_sha256": "fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8",
+    "independent_review_complete": false,
+    "unreviewed_exploratory": true
+  },
+  "trial_review_status": "draft",
+  "scope": "Real new full-roster permission responses under the user-authorized unreviewed exploratory mode. Not engineering smoke; no independent review or complete-roster claim."
+}

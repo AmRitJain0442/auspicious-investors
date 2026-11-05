@@ -1,0 +1,16 @@
+﻿{
+  "bucket": "mahurat-research-20261022-results",
+  "content_type": "application/octet-stream",
+  "crc32c_hash": "aEnVng==",
+  "creation_time": "2026-11-05T13:35:53+0000",
+  "etag": "CMLP+Jj58JcDEAE=",
+  "generation": "1793885753714626",
+  "md5_hash": "k+vhpKisN6mvpDYgXsw7FQ==",
+  "metageneration": 1,
+  "name": "fresh-v2-checkpoints/v2-permission-20261105/attestation-20261105.sqlite",
+  "size": 1753088,
+  "storage_class": "STANDARD",
+  "storage_class_update_time": "2026-11-05T13:35:53+0000",
+  "storage_url": "gs://mahurat-research-20261022-results/fresh-v2-checkpoints/v2-permission-20261105/attestation-20261105.sqlite#1793885753714626",
+  "update_time": "2026-11-05T13:35:53+0000"
+}
