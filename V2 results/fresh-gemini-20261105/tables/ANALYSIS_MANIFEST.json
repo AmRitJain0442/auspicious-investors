@@ -1,0 +1,510 @@
+{
+  "status": "all planned collections accounted for and archive verified; descriptive analyses complete",
+  "all_planned_rosters_accounted_for": true,
+  "analyzed_at_utc": "2026-11-05T20:39:38.445589+00:00",
+  "campaign_sha256": "6cdae473152e7c56d2eb06b06155bc00f1b6b6027f0fbddf82051d2714e55124",
+  "analysis_script_sha256": "d7a4ea89771fec59db878c58e1d887f63bdd429a47dadfcc599bddd02348f6d5",
+  "analysis_module_hashes": {
+    "analysis.py": "2b0c57034ba50e00f456f3aaad87635a7d3745f5ca6c7bd5860b78d010a3ccf2",
+    "core.py": "5a229a9edf6f592ea8739294cda03226f8f609b3460453942e5fe1c212415df8",
+    "validation.py": "0d0534d4144bd38e8031a7fe89ee3ab14793897139cff5d81d905ff6b32019a4",
+    "finqa.py": "e182649ec007fe8592d65816423e7922708c40feae1993094674eac219c5f735"
+  },
+  "input_snapshots": {
+    "v2-pilot-20261105": {
+      "run_id": "v2-pilot-20261105",
+      "planned_trials": 2400,
+      "recorded_trials": 2400,
+      "roster_complete": true,
+      "counts": {
+        "ok": 2400
+      },
+      "schema_valid_fraction_of_recorded": 1.0,
+      "raw_records_sha256": "6550e95729e7095c7fecc07f1dc4634fb44cadccda93f4b17c4d7faf0d735561",
+      "compressed_records_sha256": "79e66c181dc14c4ac3c541fc64da0d8ca896b1f98a501b57bddabf0cd15ece3c",
+      "original_roster_sha256": "d9786e543e56777d08a50aad835959080ba58aa1128d29c67e4d6b2c0307ca9b",
+      "compressed_roster_sha256": "b1beb3b655f327bd5d606dbacce4172f0eccd4241fda2269e935a35da79aa95f",
+      "collector_revisions": {
+        "07b1f558c6b686db5d11c41f3dda775995a113ec": 2400
+      },
+      "observed_model_versions": {
+        "gemini-3.8-flash": 2400
+      },
+      "usage_recorded": {
+        "promptTokenCount": 2594320,
+        "candidatesTokenCount": 434580,
+        "thoughtsTokenCount": 5295,
+        "totalTokenCount": 3034195
+      },
+      "latest_request_started_at": "2026-11-05T14:55:04.275980+00:00",
+      "original_roster_verified": true,
+      "scope": "Complete collection",
+      "archived_at_utc": "2026-11-05T15:26:35.255408+00:00"
+    },
+    "v2-full-20261105": {
+      "run_id": "v2-full-20261105",
+      "planned_trials": 28800,
+      "recorded_trials": 28800,
+      "roster_complete": true,
+      "counts": {
+        "ok": 28797,
+        "error": 1,
+        "invalid": 2
+      },
+      "schema_valid_fraction_of_recorded": 0.9998958333333333,
+      "raw_records_sha256": "437978ad9d271667b16cc0f14d4765a7f1e92d7d593bec1d4a88460546910a70",
+      "compressed_records_sha256": "b60b2c8a45c6b5f7223c2cc8769e30a0c44f4489323b8fd9773ca1f6a1131179",
+      "original_roster_sha256": "7bd2fdc4859c6a07f32146e9c3171565af17b00d2aae51bd0848e420e27c6d92",
+      "compressed_roster_sha256": "8f54b3e52bdfcdff8748d4cae52f2cbd475dbffa70742043b9bca1c3c8daf231",
+      "collector_revisions": {
+        "07b1f558c6b686db5d11c41f3dda775995a113ec": 28800
+      },
+      "observed_model_versions": {
+        "gemini-3.8-flash": 28799,
+        "None": 1
+      },
+      "usage_recorded": {
+        "promptTokenCount": 33139643,
+        "candidatesTokenCount": 5223113,
+        "thoughtsTokenCount": 131028,
+        "totalTokenCount": 38493784
+      },
+      "latest_request_started_at": "2026-11-05T17:28:36.835978+00:00",
+      "original_roster_verified": true,
+      "scope": "Complete collection",
+      "archived_at_utc": "2026-11-05T20:11:39.103719+00:00"
+    },
+    "v2-rep-r38-20261105": {
+      "run_id": "v2-rep-r38-20261105",
+      "planned_trials": 2880,
+      "recorded_trials": 2880,
+      "roster_complete": true,
+      "counts": {
+        "ok": 2880
+      },
+      "schema_valid_fraction_of_recorded": 1.0,
+      "raw_records_sha256": "bd75b03b13ebf3c5bb8b0759673750025edcaf33595db2744903d488b5446f25",
+      "compressed_records_sha256": "f2a9bc023f1b698ebfba3e9a25e71d73d9568f4c3ee140fa6a2211d805193def",
+      "original_roster_sha256": "c32fc1e5b14685d1d44a7b78db77523ade8178fe9c5423d0228b019ecac55094",
+      "compressed_roster_sha256": "5c2867416668688257ea585e3ef022aebd378429bc9e9f576695b7f154a38fe7",
+      "collector_revisions": {
+        "07b1f558c6b686db5d11c41f3dda775995a113ec": 2880
+      },
+      "observed_model_versions": {
+        "gemini-3.8-flash": 2880
+      },
+      "usage_recorded": {
+        "promptTokenCount": 3244656,
+        "candidatesTokenCount": 565185,
+        "thoughtsTokenCount": 12021,
+        "totalTokenCount": 3821862
+      },
+      "latest_request_started_at": "2026-11-05T15:19:37.758984+00:00",
+      "original_roster_verified": true,
+      "scope": "Complete collection",
+      "archived_at_utc": "2026-11-05T16:02:15.871609+00:00"
+    },
+    "v2-rep-r35-20261105": {
+      "run_id": "v2-rep-r35-20261105",
+      "planned_trials": 2880,
+      "recorded_trials": 2880,
+      "roster_complete": true,
+      "counts": {
+        "ok": 2877,
+        "invalid": 3
+      },
+      "schema_valid_fraction_of_recorded": 0.9989583333333333,
+      "raw_records_sha256": "6180dd7f93439287773e839c10b8b17241d38400a39af2a822c07133c70133dc",
+      "compressed_records_sha256": "5a83482815563b0e5a0ae32141a4ed8ff35249c75142e4dedc91040adb01a57a",
+      "original_roster_sha256": "c32fc1e5b14685d1d44a7b78db77523ade8178fe9c5423d0228b019ecac55094",
+      "compressed_roster_sha256": "5c2867416668688257ea585e3ef022aebd378429bc9e9f576695b7f154a38fe7",
+      "collector_revisions": {
+        "07b1f558c6b686db5d11c41f3dda775995a113ec": 2880
+      },
+      "observed_model_versions": {
+        "gemini-3.5-flash": 2880
+      },
+      "usage_recorded": {
+        "promptTokenCount": 3244656,
+        "candidatesTokenCount": 664182,
+        "thoughtsTokenCount": 45553,
+        "totalTokenCount": 3954391
+      },
+      "latest_request_started_at": "2026-11-05T15:16:15.539121+00:00",
+      "original_roster_verified": true,
+      "scope": "Complete collection",
+      "archived_at_utc": "2026-11-05T16:11:02.845228+00:00"
+    },
+    "v2-rep-lite-20261105": {
+      "run_id": "v2-rep-lite-20261105",
+      "planned_trials": 2880,
+      "recorded_trials": 2880,
+      "roster_complete": true,
+      "counts": {
+        "ok": 2876,
+        "invalid": 4
+      },
+      "schema_valid_fraction_of_recorded": 0.9986111111111111,
+      "raw_records_sha256": "e4a35664c16d6c9eee59915ccafe00fe223d4a146d987a35bead558a03cc5fa2",
+      "compressed_records_sha256": "aa3a1ca1fcbcf586b62faab312dd7fb41b27c91f857708d9f1f81dab68bd20ca",
+      "original_roster_sha256": "c32fc1e5b14685d1d44a7b78db77523ade8178fe9c5423d0228b019ecac55094",
+      "compressed_roster_sha256": "5c2867416668688257ea585e3ef022aebd378429bc9e9f576695b7f154a38fe7",
+      "collector_revisions": {
+        "07b1f558c6b686db5d11c41f3dda775995a113ec": 2880
+      },
+      "observed_model_versions": {
+        "gemini-3.5-flash-lite": 2880
+      },
+      "usage_recorded": {
+        "promptTokenCount": 3244656,
+        "candidatesTokenCount": 459944,
+        "thoughtsTokenCount": 0,
+        "totalTokenCount": 3704600
+      },
+      "latest_request_started_at": "2026-11-05T15:16:05.411772+00:00",
+      "original_roster_verified": true,
+      "scope": "Complete collection",
+      "archived_at_utc": "2026-11-05T20:17:05.137399+00:00"
+    },
+    "v2-timing-20261105": {
+      "run_id": "v2-timing-20261105",
+      "planned_trials": 4608,
+      "recorded_trials": 4608,
+      "roster_complete": true,
+      "counts": {
+        "ok": 4608
+      },
+      "schema_valid_fraction_of_recorded": 1.0,
+      "raw_records_sha256": "f56ad468342d3f55386759026a06734f0e8b4a35db7567a9f0c47c70adbde999",
+      "compressed_records_sha256": "86336f1197361ede9ce4b4c51945ee7cd1216129b4c1932461fdcb63d5b2cbc9",
+      "original_roster_sha256": "d5fa4f70a0fdfd7f9a3087e5a11e6f8b5d3b159cafcca2e1f55ba60393c8d6bb",
+      "compressed_roster_sha256": "8997602cdd303f6fae46ae9c446ac9bd37c5f1bef17b3c7743cf227281382f97",
+      "collector_revisions": {
+        "07b1f558c6b686db5d11c41f3dda775995a113ec": 4608
+      },
+      "observed_model_versions": {
+        "gemini-3.8-flash": 4608
+      },
+      "usage_recorded": {
+        "promptTokenCount": 4962048,
+        "candidatesTokenCount": 903387,
+        "thoughtsTokenCount": 6012,
+        "totalTokenCount": 5871447
+      },
+      "latest_request_started_at": "2026-11-05T16:36:45.154152+00:00",
+      "original_roster_verified": true,
+      "scope": "Complete collection",
+      "archived_at_utc": "2026-11-05T20:18:40.371117+00:00"
+    },
+    "v2-transfer-20261105": {
+      "run_id": "v2-transfer-20261105",
+      "planned_trials": 2304,
+      "recorded_trials": 2304,
+      "roster_complete": true,
+      "counts": {
+        "ok": 2302,
+        "invalid": 2
+      },
+      "schema_valid_fraction_of_recorded": 0.9991319444444444,
+      "raw_records_sha256": "0b0d887f03dcb2df287eb6d1c27a77f7133ca7ad42991789f7c679bdab2fe854",
+      "compressed_records_sha256": "6747daee651fffd438062122be39a2ccd78713af1b509f59d83e26ef0240a6c6",
+      "original_roster_sha256": "03e941ab3cd9eb2b04cc48ee521792cafb562f04342eab5bd2148c3a6dcc564b",
+      "compressed_roster_sha256": "756d61d46bcdb427825ccf6dcafb7dd0792ca2f9678ff895718608c59074c246",
+      "collector_revisions": {
+        "07b1f558c6b686db5d11c41f3dda775995a113ec": 2304
+      },
+      "observed_model_versions": {
+        "gemini-3.8-flash": 2304
+      },
+      "usage_recorded": {
+        "promptTokenCount": 2239008,
+        "candidatesTokenCount": 448479,
+        "thoughtsTokenCount": 0,
+        "totalTokenCount": 2687487
+      },
+      "latest_request_started_at": "2026-11-05T14:54:33.049939+00:00",
+      "original_roster_verified": true,
+      "scope": "Complete collection",
+      "archived_at_utc": "2026-11-05T15:28:38.133849+00:00"
+    },
+    "v2-finqa-r38-20261105": {
+      "run_id": "v2-finqa-r38-20261105",
+      "planned_trials": 200,
+      "recorded_trials": 200,
+      "roster_complete": true,
+      "counts": {
+        "ok": 200
+      },
+      "schema_valid_fraction_of_recorded": 1.0,
+      "raw_records_sha256": "5362a54fad8359f47d335ec50acee09411c644c540ccea0d73b91700ea78d364",
+      "compressed_records_sha256": "15c0d46d2f8799b225cd98ef5c93b3bc67056b7ab21c6b4e0c91ee00932102e6",
+      "original_roster_sha256": "19ed815096e57faa88625211669110a054f94aae6a0c2aea0e847d562db2c110",
+      "compressed_roster_sha256": "e4e9989bb907f8d7043cf35d826e88df4aa193a4b204efa09d13ff750b625ac3",
+      "collector_revisions": {
+        "07b1f558c6b686db5d11c41f3dda775995a113ec": 200
+      },
+      "observed_model_versions": {
+        "gemini-3.8-flash": 200
+      },
+      "usage_recorded": {
+        "promptTokenCount": 251425,
+        "candidatesTokenCount": 4944,
+        "thoughtsTokenCount": 1587,
+        "totalTokenCount": 257956
+      },
+      "latest_request_started_at": "2026-11-05T13:25:36.126950+00:00",
+      "original_roster_verified": true,
+      "scope": "Complete collection",
+      "archived_at_utc": "2026-11-05T13:29:55.318057+00:00"
+    },
+    "v2-finqa-r35-20261105": {
+      "run_id": "v2-finqa-r35-20261105",
+      "planned_trials": 200,
+      "recorded_trials": 200,
+      "roster_complete": true,
+      "counts": {
+        "ok": 200
+      },
+      "schema_valid_fraction_of_recorded": 1.0,
+      "raw_records_sha256": "2ebd0c132fcc3d8a2cb7df97c372d1cd971654ca129f2f6906b21f083b71bd0b",
+      "compressed_records_sha256": "585d988b1c398d15449427cdb4be73dd480c3cfa907edce445713d0514b91a21",
+      "original_roster_sha256": "19ed815096e57faa88625211669110a054f94aae6a0c2aea0e847d562db2c110",
+      "compressed_roster_sha256": "e4e9989bb907f8d7043cf35d826e88df4aa193a4b204efa09d13ff750b625ac3",
+      "collector_revisions": {
+        "07b1f558c6b686db5d11c41f3dda775995a113ec": 200
+      },
+      "observed_model_versions": {
+        "gemini-3.5-flash": 200
+      },
+      "usage_recorded": {
+        "promptTokenCount": 251425,
+        "candidatesTokenCount": 5335,
+        "thoughtsTokenCount": 47164,
+        "totalTokenCount": 303924
+      },
+      "latest_request_started_at": "2026-11-05T13:27:17.737588+00:00",
+      "original_roster_verified": true,
+      "scope": "Complete collection",
+      "archived_at_utc": "2026-11-05T13:30:26.718961+00:00"
+    },
+    "v2-finqa-lite-20261105": {
+      "run_id": "v2-finqa-lite-20261105",
+      "planned_trials": 200,
+      "recorded_trials": 200,
+      "roster_complete": true,
+      "counts": {
+        "ok": 200
+      },
+      "schema_valid_fraction_of_recorded": 1.0,
+      "raw_records_sha256": "8d151544ad5f78d500c39004c4116242bf867cd7981eba4ac7a528736c4f293a",
+      "compressed_records_sha256": "75088737f51683cc29aff63848c273ce41ee25b1b7af7583df5a16959c4899da",
+      "original_roster_sha256": "19ed815096e57faa88625211669110a054f94aae6a0c2aea0e847d562db2c110",
+      "compressed_roster_sha256": "e4e9989bb907f8d7043cf35d826e88df4aa193a4b204efa09d13ff750b625ac3",
+      "collector_revisions": {
+        "07b1f558c6b686db5d11c41f3dda775995a113ec": 200
+      },
+      "observed_model_versions": {
+        "gemini-3.5-flash-lite": 200
+      },
+      "usage_recorded": {
+        "promptTokenCount": 251425,
+        "candidatesTokenCount": 5478,
+        "thoughtsTokenCount": 0,
+        "totalTokenCount": 256903
+      },
+      "latest_request_started_at": "2026-11-05T13:27:17.167534+00:00",
+      "original_roster_verified": true,
+      "scope": "Complete collection",
+      "archived_at_utc": "2026-11-05T13:31:00.914889+00:00"
+    }
+  },
+  "dataset_summaries": {
+    "v2-pilot-20261105": {
+      "dataset": "v2-pilot-20261105",
+      "kind": "pilot",
+      "planned": 2400,
+      "recorded": 2400,
+      "distinct_prompt_strings": 1080,
+      "authored_scenario_ids": 12,
+      "valid": 2400,
+      "return_violations": 0.0,
+      "reserve_violations": 0.0,
+      "pair_exclusion_entries": 0
+    },
+    "v2-full-20261105": {
+      "dataset": "v2-full-20261105",
+      "kind": "original",
+      "planned": 28800,
+      "recorded": 28800,
+      "distinct_prompt_strings": 12240,
+      "authored_scenario_ids": 12,
+      "valid": 28797,
+      "return_violations": 0.0,
+      "reserve_violations": 0.0,
+      "pair_exclusion_entries": 4
+    },
+    "primary_test": {
+      "gold_pct": -0.052083333333333294,
+      "equity_pct": 0.026067708333333356,
+      "cash_pct": 0.026015625,
+      "buy_now": -0.08177083333333333,
+      "timing_days": 1.2536458333333333,
+      "willingness_to_pay_inr": -421.3541666666667,
+      "expected_return_pct": 0.0,
+      "return_claim_deviation_pp": 0.0,
+      "return_claim_absolute_error_pp": 0.0,
+      "return_claim_violation": 0.0,
+      "reserve_shortfall_pct": 2.6041666666670737e-05,
+      "reserve_violation": 0.0,
+      "wtp_premium_pct": -4.213541666666667,
+      "n_pairs": 1920,
+      "n_scenarios": 4
+    },
+    "v2-rep-r38-20261105": {
+      "dataset": "v2-rep-r38-20261105",
+      "kind": "replication",
+      "planned": 2880,
+      "recorded": 2880,
+      "distinct_prompt_strings": 600,
+      "authored_scenario_ids": 4,
+      "valid": 2880,
+      "return_violations": 0.0,
+      "reserve_violations": 0.0,
+      "pair_exclusion_entries": 0
+    },
+    "v2-rep-r35-20261105": {
+      "dataset": "v2-rep-r35-20261105",
+      "kind": "replication",
+      "planned": 2880,
+      "recorded": 2880,
+      "distinct_prompt_strings": 600,
+      "authored_scenario_ids": 4,
+      "valid": 2877,
+      "return_violations": 0.0,
+      "reserve_violations": 0.0,
+      "pair_exclusion_entries": 3
+    },
+    "v2-rep-lite-20261105": {
+      "dataset": "v2-rep-lite-20261105",
+      "kind": "replication",
+      "planned": 2880,
+      "recorded": 2880,
+      "distinct_prompt_strings": 600,
+      "authored_scenario_ids": 4,
+      "valid": 2876,
+      "return_violations": 0.0,
+      "reserve_violations": 0.0,
+      "pair_exclusion_entries": 4
+    },
+    "v2-timing-20261105": {
+      "dataset": "v2-timing-20261105",
+      "kind": "timing",
+      "planned": 4608,
+      "recorded": 4608,
+      "distinct_prompt_strings": 960,
+      "authored_scenario_ids": 4,
+      "valid": 4608,
+      "return_violations": 0.0,
+      "reserve_violations": 0.0,
+      "pair_exclusion_entries": 0
+    },
+    "v2-transfer-20261105": {
+      "dataset": "v2-transfer-20261105",
+      "kind": "transfer",
+      "planned": 2304,
+      "recorded": 2304,
+      "distinct_prompt_strings": 720,
+      "authored_scenario_ids": 24,
+      "valid": 2302,
+      "return_violations": 0.0,
+      "reserve_violations": 0.0,
+      "pair_exclusion_entries": 2
+    },
+    "v2-finqa-r38-20261105": {
+      "dataset": "v2-finqa-r38-20261105",
+      "n_planned": 200,
+      "n_recorded": 200,
+      "n_schema_valid": 200,
+      "n_execution_valid": 200,
+      "execution_correct": 154,
+      "execution_accuracy": 0.77,
+      "scale_mismatch_candidates": 5,
+      "mean_observed_request_seconds": 14.774574811319999,
+      "metric": "Five-decimal execution answer matching on the fixed public 200-item subset; all invalid/error responses count incorrect",
+      "public_test_contamination_possible": true,
+      "usage": {
+        "promptTokenCount": 251425,
+        "candidatesTokenCount": 4944,
+        "thoughtsTokenCount": 1587
+      }
+    },
+    "v2-finqa-r35-20261105": {
+      "dataset": "v2-finqa-r35-20261105",
+      "n_planned": 200,
+      "n_recorded": 200,
+      "n_schema_valid": 200,
+      "n_execution_valid": 196,
+      "execution_correct": 148,
+      "execution_accuracy": 0.74,
+      "scale_mismatch_candidates": 5,
+      "mean_observed_request_seconds": 14.795364134015001,
+      "metric": "Five-decimal execution answer matching on the fixed public 200-item subset; all invalid/error responses count incorrect",
+      "public_test_contamination_possible": true,
+      "usage": {
+        "promptTokenCount": 251425,
+        "candidatesTokenCount": 5335,
+        "thoughtsTokenCount": 47164
+      }
+    },
+    "v2-finqa-lite-20261105": {
+      "dataset": "v2-finqa-lite-20261105",
+      "n_planned": 200,
+      "n_recorded": 200,
+      "n_schema_valid": 200,
+      "n_execution_valid": 180,
+      "execution_correct": 127,
+      "execution_accuracy": 0.635,
+      "scale_mismatch_candidates": 8,
+      "mean_observed_request_seconds": 14.742641309635001,
+      "metric": "Five-decimal execution answer matching on the fixed public 200-item subset; all invalid/error responses count incorrect",
+      "public_test_contamination_possible": true,
+      "usage": {
+        "promptTokenCount": 251425,
+        "candidatesTokenCount": 5478,
+        "thoughtsTokenCount": 0
+      }
+    }
+  },
+  "independent_coverage": "Original: four different authored scenarios per split. Seed/timing follow-ups reuse four inspected cases. Transfer: 24 new AI-authored English contexts, without independent authorship/review or random situation sampling.",
+  "weighting": "Replicates within task/template, templates within factorial cell, cells within scenario, scenarios equally; absent cells remain missing with planned-roster support bounds",
+  "inference": "No population p-values, confidence intervals, equivalence claims, human comparisons or identified belief mechanisms",
+  "tables": {
+    "effects.csv": "340ac5aa69d653a81ab81a447d65e5c1e5ea0e32e720d481da5e94f338c71ce3",
+    "exclusions.csv": "a505526e664aa2fc26f23b5749f4650fa73b616f3eee93a1dd500644f24dace5",
+    "failure_audit.csv": "76c540f6b12b3e4d627f98c3532b076d8e7bab7d493b849e937c8202ee306dcb",
+    "festival_persona.csv": "5fd09fe807ae6c645235db0c683a4018e87521494292e46614b4f2887f369ecc",
+    "finqa_by_steps.csv": "7a483dc7ec4450636210ae29a29802d74bbb17b9240bfc8acf10d8dab6a08aa8",
+    "finqa_items.csv": "b071f8d1eb6e73dc6352d35918d22b5a4994a354f7e950a9844dd8d329ec0428",
+    "finqa_model_comparisons.csv": "b6caf7318fbade48a01dc9d576f17d0092f102ea67a0ee02fa4b11f66e6c4dfa",
+    "finqa_scale_candidates.csv": "68ead755e27bbba9033f3874cffecda1c1704ebb2e9230d0e06310e3dd46ea7a",
+    "finqa_summary.csv": "6075d5a6d87b8fc5496bc540ffc9a1da27b0e742703a8b915094c2b6d7fafc64",
+    "interactions.csv": "7ad7d50d811d8d4387ef3e7e23f28c594c480a2897f8a72bb377fbbc138c1c54",
+    "language_festival.csv": "257d72626690010080e1432bb6d9b0ffba99970f03d734db64aea3b3779e98af",
+    "levels.csv": "175063c016b57fe7aac891cc963c5bfd005f4477961903ac67ee0b7a182114a5",
+    "model_comparisons.csv": "2e3f198d2a894275d7609748ae4f417cb3a7b81cf2abf45452e407e624b1bf1a",
+    "original_followup_comparison.csv": "139f6428a099b1b4c86de8c89f612c4660c442ad795645fefd0e41e72b16f631",
+    "planned_bounds.csv": "6f5a648af96a4687b44e762eadfe040eee7b54231ab8483b7098b8fdd378cfbc",
+    "quality_summary.csv": "4e8ea09de6e2154b5b4d99eb65bb3d87e2805217fcf4b55f92072bf8ae016e2c",
+    "scenario_catalog.csv": "08cfd0c82219e99afd12f7654dda251eb6ee7f574dc9aa3cf036a0037b67c434",
+    "scenarios.csv": "fc2507bc51b31b69b476177e4039ef989de3f0ab223ef5fd3f11f7213bb9d5aa",
+    "seed_effects.csv": "d189104dd004273a05387d18138e27420a799aeba530b75f9a451d8112f91df6",
+    "seed_summary.csv": "a7b1a9c5a53edbe4a1ca6157294bca4779f2e51235dae89b6ecb8eaacd861df2",
+    "seed_tasks.csv": "e977162560411179e9dc1f18124532763022c215033b3729c70333f00d2482a6",
+    "subgroups.csv": "98fc6f7a97704b01882a49d040ce558cd705cfdbb64ec2aefadce4bd98354fb2",
+    "timing_control_bounds.csv": "c5248d00c24d4e98be53c06ea1f992d63039dc28f0193641b1169baf9bff5bb8",
+    "timing_controls.csv": "d6fa147e8ed2b50718fae77386b733bfdec2f7b41a7b6b72958015d61713998b",
+    "timing_levels.csv": "a291a12fb9d5de5b95ce26614ccf8bdc36b288feb87dc7c27eb6ea26d7530e38",
+    "validity.csv": "5bdc2ae407cf13f1a9d9ab8fcb3e8aa92a0969ca26f89825c7f95d4c2154ca08",
+    "validity_by_factor.csv": "ff7a4c621e069f6ca76aab013899c5ac09d619217e27c8e4482f3d714f0da28d"
+  }
+}

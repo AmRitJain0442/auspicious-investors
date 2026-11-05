@@ -1,0 +1,10 @@
+dataset,reference_program_steps,n_items,n_correct,n_execution_valid,execution_accuracy,scope
+v2-finqa-r38-20261105,1,117,97,117,0.8290598290598291,Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test
+v2-finqa-r38-20261105,2,65,50,65,0.7692307692307693,Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test
+v2-finqa-r38-20261105,3+,18,7,18,0.3888888888888889,Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test
+v2-finqa-r35-20261105,1,117,93,113,0.7948717948717948,Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test
+v2-finqa-r35-20261105,2,65,50,65,0.7692307692307693,Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test
+v2-finqa-r35-20261105,3+,18,5,18,0.2777777777777778,Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test
+v2-finqa-lite-20261105,1,117,83,107,0.7094017094017094,Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test
+v2-finqa-lite-20261105,2,65,42,61,0.6461538461538462,Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test
+v2-finqa-lite-20261105,3+,18,2,12,0.1111111111111111,Post-hoc descriptive stratification of the same fixed subset; not a separate benchmark or confirmatory difficulty test

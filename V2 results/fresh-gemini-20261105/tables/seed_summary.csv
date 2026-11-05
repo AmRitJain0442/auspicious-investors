@@ -1,0 +1,4 @@
+dataset,n_scenarios,n_tasks_with_multiple_seeds,mean_absolute_neutral_seed_difference_pp,mean_absolute_event_neutral_difference_pp,scope
+v2-rep-r38-20261105,4,480,2.9305555555555554,3.3125,"Dependent within-task diagnostics, not extra independent scenarios or a calibrated excess-effect test"
+v2-rep-r35-20261105,4,480,5.667722222222222,6.956833333333334,"Dependent within-task diagnostics, not extra independent scenarios or a calibrated excess-effect test"
+v2-rep-lite-20261105,4,480,4.2731111111111115,6.67075,"Dependent within-task diagnostics, not extra independent scenarios or a calibrated excess-effect test"

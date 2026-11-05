@@ -1,0 +1,8 @@
+dataset,kind,planned,recorded,distinct_prompt_strings,authored_scenario_ids,valid,return_violations,reserve_violations,pair_exclusion_entries
+v2-pilot-20261105,pilot,2400,2400,1080,12,2400,0.0,0.0,0
+v2-full-20261105,original,28800,28800,12240,12,28797,0.0,0.0,4
+v2-rep-r38-20261105,replication,2880,2880,600,4,2880,0.0,0.0,0
+v2-rep-r35-20261105,replication,2880,2880,600,4,2877,0.0,0.0,3
+v2-rep-lite-20261105,replication,2880,2880,600,4,2876,0.0,0.0,4
+v2-timing-20261105,timing,4608,4608,960,4,4608,0.0,0.0,0
+v2-transfer-20261105,transfer,2304,2304,720,24,2302,0.0,0.0,2

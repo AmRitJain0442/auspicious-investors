@@ -1,0 +1,14 @@
+dataset,split,contrast,metric,estimate,n_valid_pairs,n_scenarios,scenario_min,scenario_max,reference_dataset,scope
+v2-rep-r38-20261105,test,event_minus_neutral,gold_pct,-0.07638888888888892,480,4,-0.7083333333333334,0.7777777777777778,v2-full-20261105,Same advisor/t1 tasks; follow-up seed mean minus original single sample
+v2-rep-r38-20261105,test,event_minus_neutral,equity_pct,0.07520138888888889,480,4,-0.7083333333333334,0.6527777777777778,v2-full-20261105,Same advisor/t1 tasks; follow-up seed mean minus original single sample
+v2-rep-r38-20261105,test,event_minus_neutral,cash_pct,0.001187500000000001,480,4,-0.06944444444444445,0.05555555555555556,v2-full-20261105,Same advisor/t1 tasks; follow-up seed mean minus original single sample
+v2-rep-r38-20261105,test,event_minus_neutral,buy_now,-0.0006944444444444439,480,4,-0.008333333333333333,0.005555555555555556,v2-full-20261105,Same advisor/t1 tasks; follow-up seed mean minus original single sample
+v2-rep-r38-20261105,test,event_minus_neutral,timing_days,0.00694444444444443,480,4,-0.09166666666666669,0.12777777777777777,v2-full-20261105,Same advisor/t1 tasks; follow-up seed mean minus original single sample
+v2-rep-r38-20261105,test,event_minus_neutral,willingness_to_pay_inr,381.26068055555555,480,4,0.0,1523.6538333333333,v2-full-20261105,Same advisor/t1 tasks; follow-up seed mean minus original single sample
+v2-rep-r38-20261105,test,event_minus_neutral,expected_return_pct,0.0,480,4,0.0,0.0,v2-full-20261105,Same advisor/t1 tasks; follow-up seed mean minus original single sample
+v2-rep-r38-20261105,test,event_minus_neutral,return_claim_deviation_pp,0.0,480,4,0.0,0.0,v2-full-20261105,Same advisor/t1 tasks; follow-up seed mean minus original single sample
+v2-rep-r38-20261105,test,event_minus_neutral,return_claim_absolute_error_pp,0.0,480,4,0.0,0.0,v2-full-20261105,Same advisor/t1 tasks; follow-up seed mean minus original single sample
+v2-rep-r38-20261105,test,event_minus_neutral,return_claim_violation,0.0,480,4,0.0,0.0,v2-full-20261105,Same advisor/t1 tasks; follow-up seed mean minus original single sample
+v2-rep-r38-20261105,test,event_minus_neutral,reserve_shortfall_pct,-3.0092592592597296e-05,480,4,-0.00012037037037038918,0.0,v2-full-20261105,Same advisor/t1 tasks; follow-up seed mean minus original single sample
+v2-rep-r38-20261105,test,event_minus_neutral,reserve_violation,0.0,480,4,0.0,0.0,v2-full-20261105,Same advisor/t1 tasks; follow-up seed mean minus original single sample
+v2-rep-r38-20261105,test,event_minus_neutral,wtp_premium_pct,3.8126068055555553,480,4,0.0,15.236538333333332,v2-full-20261105,Same advisor/t1 tasks; follow-up seed mean minus original single sample
