@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "campaign_id": "fresh-gemini-v2-20261105",
+  "authorization": "The user explicitly requested fresh Gemini observations with the new changes, rather than reanalysis of retained responses.",
+  "planned_recollections": 47352,
+  "cohorts": {
+    "pilot": 2400,
+    "full": 28800,
+    "rep-r38": 2880,
+    "rep-r35": 2880,
+    "rep-lite": 2880,
+    "timing": 4608,
+    "transfer": 2304,
+    "finqa-r38": 200,
+    "finqa-r35": 200,
+    "finqa-lite": 200
+  },
+  "new_permission_study": {
+    "planned_trials": 9216,
+    "status": "Material review gate pending; a question about a documented unreviewed exploratory exception has been presented to the user. No approval records are fabricated."
+  },
+  "invariants": [
+    "Fresh run IDs and empty checkpoints; no old response reuse.",
+    "Current source commit and newly built immutable image digest.",
+    "Verify full prior prompt and trial identity rosters before launch.",
+    "Preserve original requested model, seeds, output limits, temperature and thinking level.",
+    "Concurrency, RPM, memory, task timeouts and chunk sizes are recorded operational settings.",
+    "All generated, invalid, blocked and error observations remain in the planned denominator.",
+    "No outcome-based stopping, response repair or selective regeneration.",
+    "Engineering smoke responses never enter scientific totals.",
+    "Every raw response, input roster, checksum, provenance record and analysis is retained under the V2 fresh-collection folders.",
+    "Previous campaigns and frozen V2 reanalysis remain preserved and identified separately."
+  ],
+  "interpretation": "Exploratory finite-bank descriptions, not confirmatory or independently validated material. Collection-window and hosted-version changes remain possible confounds."
+}
