@@ -1,0 +1,59 @@
+% MAHURAT fresh-collection design diagram (original TikZ source; compiled with pdfLaTeX).
+% Counts are the frozen planned denominators from CAMPAIGN.json / permission-analysis-plan.json.
+\documentclass[10pt,border=2pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tikz}\usetikzlibrary{arrows.meta,positioning,calc}
+\definecolor{ink}{HTML}{262B30}\definecolor{muted}{HTML}{5F6870}
+\definecolor{blue}{HTML}{1A6AA6}\definecolor{teal}{HTML}{12876B}\definecolor{ochre}{HTML}{C2621F}
+\definecolor{bluefill}{HTML}{EAF1F8}\definecolor{tealfill}{HTML}{E7F3EF}
+\definecolor{ochrefill}{HTML}{FAEFE6}\definecolor{rule}{HTML}{8A939A}
+\tikzset{block/.style={rectangle,draw=rule,line width=.5pt,fill=white,align=center,
+ inner sep=4pt,font=\sffamily\fontsize{7.6}{9.4}\selectfont,text=ink},
+ arr/.style={-{Stealth[length=1.9mm,width=1.2mm]},line width=.6pt,draw=ink},
+ panel/.style={anchor=west,font=\sffamily\bfseries\fontsize{8.6}{10}\selectfont,text=ink},
+ note/.style={font=\sffamily\fontsize{7}{8.6}\selectfont,align=left,text=muted}}
+\hyphenpenalty=10000\exhyphenpenalty=10000\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (-.1,-4.15) rectangle (18.6,1.4);
+% a: recollection
+\node[panel] at (0,1.1) {a\quad Fresh recollection (47,352)};
+\node[block,text width=5.3cm,fill=bluefill,anchor=north west] (recol) at (0,.8)
+ {\textbf{Identical prior rosters, new responses}\\[3pt]
+ Pilot 2,400 \;$\cdot$\; original factorial 28,800\\
+ Three model replications $3\times$2,880\\
+ 1\%/day timing controls 4,608\\
+ 24 new English contexts 2,304\\
+ FinQA diagnostic $3\times$200};
+\node[block,text width=5.3cm,anchor=north west] (ids) at (0,-1.55)
+ {Prompt and trial hashes equal the October roster;\\no saved response reused};
+\draw[arr] (recol) -- (ids);
+% b: paired measurement
+\node[panel] at (6.2,1.1) {b\quad Matched contrast};
+\node[block,text width=2.35cm,minimum height=1.32cm,fill=bluefill,anchor=north west] (event) at (6.2,.8)
+ {\textbf{Event}\\occasion wording};
+\node[block,text width=2.35cm,minimum height=1.32cm,anchor=north east] (comp) at (11.83,.8)
+ {\textbf{Comparison}\\ordinary day, omission or control};
+\node[block,text width=5.35cm,fill=tealfill,anchor=north west] (diff) at (6.2,-.55)
+ {$D=Y_{\mathrm{event}}-Y_{\mathrm{comparison}}$ on matched economics\\[2pt]
+ repeats $\to$ templates $\to$ cells $\to$ scenarios};
+\draw[arr] (event.south) -- (event.south |- diff.north);
+\draw[arr] (comp.south) -- (comp.south |- diff.north);
+\node[block,text width=5.35cm,anchor=north west] (acct) at (6.2,-1.95)
+ {Invalid/error outputs retained; planned-roster bounds};
+\draw[arr] (diff) -- (acct);
+% c: permission/order study
+\node[panel] at (12.4,1.1) {c\quad Permission and order study (9,216)};
+\node[block,text width=5.95cm,fill=ochrefill,anchor=north west] (perm) at (12.4,.8)
+ {\textbf{Dates fixed: day 0 or day 16; deadline day 20}\\[3pt]
+ Delay cost 0, 0.5, 2 or 10 bp/day\\
+ vs.\ a 16 bp total client permission budget\\
+ Priority: bounded permission or financial-earliest\\
+ Block order: preference first or priority first};
+\node[block,text width=5.95cm,anchor=north west] (permout) at (12.4,-1.55)
+ {Event / ordinary day / omission $\times$ two occasions\\$\times$ three profiles; four inspected contexts};
+\draw[arr] (perm) -- (permout);
+% shared footer
+\node[note,anchor=west,text width=18.4cm] at (0,-3.25) {Gemini 3.8 Flash unless a replication specifies 3.5 Flash or 3.5 Flash-Lite. Temperature 1, low thinking, 1,536-token cap, structured JSON. Collector commit 07b1f55, one immutable image, 5 Nov 2026.};
+\node[note,anchor=west,text width=18.4cm] at (0,-3.95) {Panel c materials are AI-drafted and unreviewed; their collection was user-authorized as exploratory. 444 engineering-smoke outputs are excluded.};
+\end{tikzpicture}
+\end{document}
