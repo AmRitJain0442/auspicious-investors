@@ -40,3 +40,8 @@ research/authored/*.fdb_latexmk
 
 # Fresh Gemini v2-full cloud analysis.json exceeds the GitHub 100 MB limit; a byte-exact gzip and SHA256 receipt are committed beside it.
 /V2 results/fresh-gemini-20261105/per-run-analysis/v2-full-20261105/analysis/analysis.json
+# LaTeX build intermediates for the fresh paper
+/V2 outputs/fresh-gemini-20261105/paper/*.aux
+/V2 outputs/fresh-gemini-20261105/paper/*.blg
+/V2 outputs/fresh-gemini-20261105/paper/*.log
+/V2 outputs/fresh-gemini-20261105/paper/*.out

@@ -39,7 +39,7 @@ recorded, 56,552 valid, 15 invalid, 1 transport error (recollection
 | Permission/order tables and output audit | `V2 results/fresh-gemini-20261105/permission/` |
 | Per-record evidence audit, FinQA audit, fresh/prior joins | `verification/`, `validation/`, `comparison/` under the fresh results folder |
 | Numeric claim trace, build validation, visual review | `paper/generated/CLAIM_TRACE.json`, `verification/BUILD_VALIDATION.json`, `verification/VISUAL_REVIEW.md` under the fresh outputs folder |
-| Coauthor ZIP | Release asset listed in `V2 outputs/fresh-gemini-20261105/coauthor-package/PACKAGE.json` |
+| Coauthor ZIP (591 members, 177 MB) and PDFs | [Release `mahurat-fresh-gemini-20261106`](https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-fresh-gemini-20261106); ZIP SHA256 `ec9483f0ebf3d133…eea5e`, full hashes in `V2 outputs/fresh-gemini-20261105/coauthor-package/PACKAGE.json` and the release `SHA256SUMS` |
 
 Methods: the unchanged `analyze_validation_campaign.py` analyzes the 47,352
 recollections (repeats within template, templates within cell, cells within

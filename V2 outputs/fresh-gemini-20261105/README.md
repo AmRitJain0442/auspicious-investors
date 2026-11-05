@@ -21,7 +21,7 @@ in the parent folder) are preserved unchanged and describe their own data.
 | `previews/` | 110 dpi renders of every page, used for the recorded inspection |
 | `verification/BUILD_VALIDATION.json`, `build.log` | Automated build checks (A4, references, no Type 3 fonts, no off-page text, no overfull line ≥10 pt, ≤8 main pages, all values traced) |
 | [verification/VISUAL_REVIEW.md](verification/VISUAL_REVIEW.md) | What was actually inspected, problems found and fixes |
-| `coauthor-package/` | Checksummed coauthor review ZIP manifest (ZIP itself is a release asset) |
+| `coauthor-package/` | Receipt (`PACKAGE.json`), member manifest and `SHA256SUMS` for the coauthor ZIP, published with both PDFs as [release `mahurat-fresh-gemini-20261106`](https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-fresh-gemini-20261106) (ZIP SHA256 `ec9483f0ebf3d1337c9d89c1a87f22485bf777e318d39249af644065619eea5e`) |
 | `status/`, `deployments/`, `latest-status-batch.json`, build/context receipts, `offline-tests.log` | Collection-time records (unchanged) |
 
 Figures use Matplotlib/SciencePlots/Seaborn and TikZ only: no HTML/browser

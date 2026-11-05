@@ -11,5 +11,16 @@
   "Arnav Panda",
   "Amrit Lahari"
  ],
- "status": "Exploratory coauthor draft; not independent review, preregistration or venue acceptance."
+ "status": "Exploratory coauthor draft; not independent review, preregistration or venue acceptance.",
+ "release": {
+  "tag": "mahurat-fresh-gemini-20261106",
+  "url": "https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-fresh-gemini-20261106",
+  "target_commit": "570a1f6",
+  "assets_sha256": {
+   "MAHURAT_Fresh_Coauthor_Package.zip": "ec9483f0ebf3d1337c9d89c1a87f22485bf777e318d39249af644065619eea5e",
+   "MAHURAT_Fresh_Manuscript.pdf": "05db88cfec029c6e8775715d0aa5a1e303819531bc2926e62d2954fa6688d681",
+   "MAHURAT_Fresh_Supplement.pdf": "d8f89b3b0f0239fed543aa5a9f939e098a121ad5196788dbb66280cf61546b69"
+  },
+  "verification": "Assets downloaded back from the release; sha256sum -c SHA256SUMS passed for all three and matched GitHub asset digests."
+ }
 }
