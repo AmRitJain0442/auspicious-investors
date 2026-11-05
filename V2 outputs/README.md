@@ -27,10 +27,15 @@ editions remain available under `research/` and in their fixed releases.
 
 ## Reproduce
 
-From the repository root on the original Windows/WSL workstation:
+The delivered V2 directories already contain a completed pipeline state. To
+repeat the entire replay, use a separate fresh clone on a Windows/WSL workstation
+with the recorded dependencies, preserve its delivered folders first, and select
+a fresh staging path. From that clone's repository root:
 
 ```powershell
-python -B scripts/regenerate_v2.py
+Rename-Item -LiteralPath 'V2 results' -NewName 'V2 results retained' -ErrorAction Stop
+Rename-Item -LiteralPath 'V2 outputs' -NewName 'V2 outputs retained' -ErrorAction Stop
+python -B scripts/regenerate_v2.py --stage runs/v2-independent-replay/source
 python -B scripts/verify_v2_delivery.py --compile
 ```
 
@@ -42,6 +47,9 @@ and renders with native pdfLaTeX/BibTeX. `--wsl-python` and `--wsl-distro` selec
 local analysis environment. Full logs and commands are retained. A rerun with
 different scientific code must use a new snapshot, rather than continuing an old
 collection directory.
+An already delivered `PIPELINE_STATE.json` is not an interrupted run in a new
+clone; its original workstation staging tree is not included in Git. The two
+rename commands preserve that complete delivered edition before rebuilding.
 
 For PDF-only edits, the exported sources are portable. From `paper/` or
 `anonymous-paper/`, run pdfLaTeX on `manuscript.tex` with job name

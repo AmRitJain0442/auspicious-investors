@@ -857,8 +857,8 @@
       "sha256": "50426c17ab2ad9a7b57eac64fe9564cc48a2b4e96c294e3ab6896ee108d4c5a4"
     },
     "README.md": {
-      "bytes": 4336,
-      "sha256": "917354cfbd6e0bef1e1769a29ed6735effe394441523980f4cf7c50c01312641"
+      "bytes": 5013,
+      "sha256": "c32294293d11a7f4c60e3a1811af9751a67be0a2f4b5d7d793c747a27875c612"
     },
     "Research_Figures.pdf": {
       "bytes": 461207,
@@ -1406,7 +1406,7 @@
     },
     "verification/FINAL_VALIDATION.json": {
       "bytes": 13220,
-      "sha256": "319ce317ba6b785ff504858fe2fdc09687670f80964ddd1fd7901fc56a56c0e2"
+      "sha256": "c2eb3ce7a0cd9911f234f03908092e298ad670e2a5b5a2c090418572bd32009e"
     },
     "verification/finqa-execution-audit.log": {
       "bytes": 1643,
