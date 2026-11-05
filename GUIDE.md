@@ -26,6 +26,51 @@ reviews. That permission is distinct from an approval or engineering-smoke label
 All 444 engineering-smoke observations are excluded. Previous papers, figures,
 results and releases remain preserved and describe their earlier collection.
 
+**Status (6 November 2026): complete exploratory coauthor draft.** Every run is
+complete, downloaded, archived and independently verified: 56,568/56,568
+recorded, 56,552 valid, 15 invalid, 1 transport error (recollection
+47,340/11/1; permission 9,212/4/0). Nothing was regenerated.
+
+| Need | Location |
+|---|---|
+| Fresh main paper / supplement (Arnav Panda, Amrit Lahari) | [Manuscript PDF](<V2 outputs/fresh-gemini-20261105/paper/MAHURAT_Fresh_Manuscript.pdf>), [supplement PDF](<V2 outputs/fresh-gemini-20261105/paper/MAHURAT_Fresh_Supplement.pdf>), editable `paper/*.tex` |
+| Figures (PDF/SVG/300 dpi PNG, TikZ source, data trace) | [V2 outputs/fresh-gemini-20261105/figures/](<V2 outputs/fresh-gemini-20261105/figures/>) |
+| Recollection tables (27 CSVs + manifest) | `V2 results/fresh-gemini-20261105/tables/` |
+| Permission/order tables and output audit | `V2 results/fresh-gemini-20261105/permission/` |
+| Per-record evidence audit, FinQA audit, fresh/prior joins | `verification/`, `validation/`, `comparison/` under the fresh results folder |
+| Numeric claim trace, build validation, visual review | `paper/generated/CLAIM_TRACE.json`, `verification/BUILD_VALIDATION.json`, `verification/VISUAL_REVIEW.md` under the fresh outputs folder |
+| Coauthor ZIP | Release asset listed in `V2 outputs/fresh-gemini-20261105/coauthor-package/PACKAGE.json` |
+
+Methods: the unchanged `analyze_validation_campaign.py` analyzes the 47,352
+recollections (repeats within template, templates within cell, cells within
+scenario, scenarios equal; planned-roster bounds; LOSO). The 9,216 permission
+trials are analyzed separately with the frozen `auspicious/permission.py` plan
+via `scripts/analyze_fresh_permission.py`; they are never pooled with the
+recollection. Fresh-versus-prior joins are sensitivity checks only.
+
+Fresh findings: event minus ordinary day −8.2 pp immediate implementation and
++1.25 days delay (prior −7.8, +1.18); event minus omission +23.7 pp; both signs
+survive each scenario deletion. Observant Pitru Paksha −96.9 pp, +15.32 days;
+nonobservant 0. In the permission study, observant Pitru Paksha clients under
+bounded permission choose day 16 in 100%/100%/0%/0% of valid outputs at
+0/0.5/2/10 bp/day (16 bp budget); financial-earliest 0/1.6/0/0%; block order
+changes one output; unspecified/nonobservant clients are never postponed; the
+omission arm still postpones permitted observant clients (98.4%/100%). One
+printed-rule violation in 9,212 valid outputs. **Contradiction:** the earlier
+small gold contrast changes sign (+0.279 → −0.052 pp; 4 of 15 matched gold rows
+flip versus 0 of 30 timing rows) and is withdrawn as a finding.
+
+Conclusion and limits: timing changes depend on baseline information and
+explicit client permission in the tested configurations. Permission materials
+are AI-drafted and unreviewed (`empirical_use_permitted: false` unchanged); one
+model, English, advisor role, four inspected contexts and a coarse cost grid;
+one provider family; no population, belief, welfare or cultural inference.
+
+Infrastructure note: the 138.8 MB cloud `analysis.json` for v2-full exceeds
+GitHub's file limit, so it is git-ignored and committed as a byte-exact gzip
+with a SHA256 receipt. The sync task's final permission download stalled once
+and was retried; its cloud copy was never modified.
+
 ### Latest regeneration: V2, 5 November 2026
 
 The latest source replay uses teammate revision

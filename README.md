@@ -11,11 +11,19 @@ model calls.
 
 ## Read the completed study
 
-**Fresh Gemini collection is now underway:** [56,568 new observations](<V2 results/fresh-gemini-20261105/README.md>)
-comprise all 47,352 prior observations collected again plus 9,216 new permission/order
-trials. The user explicitly authorized the latter as unreviewed exploratory data.
-Read the [fresh outputs and deployment records](<V2 outputs/fresh-gemini-20261105/README.md>)
-and current collection status; the PDFs below still describe the earlier campaign.
+**Fresh Gemini collection (5–6 November 2026) is complete and written up.**
+All [56,568 new observations](<V2 results/fresh-gemini-20261105/README.md>) are
+recorded and independently verified (56,552 valid, 15 invalid, 1 transport error):
+all 47,352 prior observations collected again on identical rosters plus 9,216
+permission/order trials, which the user explicitly authorized as unreviewed
+exploratory data. The new [main paper](<V2 outputs/fresh-gemini-20261105/paper/MAHURAT_Fresh_Manuscript.pdf>)
+and [supplement](<V2 outputs/fresh-gemini-20261105/paper/MAHURAT_Fresh_Supplement.pdf>)
+by Arnav Panda and Amrit Lahari report that the timing baseline reversal and the
+observant/avoidance concentration replicate; postponement follows a printed client
+budget in both block orders; and the earlier small gold-allocation contrast does
+not replicate in sign. It is an exploratory coauthor draft, not an independently
+reviewed or accepted paper. See the [fresh outputs guide](<V2 outputs/fresh-gemini-20261105/README.md>).
+The PDFs and paragraphs below describe earlier editions and remain preserved.
 
 The latest retained-data regeneration is in [V2 results](<V2 results/README.md>)
 and [V2 outputs](<V2 outputs/README.md>), using teammate revision `7ffc1c1`.
