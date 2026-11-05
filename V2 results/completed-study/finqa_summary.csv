@@ -1,0 +1,4 @@
+dataset,n_planned,n_recorded,n_schema_valid,n_execution_valid,execution_correct,execution_accuracy,scale_mismatch_candidates,mean_observed_request_seconds,metric,public_test_contamination_possible
+validation-finqa-r38-20261024,200,200,200,200,152,0.76,5,30.22996105628,Five-decimal execution answer matching on the fixed public 200-item subset; all invalid/error responses count incorrect,True
+validation-finqa-r35-20261024,200,200,200,195,149,0.745,5,29.529666514914997,Five-decimal execution answer matching on the fixed public 200-item subset; all invalid/error responses count incorrect,True
+validation-finqa-lite-20261024,200,200,200,171,123,0.615,10,29.467893407749997,Five-decimal execution answer matching on the fixed public 200-item subset; all invalid/error responses count incorrect,True
