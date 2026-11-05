@@ -1,0 +1,37 @@
+{
+  "bucket": "mahurat-research-20261022-results",
+  "budget_ledger": {
+    "accounted_microusd": 4047,
+    "crash_reservations_charged": 0,
+    "held_microusd": 0,
+    "held_trial_count": 2,
+    "held_trial_ids_sha256": "7bca77ae9d2baeeb5372e7959df42033469fd2025ed851e934af1fdb31bcf0c9",
+    "last_chunk_accounted_microusd": 4047,
+    "last_chunk_uncertain_trials": 0,
+    "limit_microusd": 10000000,
+    "schema_version": 1,
+    "settled_chunks": 1,
+    "spec_sha256": "85ee4d530e3bc45efa653339bc86fc7c3e927b111625f32eeb7722c1a24e510b"
+  },
+  "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:2c1561c1214c0fc747e67a85da85f8599b1e4a31e15402fcb79ff3eb1ad73948",
+  "execution": "mahurat-v2-check-finqa-r38-20261105-cx4v5",
+  "finished_at": "2026-11-05T12:58:59.955284+00:00",
+  "model": "gemini-3.8-flash",
+  "project": "mahurat-research-20261022",
+  "run_id": "v2-check-finqa-r38-20261105",
+  "source_revision": "27d4ec5a8f385732d150b1e387c4f6e35ff7e83b",
+  "spec_sha256": "85ee4d530e3bc45efa653339bc86fc7c3e927b111625f32eeb7722c1a24e510b",
+  "started_at": "2026-11-05T12:58:55.072360+00:00",
+  "state": "completed",
+  "summary": {
+    "counts": {
+      "ok": 2
+    },
+    "execution_accuracy": 1.0,
+    "execution_correct": 2,
+    "execution_valid": 2,
+    "metric_scope": "Deterministic public 200-item subset; five-decimal execution answer matching; no program equivalence or population interval",
+    "planned": 2,
+    "recorded": 2
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "run_id": "v2-pilot-20261105",
+  "fresh_scientific_records_in_frozen_checkpoint": 251,
+  "checkpoint_sha256": "a49bd66df792dbd4f1ec6559c6f2d09ee8629e3d9509f0016d26e194d0e72b30",
+  "collector_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
+  "collector_core_hash_matches_built_image": true,
+  "first_requested_model": "gemini-3.8-flash",
+  "first_returned_model_version": "gemini-3.8-flash",
+  "first_raw_response_sha256": "0cd926593e3d695d05b5aa54b6861d6eb9d629d0e10b12d678b85e7b79b43ac8",
+  "scope": "New 5 November Gemini scientific responses in an immutable cloud checkpoint; partial pilot roster, not a completed campaign. No previous responses substituted."
+}

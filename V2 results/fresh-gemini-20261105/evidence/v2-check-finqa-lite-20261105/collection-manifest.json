@@ -1,0 +1,71 @@
+{
+  "runtime": {
+    "source_sha256": "0ee3940518df29dd102bfbfd2d45690bc667f2949cb7fdc693969c0fade8b337",
+    "source_files": {
+      "__init__.py": "e6772955e68635597c74ed83adfb1048dd060eecc9ce4aeb3ddeae7c74f4433d",
+      "__main__.py": "482b8693e2fe6dbd732e3d7961e03827d3efa187bad11d29da188be580ebbeea",
+      "analysis.py": "2b0c57034ba50e00f456f3aaad87635a7d3745f5ca6c7bd5860b78d010a3ccf2",
+      "budget.py": "7fde68421776ad7cf2a7e3578b220bd0a8ea6bdf5d192241940c8962f3038c0d",
+      "cli.py": "31adbf8dd78c2af43a48498a4a9d0a2edcf095c94208a0ffa3caae426597f5ff",
+      "cloud.py": "81fe4b3f6b97b5665c619ee3a9f3c47c8afab4139e39fec860dab06cffddeaf7",
+      "core.py": "06badaf2b29a379cda8f4ef5e674123ace660edca82041e45c35ab0d477031a4",
+      "finqa.py": "e182649ec007fe8592d65816423e7922708c40feae1993094674eac219c5f735",
+      "finqa_cloud.py": "f66f8886e90d8b16a4e2cb22ce4fb89be4b6f1bc2a08807cbd11a8a8a8db7ec3",
+      "gemini.py": "c64977463bc46ba718400ca6d6c393f9f0debb994f55527cd0a28101e260590c",
+      "inference.py": "cc07d4b8a271ef47621330ce9eeb0ebebb4522efe3e1296ddc73b10d689228ea",
+      "openweights.py": "72e80b600c32e7fe4b59a193940ebd91af91fab5ca0686dcf41ddb5e69cf7672",
+      "permission.py": "82bd229b00fe88b166ba233f99f34526a4844ee0bd8e71ca35a40c3e45dc0c75",
+      "protocol.py": "a55455e847e3bfb7e7f6299e2b6deb2395d8bd646fec7222b83b8689b22fbf1c",
+      "stimuli.py": "7049127447f25d4ef2ffdcdb95bda01c061d496d6d40e1785696e8f3b0f4658c",
+      "survey.py": "87f4e1323f9a8bd227fdb3338fca6f5b5918e954f2d82cbdd34d37f59796cba7",
+      "validation.py": "0d0534d4144bd38e8031a7fe89ee3ab14793897139cff5d81d905ff6b32019a4"
+    },
+    "git_revision": "27d4ec5a8f385732d150b1e387c4f6e35ff7e83b",
+    "python": "3.12.16",
+    "platform": "Linux-6.9.12-x86_64-with-glibc2.41",
+    "dependencies": {
+      "auspicious-investors": "0.1.0",
+      "numpy": null,
+      "torch": null,
+      "transformers": null,
+      "tokenizers": null,
+      "google-auth": "2.62.1",
+      "google-cloud-storage": "3.17.1",
+      "requests": "2.34.2"
+    }
+  },
+  "provider_identity": {
+    "provider": "vertex_ai",
+    "requested_model": "gemini-3.5-flash-lite",
+    "generation": {
+      "temperature": 1.0,
+      "maxOutputTokens": 1536,
+      "responseMimeType": "application/json",
+      "responseSchema": {
+        "type": "OBJECT",
+        "properties": {
+          "program": {
+            "type": "STRING"
+          }
+        },
+        "required": [
+          "program"
+        ]
+      },
+      "thinkingConfig": {
+        "thinkingLevel": "LOW"
+      },
+      "seed": 20261024
+    },
+    "transport": "vertex-ai-rest-v1-adc",
+    "quota_policy": "shared global gate across keys; retry same key on 429",
+    "rpm": 60,
+    "timeout": 120,
+    "max_attempts": 2,
+    "project": "mahurat-research-20261022",
+    "location": "global"
+  },
+  "protocol_sha256": "e8c2c544a758b862e563554db4aeddc59444652918013ef9cd73847252c041c9",
+  "kind": "finqa_execution_control",
+  "planned_roster_sha256": "2518aa6246f1af2457bbbe67e778e4f51a80e2d6419fa4b53e988892794692c2"
+}

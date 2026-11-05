@@ -1,0 +1,30 @@
+{
+  "run_id": "v2-pilot-20261105",
+  "planned_trials": 2400,
+  "recorded_trials": 251,
+  "roster_complete": false,
+  "counts": {
+    "ok": 251
+  },
+  "schema_valid_fraction_of_recorded": 1.0,
+  "raw_records_sha256": "bc472642a7fc37141ee04c7947e16bcda408df56cc9226ebea8dc95dcb492046",
+  "compressed_records_sha256": "daae615c1fbb526f8c6f57a0fe4c737894f8ec287e669d685935f65d4b560a5f",
+  "original_roster_sha256": "d9786e543e56777d08a50aad835959080ba58aa1128d29c67e4d6b2c0307ca9b",
+  "compressed_roster_sha256": "b1beb3b655f327bd5d606dbacce4172f0eccd4241fda2269e935a35da79aa95f",
+  "collector_revisions": {
+    "07b1f558c6b686db5d11c41f3dda775995a113ec": 251
+  },
+  "observed_model_versions": {
+    "gemini-3.8-flash": 251
+  },
+  "usage_recorded": {
+    "promptTokenCount": 265084,
+    "candidatesTokenCount": 44577,
+    "thoughtsTokenCount": 991,
+    "totalTokenCount": 310652
+  },
+  "latest_request_started_at": "2026-11-05T13:24:40.778062+00:00",
+  "original_roster_verified": true,
+  "scope": "Partial collection; no final result claim",
+  "archived_at_utc": "2026-11-05T13:26:21.585054+00:00"
+}

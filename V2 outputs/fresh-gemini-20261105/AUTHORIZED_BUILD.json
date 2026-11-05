@@ -1,0 +1,117 @@
+{
+  "artifacts": {
+    "images": [
+      "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner:v2-authorized-20261105"
+    ]
+  },
+  "createTime": "2026-11-05T13:03:01.513717924Z",
+  "finishTime": "2026-11-05T13:03:38.875008Z",
+  "id": "0c5a001e-69e1-40ac-8adf-e98f91b6146f",
+  "images": [
+    "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner:v2-authorized-20261105"
+  ],
+  "logUrl": "https://console.cloud.google.com/cloud-build/builds/0c5a001e-69e1-40ac-8adf-e98f91b6146f?project=586208933285",
+  "name": "projects/586208933285/locations/global/builds/0c5a001e-69e1-40ac-8adf-e98f91b6146f",
+  "options": {
+    "logging": "CLOUD_LOGGING_ONLY",
+    "pool": {},
+    "workerRelease": "legacy"
+  },
+  "projectId": "mahurat-research-20261022",
+  "queueTtl": "3600s",
+  "results": {
+    "buildStepImages": [
+      "sha256:0aca0f95e1ba8f9107263d3e9782d5ce99a5b60d35b3f8985e4534b65552636f"
+    ],
+    "buildStepOutputs": [
+      ""
+    ],
+    "images": [
+      {
+        "artifactRegistryPackage": "projects/mahurat-research-20261022/locations/us-central1/repositories/experiments/packages/runner/versions/sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+        "digest": "sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+        "name": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner:v2-authorized-20261105",
+        "pushTiming": {
+          "endTime": "2026-11-05T13:03:38.664252889Z",
+          "startTime": "2026-11-05T13:03:29.603141917Z"
+        }
+      }
+    ]
+  },
+  "serviceAccount": "projects/mahurat-research-20261022/serviceAccounts/586208933285-compute@developer.gserviceaccount.com",
+  "source": {
+    "storageSource": {
+      "bucket": "mahurat-research-20261022_cloudbuild",
+      "generation": "1793883779382128",
+      "object": "source/1793883769.754584-e5357001f4e7449e9f63f0a01775fa5c.tgz"
+    }
+  },
+  "sourceProvenance": {
+    "fileHashes": {
+      "gs://mahurat-research-20261022_cloudbuild/source/1793883769.754584-e5357001f4e7449e9f63f0a01775fa5c.tgz#1793883779382128": {
+        "fileHash": [
+          {
+            "type": "MD5",
+            "value": "FkiXrPTOSDlyLmW-ZOpeog=="
+          },
+          {
+            "type": "SHA256",
+            "value": "KKIk2TdPa1AJT5XnkuUpVSl-CpOVtqH029gpHLlb-mo="
+          }
+        ]
+      }
+    },
+    "resolvedStorageSource": {
+      "bucket": "mahurat-research-20261022_cloudbuild",
+      "generation": "1793883779382128",
+      "object": "source/1793883769.754584-e5357001f4e7449e9f63f0a01775fa5c.tgz"
+    }
+  },
+  "startTime": "2026-11-05T13:03:02.350383723Z",
+  "status": "SUCCESS",
+  "steps": [
+    {
+      "args": [
+        "build",
+        "--build-arg",
+        "SOURCE_REVISION=07b1f558c6b686db5d11c41f3dda775995a113ec",
+        "-t",
+        "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner:v2-authorized-20261105",
+        "."
+      ],
+      "name": "gcr.io/cloud-builders/docker",
+      "pullTiming": {
+        "endTime": "2026-11-05T13:03:06.606273863Z",
+        "startTime": "2026-11-05T13:03:06.599043751Z"
+      },
+      "status": "SUCCESS",
+      "timing": {
+        "endTime": "2026-11-05T13:03:29.564641487Z",
+        "startTime": "2026-11-05T13:03:06.599043751Z"
+      }
+    }
+  ],
+  "substitutions": {
+    "_IMAGE": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner:v2-authorized-20261105",
+    "_SOURCE_REVISION": "07b1f558c6b686db5d11c41f3dda775995a113ec"
+  },
+  "timeout": "1200s",
+  "timing": {
+    "BUILD": {
+      "endTime": "2026-11-05T13:03:29.602959806Z",
+      "startTime": "2026-11-05T13:03:05.994060477Z"
+    },
+    "FETCHSOURCE": {
+      "endTime": "2026-11-05T13:03:05.993796720Z",
+      "startTime": "2026-11-05T13:03:02.831992861Z"
+    },
+    "PUSH": {
+      "endTime": "2026-11-05T13:03:38.666187566Z",
+      "startTime": "2026-11-05T13:03:29.603118634Z"
+    },
+    "STORAGE_SOURCE": {
+      "endTime": "2026-11-05T13:03:05.993796720Z",
+      "startTime": "2026-11-05T13:03:02.831992861Z"
+    }
+  }
+}

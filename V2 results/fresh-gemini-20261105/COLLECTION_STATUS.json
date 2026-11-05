@@ -1,0 +1,134 @@
+{
+    "complete":  false,
+    "scope":  "Fresh Gemini observations only; engineering smoke excluded. Prior retained-data V2 replay is separate.",
+    "planned_scientific_observations":  56568,
+    "runs":  [
+                 {
+                     "recorded":  353,
+                     "planned":  2400,
+                     "run_id":  "v2-pilot-20261105",
+                     "engineering_smoke":  false,
+                     "state":  "running"
+                 },
+                 {
+                     "recorded":  1725,
+                     "planned":  28800,
+                     "run_id":  "v2-full-20261105",
+                     "engineering_smoke":  false,
+                     "state":  "running"
+                 },
+                 {
+                     "recorded":  314,
+                     "planned":  2880,
+                     "run_id":  "v2-rep-r38-20261105",
+                     "engineering_smoke":  false,
+                     "state":  "running"
+                 },
+                 {
+                     "recorded":  316,
+                     "planned":  2880,
+                     "run_id":  "v2-rep-r35-20261105",
+                     "engineering_smoke":  false,
+                     "state":  "running"
+                 },
+                 {
+                     "recorded":  317,
+                     "planned":  2880,
+                     "run_id":  "v2-rep-lite-20261105",
+                     "engineering_smoke":  false,
+                     "state":  "running"
+                 },
+                 {
+                     "recorded":  275,
+                     "planned":  4608,
+                     "run_id":  "v2-timing-20261105",
+                     "engineering_smoke":  false,
+                     "state":  "running"
+                 },
+                 {
+                     "recorded":  279,
+                     "planned":  2304,
+                     "run_id":  "v2-transfer-20261105",
+                     "engineering_smoke":  false,
+                     "state":  "running"
+                 },
+                 {
+                     "recorded":  200,
+                     "planned":  200,
+                     "run_id":  "v2-finqa-r38-20261105",
+                     "engineering_smoke":  false,
+                     "state":  "completed"
+                 },
+                 {
+                     "recorded":  200,
+                     "planned":  200,
+                     "run_id":  "v2-finqa-r35-20261105",
+                     "engineering_smoke":  false,
+                     "state":  "completed"
+                 },
+                 {
+                     "recorded":  200,
+                     "planned":  200,
+                     "run_id":  "v2-finqa-lite-20261105",
+                     "engineering_smoke":  false,
+                     "state":  "completed"
+                 },
+                 {
+                     "recorded":  null,
+                     "planned":  9216,
+                     "run_id":  "v2-permission-20261105",
+                     "state":  "not_yet_published"
+                 },
+                 {
+                     "recorded":  50,
+                     "planned":  50,
+                     "run_id":  "v2-check-rep-r38-20261105",
+                     "engineering_smoke":  true,
+                     "state":  "completed"
+                 },
+                 {
+                     "recorded":  2,
+                     "planned":  2,
+                     "run_id":  "v2-check-finqa-r38-20261105",
+                     "engineering_smoke":  true,
+                     "state":  "completed"
+                 },
+                 {
+                     "recorded":  50,
+                     "planned":  50,
+                     "run_id":  "v2-check-rep-r35-20261105",
+                     "engineering_smoke":  true,
+                     "state":  "completed"
+                 },
+                 {
+                     "recorded":  2,
+                     "planned":  2,
+                     "run_id":  "v2-check-finqa-r35-20261105",
+                     "engineering_smoke":  true,
+                     "state":  "completed"
+                 },
+                 {
+                     "recorded":  50,
+                     "planned":  50,
+                     "run_id":  "v2-check-rep-lite-20261105",
+                     "engineering_smoke":  true,
+                     "state":  "completed"
+                 },
+                 {
+                     "recorded":  2,
+                     "planned":  2,
+                     "run_id":  "v2-check-finqa-lite-20261105",
+                     "engineering_smoke":  true,
+                     "state":  "completed"
+                 },
+                 {
+                     "recorded":  288,
+                     "planned":  288,
+                     "run_id":  "check-v2-permission-20261105",
+                     "engineering_smoke":  true,
+                     "state":  "completed"
+                 }
+             ],
+    "updated_at_utc":  "2026-11-05T13:31:42.2951127Z",
+    "known_recorded_scientific_observations":  4179
+}

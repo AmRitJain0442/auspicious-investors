@@ -1,0 +1,30 @@
+{
+  "run_id": "v2-finqa-r35-20261105",
+  "planned_trials": 200,
+  "recorded_trials": 200,
+  "roster_complete": true,
+  "counts": {
+    "ok": 200
+  },
+  "schema_valid_fraction_of_recorded": 1.0,
+  "raw_records_sha256": "2ebd0c132fcc3d8a2cb7df97c372d1cd971654ca129f2f6906b21f083b71bd0b",
+  "compressed_records_sha256": "585d988b1c398d15449427cdb4be73dd480c3cfa907edce445713d0514b91a21",
+  "original_roster_sha256": "19ed815096e57faa88625211669110a054f94aae6a0c2aea0e847d562db2c110",
+  "compressed_roster_sha256": "e4e9989bb907f8d7043cf35d826e88df4aa193a4b204efa09d13ff750b625ac3",
+  "collector_revisions": {
+    "07b1f558c6b686db5d11c41f3dda775995a113ec": 200
+  },
+  "observed_model_versions": {
+    "gemini-3.5-flash": 200
+  },
+  "usage_recorded": {
+    "promptTokenCount": 251425,
+    "candidatesTokenCount": 5335,
+    "thoughtsTokenCount": 47164,
+    "totalTokenCount": 303924
+  },
+  "latest_request_started_at": "2026-11-05T13:27:17.737588+00:00",
+  "original_roster_verified": true,
+  "scope": "Complete collection",
+  "archived_at_utc": "2026-11-05T13:30:26.718961+00:00"
+}

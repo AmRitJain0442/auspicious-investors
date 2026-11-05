@@ -1,0 +1,72 @@
+{
+  "study_id": "fresh-gemini-v2-20261105",
+  "authorization": "User explicitly requested collecting every observation again with Gemini using the new repository changes; retained-data reanalysis is insufficient.",
+  "prior_scientific_source": "7ffc1c125ea4e96090f09dd6f7e5e6777d32a6d6",
+  "new_collection": true,
+  "reuse_prior_responses": false,
+  "cohorts": [
+    {
+      "name": "pilot",
+      "prior_run_id": "vertex-flash-pilot-20261023",
+      "planned_trials": 2400
+    },
+    {
+      "name": "full",
+      "prior_run_id": "vertex-flash-full-20261024",
+      "planned_trials": 28800
+    },
+    {
+      "name": "rep-r38",
+      "prior_run_id": "validation-rep-r38-20261024",
+      "planned_trials": 2880
+    },
+    {
+      "name": "rep-r35",
+      "prior_run_id": "validation-rep-r35-20261024",
+      "planned_trials": 2880
+    },
+    {
+      "name": "rep-lite",
+      "prior_run_id": "validation-rep-lite-20261024",
+      "planned_trials": 2880
+    },
+    {
+      "name": "timing",
+      "prior_run_id": "validation-timing-20261024",
+      "planned_trials": 4608
+    },
+    {
+      "name": "transfer",
+      "prior_run_id": "validation-transfer-20261024",
+      "planned_trials": 2304
+    },
+    {
+      "name": "finqa-r38",
+      "prior_run_id": "validation-finqa-r38-20261024",
+      "planned_trials": 200
+    },
+    {
+      "name": "finqa-r35",
+      "prior_run_id": "validation-finqa-r35-20261024",
+      "planned_trials": 200
+    },
+    {
+      "name": "finqa-lite",
+      "prior_run_id": "validation-finqa-lite-20261024",
+      "planned_trials": 200
+    }
+  ],
+  "planned_recollections": 47352,
+  "additional_permission_study": {
+    "planned_trials": 9216,
+    "status": "separate material-review gate; not included in the 47352 count"
+  },
+  "scientific_settings": "Original complete prompts, conditions, seeds, sampling settings and cohort definitions retained; newly executed collector code, collection window, concurrency and throttling recorded separately.",
+  "inference": "Exploratory finite-bank descriptions only. Prior prompts/cases were inspected; translations and independent material validity remain unverified. Hosted aliases may resolve to changed versions; retain returned model versions.",
+  "stopping": "Attempt every trial once with at most the original two HTTP attempts; retain invalid, blocked and error records. Never stop on observed results. Stop explicitly on integrity failure or budget exhaustion.",
+  "separation": "Never replace or pool the previous campaign silently. Report old/new windows separately, with matched comparisons only after complete-roster verification.",
+  "budget": "Durable guarded chunks; gross Gemini 3.8 rates before promotional credits, no caching discounts; infrastructure and tax excluded from token ledger.",
+  "pricing_checked_date": "2026-11-05",
+  "pricing_source": "https://cloud.google.com/model-garden/pricing",
+  "output_root": "V2 results/fresh-gemini-20261105/final-preparation"
+}

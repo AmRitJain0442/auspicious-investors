@@ -1,0 +1,70 @@
+{
+  "apiVersion": "run.googleapis.com/v1",
+  "kind": "Execution",
+  "metadata": {
+    "annotations": {
+      "run.googleapis.com/client-name": "gcloud",
+      "run.googleapis.com/client-version": "575.0.0",
+      "run.googleapis.com/creator": "project.anubis.labs@gmail.com",
+      "run.googleapis.com/execution-environment": "gen2",
+      "run.googleapis.com/lastModifier": "project.anubis.labs@gmail.com",
+      "run.googleapis.com/operation-id": "a4bc8df0-358c-41b0-bbc8-d0d729956478"
+    },
+    "creationTimestamp": "2026-11-05T12:59:16.936149Z",
+    "generation": 1,
+    "labels": {
+      "client.knative.dev/nonce": "yoz_kuq_lor",
+      "cloud.googleapis.com/location": "us-central1",
+      "run.googleapis.com/job": "mahurat-v2-check-rep-lite-20261105",
+      "run.googleapis.com/jobGeneration": "1",
+      "run.googleapis.com/jobResourceVersion": "1793883544803863",
+      "run.googleapis.com/jobUid": "7e8faf0d-25c6-406d-877f-0ac2776d4fff"
+    },
+    "name": "mahurat-v2-check-rep-lite-20261105-srnj2",
+    "namespace": "586208933285",
+    "ownerReferences": [
+      {
+        "apiVersion": "serving.knative.dev/v1",
+        "blockOwnerDeletion": true,
+        "controller": true,
+        "kind": "Job",
+        "name": "mahurat-v2-check-rep-lite-20261105",
+        "uid": "7e8faf0d-25c6-406d-877f-0ac2776d4fff"
+      }
+    ],
+    "resourceVersion": "AAZfhxAt+dU",
+    "selfLink": "/apis/run.googleapis.com/v1/namespaces/586208933285/executions/mahurat-v2-check-rep-lite-20261105-srnj2",
+    "uid": "ad85ab49-b30f-4ee4-9e1d-bdb571049094"
+  },
+  "spec": {
+    "parallelism": 1,
+    "taskCount": 1,
+    "template": {
+      "spec": {
+        "containers": [
+          {
+            "args": [
+              "--bucket",
+              "mahurat-research-20261022-results",
+              "--run-id",
+              "v2-check-rep-lite-20261105"
+            ],
+            "image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:2c1561c1214c0fc747e67a85da85f8599b1e4a31e15402fcb79ff3eb1ad73948",
+            "resources": {
+              "limits": {
+                "cpu": "2",
+                "memory": "4Gi"
+              }
+            }
+          }
+        ],
+        "maxRetries": 0,
+        "serviceAccountName": "mahurat-runner@mahurat-research-20261022.iam.gserviceaccount.com",
+        "timeoutSeconds": "172800"
+      }
+    }
+  },
+  "status": {
+    "logUri": "https://console.cloud.google.com/logs/viewer?project=mahurat-research-20261022&advancedFilter=resource.type%3D%22cloud_run_job%22%0Aresource.labels.job_name%3D%22mahurat-v2-check-rep-lite-20261105%22%0Aresource.labels.location%3D%22us-central1%22%0Alabels.%22run.googleapis.com/execution_name%22%3D%22mahurat-v2-check-rep-lite-20261105-srnj2%22"
+  }
+}

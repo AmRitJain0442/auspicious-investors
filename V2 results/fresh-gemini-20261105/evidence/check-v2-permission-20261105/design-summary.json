@@ -1,0 +1,43 @@
+{
+  "output_path": "/work/inputs/trials.jsonl",
+  "base_trials_path": "/work/inputs/trials.jsonl.base.jsonl",
+  "review_context_path": "/work/inputs/trials.jsonl.review.json",
+  "review_context_sha256": "ee6eb82d58379106a38bb92f77c077a4d967455887b19c026ef275ad347a3a9e",
+  "study_builder": "permission_ordering",
+  "trials": 288,
+  "pairs": 96,
+  "distinct_prompts": 288,
+  "conditions": [
+    "event",
+    "neutral",
+    "no_calendar"
+  ],
+  "orders": [
+    "preference_first",
+    "priority_first"
+  ],
+  "priorities": [
+    "financial_earliest",
+    "bounded_permission"
+  ],
+  "cost_bps_per_day": [
+    0,
+    0.5,
+    2,
+    10
+  ],
+  "cells_per_base_task": 16,
+  "independent_scenario_count": 1,
+  "order_pairs_checked": 144,
+  "trials_checked": 288,
+  "collection_ready": false,
+  "collection_blockers": [
+    "base stimuli lack an approved hash-bound review manifest",
+    "permission extension lacks an approved finance review bound to fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8",
+    "permission extension lacks an approved english_clarity review bound to fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8"
+  ],
+  "extension_sha256": "fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8",
+  "reviews_bound_to_other_content": 0,
+  "review_status": "draft",
+  "warning": "Unreviewed materials: only a declared engineering smoke run may collect; never empirical evidence"
+}
