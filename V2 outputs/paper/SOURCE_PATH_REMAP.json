@@ -1,0 +1,17 @@
+{
+  "source_edition": "research/authored",
+  "path_changes": [
+    "Numeric input uses generated/numbers.tex",
+    "Figure PDF paths use ../figures/"
+  ],
+  "all_other_scientific_source_content_unchanged": true,
+  "pdf_origin": "Compiled from the portable V2 source paths; final PDF hashes and page checks are in ../verification/FINAL_VALIDATION.json",
+  "main_text_pages": 7,
+  "source_files": {
+    "acl.sty": "19dfeddc2c0e448f3926a0bef048a9db3f3611b46265b760caabd7ada4f361de",
+    "acl_natbib.bst": "6fbb306202290f4b68e74ac1460a8b27398500cb6dfeb4492e74c457eae7cd1e",
+    "manuscript.tex": "64c46c10cc5b8bd327072947037527629b2a7481ec6ea7c98a562a198d205e30",
+    "references.bib": "3c500b5d85e85f99b118f01b76e32f76656ae053cf983e76de45cc2a502c4685",
+    "supplement.tex": "ca19d519e8923038b9067be58f1fefc871502d6ae456fe8c63571cd2dde4fe4d"
+  }
+}

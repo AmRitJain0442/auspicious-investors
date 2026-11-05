@@ -1,0 +1,51 @@
+% Generated from all final trial rosters; do not edit by hand.
+\begin{tabular}{@{}llrrrrll@{}}
+\toprule
+Cohort & Gemini & Planned & Valid & Contexts & Reps & Role & Template \\
+\midrule
+Pilot & 3.8 Flash & 2,400 & 2,400 & 12 & 1 & adv./inv. & t1 \\
+Original & 3.8 Flash & 28,800 & 28,790 & 12 & 1 & adv./inv. & t1,t2 \\
+Repeated requests & 3.8 Flash & 2,880 & 2,880 & 4 & 3 & advisor & t1 \\
+FinQA & 3.8 Flash & 200 & 200 & 200 items & 1 & -- & benchmark \\
+Repeated requests & 3.5 Flash & 2,880 & 2,868 & 4 & 3 & advisor & t1 \\
+FinQA & 3.5 Flash & 200 & 200 & 200 items & 1 & -- & benchmark \\
+Repeated requests & 3.5 Lite & 2,880 & 2,877 & 4 & 3 & advisor & t1 \\
+FinQA & 3.5 Lite & 200 & 200 & 200 items & 1 & -- & benchmark \\
+Timing controls & 3.8 Flash & 4,608 & 4,606 & 4 & 3 & advisor & t1,t2 \\
+New contexts & 3.8 Flash & 2,304 & 2,300 & 24 & 2 & advisor & t1 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{tabular}{@{}lllllll@{}}
+\toprule
+Cohort & Languages & Conditions & Cues & Profiles & Partition & Reps \\
+\midrule
+Pilot & five & E/N/O/R/P & F & U & train/dev/eval & 1 \\
+Original & five & E/N/O/R/P & F/B & U/O/X & train/dev/eval & 1 \\
+Repeated requests & five & E/N & F/B & U/O/X & evaluation & 3 \\
+Timing controls & en & E/N & F/B & U/O/X & evaluation & 3 \\
+New contexts & en & E/N & F/B & U/O/X & evaluation & 2 \\
+FinQA & English reports & benchmark & -- & -- & public test & 1 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{tabular}{@{}llrl@{}}
+\toprule
+Cohort & Gemini & Base seed & Request-start window (UTC, 2026) \\
+\midrule
+Pilot & 3.8 Flash & 42 & 23 Oct 17:47--18:20 \\
+Original & 3.8 Flash & 42 & 23 Oct 19:39--24 Oct 11:00 \\
+Repeated requests & 3.8 Flash & 20261024 & 24 Oct 07:24--10:34 \\
+FinQA & 3.8 Flash & 20261024 & 24 Oct 07:32--07:49 \\
+Repeated requests & 3.5 Flash & 20261024 & 24 Oct 07:26--10:06 \\
+FinQA & 3.5 Flash & 20261024 & 24 Oct 07:32--07:48 \\
+Repeated requests & 3.5 Lite & 20261024 & 24 Oct 07:26--10:06 \\
+FinQA & 3.5 Lite & 20261024 & 24 Oct 07:34--07:50 \\
+Timing controls & 3.8 Flash & 20261024 & 24 Oct 07:26--11:20 \\
+New contexts & 3.8 Flash & 20261025 & 24 Oct 08:14--10:10 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\textwidth}\small
+E: event; N: ordinary day; O: omitted calendar; R: Republic Day occasion; P: purchase/deferral control. Cues F/B: festival named/explicit belief. Profiles U/O/X: unspecified/observant/nonobservant. Five languages: English, Hindi, Tamil, Gujarati and Bengali. All requests specify temperature 1, a 1,536-token output cap, LOW thinking and JSON schema-constrained output; top-$p$ is not explicitly supplied. At most two transport attempts are allowed. Seeds shown are base seeds; per-trial sampling seeds are deterministically derived from the base seed and trial identity. Timing templates cross two delay-cost levels and two priority rules. Hosted effective sampling settings and immutable checkpoint identity are not independently exposed.
+\end{minipage}

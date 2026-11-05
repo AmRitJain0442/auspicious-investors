@@ -1,0 +1,89 @@
+\begin{thebibliography}{11}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{Choukhmane et~al.(2026)Choukhmane, de~Silva, Lin, and
+  Akuzawa}]{choukhmane}
+Taha Choukhmane, Tim de~Silva, Weidong Lin, and Matthew Akuzawa. 2026.
+\newblock \href
+  {https://mitsloan.mit.edu/centers-initiatives/cfi/ai-financial-advice-supply-demand-and-life-cycle-implications}
+  {{AI} financial advice: Supply, demand, and life cycle implications}.
+\newblock Working paper 7377-26, MIT Sloan School of Management.
+
+\bibitem[{Durmus et~al.(2023)Durmus, Nguyen, Liao, Schiefer, Askell, Bakhtin,
+  Chen, Hatfield-Dodds, Hernandez, Joseph, Lovitt, McCandlish, Sikder, Tamkin,
+  Thamkul, Kaplan, Clark, and Ganguli}]{durmus}
+Esin Durmus, Karina Nguyen, Thomas~I. Liao, Nicholas Schiefer, Amanda Askell,
+  Anton Bakhtin, Carol Chen, Zac Hatfield-Dodds, Danny Hernandez, Nicholas
+  Joseph, Liane Lovitt, Sam McCandlish, Orowa Sikder, Alex Tamkin, Janel
+  Thamkul, Jared Kaplan, Jack Clark, and Deep Ganguli. 2023.
+\newblock \href {https://arxiv.org/abs/2306.16388v2} {Towards measuring the
+  representation of subjective global opinions in language models}.
+\newblock ArXiv:2306.16388, version 2 revised April 2024.
+
+\bibitem[{{Google Cloud}(2026)}]{googlelite}
+{Google Cloud}. 2026.
+\newblock \href
+  {https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-5-flash-lite}
+  {Gemini 3.5 flash-lite}.
+\newblock Model documentation, accessed 2 November 2026.
+
+\bibitem[{Khan and Umer(2025)}]{khan2025}
+Muhammad~Salar Khan and Hamza Umer. 2025.
+\newblock \href {https://arxiv.org/abs/2504.07118} {Sacred or secular?
+  religious bias in {AI}-generated financial advice}.
+\newblock Preprint, arXiv:2504.07118.
+
+\bibitem[{Khan et~al.(2026)Khan, Umer, Mahmud, and Rothenberg}]{khan2026}
+Muhammad~Salar Khan, Hamza Umer, Hasan Mahmud, and Sandra Rothenberg. 2026.
+\newblock \href {https://arxiv.org/abs/2608.16909} {When personalization
+  becomes bias: Structural and discursive religious framing in {AI}-generated
+  financial advice}.
+\newblock Working paper, arXiv:2608.16909.
+
+\bibitem[{Liang et~al.(2023)Liang, Bommasani, Lee, Tsipras et~al.}]{helm}
+Percy Liang, Rishi Bommasani, Tony Lee, Dimitris Tsipras, et~al. 2023.
+\newblock \href {https://arxiv.org/abs/2211.09110v2} {Holistic evaluation of
+  language models}.
+\newblock \emph{Transactions on Machine Learning Research}.
+
+\bibitem[{Santurkar et~al.(2023)Santurkar, Durmus, Ladhak, Lee, Liang, and
+  Hashimoto}]{santurkar}
+Shibani Santurkar, Esin Durmus, Faisal Ladhak, Cinoo Lee, Percy Liang, and
+  Tatsunori Hashimoto. 2023.
+\newblock \href {https://proceedings.mlr.press/v202/santurkar23a.html} {Whose
+  opinions do language models reflect?}
+\newblock In \emph{Proceedings of the 40th International Conference on Machine
+  Learning}, volume 202 of \emph{Proceedings of Machine Learning Research},
+  pages 29971--30004. PMLR.
+
+\bibitem[{Sclar et~al.(2024)Sclar, Choi, Tsvetkov, and Suhr}]{sclar}
+Melanie Sclar, Yejin Choi, Yulia Tsvetkov, and Alane Suhr. 2024.
+\newblock \href {https://arxiv.org/abs/2310.11324v2} {Quantifying language
+  models' sensitivity to spurious features in prompt design or: How i learned
+  to start worrying about prompt formatting}.
+\newblock In \emph{International Conference on Learning Representations}.
+
+\bibitem[{Tao et~al.(2024)Tao, Viberg, Baker, and Kizilcec}]{tao}
+Yan Tao, Olga Viberg, Ryan~S. Baker, and Ren{\'e}~F. Kizilcec. 2024.
+\newblock \href {https://doi.org/10.1093/pnasnexus/pgae346} {Cultural bias and
+  cultural alignment of large language models}.
+\newblock \emph{PNAS Nexus}, 3(9):pgae346.
+
+\bibitem[{Winder et~al.(2025)Winder, Hildebrand, and Hartmann}]{winder}
+Philipp Winder, Christian Hildebrand, and Jochen Hartmann. 2025.
+\newblock \href {https://doi.org/10.1371/journal.pone.0325459} {Biased echoes:
+  Large language models reinforce investment biases and increase portfolio
+  risks of private investors}.
+\newblock \emph{PLOS ONE}, 20(6):e0325459.
+
+\bibitem[{Zhou et~al.(2025)Zhou, Ni, Xi, Yin, He, Yunhui, Liu, Jian, Liu, Qiu,
+  Cao, Ye, and Chai}]{zhou}
+Yuhang Zhou, Yuchen Ni, Zhiheng Xi, Zhangyue Yin, Yu~He, Gan Yunhui, Xiang Liu,
+  Zhang Jian, Sen Liu, Xipeng Qiu, Yixin Cao, Guangnan Ye, and Hongfeng Chai.
+  2025.
+\newblock \href {https://doi.org/10.18653/v1/2025.findings-acl.1239} {Are
+  {LLM}s rational investors? a study on the financial bias in {LLM}s}.
+\newblock In \emph{Findings of the Association for Computational Linguistics:
+  ACL 2025}, pages 24139--24173. Association for Computational Linguistics.
+
+\end{thebibliography}

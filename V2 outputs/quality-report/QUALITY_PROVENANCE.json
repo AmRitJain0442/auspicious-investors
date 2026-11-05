@@ -1,0 +1,9 @@
+{
+  "analysis_manifest_sha256": "659492ca6191702947b9893f34ff209e7e20fd578643de17b3f5e8d4addb5948",
+  "rubric_sha256": "f8bac9d7b33614eab92fa0b8148e48d57cbbb44a61130c85c74b149eefab7c7b",
+  "ratings_sha256": "88efbf9259da4064ddd3f9544f429d817d75a7e85fb92d877fe8a7fb6af016fb",
+  "renderer_sha256": "8390650723d67509c1af60ba03cf639cff63b6cc159b953463810408e96db934",
+  "score_10": 7.5,
+  "dimensions": 8,
+  "scope": "Subjective rubric judgments, not a validated scientific quality scale, external peer review, or acceptance probability"
+}
