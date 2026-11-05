@@ -1,5 +1,5 @@
 {
-  "read_at_utc": "2026-11-05T13:29:17.678653+00:00",
+  "read_at_utc": "2026-11-05T13:35:42.132827+00:00",
   "runs": [
     {
       "run_id": "v2-pilot-20261105",
@@ -17,11 +17,11 @@
       },
       "progress": {
         "counts": {
-          "ok": 353
+          "ok": 502
         },
         "state": "running",
-        "stored": 353,
-        "updated_at": "2026-11-05T13:29:02.954740+00:00"
+        "stored": 502,
+        "updated_at": "2026-11-05T13:35:16.889054+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -42,11 +42,11 @@
       },
       "progress": {
         "counts": {
-          "ok": 1725
+          "ok": 2489
         },
         "state": "running",
-        "stored": 1725,
-        "updated_at": "2026-11-05T13:28:59.223368+00:00"
+        "stored": 2489,
+        "updated_at": "2026-11-05T13:35:31.831683+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -67,11 +67,11 @@
       },
       "progress": {
         "counts": {
-          "ok": 314
+          "ok": 465
         },
         "state": "running",
-        "stored": 314,
-        "updated_at": "2026-11-05T13:29:05.487373+00:00"
+        "stored": 465,
+        "updated_at": "2026-11-05T13:35:24.476801+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -92,11 +92,11 @@
       },
       "progress": {
         "counts": {
-          "ok": 316
+          "ok": 464
         },
         "state": "running",
-        "stored": 316,
-        "updated_at": "2026-11-05T13:29:09.403541+00:00"
+        "stored": 464,
+        "updated_at": "2026-11-05T13:35:20.094699+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -117,11 +117,11 @@
       },
       "progress": {
         "counts": {
-          "ok": 317
+          "ok": 465
         },
         "state": "running",
-        "stored": 317,
-        "updated_at": "2026-11-05T13:29:10.008795+00:00"
+        "stored": 465,
+        "updated_at": "2026-11-05T13:35:20.052347+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -142,11 +142,11 @@
       },
       "progress": {
         "counts": {
-          "ok": 275
+          "ok": 425
         },
         "state": "running",
-        "stored": 275,
-        "updated_at": "2026-11-05T13:29:14.316406+00:00"
+        "stored": 425,
+        "updated_at": "2026-11-05T13:35:32.812822+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -168,11 +168,11 @@
       "progress": {
         "counts": {
           "invalid": 1,
-          "ok": 278
+          "ok": 424
         },
         "state": "running",
-        "stored": 279,
-        "updated_at": "2026-11-05T13:29:16.166984+00:00"
+        "stored": 425,
+        "updated_at": "2026-11-05T13:35:24.373833+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -308,9 +308,27 @@
     },
     {
       "run_id": "v2-permission-20261105",
-      "status": null,
-      "progress": null,
-      "read_error": "HTTP Error 404: Not Found",
+      "status": {
+        "bucket": "mahurat-research-20261022-results",
+        "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+        "execution": "mahurat-v2-permission-20261105-nrql7",
+        "model": "gemini-3.8-flash",
+        "project": "mahurat-research-20261022",
+        "run_id": "v2-permission-20261105",
+        "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
+        "spec_sha256": "f4d09a1d2cdbc12e0fce71a6a40803a3f2e23af4e1fdedaad1386be0d612279b",
+        "started_at": "2026-11-05T13:30:54.614395+00:00",
+        "state": "running"
+      },
+      "progress": {
+        "counts": {
+          "ok": 100
+        },
+        "state": "running",
+        "stored": 100,
+        "updated_at": "2026-11-05T13:35:27.528006+00:00"
+      },
+      "read_error": null,
       "progress_read_error": null
     },
     {

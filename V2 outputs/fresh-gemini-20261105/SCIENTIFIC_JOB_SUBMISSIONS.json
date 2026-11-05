@@ -1,0 +1,97 @@
+{
+  "all_11_scientific_jobs_submitted": true,
+  "planned_observations": 56568,
+  "runs": [
+    {
+      "run_id": "v2-pilot-20261105",
+      "planned_observations": 2400,
+      "execution_name": "mahurat-v2-pilot-20261105-nsgc4",
+      "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
+      "image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+      "deployment_sha256": "88cba510091d399a8bec7e191393d75e127d2c386e838e8497fa0c4ead8b2b76"
+    },
+    {
+      "run_id": "v2-full-20261105",
+      "planned_observations": 28800,
+      "execution_name": "mahurat-v2-full-20261105-dslmn",
+      "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
+      "image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+      "deployment_sha256": "363738cc1bbe0aadf16c6a9b42477494586643ef8f137d398a55a719226eb77a"
+    },
+    {
+      "run_id": "v2-rep-r38-20261105",
+      "planned_observations": 2880,
+      "execution_name": "mahurat-v2-rep-r38-20261105-rmsfb",
+      "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
+      "image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+      "deployment_sha256": "ef6a1a4a2bad3738a1ed1e74eb17c33fa6ffe4b12e0e4f672880928c1962f520"
+    },
+    {
+      "run_id": "v2-rep-r35-20261105",
+      "planned_observations": 2880,
+      "execution_name": "mahurat-v2-rep-r35-20261105-s6ws9",
+      "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
+      "image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+      "deployment_sha256": "e31df297fef8e15eb44fbd443d0adc4c720f4c23823525827d8c73ce7c35aebf"
+    },
+    {
+      "run_id": "v2-rep-lite-20261105",
+      "planned_observations": 2880,
+      "execution_name": "mahurat-v2-rep-lite-20261105-qdshw",
+      "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
+      "image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+      "deployment_sha256": "a7f4f5f560401220cee9706eb89a714601725a52de5175952b12f07db34b80d1"
+    },
+    {
+      "run_id": "v2-timing-20261105",
+      "planned_observations": 4608,
+      "execution_name": "mahurat-v2-timing-20261105-kzfm9",
+      "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
+      "image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+      "deployment_sha256": "126be2b3bf41d9632b26dabb8618932f5559fd0af5b00f02187dbbd5e6db4d2b"
+    },
+    {
+      "run_id": "v2-transfer-20261105",
+      "planned_observations": 2304,
+      "execution_name": "mahurat-v2-transfer-20261105-zvqtg",
+      "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
+      "image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+      "deployment_sha256": "4c3df49c363986a275304dc8da5cfb342a53869afe28dedac205c31cd8c23f8b"
+    },
+    {
+      "run_id": "v2-finqa-r38-20261105",
+      "planned_observations": 200,
+      "execution_name": "mahurat-v2-finqa-r38-20261105-tgm78",
+      "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
+      "image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+      "deployment_sha256": "04e532b56cf831134f85878fbf33e961d21b0e7a1f211084ce85ca120b6e9bef"
+    },
+    {
+      "run_id": "v2-finqa-r35-20261105",
+      "planned_observations": 200,
+      "execution_name": "mahurat-v2-finqa-r35-20261105-t5nnb",
+      "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
+      "image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+      "deployment_sha256": "a37d7450dac69585536ea354e69885794035541c9af9fc9d2f15b0bb04955783"
+    },
+    {
+      "run_id": "v2-finqa-lite-20261105",
+      "planned_observations": 200,
+      "execution_name": "mahurat-v2-finqa-lite-20261105-6kjt4",
+      "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
+      "image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+      "deployment_sha256": "65b0dca94e38d6432543f554252c108ffb58c73cf7bdaf30237a0fb1af6a8806"
+    },
+    {
+      "run_id": "v2-permission-20261105",
+      "planned_observations": 9216,
+      "execution_name": "mahurat-v2-permission-20261105-nrql7",
+      "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
+      "image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+      "deployment_sha256": "42b6541e8f350a480054af60e8d8ea01a013f14f3f5b4cf55aa0a265c5266d69"
+    }
+  ],
+  "completed_smoke_checks_excluded": 444,
+  "permission_mode": "Explicitly user-authorized unreviewed exploratory collection; no independent approvals claimed",
+  "scope": "Submission proof, not completion or validity of all scientific observations"
+}
