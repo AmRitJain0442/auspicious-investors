@@ -1,5 +1,5 @@
 {
-    "complete":  false,
+    "complete":  true,
     "scope":  "Fresh Gemini observations only; engineering smoke excluded. Prior retained-data V2 replay is separate.",
     "planned_scientific_observations":  56568,
     "runs":  [
@@ -11,39 +11,39 @@
                      "state":  "completed"
                  },
                  {
-                     "recorded":  12915,
+                     "recorded":  28800,
                      "planned":  28800,
                      "run_id":  "v2-full-20261105",
                      "engineering_smoke":  false,
-                     "state":  "running"
+                     "state":  "completed_with_errors"
                  },
                  {
-                     "recorded":  2587,
+                     "recorded":  2880,
                      "planned":  2880,
                      "run_id":  "v2-rep-r38-20261105",
                      "engineering_smoke":  false,
-                     "state":  "running"
+                     "state":  "completed"
                  },
                  {
-                     "recorded":  2639,
+                     "recorded":  2880,
                      "planned":  2880,
                      "run_id":  "v2-rep-r35-20261105",
                      "engineering_smoke":  false,
-                     "state":  "running"
+                     "state":  "completed"
                  },
                  {
-                     "recorded":  2652,
+                     "recorded":  2880,
                      "planned":  2880,
                      "run_id":  "v2-rep-lite-20261105",
                      "engineering_smoke":  false,
-                     "state":  "running"
+                     "state":  "completed"
                  },
                  {
-                     "recorded":  2525,
+                     "recorded":  4608,
                      "planned":  4608,
                      "run_id":  "v2-timing-20261105",
                      "engineering_smoke":  false,
-                     "state":  "running"
+                     "state":  "completed"
                  },
                  {
                      "recorded":  2304,
@@ -74,11 +74,11 @@
                      "state":  "completed"
                  },
                  {
-                     "recorded":  2279,
+                     "recorded":  9216,
                      "planned":  9216,
                      "run_id":  "v2-permission-20261105",
                      "engineering_smoke":  false,
-                     "state":  "running"
+                     "state":  "completed"
                  },
                  {
                      "recorded":  50,
@@ -130,6 +130,6 @@
                      "state":  "completed"
                  }
              ],
-    "updated_at_utc":  "2026-11-05T15:28:45.7372325Z",
-    "known_recorded_scientific_observations":  30901
+    "updated_at_utc":  "2026-11-05T20:57:27.0211651Z",
+    "known_recorded_scientific_observations":  56568
 }

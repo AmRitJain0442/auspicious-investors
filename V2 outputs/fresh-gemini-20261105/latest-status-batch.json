@@ -1,5 +1,5 @@
 {
-  "read_at_utc": "2026-11-05T15:06:55.877635+00:00",
+  "read_at_utc": "2026-11-05T20:55:48.198549+00:00",
   "runs": [
     {
       "run_id": "v2-pilot-20261105",
@@ -66,25 +66,62 @@
       "run_id": "v2-full-20261105",
       "status": {
         "bucket": "mahurat-research-20261022-results",
+        "budget_ledger": {
+          "accounted_microusd": 91398688,
+          "crash_reservations_charged": 0,
+          "held_microusd": 0,
+          "held_trial_count": 800,
+          "held_trial_ids_sha256": "6d11b3daf64b68a6b8594a9abc2d8da1c4cddf7759cc9f8913889cde8b684606",
+          "last_chunk_accounted_microusd": 2485272,
+          "last_chunk_uncertain_trials": 0,
+          "limit_microusd": 1740000000,
+          "schema_version": 1,
+          "settled_chunks": 15,
+          "spec_sha256": "310e2f93ee7f3db220793d3f9964a77d243cd88e685c8863ca595efeffeda83d"
+        },
         "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+        "cost_plan": {
+          "conservative_input_tokens_per_attempt": 240616344,
+          "max_attempts_per_trial": 2,
+          "max_output_tokens_per_attempt": 44236800,
+          "model_budget_usd": 1740,
+          "model_cost_upper_bound_usd": 1385.401032,
+          "note": "Planning bound at the recorded prices; excludes cloud infrastructure and tax.",
+          "pricing_source": "https://cloud.google.com/model-garden/pricing (verified 2026-11-05; Gemini 3.8 gross rate before promotional credits)",
+          "trials": 28800
+        },
         "execution": "mahurat-v2-full-20261105-dslmn",
+        "finished_at": "2026-11-05T17:30:25.865618+00:00",
         "model": "gemini-3.8-flash",
         "project": "mahurat-research-20261022",
         "run_id": "v2-full-20261105",
         "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
         "spec_sha256": "310e2f93ee7f3db220793d3f9964a77d243cd88e685c8863ca595efeffeda83d",
         "started_at": "2026-11-05T13:14:13.547593+00:00",
-        "state": "running"
-      },
-      "progress": {
-        "counts": {
-          "invalid": 1,
-          "ok": 12914
+        "state": "completed_with_errors",
+        "summary": {
+          "complete": true,
+          "counts": {
+            "error": 1,
+            "invalid": 2,
+            "ok": 28797
+          },
+          "executed": 28800,
+          "fingerprint": "a714f9abdca0408b6c211b187a02382debcfab698d35735a1d1c8dcbfb836dde",
+          "output": "/work/model",
+          "selected": 28800,
+          "stored": 28800,
+          "total_trials": 28800
         },
-        "state": "running",
-        "stored": 12915,
-        "updated_at": "2026-11-05T15:06:27.121015+00:00"
+        "usage": {
+          "cachedContentTokenCount": 0,
+          "candidatesTokenCount": 5223113,
+          "promptTokenCount": 33139643,
+          "thoughtsTokenCount": 131028,
+          "totalTokenCount": 38493784
+        }
       },
+      "progress": null,
       "read_error": null,
       "progress_read_error": null
     },
@@ -92,24 +129,60 @@
       "run_id": "v2-rep-r38-20261105",
       "status": {
         "bucket": "mahurat-research-20261022-results",
+        "budget_ledger": {
+          "accounted_microusd": 9196757,
+          "crash_reservations_charged": 0,
+          "held_microusd": 0,
+          "held_trial_count": 80,
+          "held_trial_ids_sha256": "9dd48bc3a19b243ed5935a96ddcaea41ed7216206a5b1830d3927d2605be29ea",
+          "last_chunk_accounted_microusd": 260825,
+          "last_chunk_uncertain_trials": 0,
+          "limit_microusd": 180000000,
+          "schema_version": 1,
+          "settled_chunks": 15,
+          "spec_sha256": "6413608615e19d4677a65981250c6fd16618f1c544dc4582efbc53597fc7e63e"
+        },
         "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+        "cost_plan": {
+          "conservative_input_tokens_per_attempt": 23456544,
+          "max_attempts_per_trial": 2,
+          "max_output_tokens_per_attempt": 4423680,
+          "model_budget_usd": 180,
+          "model_cost_upper_bound_usd": 136.724832,
+          "note": "Planning bound at the recorded prices; excludes cloud infrastructure and tax.",
+          "pricing_source": "https://cloud.google.com/model-garden/pricing (verified 2026-11-05; Gemini 3.8 gross rate before promotional credits)",
+          "trials": 2880
+        },
         "execution": "mahurat-v2-rep-r38-20261105-rmsfb",
+        "finished_at": "2026-11-05T15:20:03.174779+00:00",
         "model": "gemini-3.8-flash",
         "project": "mahurat-research-20261022",
         "run_id": "v2-rep-r38-20261105",
         "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
         "spec_sha256": "6413608615e19d4677a65981250c6fd16618f1c544dc4582efbc53597fc7e63e",
         "started_at": "2026-11-05T13:15:53.592239+00:00",
-        "state": "running"
-      },
-      "progress": {
-        "counts": {
-          "ok": 2587
+        "state": "completed",
+        "summary": {
+          "complete": true,
+          "counts": {
+            "ok": 2880
+          },
+          "executed": 2880,
+          "fingerprint": "8f5a71edef797c34dc3bf5702a1aee77d49568d13a320f01361fef739fe75806",
+          "output": "/work/model",
+          "selected": 2880,
+          "stored": 2880,
+          "total_trials": 2880
         },
-        "state": "running",
-        "stored": 2587,
-        "updated_at": "2026-11-05T15:06:27.307653+00:00"
+        "usage": {
+          "cachedContentTokenCount": 0,
+          "candidatesTokenCount": 565185,
+          "promptTokenCount": 3244656,
+          "thoughtsTokenCount": 12021,
+          "totalTokenCount": 3821862
+        }
       },
+      "progress": null,
       "read_error": null,
       "progress_read_error": null
     },
@@ -117,25 +190,61 @@
       "run_id": "v2-rep-r35-20261105",
       "status": {
         "bucket": "mahurat-research-20261022-results",
+        "budget_ledger": {
+          "accounted_microusd": 11255310,
+          "crash_reservations_charged": 0,
+          "held_microusd": 0,
+          "held_trial_count": 80,
+          "held_trial_ids_sha256": "9dd48bc3a19b243ed5935a96ddcaea41ed7216206a5b1830d3927d2605be29ea",
+          "last_chunk_accounted_microusd": 303239,
+          "last_chunk_uncertain_trials": 0,
+          "limit_microusd": 190000000,
+          "schema_version": 1,
+          "settled_chunks": 15,
+          "spec_sha256": "a5ac5eedfd7e4638ccb67aef12a28218585b287a6c08cd1351eed77582281a34"
+        },
         "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+        "cost_plan": {
+          "conservative_input_tokens_per_attempt": 23456544,
+          "max_attempts_per_trial": 2,
+          "max_output_tokens_per_attempt": 4423680,
+          "model_budget_usd": 190,
+          "model_cost_upper_bound_usd": 149.995872,
+          "note": "Planning bound at the recorded prices; excludes cloud infrastructure and tax.",
+          "pricing_source": "https://cloud.google.com/model-garden/pricing (verified 2026-11-05; Gemini 3.8 gross rate before promotional credits)",
+          "trials": 2880
+        },
         "execution": "mahurat-v2-rep-r35-20261105-s6ws9",
+        "finished_at": "2026-11-05T15:16:43.341682+00:00",
         "model": "gemini-3.5-flash",
         "project": "mahurat-research-20261022",
         "run_id": "v2-rep-r35-20261105",
         "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
         "spec_sha256": "a5ac5eedfd7e4638ccb67aef12a28218585b287a6c08cd1351eed77582281a34",
         "started_at": "2026-11-05T13:15:55.414743+00:00",
-        "state": "running"
-      },
-      "progress": {
-        "counts": {
-          "invalid": 3,
-          "ok": 2636
+        "state": "completed",
+        "summary": {
+          "complete": true,
+          "counts": {
+            "invalid": 3,
+            "ok": 2877
+          },
+          "executed": 2880,
+          "fingerprint": "ef3588df1546f3488eecb20cf58d39b30294eba88c8df569f2d0fadac487b4c0",
+          "output": "/work/model",
+          "selected": 2880,
+          "stored": 2880,
+          "total_trials": 2880
         },
-        "state": "running",
-        "stored": 2639,
-        "updated_at": "2026-11-05T15:06:28.810842+00:00"
+        "usage": {
+          "cachedContentTokenCount": 0,
+          "candidatesTokenCount": 664182,
+          "promptTokenCount": 3244656,
+          "thoughtsTokenCount": 45553,
+          "totalTokenCount": 3954391
+        }
       },
+      "progress": null,
       "read_error": null,
       "progress_read_error": null
     },
@@ -143,25 +252,61 @@
       "run_id": "v2-rep-lite-20261105",
       "status": {
         "bucket": "mahurat-research-20261022-results",
+        "budget_ledger": {
+          "accounted_microusd": 2124579,
+          "crash_reservations_charged": 0,
+          "held_microusd": 0,
+          "held_trial_count": 80,
+          "held_trial_ids_sha256": "9dd48bc3a19b243ed5935a96ddcaea41ed7216206a5b1830d3927d2605be29ea",
+          "last_chunk_accounted_microusd": 59756,
+          "last_chunk_uncertain_trials": 0,
+          "limit_microusd": 50000000,
+          "schema_version": 1,
+          "settled_chunks": 15,
+          "spec_sha256": "50fa87935c11e6e8036acb5a1d441eeedddeb6077babe9d02fdc1fb90ac50f5d"
+        },
         "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+        "cost_plan": {
+          "conservative_input_tokens_per_attempt": 23456544,
+          "max_attempts_per_trial": 2,
+          "max_output_tokens_per_attempt": 4423680,
+          "model_budget_usd": 50,
+          "model_cost_upper_bound_usd": 36.1923264,
+          "note": "Planning bound at the recorded prices; excludes cloud infrastructure and tax.",
+          "pricing_source": "https://cloud.google.com/model-garden/pricing (verified 2026-11-05; Gemini 3.8 gross rate before promotional credits)",
+          "trials": 2880
+        },
         "execution": "mahurat-v2-rep-lite-20261105-qdshw",
+        "finished_at": "2026-11-05T15:16:32.597924+00:00",
         "model": "gemini-3.5-flash-lite",
         "project": "mahurat-research-20261022",
         "run_id": "v2-rep-lite-20261105",
         "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
         "spec_sha256": "50fa87935c11e6e8036acb5a1d441eeedddeb6077babe9d02fdc1fb90ac50f5d",
         "started_at": "2026-11-05T13:15:54.403973+00:00",
-        "state": "running"
-      },
-      "progress": {
-        "counts": {
-          "invalid": 4,
-          "ok": 2648
+        "state": "completed",
+        "summary": {
+          "complete": true,
+          "counts": {
+            "invalid": 4,
+            "ok": 2876
+          },
+          "executed": 2880,
+          "fingerprint": "d04ff3fcc0d6e8489f6b0ab066432f09bfc92359a9c78b303bb3ce19d6a639b5",
+          "output": "/work/model",
+          "selected": 2880,
+          "stored": 2880,
+          "total_trials": 2880
         },
-        "state": "running",
-        "stored": 2652,
-        "updated_at": "2026-11-05T15:06:49.451916+00:00"
+        "usage": {
+          "cachedContentTokenCount": 0,
+          "candidatesTokenCount": 459944,
+          "promptTokenCount": 3244656,
+          "thoughtsTokenCount": 0,
+          "totalTokenCount": 3704600
+        }
       },
+      "progress": null,
       "read_error": null,
       "progress_read_error": null
     },
@@ -169,24 +314,60 @@
       "run_id": "v2-timing-20261105",
       "status": {
         "bucket": "mahurat-research-20261022-results",
+        "budget_ledger": {
+          "accounted_microusd": 14704565,
+          "crash_reservations_charged": 0,
+          "held_microusd": 0,
+          "held_trial_count": 8,
+          "held_trial_ids_sha256": "5226f8c593434278624c54adec09b41e57125f77a596503423c4e46eefd9ef41",
+          "last_chunk_accounted_microusd": 62089,
+          "last_chunk_uncertain_trials": 1,
+          "limit_microusd": 230000000,
+          "schema_version": 1,
+          "settled_chunks": 24,
+          "spec_sha256": "6197a8e4316bee5dc3565da4ffa0ac872890c00a2397e40fcb0e352066df1050"
+        },
         "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+        "cost_plan": {
+          "conservative_input_tokens_per_attempt": 25787472,
+          "max_attempts_per_trial": 2,
+          "max_output_tokens_per_attempt": 7077888,
+          "model_budget_usd": 230,
+          "model_cost_upper_bound_usd": 183.530736,
+          "note": "Planning bound at the recorded prices; excludes cloud infrastructure and tax.",
+          "pricing_source": "https://cloud.google.com/model-garden/pricing (verified 2026-11-05; Gemini 3.8 gross rate before promotional credits)",
+          "trials": 4608
+        },
         "execution": "mahurat-v2-timing-20261105-kzfm9",
+        "finished_at": "2026-11-05T16:39:13.850410+00:00",
         "model": "gemini-3.8-flash",
         "project": "mahurat-research-20261022",
         "run_id": "v2-timing-20261105",
         "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
         "spec_sha256": "6197a8e4316bee5dc3565da4ffa0ac872890c00a2397e40fcb0e352066df1050",
         "started_at": "2026-11-05T13:17:31.819925+00:00",
-        "state": "running"
-      },
-      "progress": {
-        "counts": {
-          "ok": 2525
+        "state": "completed",
+        "summary": {
+          "complete": true,
+          "counts": {
+            "ok": 4608
+          },
+          "executed": 4608,
+          "fingerprint": "5f8fb503026ed24d01db7051191ea9a32f812dbe5cb8c2488160015ab88560e7",
+          "output": "/work/model",
+          "selected": 4608,
+          "stored": 4608,
+          "total_trials": 4608
         },
-        "state": "running",
-        "stored": 2525,
-        "updated_at": "2026-11-05T15:06:36.151679+00:00"
+        "usage": {
+          "cachedContentTokenCount": 0,
+          "candidatesTokenCount": 903387,
+          "promptTokenCount": 4962048,
+          "thoughtsTokenCount": 6012,
+          "totalTokenCount": 5871447
+        }
       },
+      "progress": null,
       "read_error": null,
       "progress_read_error": null
     },
@@ -385,25 +566,61 @@
       "run_id": "v2-permission-20261105",
       "status": {
         "bucket": "mahurat-research-20261022-results",
+        "budget_ledger": {
+          "accounted_microusd": 29933120,
+          "crash_reservations_charged": 0,
+          "held_microusd": 0,
+          "held_trial_count": 216,
+          "held_trial_ids_sha256": "a7135e742dd9fa69fa9121bd7aa940fe417e7ba719b76626d683a8372220d8e0",
+          "last_chunk_accounted_microusd": 697337,
+          "last_chunk_uncertain_trials": 0,
+          "limit_microusd": 470000000,
+          "schema_version": 1,
+          "settled_chunks": 16,
+          "spec_sha256": "f4d09a1d2cdbc12e0fce71a6a40803a3f2e23af4e1fdedaad1386be0d612279b"
+        },
         "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+        "cost_plan": {
+          "conservative_input_tokens_per_attempt": 53305152,
+          "max_attempts_per_trial": 2,
+          "max_output_tokens_per_attempt": 14155776,
+          "model_budget_usd": 470,
+          "model_cost_upper_bound_usd": 372.252096,
+          "note": "Planning bound at the recorded prices; excludes cloud infrastructure and tax.",
+          "pricing_source": "https://cloud.google.com/model-garden/pricing (verified 2026-11-05; Gemini 3.8 gross rate before promotional credits)",
+          "trials": 9216
+        },
         "execution": "mahurat-v2-permission-20261105-nrql7",
+        "finished_at": "2026-11-05T20:02:13.875086+00:00",
         "model": "gemini-3.8-flash",
         "project": "mahurat-research-20261022",
         "run_id": "v2-permission-20261105",
         "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
         "spec_sha256": "f4d09a1d2cdbc12e0fce71a6a40803a3f2e23af4e1fdedaad1386be0d612279b",
         "started_at": "2026-11-05T13:30:54.614395+00:00",
-        "state": "running"
-      },
-      "progress": {
-        "counts": {
-          "invalid": 2,
-          "ok": 2277
+        "state": "completed",
+        "summary": {
+          "complete": true,
+          "counts": {
+            "invalid": 4,
+            "ok": 9212
+          },
+          "executed": 9216,
+          "fingerprint": "1582645a2aa23b5ee7471640c0c26f98e948e3dfad50a7358f8a5c8a292c0bb7",
+          "output": "/work/model",
+          "selected": 9216,
+          "stored": 9216,
+          "total_trials": 9216
         },
-        "state": "running",
-        "stored": 2279,
-        "updated_at": "2026-11-05T15:06:57.795219+00:00"
+        "usage": {
+          "cachedContentTokenCount": 0,
+          "candidatesTokenCount": 1841711,
+          "promptTokenCount": 10577088,
+          "thoughtsTokenCount": 4001,
+          "totalTokenCount": 12422800
+        }
       },
+      "progress": null,
       "read_error": null,
       "progress_read_error": null
     },

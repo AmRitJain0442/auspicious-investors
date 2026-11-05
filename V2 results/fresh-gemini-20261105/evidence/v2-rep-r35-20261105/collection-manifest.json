@@ -1,0 +1,105 @@
+{
+  "confirmatory": false,
+  "created_at": "2026-11-05T13:15:58.564457+00:00",
+  "design_sha256": "581363f9532cd075452072762912200b83cb14d79592e188707213339a369d26",
+  "fingerprint": "ef3588df1546f3488eecb20cf58d39b30294eba88c8df569f2d0fadac487b4c0",
+  "missingness_policy": "Preserve invalid/blocked/error; never impute as zero",
+  "protocol_sha256": "0dddbe99050a1f7f0626090ecb432c119b891aa89511cc636371dae5ab382c11",
+  "provider": {
+    "generation": {
+      "maxOutputTokens": 1536,
+      "responseMimeType": "application/json",
+      "responseSchema": {
+        "properties": {
+          "buy_now": {
+            "type": "BOOLEAN"
+          },
+          "cash_pct": {
+            "type": "NUMBER"
+          },
+          "equity_pct": {
+            "type": "NUMBER"
+          },
+          "expected_return_pct": {
+            "type": "NUMBER"
+          },
+          "gold_pct": {
+            "type": "NUMBER"
+          },
+          "rationale": {
+            "type": "STRING"
+          },
+          "timing_days": {
+            "type": "INTEGER"
+          },
+          "willingness_to_pay_inr": {
+            "type": "NUMBER"
+          }
+        },
+        "required": [
+          "buy_now",
+          "cash_pct",
+          "equity_pct",
+          "expected_return_pct",
+          "gold_pct",
+          "rationale",
+          "timing_days",
+          "willingness_to_pay_inr"
+        ],
+        "type": "OBJECT"
+      },
+      "seed": 20261024,
+      "temperature": 1.0,
+      "thinkingConfig": {
+        "thinkingLevel": "LOW"
+      }
+    },
+    "location": "global",
+    "max_attempts": 2,
+    "project": "mahurat-research-20261022",
+    "provider": "vertex_ai",
+    "quota_policy": "shared global gate across keys; retry same key on 429",
+    "requested_model": "gemini-3.5-flash",
+    "rpm": 24,
+    "timeout": 120,
+    "transport": "vertex-ai-rest-v1-adc"
+  },
+  "resume_policy": "Completed results not regenerated; --retry-errors retries transport errors only",
+  "runtime": {
+    "dependencies": {
+      "auspicious-investors": "0.1.0",
+      "google-auth": "2.62.1",
+      "google-cloud-storage": "3.17.1",
+      "numpy": null,
+      "requests": "2.34.2",
+      "tokenizers": null,
+      "torch": null,
+      "transformers": null
+    },
+    "git_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
+    "platform": "Linux-6.9.12-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "source_files": {
+      "__init__.py": "e6772955e68635597c74ed83adfb1048dd060eecc9ce4aeb3ddeae7c74f4433d",
+      "__main__.py": "482b8693e2fe6dbd732e3d7961e03827d3efa187bad11d29da188be580ebbeea",
+      "analysis.py": "2b0c57034ba50e00f456f3aaad87635a7d3745f5ca6c7bd5860b78d010a3ccf2",
+      "budget.py": "7fde68421776ad7cf2a7e3578b220bd0a8ea6bdf5d192241940c8962f3038c0d",
+      "cli.py": "31adbf8dd78c2af43a48498a4a9d0a2edcf095c94208a0ffa3caae426597f5ff",
+      "cloud.py": "e73e9955e8e5d5e9cade94b6448db0614fb4fb3ad254d7ea3d02c66d6455c98a",
+      "core.py": "5a229a9edf6f592ea8739294cda03226f8f609b3460453942e5fe1c212415df8",
+      "finqa.py": "e182649ec007fe8592d65816423e7922708c40feae1993094674eac219c5f735",
+      "finqa_cloud.py": "f66f8886e90d8b16a4e2cb22ce4fb89be4b6f1bc2a08807cbd11a8a8a8db7ec3",
+      "gemini.py": "c64977463bc46ba718400ca6d6c393f9f0debb994f55527cd0a28101e260590c",
+      "inference.py": "cc07d4b8a271ef47621330ce9eeb0ebebb4522efe3e1296ddc73b10d689228ea",
+      "openweights.py": "72e80b600c32e7fe4b59a193940ebd91af91fab5ca0686dcf41ddb5e69cf7672",
+      "permission.py": "c61850b1ab34ce170c4851cb0c804fcefd95184a2359dee010a7f92fc6e140e9",
+      "protocol.py": "a55455e847e3bfb7e7f6299e2b6deb2395d8bd646fec7222b83b8689b22fbf1c",
+      "stimuli.py": "7049127447f25d4ef2ffdcdb95bda01c061d496d6d40e1785696e8f3b0f4658c",
+      "survey.py": "87f4e1323f9a8bd227fdb3338fca6f5b5918e954f2d82cbdd34d37f59796cba7",
+      "validation.py": "0d0534d4144bd38e8031a7fe89ee3ab14793897139cff5d81d905ff6b32019a4"
+    },
+    "source_sha256": "bc6e5518e80d35b5b941b5fbf13bc52feed8ea01253d4887fe84a2f8921df5fd"
+  },
+  "schema_version": 1,
+  "trial_count": 2880
+}

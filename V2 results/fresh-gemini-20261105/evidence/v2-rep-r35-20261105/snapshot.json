@@ -1,0 +1,31 @@
+{
+  "run_id": "v2-rep-r35-20261105",
+  "planned_trials": 2880,
+  "recorded_trials": 2880,
+  "roster_complete": true,
+  "counts": {
+    "ok": 2877,
+    "invalid": 3
+  },
+  "schema_valid_fraction_of_recorded": 0.9989583333333333,
+  "raw_records_sha256": "6180dd7f93439287773e839c10b8b17241d38400a39af2a822c07133c70133dc",
+  "compressed_records_sha256": "5a83482815563b0e5a0ae32141a4ed8ff35249c75142e4dedc91040adb01a57a",
+  "original_roster_sha256": "c32fc1e5b14685d1d44a7b78db77523ade8178fe9c5423d0228b019ecac55094",
+  "compressed_roster_sha256": "5c2867416668688257ea585e3ef022aebd378429bc9e9f576695b7f154a38fe7",
+  "collector_revisions": {
+    "07b1f558c6b686db5d11c41f3dda775995a113ec": 2880
+  },
+  "observed_model_versions": {
+    "gemini-3.5-flash": 2880
+  },
+  "usage_recorded": {
+    "promptTokenCount": 3244656,
+    "candidatesTokenCount": 664182,
+    "thoughtsTokenCount": 45553,
+    "totalTokenCount": 3954391
+  },
+  "latest_request_started_at": "2026-11-05T15:16:15.539121+00:00",
+  "original_roster_verified": true,
+  "scope": "Complete collection",
+  "archived_at_utc": "2026-11-05T16:11:02.845228+00:00"
+}

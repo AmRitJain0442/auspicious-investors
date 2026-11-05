@@ -1,12 +1,55 @@
 {
   "bucket": "mahurat-research-20261022-results",
+  "budget_ledger": {
+    "accounted_microusd": 14704565,
+    "crash_reservations_charged": 0,
+    "held_microusd": 0,
+    "held_trial_count": 8,
+    "held_trial_ids_sha256": "5226f8c593434278624c54adec09b41e57125f77a596503423c4e46eefd9ef41",
+    "last_chunk_accounted_microusd": 62089,
+    "last_chunk_uncertain_trials": 1,
+    "limit_microusd": 230000000,
+    "schema_version": 1,
+    "settled_chunks": 24,
+    "spec_sha256": "6197a8e4316bee5dc3565da4ffa0ac872890c00a2397e40fcb0e352066df1050"
+  },
   "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+  "cost_plan": {
+    "conservative_input_tokens_per_attempt": 25787472,
+    "max_attempts_per_trial": 2,
+    "max_output_tokens_per_attempt": 7077888,
+    "model_budget_usd": 230,
+    "model_cost_upper_bound_usd": 183.530736,
+    "note": "Planning bound at the recorded prices; excludes cloud infrastructure and tax.",
+    "pricing_source": "https://cloud.google.com/model-garden/pricing (verified 2026-11-05; Gemini 3.8 gross rate before promotional credits)",
+    "trials": 4608
+  },
   "execution": "mahurat-v2-timing-20261105-kzfm9",
+  "finished_at": "2026-11-05T16:39:13.850410+00:00",
   "model": "gemini-3.8-flash",
   "project": "mahurat-research-20261022",
   "run_id": "v2-timing-20261105",
   "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
   "spec_sha256": "6197a8e4316bee5dc3565da4ffa0ac872890c00a2397e40fcb0e352066df1050",
   "started_at": "2026-11-05T13:17:31.819925+00:00",
-  "state": "running"
+  "state": "completed",
+  "summary": {
+    "complete": true,
+    "counts": {
+      "ok": 4608
+    },
+    "executed": 4608,
+    "fingerprint": "5f8fb503026ed24d01db7051191ea9a32f812dbe5cb8c2488160015ab88560e7",
+    "output": "/work/model",
+    "selected": 4608,
+    "stored": 4608,
+    "total_trials": 4608
+  },
+  "usage": {
+    "cachedContentTokenCount": 0,
+    "candidatesTokenCount": 903387,
+    "promptTokenCount": 4962048,
+    "thoughtsTokenCount": 6012,
+    "totalTokenCount": 5871447
+  }
 }

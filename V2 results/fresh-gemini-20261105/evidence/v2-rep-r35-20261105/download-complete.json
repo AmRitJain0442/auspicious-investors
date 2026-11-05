@@ -1,0 +1,10 @@
+﻿{
+    "run_id":  "v2-rep-r35-20261105",
+    "verification_scope":  "Every SHA256-listed artifact; raw responses, trial roster and scientific metadata. Unlisted redundant bulk objects are not part of this checksum proof.",
+    "state":  "completed",
+    "checksums_verified":  true,
+    "source":  "gs://mahurat-research-20261022-results/runs/v2-rep-r35-20261105",
+    "downloaded_at":  "2026-11-05T16:10:44.2138858Z",
+    "bulk_prefix_sync_finished":  true,
+    "manifest_files_verified":  34
+}

@@ -1,9 +1,10 @@
 {
   "counts": {
+    "error": 1,
     "invalid": 1,
-    "ok": 12914
+    "ok": 18770
   },
   "state": "running",
-  "stored": 12915,
-  "updated_at": "2026-11-05T15:06:27.121015+00:00"
+  "stored": 18772,
+  "updated_at": "2026-11-05T15:58:41.502598+00:00"
 }

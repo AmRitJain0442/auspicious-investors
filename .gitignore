@@ -37,3 +37,6 @@ research/authored/*.toc
 research/authored/*.fls
 research/authored/*.fdb_latexmk
 [Rr][Ee][Ss][Ee][Aa][Rr][Cc][Hh]_[Rr][Ee][Vv][Ii][Ee][Ww].md
+
+# Fresh Gemini v2-full cloud analysis.json exceeds the GitHub 100 MB limit; a byte-exact gzip and SHA256 receipt are committed beside it.
+/V2 results/fresh-gemini-20261105/per-run-analysis/v2-full-20261105/analysis/analysis.json
