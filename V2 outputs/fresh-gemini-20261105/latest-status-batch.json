@@ -1,5 +1,5 @@
 {
-  "read_at_utc": "2026-11-05T14:05:58.232236+00:00",
+  "read_at_utc": "2026-11-05T14:16:31.727029+00:00",
   "runs": [
     {
       "run_id": "v2-pilot-20261105",
@@ -17,11 +17,11 @@
       },
       "progress": {
         "counts": {
-          "ok": 1224
+          "ok": 1474
         },
         "state": "running",
-        "stored": 1224,
-        "updated_at": "2026-11-05T14:05:41.094853+00:00"
+        "stored": 1474,
+        "updated_at": "2026-11-05T14:16:14.049834+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -43,11 +43,11 @@
       "progress": {
         "counts": {
           "invalid": 1,
-          "ok": 5999
+          "ok": 7269
         },
         "state": "running",
-        "stored": 6000,
-        "updated_at": "2026-11-05T14:05:37.064080+00:00"
+        "stored": 7270,
+        "updated_at": "2026-11-05T14:16:18.823402+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -68,11 +68,11 @@
       },
       "progress": {
         "counts": {
-          "ok": 1180
+          "ok": 1437
         },
         "state": "running",
-        "stored": 1180,
-        "updated_at": "2026-11-05T14:05:30.125695+00:00"
+        "stored": 1437,
+        "updated_at": "2026-11-05T14:16:24.768871+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -94,11 +94,11 @@
       "progress": {
         "counts": {
           "invalid": 2,
-          "ok": 1189
+          "ok": 1437
         },
         "state": "running",
-        "stored": 1191,
-        "updated_at": "2026-11-05T14:05:42.082338+00:00"
+        "stored": 1439,
+        "updated_at": "2026-11-05T14:16:05.945159+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -120,11 +120,11 @@
       "progress": {
         "counts": {
           "invalid": 3,
-          "ok": 1192
+          "ok": 1436
         },
         "state": "running",
-        "stored": 1195,
-        "updated_at": "2026-11-05T14:05:48.073309+00:00"
+        "stored": 1439,
+        "updated_at": "2026-11-05T14:16:01.340866+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -145,11 +145,11 @@
       },
       "progress": {
         "counts": {
-          "ok": 1140
+          "ok": 1379
         },
         "state": "running",
-        "stored": 1140,
-        "updated_at": "2026-11-05T14:05:54.770294+00:00"
+        "stored": 1379,
+        "updated_at": "2026-11-05T14:15:59.248062+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -171,11 +171,11 @@
       "progress": {
         "counts": {
           "invalid": 2,
-          "ok": 1151
+          "ok": 1398
         },
         "state": "running",
-        "stored": 1153,
-        "updated_at": "2026-11-05T14:05:50.620837+00:00"
+        "stored": 1400,
+        "updated_at": "2026-11-05T14:16:29.547274+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -325,11 +325,12 @@
       },
       "progress": {
         "counts": {
-          "ok": 819
+          "invalid": 1,
+          "ok": 1080
         },
         "state": "running",
-        "stored": 819,
-        "updated_at": "2026-11-05T14:05:33.907367+00:00"
+        "stored": 1081,
+        "updated_at": "2026-11-05T14:16:29.148527+00:00"
       },
       "read_error": null,
       "progress_read_error": null
