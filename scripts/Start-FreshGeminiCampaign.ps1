@@ -1,10 +1,13 @@
-param([switch]$Smoke)
+param([switch]$Smoke, [switch]$BaseOnly, [switch]$PermissionOnly)
 $ErrorActionPreference = 'Stop'
 $repoDir = Split-Path $PSScriptRoot -Parent
 $resultDir = Join-Path $repoDir 'V2 results\fresh-gemini-20261105'
 $outputDir = Join-Path $repoDir 'V2 outputs\fresh-gemini-20261105'
 $campaign = Get-Content -LiteralPath (Join-Path $resultDir 'CAMPAIGN.json') -Raw -Encoding UTF8 | ConvertFrom-Json
 $runs = if ($Smoke) { $campaign.smoke_runs } else { $campaign.runs }
+if ($BaseOnly -and $PermissionOnly) { throw 'Select base cohorts or permission, not both' }
+if ($BaseOnly) { $runs = @($runs | Where-Object { $_.kind -ne 'permission' }) }
+if ($PermissionOnly) { $runs = @($runs | Where-Object { $_.kind -eq 'permission' }) }
 if (-not $runs) { throw 'No frozen run specifications selected' }
 $deployDir = Join-Path $outputDir 'deployments'
 New-Item -ItemType Directory -Path $deployDir -Force | Out-Null

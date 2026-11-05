@@ -7,6 +7,15 @@ Start with the [new-agent repository guide](auspicious-research/GUIDE.md). It
 maps the result files, raw data, source code, paper, reproduction commands,
 private cloud backups, key findings, and interpretation limits.
 
+Fresh Gemini collection is underway: **56,568 new scientific observations**,
+including all 47,352 prior observations collected again and 9,216 new
+permission/order trials explicitly authorized as unreviewed exploratory data.
+Read [the fresh results guide](<V2 results/fresh-gemini-20261105/README.md>) and
+[fresh outputs guide](<V2 outputs/fresh-gemini-20261105/README.md>). Raw responses,
+exact new run specifications, progress, provenance and analyses are separated
+from the earlier V2 retained-data replay. The earlier PDFs do not yet report
+this new campaign. Independent material reviews are not claimed.
+
 Latest regeneration (5 November 2026): [V2 results](<V2 results/README.md>) and
 [V2 outputs](<V2 outputs/README.md>). The same canonical folders are committed
 inside `auspicious-research/`. Start with the regenerated

@@ -11,6 +11,12 @@ model calls.
 
 ## Read the completed study
 
+**Fresh Gemini collection is now underway:** [56,568 new observations](<V2 results/fresh-gemini-20261105/README.md>)
+comprise all 47,352 prior observations collected again plus 9,216 new permission/order
+trials. The user explicitly authorized the latter as unreviewed exploratory data.
+Read the [fresh outputs and deployment records](<V2 outputs/fresh-gemini-20261105/README.md>)
+and current collection status; the PDFs below still describe the earlier campaign.
+
 The latest retained-data regeneration is in [V2 results](<V2 results/README.md>)
 and [V2 outputs](<V2 outputs/README.md>), using teammate revision `7ffc1c1`.
 All 27 tables reproduce exactly from 47,352 retained observations; 244 offline

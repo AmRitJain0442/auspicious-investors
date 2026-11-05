@@ -8,6 +8,24 @@ review copy remains preserved; raw infrastructure provenance retains its origina
 
 ## 1. Start here
 
+### Fresh Gemini collection, 5 November 2026
+
+The user requested actual new model responses rather than the preceding V2
+retained-data replay. The [fresh collection guide](<V2 results/fresh-gemini-20261105/README.md>)
+maps **56,568 planned scientific observations**, exact fresh-ID specifications,
+raw response archives, live status and new analysis tables. The
+[fresh output guide](<V2 outputs/fresh-gemini-20261105/README.md>) maps image builds,
+245-test validation, execution submissions and cloud status records.
+
+All 47,352 prior observations are recollected with matching prompt/trial
+identities, plus 9,216 permission/order trials. The user explicitly selected
+"Collect as unreviewed exploratory data"; its
+[material-bound authorization](research/protocols/fresh-gemini-v2-permission-authorization.json)
+permits collection while preserving draft materials and absent independent
+reviews. That permission is distinct from an approval or engineering-smoke label.
+All 444 engineering-smoke observations are excluded. Previous papers, figures,
+results and releases remain preserved and describe their earlier collection.
+
 ### Latest regeneration: V2, 5 November 2026
 
 The latest source replay uses teammate revision
