@@ -1,0 +1,10 @@
+{
+    "next_run_utc":  "2026-11-05T13:55:33.0000000Z",
+    "also_runs_at_logon":  true,
+    "task_name":  "MahuratV2Fresh-20261105",
+    "scope":  "Verified real scheduled cycle: status reads, terminal downloads, checksum verification, raw archiving, workspace mirrors and normal Git publication.",
+    "interval_minutes":  10,
+    "makes_model_calls":  false,
+    "last_successful_run_utc":  "2026-11-05T13:45:34.0000000Z",
+    "last_task_result":  0
+}
