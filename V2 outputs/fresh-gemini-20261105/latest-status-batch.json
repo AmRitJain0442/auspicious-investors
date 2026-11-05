@@ -1,11 +1,29 @@
 {
-  "read_at_utc": "2026-11-05T14:30:36.842747+00:00",
+  "read_at_utc": "2026-11-05T14:35:55.295331+00:00",
   "runs": [
     {
       "run_id": "v2-pilot-20261105",
-      "status": null,
-      "progress": null,
-      "read_error": "<urlopen error EOF occurred in violation of protocol (_ssl.c:997)>",
+      "status": {
+        "bucket": "mahurat-research-20261022-results",
+        "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+        "execution": "mahurat-v2-pilot-20261105-nsgc4",
+        "model": "gemini-3.8-flash",
+        "project": "mahurat-research-20261022",
+        "run_id": "v2-pilot-20261105",
+        "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
+        "spec_sha256": "90a80551af4fa529cdad584ff5c1bef4620d82d7bdea9c86d7afffcac57e7041",
+        "started_at": "2026-11-05T13:14:13.813657+00:00",
+        "state": "running"
+      },
+      "progress": {
+        "counts": {
+          "ok": 1940
+        },
+        "state": "running",
+        "stored": 1940,
+        "updated_at": "2026-11-05T14:35:49.362654+00:00"
+      },
+      "read_error": null,
       "progress_read_error": null
     },
     {
@@ -25,11 +43,11 @@
       "progress": {
         "counts": {
           "invalid": 1,
-          "ok": 8770
+          "ok": 9424
         },
         "state": "running",
-        "stored": 8771,
-        "updated_at": "2026-11-05T14:30:21.334300+00:00"
+        "stored": 9425,
+        "updated_at": "2026-11-05T14:35:47.761868+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -50,11 +68,11 @@
       },
       "progress": {
         "counts": {
-          "ok": 1727
+          "ok": 1851
         },
         "state": "running",
-        "stored": 1727,
-        "updated_at": "2026-11-05T14:30:19.122400+00:00"
+        "stored": 1851,
+        "updated_at": "2026-11-05T14:35:31.837154+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -76,11 +94,11 @@
       "progress": {
         "counts": {
           "invalid": 2,
-          "ok": 1766
+          "ok": 1902
         },
         "state": "running",
-        "stored": 1768,
-        "updated_at": "2026-11-05T14:29:50.749147+00:00"
+        "stored": 1904,
+        "updated_at": "2026-11-05T14:35:33.952985+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -102,11 +120,11 @@
       "progress": {
         "counts": {
           "invalid": 3,
-          "ok": 1779
+          "ok": 1901
         },
         "state": "running",
-        "stored": 1782,
-        "updated_at": "2026-11-05T14:30:20.433502+00:00"
+        "stored": 1904,
+        "updated_at": "2026-11-05T14:35:27.753624+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -127,11 +145,11 @@
       },
       "progress": {
         "counts": {
-          "ok": 1715
+          "ok": 1837
         },
         "state": "running",
-        "stored": 1715,
-        "updated_at": "2026-11-05T14:30:12.486422+00:00"
+        "stored": 1837,
+        "updated_at": "2026-11-05T14:35:19.811173+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -153,11 +171,11 @@
       "progress": {
         "counts": {
           "invalid": 2,
-          "ok": 1727
+          "ok": 1848
         },
         "state": "running",
-        "stored": 1729,
-        "updated_at": "2026-11-05T14:30:19.183215+00:00"
+        "stored": 1850,
+        "updated_at": "2026-11-05T14:35:48.583554+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -308,11 +326,11 @@
       "progress": {
         "counts": {
           "invalid": 1,
-          "ok": 1407
+          "ok": 1534
         },
         "state": "running",
-        "stored": 1408,
-        "updated_at": "2026-11-05T14:30:19.410864+00:00"
+        "stored": 1535,
+        "updated_at": "2026-11-05T14:35:41.165962+00:00"
       },
       "read_error": null,
       "progress_read_error": null
