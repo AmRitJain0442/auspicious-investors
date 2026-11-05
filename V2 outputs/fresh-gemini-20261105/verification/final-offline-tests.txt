@@ -1,0 +1,8 @@
+# Offline test suite, 2026-11-05T21:38Z (UTC), WSL Python 3.12: python -B -m unittest discover -s tests (final lines; fixture JSON output omitted)
+.........
+----------------------------------------------------------------------
+Ran 245 tests in 659.849s
+
+OK
+
+[exited with code 0]

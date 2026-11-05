@@ -1,0 +1,15 @@
+{
+ "archive": "MAHURAT_Fresh_Coauthor_Package.zip",
+ "bytes": 177199482,
+ "sha256": "ec9483f0ebf3d1337c9d89c1a87f22485bf777e318d39249af644065619eea5e",
+ "members": 591,
+ "payload_files": 589,
+ "built_at_utc": "2026-11-05T21:39:32.220691+00:00",
+ "verified_member_hashes": true,
+ "excluded": "per-run cloud analyses (derived, 477 MB); LaTeX aux/log; bytecode",
+ "authors": [
+  "Arnav Panda",
+  "Amrit Lahari"
+ ],
+ "status": "Exploratory coauthor draft; not independent review, preregistration or venue acceptance."
+}
