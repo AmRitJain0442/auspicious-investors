@@ -1,0 +1,21 @@
+{
+  "status": "UNCOLLECTED",
+  "full_planned_trials": 9216,
+  "smoke_planned_trials": 288,
+  "recorded_trials": 0,
+  "collection_ready": false,
+  "collection_blockers": [
+    "base stimuli lack an approved hash-bound review manifest",
+    "permission extension lacks an approved finance review bound to fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8",
+    "permission extension lacks an approved english_clarity review bound to fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8"
+  ],
+  "hosted_model_calls": 0,
+  "materials": {
+    "data/stimuli.json": "8c291556f7137d06d83532f4d36558309f36b45d8a4d659003f1a80c06cf6978",
+    "examples/permission-extension.json": "ce6037201ac396466c98d19c32139575918a4853cc9a230b5b6916d9654b9d9c",
+    "examples/permission-smoke.json": "43f9bde521b2b7d564fe67dc698b93cfaf5955db3dd433b4ba4a131d361b601d",
+    "examples/permission-study.json": "86d27143d862f7877c91f131e9d30ce7b7059080d828ca9eec720aa27c8360a2",
+    "research/protocols/permission-analysis-plan.json": "b3fc74efa9f4622d99ce8e1e1203b6129a05bb3d73336983bd82023cb76719ca"
+  },
+  "scope": "The latest main branch supplies tooling, draft materials and a plan, not new empirical outputs. Independently attributable review approvals are still required by the collection implementation."
+}

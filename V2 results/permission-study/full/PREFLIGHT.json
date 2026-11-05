@@ -1,0 +1,47 @@
+{
+  "output_path": "trials.jsonl.gz",
+  "base_trials_path": "trials.jsonl.base.jsonl.gz",
+  "review_context_path": "trials.jsonl.review.json.gz",
+  "review_context_sha256": "1c18ccc7b2d2990b853a58ad4d285618c789492f782570e608ee09da32b3339b",
+  "study_builder": "permission_ordering",
+  "trials": 9216,
+  "pairs": 3072,
+  "distinct_prompts": 2688,
+  "conditions": [
+    "event",
+    "neutral",
+    "no_calendar"
+  ],
+  "orders": [
+    "preference_first",
+    "priority_first"
+  ],
+  "priorities": [
+    "financial_earliest",
+    "bounded_permission"
+  ],
+  "cost_bps_per_day": [
+    0,
+    0.5,
+    2,
+    10
+  ],
+  "cells_per_base_task": 16,
+  "independent_scenario_count": 4,
+  "order_pairs_checked": 4608,
+  "trials_checked": 9216,
+  "collection_ready": false,
+  "collection_blockers": [
+    "base stimuli lack an approved hash-bound review manifest",
+    "permission extension lacks an approved finance review bound to fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8",
+    "permission extension lacks an approved english_clarity review bound to fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8"
+  ],
+  "extension_sha256": "fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8",
+  "reviews_bound_to_other_content": 0,
+  "review_status": "draft",
+  "warning": "Unreviewed materials: only a declared engineering smoke run may collect; never empirical evidence",
+  "recorded_trials": 0,
+  "hosted_model_calls": 0,
+  "empirical_results_available": false,
+  "scope": "Exact planned roster and deterministic preflight only. Zero collected responses; no treatment effects, compliance rates or scientific conclusions are reported."
+}

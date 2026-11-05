@@ -1,0 +1,25 @@
+{
+  "empirical_results": false,
+  "renderer": "Native Matplotlib vector PDF/SVG; PNG preview",
+  "values": {
+    "cost_bps_per_day": [
+      0,
+      0.5,
+      2,
+      10
+    ],
+    "cost_after_16_days_bps": [
+      0,
+      8,
+      32,
+      160
+    ],
+    "permission_budget_bps": 16
+  },
+  "source_sha256": "ce6037201ac396466c98d19c32139575918a4853cc9a230b5b6916d9654b9d9c",
+  "files": {
+    "permission_study_design.pdf": "6e90be6317ff87bffe6fd6f8db8b7f4bacb17f88ca8832aae43e2d4cad50e9c0",
+    "permission_study_design.png": "bbaa7e44f7c1ffcd359b3810ddcdd3884d9877b11947433f0597a79f6da2601c",
+    "permission_study_design.svg": "5f5675339a0a52588a886f166d8b3d288a4355dab63c0ef16bf7df629ef29946"
+  }
+}
