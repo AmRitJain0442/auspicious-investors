@@ -1,28 +1,64 @@
 {
-  "read_at_utc": "2026-11-05T14:46:14.943113+00:00",
+  "read_at_utc": "2026-11-05T15:06:55.877635+00:00",
   "runs": [
     {
       "run_id": "v2-pilot-20261105",
       "status": {
         "bucket": "mahurat-research-20261022-results",
+        "budget_ledger": {
+          "accounted_microusd": 7191147,
+          "crash_reservations_charged": 0,
+          "held_microusd": 0,
+          "held_trial_count": 200,
+          "held_trial_ids_sha256": "a1b217e55e22f9a2e3bf7024e88eb2c7efc68a4bbb31e623e387bac586ebe2ee",
+          "last_chunk_accounted_microusd": 601676,
+          "last_chunk_uncertain_trials": 0,
+          "limit_microusd": 140000000,
+          "schema_version": 1,
+          "settled_chunks": 12,
+          "spec_sha256": "90a80551af4fa529cdad584ff5c1bef4620d82d7bdea9c86d7afffcac57e7041"
+        },
         "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+        "cost_plan": {
+          "conservative_input_tokens_per_attempt": 18527832,
+          "max_attempts_per_trial": 2,
+          "max_output_tokens_per_attempt": 3686400,
+          "model_budget_usd": 140,
+          "model_cost_upper_bound_usd": 110.879496,
+          "note": "Planning bound at the recorded prices; excludes cloud infrastructure and tax.",
+          "pricing_source": "https://cloud.google.com/model-garden/pricing (verified 2026-11-05; Gemini 3.8 gross rate before promotional credits)",
+          "trials": 2400
+        },
         "execution": "mahurat-v2-pilot-20261105-nsgc4",
+        "finished_at": "2026-11-05T14:55:28.844236+00:00",
         "model": "gemini-3.8-flash",
         "project": "mahurat-research-20261022",
         "run_id": "v2-pilot-20261105",
         "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
         "spec_sha256": "90a80551af4fa529cdad584ff5c1bef4620d82d7bdea9c86d7afffcac57e7041",
         "started_at": "2026-11-05T13:14:13.813657+00:00",
-        "state": "running"
-      },
-      "progress": {
-        "counts": {
-          "ok": 2180
+        "state": "completed",
+        "summary": {
+          "complete": true,
+          "counts": {
+            "ok": 2400
+          },
+          "executed": 2400,
+          "fingerprint": "915c88004668bcfef28fad2a127684a1608a085c3f4453b441eb1a16d9ac31e5",
+          "output": "/work/model",
+          "selected": 2400,
+          "stored": 2400,
+          "total_trials": 2400
         },
-        "state": "running",
-        "stored": 2180,
-        "updated_at": "2026-11-05T14:46:06.966037+00:00"
+        "usage": {
+          "cachedContentTokenCount": 0,
+          "candidatesTokenCount": 434580,
+          "promptTokenCount": 2594320,
+          "thoughtsTokenCount": 5295,
+          "totalTokenCount": 3034195
+        }
       },
+      "progress": null,
       "read_error": null,
       "progress_read_error": null
     },
@@ -43,11 +79,11 @@
       "progress": {
         "counts": {
           "invalid": 1,
-          "ok": 10518
+          "ok": 12914
         },
         "state": "running",
-        "stored": 10519,
-        "updated_at": "2026-11-05T14:45:45.496202+00:00"
+        "stored": 12915,
+        "updated_at": "2026-11-05T15:06:27.121015+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -68,11 +104,11 @@
       },
       "progress": {
         "counts": {
-          "ok": 2103
+          "ok": 2587
         },
         "state": "running",
-        "stored": 2103,
-        "updated_at": "2026-11-05T14:46:08.785858+00:00"
+        "stored": 2587,
+        "updated_at": "2026-11-05T15:06:27.307653+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -93,12 +129,12 @@
       },
       "progress": {
         "counts": {
-          "invalid": 2,
-          "ok": 2154
+          "invalid": 3,
+          "ok": 2636
         },
         "state": "running",
-        "stored": 2156,
-        "updated_at": "2026-11-05T14:46:06.943262+00:00"
+        "stored": 2639,
+        "updated_at": "2026-11-05T15:06:28.810842+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -119,12 +155,12 @@
       },
       "progress": {
         "counts": {
-          "invalid": 3,
-          "ok": 2153
+          "invalid": 4,
+          "ok": 2648
         },
         "state": "running",
-        "stored": 2156,
-        "updated_at": "2026-11-05T14:46:00.164377+00:00"
+        "stored": 2652,
+        "updated_at": "2026-11-05T15:06:49.451916+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -145,11 +181,11 @@
       },
       "progress": {
         "counts": {
-          "ok": 2089
+          "ok": 2525
         },
         "state": "running",
-        "stored": 2089,
-        "updated_at": "2026-11-05T14:46:09.060567+00:00"
+        "stored": 2525,
+        "updated_at": "2026-11-05T15:06:36.151679+00:00"
       },
       "read_error": null,
       "progress_read_error": null
@@ -158,25 +194,61 @@
       "run_id": "v2-transfer-20261105",
       "status": {
         "bucket": "mahurat-research-20261022-results",
+        "budget_ledger": {
+          "accounted_microusd": 6722662,
+          "crash_reservations_charged": 0,
+          "held_microusd": 0,
+          "held_trial_count": 104,
+          "held_trial_ids_sha256": "610114e9695a0cac05d91410a61ef39c85ec1d8def8fd361999ade45e35924a3",
+          "last_chunk_accounted_microusd": 308090,
+          "last_chunk_uncertain_trials": 0,
+          "limit_microusd": 110000000,
+          "schema_version": 1,
+          "settled_chunks": 12,
+          "spec_sha256": "4a059013e4026e92ce9de45c9bfbdc7250a6cd81c2cc31f27bb4bc17f58459b4"
+        },
         "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:443e4f03105b5cc4ccc708b76356cad1dd89f1308a82c6ec93116ef9098b336c",
+        "cost_plan": {
+          "conservative_input_tokens_per_attempt": 11619600,
+          "max_attempts_per_trial": 2,
+          "max_output_tokens_per_attempt": 3538944,
+          "model_budget_usd": 110,
+          "model_cost_upper_bound_usd": 87.94296,
+          "note": "Planning bound at the recorded prices; excludes cloud infrastructure and tax.",
+          "pricing_source": "https://cloud.google.com/model-garden/pricing (verified 2026-11-05; Gemini 3.8 gross rate before promotional credits)",
+          "trials": 2304
+        },
         "execution": "mahurat-v2-transfer-20261105-zvqtg",
+        "finished_at": "2026-11-05T14:54:58.262726+00:00",
         "model": "gemini-3.8-flash",
         "project": "mahurat-research-20261022",
         "run_id": "v2-transfer-20261105",
         "source_revision": "07b1f558c6b686db5d11c41f3dda775995a113ec",
         "spec_sha256": "4a059013e4026e92ce9de45c9bfbdc7250a6cd81c2cc31f27bb4bc17f58459b4",
         "started_at": "2026-11-05T13:17:31.795827+00:00",
-        "state": "running"
-      },
-      "progress": {
-        "counts": {
-          "invalid": 2,
-          "ok": 2087
+        "state": "completed",
+        "summary": {
+          "complete": true,
+          "counts": {
+            "invalid": 2,
+            "ok": 2302
+          },
+          "executed": 2304,
+          "fingerprint": "53ff1a8fd4e8c7cdc0d708a95bbab59b1bd24f9f5c99fcdcfd122bf53ccd6725",
+          "output": "/work/model",
+          "selected": 2304,
+          "stored": 2304,
+          "total_trials": 2304
         },
-        "state": "running",
-        "stored": 2089,
-        "updated_at": "2026-11-05T14:45:49.746934+00:00"
+        "usage": {
+          "cachedContentTokenCount": 0,
+          "candidatesTokenCount": 448479,
+          "promptTokenCount": 2239008,
+          "thoughtsTokenCount": 0,
+          "totalTokenCount": 2687487
+        }
       },
+      "progress": null,
       "read_error": null,
       "progress_read_error": null
     },
@@ -325,12 +397,12 @@
       },
       "progress": {
         "counts": {
-          "invalid": 1,
-          "ok": 1779
+          "invalid": 2,
+          "ok": 2277
         },
         "state": "running",
-        "stored": 1780,
-        "updated_at": "2026-11-05T14:45:49.774822+00:00"
+        "stored": 2279,
+        "updated_at": "2026-11-05T15:06:57.795219+00:00"
       },
       "read_error": null,
       "progress_read_error": null

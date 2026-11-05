@@ -1,0 +1,1 @@
+provider,requested_model,model_version,generation_settings,language,festival,cue,role,persona_id,split,metric,unit,contrast,human_design,estimate,ci_low,ci_high,matched_model_pairs,matched_human_units,n_clusters,n_subjects,bootstrap_valid_draws,ci_method,ci_unavailable_reason,unmatched_model_pairs

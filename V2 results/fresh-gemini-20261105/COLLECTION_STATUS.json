@@ -4,53 +4,53 @@
     "planned_scientific_observations":  56568,
     "runs":  [
                  {
-                     "recorded":  2180,
+                     "recorded":  2400,
                      "planned":  2400,
                      "run_id":  "v2-pilot-20261105",
                      "engineering_smoke":  false,
-                     "state":  "running"
+                     "state":  "completed"
                  },
                  {
-                     "recorded":  10519,
+                     "recorded":  12915,
                      "planned":  28800,
                      "run_id":  "v2-full-20261105",
                      "engineering_smoke":  false,
                      "state":  "running"
                  },
                  {
-                     "recorded":  2103,
+                     "recorded":  2587,
                      "planned":  2880,
                      "run_id":  "v2-rep-r38-20261105",
                      "engineering_smoke":  false,
                      "state":  "running"
                  },
                  {
-                     "recorded":  2156,
+                     "recorded":  2639,
                      "planned":  2880,
                      "run_id":  "v2-rep-r35-20261105",
                      "engineering_smoke":  false,
                      "state":  "running"
                  },
                  {
-                     "recorded":  2156,
+                     "recorded":  2652,
                      "planned":  2880,
                      "run_id":  "v2-rep-lite-20261105",
                      "engineering_smoke":  false,
                      "state":  "running"
                  },
                  {
-                     "recorded":  2089,
+                     "recorded":  2525,
                      "planned":  4608,
                      "run_id":  "v2-timing-20261105",
                      "engineering_smoke":  false,
                      "state":  "running"
                  },
                  {
-                     "recorded":  2089,
+                     "recorded":  2304,
                      "planned":  2304,
                      "run_id":  "v2-transfer-20261105",
                      "engineering_smoke":  false,
-                     "state":  "running"
+                     "state":  "completed"
                  },
                  {
                      "recorded":  200,
@@ -74,7 +74,7 @@
                      "state":  "completed"
                  },
                  {
-                     "recorded":  1780,
+                     "recorded":  2279,
                      "planned":  9216,
                      "run_id":  "v2-permission-20261105",
                      "engineering_smoke":  false,
@@ -130,6 +130,6 @@
                      "state":  "completed"
                  }
              ],
-    "updated_at_utc":  "2026-11-05T14:46:31.5740629Z",
-    "known_recorded_scientific_observations":  25672
+    "updated_at_utc":  "2026-11-05T15:28:45.7372325Z",
+    "known_recorded_scientific_observations":  30901
 }
