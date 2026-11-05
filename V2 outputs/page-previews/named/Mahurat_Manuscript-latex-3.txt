@@ -1,0 +1,144 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(manuscript.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo))
+(acl.sty
+Conference Style for ACL
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg)
+
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+) (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/natbib\natbib.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty)))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+)))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty) (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+) (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+) (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty)))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty))))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\times.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\latexsym.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1ptm.fd))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
+
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pdf
+tex.def)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
+))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg)))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(../paper/generated/numbers.tex)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def) (Mahurat_Manuscript.aux)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/grfext\grfext.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(Mahurat_Manuscript.out) (Mahurat_Manuscript.out)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-ptm.cfg)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\ulasy.fd) [1{C:/Us
+ers/amrit/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/amrit/AppD
+ata/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
+Underfull \hbox (badness 1803) in paragraph at lines 63--63
+[]|\T1/ptm/m/n/9 (+20) Occasion con-
+
+Underfull \hbox (badness 2221) in paragraph at lines 63--64
+[]|\T1/ptm/m/n/9 (+20) Republic Day word-ing with-out the
+
+Underfull \hbox (badness 3849) in paragraph at lines 64--64
+[]|\T1/ptm/m/n/9 (+20) Purchase con-
+[2] (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd)
+Underfull \hbox (badness 4967) in paragraph at lines 82--83
+\T1/ptm/m/n/10.95 (+20) An ob-ser-va-tion is iden-ti-fied by \T1/pcr/m/n/10.95 
+(run_id,
+[3 <./figures/13_study_design.pdf>] [4] [5 <./figures/02_primary_timing.pdf>]
+[6 <./figures/04_timing_controls.pdf>] (Mahurat_Manuscript.bbl
+Underfull \hbox (badness 2662) in paragraph at lines 15--22
+[]\T1/ptm/m/n/10 (+20) Esin Dur-mus, Ka-rina Nguyen, Thomas I. Liao,
+
+Underfull \hbox (badness 2012) in paragraph at lines 15--22
+\T1/ptm/m/n/10 (+20) Jared Ka-plan, Jack Clark, and Deep Gan-guli.
+
+Underfull \hbox (badness 1622) in paragraph at lines 15--22
+\T1/ptm/m/n/10 (+20) sub-jec-tive global opin-ions in lan-guage mod-els[][].
+) [7] (Mahurat_Manuscript.aux) )
+(see the transcript file for additional information)<C:/Users/amrit/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/amrit/Ap
+pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/
+amrit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C
+:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr1
+0.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts
+/cm/cmr6.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/public/a
+msfonts/cm/cmr8.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/p
+ublic/amsfonts/cm/cmsy10.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/font
+s/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/amrit/AppData/Local/Programs/MiK
+TeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/amrit/AppData/Local/Prog
+rams/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/Users/amrit/AppData/Local/Pr
+ograms/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/amrit/AppData/Local
+/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/amrit/AppData/Lo
+cal/Programs/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/amrit/AppData/Lo
+cal/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/amrit/AppData/Lo
+cal/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
+Output written on Mahurat_Manuscript.pdf (7 pages, 314127 bytes).
+Transcript written on Mahurat_Manuscript.log.

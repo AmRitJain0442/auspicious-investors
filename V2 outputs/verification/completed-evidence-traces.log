@@ -1,0 +1,17 @@
+Tracing verified raw observations vertex-flash-pilot-20261023
+Tracing verified raw observations vertex-flash-full-20261024
+Tracing verified raw observations validation-rep-r38-20261024
+Tracing verified raw observations validation-finqa-r38-20261024
+Tracing verified raw observations validation-rep-r35-20261024
+Tracing verified raw observations validation-finqa-r35-20261024
+Tracing verified raw observations validation-rep-lite-20261024
+Tracing verified raw observations validation-finqa-lite-20261024
+Tracing verified raw observations validation-timing-20261024
+Tracing verified raw observations validation-transfer-20261024
+{
+  "status": "PASS",
+  "observations": 47352,
+  "weighted_pairs": 38936,
+  "tables_byte_identical": 27,
+  "contexts": 36
+}

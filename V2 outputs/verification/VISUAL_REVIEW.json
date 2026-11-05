@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "reviewed_at_utc": "2026-11-05T12:27:43.025729+00:00",
+  "reviewer": "Codex AI agent; visual/layout inspection, not independent scientific or peer review",
+  "documents": {
+    "paper/Mahurat_Manuscript.pdf": {
+      "sha256": "7fef1913e593ee379a718b9a88ab5a82301db73a824a2f8bba878608a7420cd3",
+      "pages": 7
+    },
+    "paper/Mahurat_Supplement.pdf": {
+      "sha256": "8f245a2420c5a467d7496d17fbee4201d50b18dd5e0390ef1ea20b8c1f1d744a",
+      "pages": 10
+    },
+    "anonymous-paper/Mahurat_Manuscript.pdf": {
+      "sha256": "99a3f69567cf91f84e7f02334d5ab6fb9dfdff726f5d2112ffbcb44d9caae30a",
+      "pages": 7
+    },
+    "anonymous-paper/Mahurat_Supplement.pdf": {
+      "sha256": "17fc739127599cd417c2e382451624bf731a1aba979894cc3f782cd7ad868b5d",
+      "pages": 10
+    }
+  },
+  "document_pages_inspected": 34,
+  "quality_report": {
+    "file": "quality-report/Research_Quality_Report.pdf",
+    "sha256": "77b589b6b2b75254b96ff9b16d44bb174748eab30c025b74ce0654a0d9c0a543",
+    "pages": 3,
+    "score_rerated": false,
+    "scope": "Fresh rendering of the prior AI-assisted rubric using the reanalyzed data. The subjective rating remains unchanged and is not independent peer review."
+  },
+  "research_figures_inspected": 16,
+  "planned_permission_design_inspected": true,
+  "methods": [
+    "All named and anonymous paper/supplement pages inspected using rendered contact sheets",
+    "All sixteen research figures inspected using four contact sheets",
+    "All three quality-report pages and the planned-study design diagram inspected",
+    "Automated text-boundary, native-vector, numeric-source and compilation checks supplement the visual pass"
+  ],
+  "findings": [
+    "Readable two-column main papers and supplements with consistent table and figure placement",
+    "No detected clipped labels, overlapping diagram text or text outside document pages",
+    "Arnav Panda and Amrit Lahari named edition and preserved anonymous review edition",
+    "Planned permission inputs and zero observations are explicitly labelled; no prospective findings are claimed"
+  ],
+  "quality_rating_scope": "Prior AI-assisted subjective rubric rerendered without rerating; retains historical date/authorship and is not independent review"
+}

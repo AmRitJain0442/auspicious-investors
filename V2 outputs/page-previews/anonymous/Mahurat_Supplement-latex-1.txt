@@ -1,0 +1,206 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(supplement.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo))
+(acl.sty
+Conference Style for ACL
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg)
+
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+) (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/lineno\lineno.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+)))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/natbib\natbib.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty)))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty) (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+) (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+) (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty)))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty))))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\times.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\latexsym.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1ptm.fd))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
+
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pdf
+tex.def)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
+))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg)))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(../paper/generated/numbers.tex)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def)
+No file Mahurat_Supplement.aux.
+
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/grfext\grfext.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-ptm.cfg)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\ulasy.fd)
+
+Package lineno Warning: Line number reference failed, re-run to get it right.
+
+
+LaTeX Warning: Reference `tab:cohorts' on page 1 undefined on input line 25.
+
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd)
+(generated/cohort-config.tex) (../paper/generated/data-quality.tex) [1{C:/Users
+/amrit/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/amrit/AppData
+/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}] [2]
+
+LaTeX Warning: Reference `tab:bounds' on page 3 undefined on input line 57.
+
+(../paper/generated/support-bounds.tex)
+(../paper/generated/original-marginals.tex)
+
+LaTeX Warning: Reference `tab:sensitivity' on page 3 undefined on input line 71
+.
+
+
+Underfull \hbox (badness 1424) in paragraph at lines 71--72
+\T1/ptm/m/n/10.95 (+20) maries are re-tained sep-a-rately in the review-
+
+Underfull \hbox (badness 4242) in paragraph at lines 71--72
+\T1/ptm/m/n/10.95 (+20) response ev-i-dence out-puts. Ta-ble [] dis-
+
+Underfull \hbox (badness 2426) in paragraph at lines 71--72
+\T1/ptm/m/n/10.95 (+20) plays se-lected dele-tion ranges: the orig-i-nal
+(generated/scenario-sensitivity.tex)
+
+LaTeX Warning: Reference `tab:timing' on page 3 undefined on input line 80.
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active
+Underfull \vbox (badness 10000) has occurred while \output is active
+(../paper/generated/timing-controls.tex)
+
+LaTeX Warning: Reference `tab:noise' on page 3 undefined on input line 94.
+
+
+Package natbib Warning: Citation `finqa' on page 3 undefined on input line 115.
+
+
+
+Underfull \hbox (badness 3601) in paragraph at lines 115--116
+\T1/ptm/m/n/10.95 (+20) eval-u-a-tor and li-cense are pinned to repos-i-
+
+Underfull \hbox (badness 10000) in paragraph at lines 115--116
+\T1/ptm/m/n/10.95 (+20) tory re-vi-sion \T1/pcr/m/n/10.95 0f16e2867befa6840783e
+
+
+Underfull \vbox (badness 6608) has occurred while \output is active
+Underfull \vbox (badness 6608) has occurred while \output is active [3]
+[4 <../figures/final/11_financial_compliance.pdf>] [5 <../figures/final/08_tran
+sfer_scenarios.pdf>] [6 <../figures/final/09_transfer_timing.pdf> <../figures/f
+inal/03_model_replication.pdf> <../figures/final/05_seed_stability.pdf>]
+(../paper/generated/finqa.tex) (../paper/generated/finqa-steps.tex)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1ptm.fd)
+Underfull \hbox (badness 2111) in paragraph at lines 140--141
+[]$\T1/pcr/m/n/10.95 research / evidence/$\T1/ptm/m/n/10.95 (+20) : per-run ex-
+act
+[7 <../figures/final/06_sampling_variation.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 141--142
+[]$\T1/pcr/m/n/10.95 scripts / analyze _ validation _
+
+Underfull \hbox (badness 1521) in paragraph at lines 141--142
+\T1/pcr/m/n/10.95 campaign . py$\T1/ptm/m/n/10.95 (+20) : fixed-roster ver-i-fi
+-ca-tion,
+
+Underfull \hbox (badness 6725) in paragraph at lines 143--144
+[]$\T1/pcr/m/n/10.95 research / paper / generated/$\T1/ptm/m/n/10.95 (+20) : nu
+-
+
+Underfull \hbox (badness 10000) in paragraph at lines 144--145
+[]$\T1/pcr/m/n/10.95 research / review-[]response /
+
+LaTeX Warning: Reference `fig:commands' on page 8 undefined on input line 156.
+
+[8]
+No file Mahurat_Supplement.bbl.
+
+Package natbib Warning: There were undefined citations.
+
+[9] [10] (Mahurat_Supplement.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `Mahurat_Supplement.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )
+(see the transcript file for additional information)<C:/Users/amrit/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/amrit/Ap
+pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/
+amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/User
+s/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/U
+sers/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/U
+sers/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb>
+Output written on Mahurat_Supplement.pdf (10 pages, 230238 bytes).
+Transcript written on Mahurat_Supplement.log.

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "authors": [
+    "Arnav Panda",
+    "Amrit Lahari"
+  ],
+  "main_text_pages": 7,
+  "documents": [
+    {
+      "file": "Mahurat_Manuscript.pdf",
+      "page_count": 7,
+      "sha256": "b62a7b7a45c780e7e9f114721588bd55426a1e93af3f5091442be549ffc93c21"
+    },
+    {
+      "file": "Mahurat_Supplement.pdf",
+      "page_count": 10,
+      "sha256": "1a6a378c8d4c3584c3603ab932cd1b94ef25fa3189d369c9c8e5de6987352351"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "python": "3.10.0 (tags/v3.10.0:b494f59, Oct  4 2021, 19:00:18) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "packages": {
+    "PyMuPDF": "1.23.8",
+    "Pillow": "12.3.0",
+    "matplotlib": "3.10.1",
+    "numpy": "1.26.4"
+  },
+  "scope": "Native Windows document build/inspection; scientific analysis and statistical plots execute under the separately recorded WSL environment."
+}

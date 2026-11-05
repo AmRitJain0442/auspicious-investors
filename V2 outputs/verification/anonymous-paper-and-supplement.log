@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "main_text_pages": 6,
+  "documents": [
+    {
+      "file": "Mahurat_Manuscript.pdf",
+      "page_count": 7,
+      "sha256": "571f02b062884c47aaeb8b3980a763400fe48cd5407cdc380efbb949762a9e24"
+    },
+    {
+      "file": "Mahurat_Supplement.pdf",
+      "page_count": 10,
+      "sha256": "5fb3ba0d3b5ebb04fc1475180c668439e53f42b31fca9894b8a26f9d93da67d0"
+    }
+  ],
+  "used_numeric_macros": 73
+}

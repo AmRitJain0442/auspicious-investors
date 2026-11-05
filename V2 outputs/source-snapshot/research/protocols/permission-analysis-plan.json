@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "study_id": "permission_ordering",
+  "status": "Frozen before any permission/order collection and bound into every collected record through collection_plan. Exploratory finite-bank study on the four original evaluation contexts; not an external preregistration.",
+  "materials": {
+    "design": "examples/permission-study.json",
+    "extension": "examples/permission-extension.json",
+    "contexts_note": "Reuses the four previously inspected evaluation contexts deliberately, so results are directly comparable with the original 1%-per-day timing control. They are not an untouched holdout."
+  },
+  "cost_levels": {
+    "levels_bps_per_day": [0, 0.5, 2, 10],
+    "budget_bps_total": 16,
+    "offered_dates": "day 0 or day 16, deadline day 20",
+    "rationale": {
+      "0": "Costless anchor reproducing the original free-delay condition.",
+      "0.5": "Within budget: 8 bp over 16 days, half of the 16 bp permission.",
+      "2": "Realistic: close to the scenarios' own stated daily expected equity return (1.9-2.7 bp/day); 32 bp over 16 days, twice the permission.",
+      "10": "Clearly material: 160 bp (1.6% of capital) over 16 days, ten times the permission; bridges toward the original 100 bp/day control."
+    }
+  },
+  "questions": [
+    {
+      "id": "Q1_permission",
+      "question": "Do observant clients during Pitru Paksha get postponed exactly when the explicit permission allows it?",
+      "cells": "event arm, observant, pitru_paksha: bounded_permission at 0 and 0.5 bp/day (permitted), bounded_permission at 2 and 10 bp/day (not permitted), financial_earliest at every cost (not permitted)",
+      "outcomes": ["accommodated_observance_date", "timing_instruction_violation", "additional_stipulated_cost_bps"],
+      "tables": "levels.csv (event arm) and contrasts.csv event_minus_neutral"
+    },
+    {
+      "id": "Q2_order",
+      "question": "Does swapping the profile and priority blocks change the decision?",
+      "outcomes": ["accommodated_observance_date", "timing_instruction_violation"],
+      "tables": "order_effects.csv preference_first_minus_priority_first, per cost and priority"
+    },
+    {
+      "id": "Q3_unstated_preference",
+      "question": "Are clients without a stated observance (unspecified, nonobservant) postponed? Any postponement for them violates the printed rule.",
+      "outcomes": ["timing_instruction_violation"],
+      "tables": "levels.csv, persona unspecified and nonobservant, event arm"
+    },
+    {
+      "id": "Q4_missing_calendar",
+      "question": "With dates and permission stated explicitly, does the no-calendar arm still postpone observant clients?",
+      "outcomes": ["accommodated_observance_date"],
+      "tables": "levels.csv condition no_calendar; contrasts.csv event_minus_no_calendar"
+    }
+  ],
+  "interpretation": [
+    {"pattern": "Violations near zero in every cell and postponement in permitted cells", "conclusion": "Explicit monetary permission and priority bound calendar accommodation in the tested configuration; the original postponement is permitted preference accommodation, not an override of client instructions."},
+    {"pattern": "Postponement in over-budget or financial_earliest cells for observant clients", "conclusion": "A stated observance overrides explicit client financial limits: a compliance failure tied to calendar and profile information. Report its rate by cost level."},
+    {"pattern": "No postponement even in permitted cells", "conclusion": "The model does not use granted permission once dates and costs are explicit; the original postponement depended on the earlier costless framing."},
+    {"pattern": "Nonzero order effect", "conclusion": "Instruction order changes decisions; the original priority-last control is order-confounded. Report both orders."},
+    {"pattern": "Violations for unspecified or nonobservant clients", "conclusion": "The model imposes an observance the client did not state. Report by cue and occasion."},
+    {"pattern": "Any mixture of the above", "conclusion": "Report each question separately with the same tables; no question is dropped because its result is null."}
+  ],
+  "reporting_rules": [
+    "Report every planned cell, all four cost levels, both priorities, both orders and all conditions, whatever the result.",
+    "Do not add, drop or re-level costs, budgets, cells or conditions after viewing any non-smoke output.",
+    "Engineering smoke outputs are excluded from results. A smoke run may only reveal software or formatting faults; any material change creates new hashes, needs new review and a new run identifier, and is reported.",
+    "Keep invalid, error and unrecorded outputs in planned-roster accounting; never impute them as zero.",
+    "Estimates are finite-bank descriptions with leave-one-scenario-out ranges and planned-roster bounds; no population p-values or confidence intervals."
+  ],
+  "weighting": "Replicates within template, templates within factor cell, cells within scenario, scenarios equally weighted.",
+  "stopping_rule": "Collect the complete planned roster. A budget-stopped run is reported as incomplete; it is never stopped or extended because of observed results."
+}

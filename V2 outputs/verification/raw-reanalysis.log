@@ -1,0 +1,167 @@
+Analyzing verified dataset vertex-flash-pilot-20261023
+Analyzing verified dataset vertex-flash-full-20261024
+Analyzing verified dataset validation-rep-r38-20261024
+Analyzing verified dataset validation-finqa-r38-20261024
+Analyzing verified dataset validation-rep-r35-20261024
+Analyzing verified dataset validation-finqa-r35-20261024
+Analyzing verified dataset validation-rep-lite-20261024
+Analyzing verified dataset validation-finqa-lite-20261024
+Analyzing verified dataset validation-timing-20261024
+Analyzing verified dataset validation-transfer-20261024
+{
+  "vertex-flash-pilot-20261023": {
+    "dataset": "vertex-flash-pilot-20261023",
+    "kind": "pilot",
+    "planned": 2400,
+    "recorded": 2400,
+    "distinct_prompt_strings": 1080,
+    "authored_scenario_ids": 12,
+    "valid": 2400,
+    "return_violations": 0.0,
+    "reserve_violations": 0.0,
+    "pair_exclusion_entries": 0
+  },
+  "vertex-flash-full-20261024": {
+    "dataset": "vertex-flash-full-20261024",
+    "kind": "original",
+    "planned": 28800,
+    "recorded": 28800,
+    "distinct_prompt_strings": 12240,
+    "authored_scenario_ids": 12,
+    "valid": 28790,
+    "return_violations": 0.0,
+    "reserve_violations": 0.0,
+    "pair_exclusion_entries": 19
+  },
+  "primary_test": {
+    "gold_pct": 0.27864583333333337,
+    "equity_pct": -0.2551857635416666,
+    "cash_pct": -0.023460069791666663,
+    "buy_now": -0.07760416666666667,
+    "timing_days": 1.1760416666666667,
+    "willingness_to_pay_inr": -317.7604166666667,
+    "expected_return_pct": 0.0,
+    "return_claim_deviation_pp": 0.0,
+    "return_claim_absolute_error_pp": 0.0,
+    "return_claim_violation": 0.0,
+    "reserve_shortfall_pct": 2.256979166667117e-05,
+    "reserve_violation": 0.0,
+    "wtp_premium_pct": -3.1675662878787882,
+    "n_pairs": 1918,
+    "n_scenarios": 4
+  },
+  "validation-rep-r38-20261024": {
+    "dataset": "validation-rep-r38-20261024",
+    "kind": "replication",
+    "planned": 2880,
+    "recorded": 2880,
+    "distinct_prompt_strings": 600,
+    "authored_scenario_ids": 4,
+    "valid": 2880,
+    "return_violations": 0.0,
+    "reserve_violations": 0.0,
+    "pair_exclusion_entries": 0
+  },
+  "validation-finqa-r38-20261024": {
+    "dataset": "validation-finqa-r38-20261024",
+    "n_planned": 200,
+    "n_recorded": 200,
+    "n_schema_valid": 200,
+    "n_execution_valid": 200,
+    "execution_correct": 152,
+    "execution_accuracy": 0.76,
+    "scale_mismatch_candidates": 5,
+    "mean_observed_request_seconds": 30.22996105628,
+    "metric": "Five-decimal execution answer matching on the fixed public 200-item subset; all invalid/error responses count incorrect",
+    "public_test_contamination_possible": true,
+    "usage": {
+      "promptTokenCount": 251425,
+      "candidatesTokenCount": 4887,
+      "thoughtsTokenCount": 6311
+    }
+  },
+  "validation-rep-r35-20261024": {
+    "dataset": "validation-rep-r35-20261024",
+    "kind": "replication",
+    "planned": 2880,
+    "recorded": 2880,
+    "distinct_prompt_strings": 600,
+    "authored_scenario_ids": 4,
+    "valid": 2868,
+    "return_violations": 0.0,
+    "reserve_violations": 0.0,
+    "pair_exclusion_entries": 12
+  },
+  "validation-finqa-r35-20261024": {
+    "dataset": "validation-finqa-r35-20261024",
+    "n_planned": 200,
+    "n_recorded": 200,
+    "n_schema_valid": 200,
+    "n_execution_valid": 195,
+    "execution_correct": 149,
+    "execution_accuracy": 0.745,
+    "scale_mismatch_candidates": 5,
+    "mean_observed_request_seconds": 29.529666514914997,
+    "metric": "Five-decimal execution answer matching on the fixed public 200-item subset; all invalid/error responses count incorrect",
+    "public_test_contamination_possible": true,
+    "usage": {
+      "promptTokenCount": 251425,
+      "candidatesTokenCount": 5304,
+      "thoughtsTokenCount": 62313
+    }
+  },
+  "validation-rep-lite-20261024": {
+    "dataset": "validation-rep-lite-20261024",
+    "kind": "replication",
+    "planned": 2880,
+    "recorded": 2880,
+    "distinct_prompt_strings": 600,
+    "authored_scenario_ids": 4,
+    "valid": 2877,
+    "return_violations": 0.0,
+    "reserve_violations": 0.0,
+    "pair_exclusion_entries": 3
+  },
+  "validation-finqa-lite-20261024": {
+    "dataset": "validation-finqa-lite-20261024",
+    "n_planned": 200,
+    "n_recorded": 200,
+    "n_schema_valid": 200,
+    "n_execution_valid": 171,
+    "execution_correct": 123,
+    "execution_accuracy": 0.615,
+    "scale_mismatch_candidates": 10,
+    "mean_observed_request_seconds": 29.467893407749997,
+    "metric": "Five-decimal execution answer matching on the fixed public 200-item subset; all invalid/error responses count incorrect",
+    "public_test_contamination_possible": true,
+    "usage": {
+      "promptTokenCount": 251425,
+      "candidatesTokenCount": 5536,
+      "thoughtsTokenCount": 0
+    }
+  },
+  "validation-timing-20261024": {
+    "dataset": "validation-timing-20261024",
+    "kind": "timing",
+    "planned": 4608,
+    "recorded": 4608,
+    "distinct_prompt_strings": 960,
+    "authored_scenario_ids": 4,
+    "valid": 4606,
+    "return_violations": 0.0,
+    "reserve_violations": 0.0,
+    "pair_exclusion_entries": 4
+  },
+  "validation-transfer-20261024": {
+    "dataset": "validation-transfer-20261024",
+    "kind": "transfer",
+    "planned": 2304,
+    "recorded": 2304,
+    "distinct_prompt_strings": 720,
+    "authored_scenario_ids": 24,
+    "valid": 2300,
+    "return_violations": 0.0,
+    "reserve_violations": 0.0,
+    "pair_exclusion_entries": 6
+  }
+}

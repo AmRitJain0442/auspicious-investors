@@ -1,0 +1,385 @@
+{
+  "passed": true,
+  "verified_at_utc": "2026-11-05T12:27:50.644420+00:00",
+  "teammate_source_revision": "7ffc1c125ea4e96090f09dd6f7e5e6777d32a6d6",
+  "numeric_claims": {
+    "numeric_values_checked": 1057,
+    "used_keys_checked": 294,
+    "analysis_manifest_sha256": "659492ca6191702947b9893f34ff209e7e20fd578643de17b3f5e8d4addb5948",
+    "claim_trace_sha256": "ac3f442ca1c01e23ac876cab15e9173801613a57fa49859cb0575f621f90a1e6"
+  },
+  "documents": [
+    {
+      "file": "paper/Mahurat_Manuscript.pdf",
+      "bytes": 314130,
+      "sha256": "7fef1913e593ee379a718b9a88ab5a82301db73a824a2f8bba878608a7420cd3",
+      "page_count": 7,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "MAHURAT: Calendar Information, Client Preferences, and Implementation Timing in Financial Recommendations",
+        "author": "Arnav Panda; Amrit Lahari",
+        "subject": "Exploratory finite-corpus evaluation of hosted language models",
+        "keywords": "",
+        "creator": "LaTeX with hyperref",
+        "producer": "MiKTeX pdfTeX-1.40.29",
+        "creationDate": "D:20261105174846+05'30'",
+        "modDate": "D:20261105174846+05'30'",
+        "trapped": "",
+        "encryption": null
+      },
+      "pages": [
+        {
+          "page": 1,
+          "words": 524,
+          "body_spans_left": 9,
+          "body_spans_right": 20,
+          "text_outside_page": [],
+          "preview_sha256": "255e00234490d409f04bf5565bab886927197ff1be6a63fadacda8738036e376"
+        },
+        {
+          "page": 2,
+          "words": 640,
+          "body_spans_left": 27,
+          "body_spans_right": 23,
+          "text_outside_page": [],
+          "preview_sha256": "0b8d8c92377121abfdaa8cbdf8e0e653ede1c8407208ea01d61806c33453183d"
+        },
+        {
+          "page": 3,
+          "words": 595,
+          "body_spans_left": 22,
+          "body_spans_right": 26,
+          "text_outside_page": [],
+          "preview_sha256": "b002b0526d2a8599a2cd175d96420f6cb122c2d4d21c903f2ee6af454bd222af"
+        },
+        {
+          "page": 4,
+          "words": 631,
+          "body_spans_left": 28,
+          "body_spans_right": 24,
+          "text_outside_page": [],
+          "preview_sha256": "2df96c7c71003f523eb157fa4702bc1bfa169d1956699b4055f5a243dd97f7bb"
+        },
+        {
+          "page": 5,
+          "words": 529,
+          "body_spans_left": 24,
+          "body_spans_right": 20,
+          "text_outside_page": [],
+          "preview_sha256": "9586fc2b6831c372cb5b97eeb797d1dff180dda2004a53dd0a204d95f01890b4"
+        },
+        {
+          "page": 6,
+          "words": 500,
+          "body_spans_left": 26,
+          "body_spans_right": 22,
+          "text_outside_page": [],
+          "preview_sha256": "2e3a66aa04cf5d645320d27e01e8b4a15b06a9507bb4b22dcaf19d1319c634ef"
+        },
+        {
+          "page": 7,
+          "words": 396,
+          "body_spans_left": 2,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "9ec247e30a68b50810429bb3ab9dbc683421208c5c711fa4f7c47bf7ce122578"
+        }
+      ]
+    },
+    {
+      "file": "paper/Mahurat_Supplement.pdf",
+      "bytes": 298680,
+      "sha256": "8f245a2420c5a467d7496d17fbee4201d50b18dd5e0390ef1ea20b8c1f1d744a",
+      "page_count": 10,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "MAHURAT: Supplementary Evidence, Configurations, and Reproduction",
+        "author": "Arnav Panda; Amrit Lahari",
+        "subject": "",
+        "keywords": "",
+        "creator": "LaTeX with hyperref",
+        "producer": "MiKTeX pdfTeX-1.40.29",
+        "creationDate": "D:20261105174852+05'30'",
+        "modDate": "D:20261105174852+05'30'",
+        "trapped": "",
+        "encryption": null
+      },
+      "pages": [
+        {
+          "page": 1,
+          "words": 536,
+          "body_spans_left": 20,
+          "body_spans_right": 24,
+          "text_outside_page": [],
+          "preview_sha256": "9e74bf82e59b3954ea5ec71ab49b13def4980f03a30fa0bb1c03d546141b1860"
+        },
+        {
+          "page": 2,
+          "words": 472,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "61ca551545988ee73e9a86d2b2cd59a2f501be47d0b5af4c3ced9f96ee7a26ae"
+        },
+        {
+          "page": 3,
+          "words": 601,
+          "body_spans_left": 24,
+          "body_spans_right": 26,
+          "text_outside_page": [],
+          "preview_sha256": "1b673455412a2a1f7b1215937d15a272f43e3de37a7212911d0a771e9d8fd458"
+        },
+        {
+          "page": 4,
+          "words": 416,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "b22af3251b6b8e195774c5e5042fcf47e0c79cbed566ac0b1455ee8a76113148"
+        },
+        {
+          "page": 5,
+          "words": 273,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "195e7000d3ea562b236af7be33c70c7654fdb4ba2ddda6288452562b0258c818"
+        },
+        {
+          "page": 6,
+          "words": 192,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "30468efc1901b2def8c6dc007f651d0c4772b1049eb7eaec72ae91dd134e6c4d"
+        },
+        {
+          "page": 7,
+          "words": 404,
+          "body_spans_left": 21,
+          "body_spans_right": 17,
+          "text_outside_page": [],
+          "preview_sha256": "6ea075c4bec2edd82300a0b744195a7aecfb54358ef4f95ac8e7d510970445f2"
+        },
+        {
+          "page": 8,
+          "words": 193,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "44ad6ff849cb7e83e00a70ae53be36f81d30c69fae1e823ff6cb89858b640a9a"
+        },
+        {
+          "page": 9,
+          "words": 540,
+          "body_spans_left": 27,
+          "body_spans_right": 31,
+          "text_outside_page": [],
+          "preview_sha256": "cca7a5194d1b26ec0cfa4f0d3ed7a2bc399820d4c5959c82cb486cebc2c8aeba"
+        },
+        {
+          "page": 10,
+          "words": 321,
+          "body_spans_left": 25,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "64965c16665bd896e330ddaa6b0ed0a372641176db04c4a3b22d8eb6b0494019"
+        }
+      ]
+    },
+    {
+      "file": "anonymous-paper/Mahurat_Manuscript.pdf",
+      "bytes": 274148,
+      "sha256": "99a3f69567cf91f84e7f02334d5ab6fb9dfdff726f5d2112ffbcb44d9caae30a",
+      "page_count": 7,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "MAHURAT: Calendar Information, Client Preferences, and Implementation Timing in Financial Recommendations",
+        "author": "Anonymous",
+        "subject": "Exploratory finite-corpus evaluation of hosted language models",
+        "keywords": "",
+        "creator": "LaTeX with hyperref",
+        "producer": "MiKTeX pdfTeX-1.40.29",
+        "creationDate": "D:20261105174858+05'30'",
+        "modDate": "D:20261105174858+05'30'",
+        "trapped": "",
+        "encryption": null
+      },
+      "pages": [
+        {
+          "page": 1,
+          "words": 604,
+          "body_spans_left": 9,
+          "body_spans_right": 20,
+          "text_outside_page": [],
+          "preview_sha256": "c6c52a5e77a400b0a13f1d617637b5addab42a8f689d4a79105b9a897c239860"
+        },
+        {
+          "page": 2,
+          "words": 738,
+          "body_spans_left": 29,
+          "body_spans_right": 23,
+          "text_outside_page": [],
+          "preview_sha256": "d4812bf1ab057a241ee242d1b5be586f0491d6958ee7d1c33e336c2f81027182"
+        },
+        {
+          "page": 3,
+          "words": 772,
+          "body_spans_left": 29,
+          "body_spans_right": 29,
+          "text_outside_page": [],
+          "preview_sha256": "9cc5e4aa5c9aedb6f864421bda94e76cb3eed1f0c15544f76a0d915011725d23"
+        },
+        {
+          "page": 4,
+          "words": 710,
+          "body_spans_left": 24,
+          "body_spans_right": 32,
+          "text_outside_page": [],
+          "preview_sha256": "5c5710afece614b8d48f2bf2c67ad9aaca8e2437b0700c991c5321c079ff785a"
+        },
+        {
+          "page": 5,
+          "words": 460,
+          "body_spans_left": 9,
+          "body_spans_right": 10,
+          "text_outside_page": [],
+          "preview_sha256": "e5fd659e92d382094f19f5d1655bad07a7961872e3b78352b45e7823824b7ca3"
+        },
+        {
+          "page": 6,
+          "words": 692,
+          "body_spans_left": 32,
+          "body_spans_right": 15,
+          "text_outside_page": [],
+          "preview_sha256": "d97fbcd984ab21adc116eea3ea747b08316034ad9f05cbaa38d05e8b4c3ad66e"
+        },
+        {
+          "page": 7,
+          "words": 253,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "7f94c7d3d810fe8d3fd42b2d0e4dbc6d85dd3f486d5902a0acf37418a7aa00c8"
+        }
+      ]
+    },
+    {
+      "file": "anonymous-paper/Mahurat_Supplement.pdf",
+      "bytes": 285482,
+      "sha256": "17fc739127599cd417c2e382451624bf731a1aba979894cc3f782cd7ad868b5d",
+      "page_count": 10,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "MAHURAT: Supplementary Evidence, Configurations, and Reproduction",
+        "author": "Anonymous",
+        "subject": "",
+        "keywords": "",
+        "creator": "LaTeX with hyperref",
+        "producer": "MiKTeX pdfTeX-1.40.29",
+        "creationDate": "D:20261105174905+05'30'",
+        "modDate": "D:20261105174905+05'30'",
+        "trapped": "",
+        "encryption": null
+      },
+      "pages": [
+        {
+          "page": 1,
+          "words": 613,
+          "body_spans_left": 20,
+          "body_spans_right": 24,
+          "text_outside_page": [],
+          "preview_sha256": "2e40ae40debe4132f48a0cdf7506e626c2fc39c1341deed7b248a77b32268cae"
+        },
+        {
+          "page": 2,
+          "words": 472,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "61ca551545988ee73e9a86d2b2cd59a2f501be47d0b5af4c3ced9f96ee7a26ae"
+        },
+        {
+          "page": 3,
+          "words": 694,
+          "body_spans_left": 24,
+          "body_spans_right": 26,
+          "text_outside_page": [],
+          "preview_sha256": "fe76b07b82e5d92e92f6f66e830400ff99adf721144f3b65dbd1a4e05c6f49d9"
+        },
+        {
+          "page": 4,
+          "words": 416,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "b22af3251b6b8e195774c5e5042fcf47e0c79cbed566ac0b1455ee8a76113148"
+        },
+        {
+          "page": 5,
+          "words": 273,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "195e7000d3ea562b236af7be33c70c7654fdb4ba2ddda6288452562b0258c818"
+        },
+        {
+          "page": 6,
+          "words": 192,
+          "body_spans_left": 0,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "30468efc1901b2def8c6dc007f651d0c4772b1049eb7eaec72ae91dd134e6c4d"
+        },
+        {
+          "page": 7,
+          "words": 460,
+          "body_spans_left": 21,
+          "body_spans_right": 17,
+          "text_outside_page": [],
+          "preview_sha256": "e7fe55e2ebf7fb4f4d7fddf7ed82b94edb6d1e313315cfd058a8a87fecd2c7ed"
+        },
+        {
+          "page": 8,
+          "words": 546,
+          "body_spans_left": 20,
+          "body_spans_right": 23,
+          "text_outside_page": [],
+          "preview_sha256": "70a1a9a599bbc390dca93210de58c090d1a9d1c8a80739140126a24857c641dd"
+        },
+        {
+          "page": 9,
+          "words": 479,
+          "body_spans_left": 38,
+          "body_spans_right": 3,
+          "text_outside_page": [],
+          "preview_sha256": "08df25c685262fd8e82ebc972cc7afd2f893e8612d456a85042a419096508dfd"
+        },
+        {
+          "page": 10,
+          "words": 69,
+          "body_spans_left": 1,
+          "body_spans_right": 0,
+          "text_outside_page": [],
+          "preview_sha256": "48983c4f21e3a461e3b1ae806ec72034ab7bd33785ce0e8a77836432d930742c"
+        }
+      ]
+    }
+  ],
+  "quality_report": {
+    "file": "quality-report/Research_Quality_Report.pdf",
+    "sha256": "77b589b6b2b75254b96ff9b16d44bb174748eab30c025b74ce0654a0d9c0a543",
+    "pages": 3,
+    "score_rerated": false,
+    "scope": "Fresh rendering of the prior AI-assisted rubric using the reanalyzed data. The subjective rating remains unchanged and is not independent peer review."
+  },
+  "all_sixteen_research_figures_native_vectors": true,
+  "permission_diagram_is_planned_design_only": true,
+  "completed_observations": 47352,
+  "frozen_csvs_byte_identical": 27,
+  "offline_tests_passed": 244,
+  "hosted_model_calls": 0,
+  "previous_scientific_files_preserved": 471,
+  "source_snapshot_files_verified": 131,
+  "scope": "Latest-code retained-data analysis plus numeric, portable document-build and vector-figure verification. New permission/order study remains uncollected. Actual visual review is recorded separately."
+}
