@@ -1,8 +1,8 @@
 """Prepare Cloud Run specifications for the block-order/graded-permission study; makes no model calls.
 
-Always writes an engineering-smoke specification (``check-<run-id>``). Writes the empirical
-specification only when the materials pass the collection gate: an approved base review manifest
-and approved finance and English-clarity reviews bound to the extension hash. Run from the
+Always writes an engineering-smoke specification (``check-<run-id>``). Writes the full
+specification when materials pass the review gate or an explicit, material-bound unreviewed
+exploratory authorization is supplied. The latter never claims independent review. Run from the
 repository root; design, extension and review files must live under examples/ or data/, the
 only material directories copied into the container image.
 """
@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from auspicious.cloud import estimate_cost  # noqa: E402
 from auspicious.core import read_jsonl  # noqa: E402
-from auspicious.permission import STUDY_BUILDER, build_permission_trials  # noqa: E402
+from auspicious.permission import STUDY_BUILDER, build_permission_trials, require_collection_ready  # noqa: E402
 
 IMAGE_DIRECTORIES = ("examples", "data")
 # The completed 4,608-trial timing run used these settings without quota failures (~4 h).
@@ -52,6 +52,10 @@ def _spec(args, template, design, smoke, plan_path):
     with tempfile.TemporaryDirectory() as folder:
         built = build_permission_trials(design_path, extension_path, Path(folder) / "trials.jsonl")
         trials = read_jsonl(Path(folder) / "trials.jsonl")
+        authorization = None if smoke or not args.exploratory_authorization else json.loads(
+            (ROOT / args.exploratory_authorization).read_text(encoding="utf-8"))
+        if authorization is not None:
+            require_collection_ready(trials, Path(folder) / "trials.jsonl", exploratory_authorization=authorization)
     pair_size = len({trial["condition"] for trial in trials})
     generation = {**template["generation"], "rpm": PROVEN_RPM}
     spec = {**template, "project": args.project, "source_revision": args.source_revision,
@@ -72,6 +76,8 @@ def _spec(args, template, design, smoke, plan_path):
                                 "role": "engineering smoke; never empirical evidence" if smoke else
                                         "block-order and graded-permission timing study"}}
     estimate = estimate_cost(trials, spec)
+    if authorization is not None:
+        spec["collection_plan"]["unreviewed_exploratory_authorization"] = authorization
     spec["model_budget_usd"] = max(10, math.ceil(estimate["model_cost_upper_bound_usd"] * 1.25 / 10) * 10)
     return spec, built, estimate
 
@@ -88,6 +94,7 @@ def main():
     parser.add_argument("--plan", default="research/protocols/permission-analysis-plan.json")
     parser.add_argument("--template", default="cloud/run-template.json")
     parser.add_argument("--out", default="runs/permission-preparation")
+    parser.add_argument("--exploratory-authorization", help="Explicit material-bound user exception; never represents independent review")
     args = parser.parse_args()
     template = json.loads((ROOT / args.template).read_text(encoding="utf-8"))
     plan_path = ROOT / args.plan
@@ -95,8 +102,9 @@ def main():
     for smoke, design, run_id in ((True, args.smoke_design, "check-" + args.run_id), (False, args.design, args.run_id)):
         spec, built, estimate = _spec(args, template, design, smoke, plan_path)
         entry = {"planned_trials": built["trials"], "collection_ready": built["collection_ready"],
+                 "unreviewed_exploratory": bool(spec["collection_plan"].get("unreviewed_exploratory_authorization")),
                  "upper_bound_usd": estimate["model_cost_upper_bound_usd"], "allowance_usd": spec["model_budget_usd"]}
-        if smoke or built["collection_ready"]:
+        if smoke or built["collection_ready"] or spec["collection_plan"].get("unreviewed_exploratory_authorization"):
             target = ROOT / args.out / run_id / "run.json"
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text(json.dumps(spec, indent=2) + "\n", encoding="utf-8")

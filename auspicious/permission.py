@@ -457,14 +457,30 @@ def validate_permission_trials(trials, context):
     return readiness
 
 
-def require_collection_ready(trials, trials_path, *, engineering_smoke=False):
-    """Collection gate used by run_trials; unreviewed materials only run as declared engineering smoke."""
-    readiness = validate_permission_trials(trials, load_review_context(trials_path))
-    if not readiness["collection_ready"] and not engineering_smoke:
+def require_collection_ready(trials, trials_path, *, engineering_smoke=False, exploratory_authorization=None):
+    """Keep the default review gate; record an explicitly authorized unreviewed collection separately."""
+    context = load_review_context(trials_path)
+    readiness = validate_permission_trials(trials, context)
+    if exploratory_authorization is not None:
+        authorization = exploratory_authorization
+        if (engineering_smoke or not isinstance(authorization, dict)
+                or authorization.get("decision") != "collect_unreviewed_exploratory"
+                or authorization.get("independent_review_complete") is not False
+                or authorization.get("extension_sha256") != readiness["extension_sha256"]
+                or authorization.get("review_context_sha256") != context["context_sha256"]
+                or not str(authorization.get("authorization_quote", "")).strip()
+                or not str(authorization.get("authorization_source", "")).strip()):
+            raise ValueError("Unreviewed exploratory authorization must be explicit, bound to these exact materials, and distinct from engineering smoke")
+    if not readiness["collection_ready"] and not engineering_smoke and exploratory_authorization is None:
         raise ValueError("Permission/order collection is blocked: " + "; ".join(readiness["collection_blockers"])
-                         + ". Only a declared engineering smoke run may proceed, and it is never empirical evidence.")
-    return {"collection_ready": readiness["collection_ready"], "engineering_smoke": bool(engineering_smoke),
-            "extension_sha256": readiness["extension_sha256"]}
+                         + ". Supply real reviews, declare engineering smoke, or record explicit material-bound authorization for unreviewed exploratory collection.")
+    result = {"collection_ready": readiness["collection_ready"], "engineering_smoke": bool(engineering_smoke),
+              "extension_sha256": readiness["extension_sha256"]}
+    if exploratory_authorization is not None:
+        result.update(unreviewed_exploratory=True, independent_review_complete=False,
+                      exploratory_authorization=exploratory_authorization,
+                      collection_blockers=readiness["collection_blockers"])
+    return result
 
 
 def permission_scores(trial, payload):
@@ -647,12 +663,14 @@ def analyze_permission(records_path, trials_path, output_dir):
     collection_modes = [strict_json(mode) for mode in sorted(modes)]
     empirical = (readiness["collection_ready"] and len(collection_modes) == 1 and isinstance(collection_modes[0], dict)
                  and collection_modes[0].get("collection_ready") is True
-                 and collection_modes[0].get("engineering_smoke") is False)
+                 and collection_modes[0].get("engineering_smoke") is False
+                 and not collection_modes[0].get("unreviewed_exploratory"))
     statuses = Counter(item["result"]["status"] for item in candidates)
     accounting = {"study_builder": STUDY_BUILDER, "planned_trials": len(trials), "recorded_trials": len(records),
                   "unrecorded_trials": len(trials) - len(records), "valid_trials": len(observed),
                   "status_counts": dict(sorted(statuses.items())), "contrasts": contrasts, **readiness,
                   "collection_modes": collection_modes, "empirical_use_permitted": empirical,
+                  "unreviewed_exploratory": any(isinstance(mode, dict) and mode.get("unreviewed_exploratory") for mode in collection_modes),
                   "scope": SCOPE, "tables": ["contrasts.csv", "levels.csv", "order_effects.csv"]}
     atomic_text(output / "accounting.json", canonical(accounting) + "\n")
     return accounting

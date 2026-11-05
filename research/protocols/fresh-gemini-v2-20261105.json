@@ -17,7 +17,8 @@
   },
   "new_permission_study": {
     "planned_trials": 9216,
-    "status": "Material review gate pending; a question about a documented unreviewed exploratory exception has been presented to the user. No approval records are fabricated."
+    "status": "Explicitly authorized unreviewed exploratory collection; independent approvals absent and not claimed",
+    "authorization_file": "research/protocols/fresh-gemini-v2-permission-authorization.json"
   },
   "invariants": [
     "Fresh run IDs and empty checkpoints; no old response reuse.",

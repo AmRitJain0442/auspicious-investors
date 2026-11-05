@@ -1,0 +1,10 @@
+{
+  "decision": "collect_unreviewed_exploratory",
+  "independent_review_complete": false,
+  "authorization_quote": "Collect as unreviewed exploratory data",
+  "authorization_source": "Explicit interactive user reply on 2026-11-05 to the permission/order material-review exception question",
+  "recorded_at_utc": "2026-11-05T12:59:12.751689+00:00",
+  "extension_sha256": "fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8",
+  "review_context_sha256": "1c18ccc7b2d2990b853a58ad4d285618c789492f782570e608ee09da32b3339b",
+  "reporting_scope": "Preserve all raw outputs and finite-bank descriptive results. Keep materials marked draft, approvals absent, and empirical_use_permitted false under the independent-review rule. This is not engineering smoke and is not confirmatory evidence."
+}

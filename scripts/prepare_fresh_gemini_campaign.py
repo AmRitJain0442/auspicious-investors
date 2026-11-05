@@ -96,7 +96,7 @@ def main():
             trials = read_jsonl(path)
             if len(trials) != count:
                 raise ValueError('Unexpected complete roster size: ' + name)
-            old_roster = ROOT / 'research/evidence' / prior / 'inputs/trials.jsonl.gz'
+            old_roster = ROOT / 'research/evidence' / prior / 'trials.jsonl.gz'
             with gzip.open(old_roster, 'rt', encoding='utf-8') as stream:
                 old = [json.loads(line) for line in stream if line.strip()]
             identity = lambda rows: sorted((r['trial_id'], r['prompt_sha256']) for r in rows)
@@ -111,18 +111,15 @@ def main():
                 'frozen_plan': plan, 'frozen_plan_sha256': sha(destination / 'COLLECTION_PLAN.json'),
                 'prior_collection_plan': spec.get('collection_plan'),
             }
-            if name.startswith('finqa'):
-                # Match the actual benchmark response schema when reserving costs.
-                from auspicious.finqa import SCHEMA
-                from auspicious.gemini import GeminiProvider
-                # estimate_cost deliberately overbounds the larger default schema,
-                # so this remains conservative for the smaller FinQA schema.
+            # The default response schema used by estimate_cost is larger than
+            # the FinQA schema, keeping that benchmark reservation conservative.
             estimate = estimate_cost(trials, spec)
             spec['model_budget_usd'] = max(10, math.ceil(estimate['model_cost_upper_bound_usd'] * 1.25 / 10) * 10)
             run_id = 'v2-' + name + '-' + args.date
             write_json(destination / 'specifications' / run_id / 'run.json', spec)
             entries.append({'run_id': run_id, 'job_name': 'mahurat-' + run_id,
-                            'kind': 'finqa' if name.startswith('finqa') else 'behavioral',
+                            'kind': ('finqa' if name.startswith('finqa') else 'replication' if name.startswith('rep-') else
+                                     'original' if name == 'full' else name),
                             'prior_run_id': prior, 'model': spec['model'], 'expected_trials': count,
                             'source_revision': args.source_revision, 'container_image': args.image,
                             'spec_sha256': sha(destination / 'specifications' / run_id / 'run.json'),

@@ -158,6 +158,38 @@ class PermissionStudyTests(unittest.TestCase):
         report = analyze_permission(self.root / "smoke/records.jsonl", path, self.root / "analysis")
         self.assertFalse(report["empirical_use_permitted"])
 
+    def test_explicit_exploratory_exception_is_material_bound_and_never_claims_review(self):
+        _, rows, path = self.build()
+        authorization = {"decision": "collect_unreviewed_exploratory", "independent_review_complete": False,
+                         "authorization_quote": "Collect as unreviewed exploratory data",
+                         "authorization_source": "Explicit interactive user instruction",
+                         "extension_sha256": extension_sha256(self.extension),
+                         "review_context_sha256": load_review_context(path)["context_sha256"]}
+        plan = self.root / "authorization.json"
+        plan.write_text(json.dumps({"unreviewed_exploratory_authorization": authorization}))
+        provider = RuleProvider(observant_permitted_event)
+        run_trials(path, self.root / "exploratory", provider, prereg_path=plan)
+        records = read_jsonl(self.root / "exploratory/records.jsonl")
+        mode = records[0]["collection"]["permission_collection"]
+        self.assertTrue(mode["unreviewed_exploratory"])
+        self.assertFalse(mode["collection_ready"])
+        self.assertFalse(mode["engineering_smoke"])
+        self.assertEqual({r["trial"]["review_status"] for r in records}, {"draft"})
+        report = analyze_permission(self.root / "exploratory/records.jsonl", path, self.root / "analysis")
+        self.assertFalse(report["empirical_use_permitted"])
+        self.assertTrue(report["unreviewed_exploratory"])
+        for changed in ({**authorization, "extension_sha256": "0" * 64},
+                        {**authorization, "review_context_sha256": "0" * 64},
+                        {**authorization, "independent_review_complete": True}):
+            plan.write_text(json.dumps({"unreviewed_exploratory_authorization": changed}))
+            before = provider.calls
+            with self.assertRaisesRegex(ValueError, "authorization must be explicit"):
+                run_trials(path, self.root / "refused", provider, prereg_path=plan)
+            self.assertEqual(provider.calls, before)
+        plan.write_text(json.dumps({"unreviewed_exploratory_authorization": authorization}))
+        with self.assertRaisesRegex(ValueError, "distinct from engineering smoke"):
+            run_trials(path, self.root / "mixed", provider, prereg_path=plan, engineering_smoke=True)
+
     def test_bound_approvals_open_the_gate_and_any_dissent_or_stale_review_closes_it(self):
         self.approve_everything()
         summary, rows, path = self.build()

@@ -341,10 +341,19 @@ Collection is refused unless the base design has an approved review manifest (`r
 `approve-review`) and the extension lists approved `finance` and `english_clarity` reviews
 (`review-permission`) bound to its exact `extension_sha256`; any dissenting or edited-after-review
 state blocks it again. A declared `--engineering-smoke` run (or `collection_plan.engineering_smoke`
-with `study_builder: "permission_ordering"` in a cloud spec) is the only exception, is recorded on
+with `study_builder: "permission_ordering"` in a cloud spec) is a separate mode, is recorded on
 every record, and `analyze-permission` reports `empirical_use_permitted: false` for it. The analysis
 writes finite-bank contrasts with leave-one-scenario-out ranges and planned-roster bounds,
 condition levels, and preference-first minus priority-first order effects; it reports no p-values.
+
+For the fresh V2 campaign, the user explicitly selected **"Collect as unreviewed
+exploratory data"**. The separate
+[authorization record](research/protocols/fresh-gemini-v2-permission-authorization.json)
+binds that exception to the exact extension and review context. A frozen collection
+plan may carry it as `unreviewed_exploratory_authorization`; collection and analysis
+preserve draft status and missing reviews, record `unreviewed_exploratory: true`,
+and retain `empirical_use_permitted: false` under the independent-review rule.
+It is a full exploratory collection, separate from engineering smoke.
 
 `examples/permission-study.json` is the full 9,216-trial design, replacing the extreme
 1%-per-day control with 0, 0.5, 2 and 10 bp/day against a 16 bp budget. Its questions, outcome

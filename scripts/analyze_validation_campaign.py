@@ -420,7 +420,7 @@ def main():
         return
     out=Path(a.out);out.mkdir(exist_ok=True,parents=True)
     tables=defaultdict(list);frames={};inputs={};summaries={}
-    definitions=[{'run_id':'vertex-flash-pilot-20261023','expected_trials':2400,'kind':'pilot'},
+    definitions=[{'run_id':campaign.get('pilot_run_id','vertex-flash-pilot-20261023'),'expected_trials':2400,'kind':'pilot'},
                  {'run_id':campaign['original_run_id'],'expected_trials':28800,'kind':'original'},*campaign['runs']]
     for definition in definitions:
         ident=definition['run_id'];kind=definition['kind'];folder=evidence/ident;expected=definition['expected_trials']

@@ -209,7 +209,8 @@ def run_cloud(bucket_name, run_id, directory="/work"):
             built = build_permission_trials(design, extension, inputs / "trials.jsonl")
             # Refuse before any budget reservation or upload of a collectable run.
             require_collection_ready(read_jsonl(inputs / "trials.jsonl"), inputs / "trials.jsonl",
-                                     engineering_smoke=bool(plan.get("engineering_smoke")))
+                                     engineering_smoke=bool(plan.get("engineering_smoke")),
+                                     exploratory_authorization=plan.get("unreviewed_exploratory_authorization"))
         elif builder == "standard":
             built = build_trials(design, inputs / "trials.jsonl")
         else:

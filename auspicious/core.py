@@ -246,7 +246,9 @@ def run_trials(trials_path, output_dir, provider, *, confirmatory=False, concurr
     permission_collection = None
     if permission:
         from .permission import require_collection_ready
-        permission_collection = require_collection_ready(trials, trials_path, engineering_smoke=engineering_smoke)
+        permission_collection = require_collection_ready(
+            trials, trials_path, engineering_smoke=engineering_smoke,
+            exploratory_authorization=(protocol["plan"].get("unreviewed_exploratory_authorization") if protocol else None))
     elif engineering_smoke:
         raise ValueError("engineering_smoke applies only to permission/order trials")
     if concurrency < 1:
