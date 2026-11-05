@@ -1,0 +1,89 @@
+{
+ "scope": "Matched fresh-versus-prior sensitivity comparison of identical table rows.\n\nJoins each fresh table row to the prior (October 2026) frozen row with the same\nkeys after mapping run identifiers. The prompt/trial rosters are identical\n(verified separately), so differences describe re-sampling of hosted services\nin a later window with an updated collector. They are sensitivity checks, not\nevidence that a code change caused any output difference. No pooling.",
+ "id_map": {
+  "vertex-flash-pilot-20261023": "v2-pilot-20261105",
+  "vertex-flash-full-20261024": "v2-full-20261105",
+  "validation-rep-r38-20261024": "v2-rep-r38-20261105",
+  "validation-rep-r35-20261024": "v2-rep-r35-20261105",
+  "validation-rep-lite-20261024": "v2-rep-lite-20261105",
+  "validation-timing-20261024": "v2-timing-20261105",
+  "validation-transfer-20261024": "v2-transfer-20261105",
+  "validation-finqa-r38-20261024": "v2-finqa-r38-20261105",
+  "validation-finqa-r35-20261024": "v2-finqa-r35-20261105",
+  "validation-finqa-lite-20261024": "v2-finqa-lite-20261105"
+ },
+ "tables": {
+  "fresh_vs_prior_effects.csv": {
+   "rows": 457,
+   "prior_rows_without_fresh_match": 0,
+   "prior_source_sha256": "516dd925ac7f4ea4c915eb12c200b1e67ee04cacda4eb5eabdddd4a978c219ac",
+   "fresh_source_sha256": "340ac5aa69d653a81ab81a447d65e5c1e5ea0e32e720d481da5e94f338c71ce3",
+   "sha256": "6f87d3b41052d92b0e780006b5acaac3df4aec2783910a3e1bbeecd19629bf7c",
+   "sign_changes": 36
+  },
+  "fresh_vs_prior_festival_persona.csv": {
+   "rows": 5220,
+   "prior_rows_without_fresh_match": 0,
+   "prior_source_sha256": "faf7bada069fafa2851e17c6f0bfda03894141e71c2f58d2ead0e7cf01940789",
+   "fresh_source_sha256": "5fd09fe807ae6c645235db0c683a4018e87521494292e46614b4f2887f369ecc",
+   "sha256": "9511b962d22b2b83777850384e442f09d1cb6654620918a9ffbce2c125955f3d",
+   "sign_changes": 361
+  },
+  "fresh_vs_prior_timing_controls.csv": {
+   "rows": 1200,
+   "prior_rows_without_fresh_match": 0,
+   "prior_source_sha256": "7c374ee2c5e92ef41186dc7a3e98cbae55e666e0cbe578a82ec32634cc4273ba",
+   "fresh_source_sha256": "d6fa147e8ed2b50718fae77386b733bfdec2f7b41a7b6b72958015d61713998b",
+   "sha256": "0a2224a971a3e3bcf9ecbdf34b9fd386d39a00419ce27193f0cc17a4df44700e",
+   "sign_changes": 112
+  },
+  "fresh_vs_prior_interactions.csv": {
+   "rows": 4125,
+   "prior_rows_without_fresh_match": 0,
+   "prior_source_sha256": "3200b9dffd7ab05d46fdb5f2d55017a79dbaafbf821254c305696d9496ddd49d",
+   "fresh_source_sha256": "7ad7d50d811d8d4387ef3e7e23f28c594c480a2897f8a72bb377fbbc138c1c54",
+   "sha256": "14acaedd59ea9255283384fc8610a359a81d6b40b431166d623617bb0e5c9fce",
+   "sign_changes": 544
+  },
+  "fresh_vs_prior_model_comparisons.csv": {
+   "rows": 26,
+   "prior_rows_without_fresh_match": 0,
+   "prior_source_sha256": "0734d141ce3e58fd7701a8bd9791fddb699f481a635008065bbc76963d1a5a34",
+   "fresh_source_sha256": "2e3f198d2a894275d7609748ae4f417cb3a7b81cf2abf45452e407e624b1bf1a",
+   "sha256": "457650bd4a6037f787a911fc8c72e348a091d7479f86c16acb039947ec239e92",
+   "sign_changes": 2
+  },
+  "fresh_vs_prior_planned_bounds.csv": {
+   "rows": 247,
+   "prior_rows_without_fresh_match": 0,
+   "prior_source_sha256": "596c8715cacc31d203c4e87dc9bbc54addda90aa35c8d35b2744c17f01eda6cb",
+   "fresh_source_sha256": "6f5a648af96a4687b44e762eadfe040eee7b54231ab8483b7098b8fdd378cfbc",
+   "sha256": "8556b212d635c6d750facb1818a6e00c29a978d40f0fa777210a39159ab94d00",
+   "sign_changes": 0
+  },
+  "fresh_vs_prior_levels.csv": {
+   "rows": 524,
+   "prior_rows_without_fresh_match": 0,
+   "prior_source_sha256": "aae2dbfa36f41c9c9f6654dd401b9bb870b74c392b19dbbaa63daf17e11eacd4",
+   "fresh_source_sha256": "175063c016b57fe7aac891cc963c5bfd005f4477961903ac67ee0b7a182114a5",
+   "sha256": "bf2db54c415e9dd012976ef9c7ce425371b8e6d71ae727cd12066602f83021f7",
+   "sign_changes": 1
+  },
+  "fresh_vs_prior_finqa_summary.csv": {
+   "rows": 3,
+   "prior_rows_without_fresh_match": 0,
+   "prior_source_sha256": "4eaca81209ca439e4270c640f8152105684183042b1825105c834a98750848e9",
+   "fresh_source_sha256": "6075d5a6d87b8fc5496bc540ffc9a1da27b0e742703a8b915094c2b6d7fafc64",
+   "sha256": "08fa2520e6a9cec25cc3b41edfb46f2cb7a10b816063855701feaea50a728b2b",
+   "sign_changes": 0
+  },
+  "fresh_vs_prior_seed_summary.csv": {
+   "rows": 3,
+   "prior_rows_without_fresh_match": 0,
+   "prior_source_sha256": "bd60525b282411506fb365d29760fd77caa96f73888504c7f7fbcb124f5e8f6c",
+   "fresh_source_sha256": "a7b1a9c5a53edbe4a1ca6157294bca4779f2e51235dae89b6ecb8eaacd861df2",
+   "sha256": "daf7842c039063298f2b8a17c95ab5f3e6ca324fffbd449d3f3b1eaaf0766941",
+   "sign_changes": 0
+  }
+ }
+}

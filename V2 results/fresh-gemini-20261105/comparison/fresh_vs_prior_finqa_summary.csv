@@ -1,0 +1,4 @@
+dataset,metric,prior_execution_correct,fresh_execution_correct,fresh_minus_prior_execution_correct,prior_execution_accuracy,fresh_execution_accuracy,fresh_minus_prior_execution_accuracy,prior_n_execution_valid,fresh_n_execution_valid,fresh_minus_prior_n_execution_valid,prior_n_planned,fresh_n_planned
+v2-finqa-r38-20261105,Five-decimal execution answer matching on the fixed public 200-item subset; all invalid/error responses count incorrect,152,154,2.0,0.76,0.77,0.010000000000000009,200,200,0.0,200,200
+v2-finqa-r35-20261105,Five-decimal execution answer matching on the fixed public 200-item subset; all invalid/error responses count incorrect,149,148,-1.0,0.745,0.74,-0.0050000000000000044,195,196,1.0,200,200
+v2-finqa-lite-20261105,Five-decimal execution answer matching on the fixed public 200-item subset; all invalid/error responses count incorrect,123,127,4.0,0.615,0.635,0.020000000000000018,171,180,9.0,200,200

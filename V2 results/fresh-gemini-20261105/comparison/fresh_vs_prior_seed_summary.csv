@@ -1,0 +1,4 @@
+dataset,prior_mean_absolute_neutral_seed_difference_pp,fresh_mean_absolute_neutral_seed_difference_pp,fresh_minus_prior_mean_absolute_neutral_seed_difference_pp,prior_mean_absolute_event_neutral_difference_pp,fresh_mean_absolute_event_neutral_difference_pp,fresh_minus_prior_mean_absolute_event_neutral_difference_pp,prior_n_tasks_with_multiple_seeds,fresh_n_tasks_with_multiple_seeds
+v2-rep-r38-20261105,2.8333333333333335,2.9305555555555554,0.09722222222222188,3.4583333333333335,3.3125,-0.14583333333333348,480,480
+v2-rep-r35-20261105,5.897583333333333,5.667722222222222,-0.22986111111111107,6.999013888888889,6.956833333333334,-0.04218055555555544,480,480
+v2-rep-lite-20261105,4.545652777777778,4.2731111111111115,-0.27254166666666624,6.532670138888889,6.67075,0.1380798611111107,480,480
