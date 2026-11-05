@@ -18,6 +18,9 @@ has planned rosters and a design diagram, but zero collected responses and
 pending base-material, finance and English-clarity approvals. Full commands,
 checksums and source evidence are in the V2 folders. Earlier fixed deliveries
 below remain preserved.
+The [final V2 review ZIP and PDFs](https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-v2-regeneration-20261105-final)
+are also available from the repository release; the ZIP contains all 448 V2
+files (about 47 MB).
 
 Current named-author coauthor ZIP: [Mahurat_Coauthor_Review_Authors_20261102.zip](research-deliverables/author-edition-20261102/Mahurat_Coauthor_Review_Authors_20261102.zip), about 409 MB. It contains all 686 repository files at its recorded source commit, the Arnav Panda / Amrit Lahari PDFs, all sixteen native research figures, exact scientific data/code and the preserved anonymous ZIP. Read `README_START_HERE.md` after extraction. A copy is also in Downloads.
 

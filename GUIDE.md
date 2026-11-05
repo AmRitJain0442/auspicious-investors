@@ -42,6 +42,10 @@ For the original multi-worktree workstation, exact copies of both V2 folders are
 also delivered beside `auspicious-research/` in the workspace root. Repository
 paths above are canonical and work in a fresh clone. Use the V2 README for the
 isolated regeneration and portable PDF build commands.
+The [final V2 release](https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-v2-regeneration-20261105-final)
+provides a 448-file ZIP and the named PDFs. The
+[publication handoff](research/publication/V2_REGENERATION.md) records its fixed
+artifact revision, exact ZIP hash and verified release digests.
 
 The upstream repository is
 [`SudoPanda2610/auspicious-investors`](https://github.com/SudoPanda2610/auspicious-investors).

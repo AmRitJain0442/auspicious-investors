@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "verified_at_utc": "2026-11-05T12:36:37.903589+00:00",
+  "scientific_source_revision": "7ffc1c125ea4e96090f09dd6f7e5e6777d32a6d6",
+  "v2_artifact_commit": "bd22073e3c416bc38b750fe7b6043852c2beb939",
+  "tag": "mahurat-v2-regeneration-20261105-final",
+  "release_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-v2-regeneration-20261105-final",
+  "prerelease": true,
+  "assets": [
+    {
+      "name": "Mahurat_V2_Results_and_Outputs_20261105.json",
+      "bytes": 309,
+      "sha256": "c0b9a0cf82643da1dc48094e56c9847bdcc02bad8cbbad03d4f0095369fe5093",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-v2-regeneration-20261105-final/Mahurat_V2_Results_and_Outputs_20261105.json",
+      "github_digest_verified": true
+    },
+    {
+      "name": "Mahurat_V2_Results_and_Outputs_20261105.zip",
+      "bytes": 47122636,
+      "sha256": "57e3a3eeba3d2b6bdfb02cecd5290e082387624ee2b0ee3eccebfaa63f502e78",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-v2-regeneration-20261105-final/Mahurat_V2_Results_and_Outputs_20261105.zip",
+      "github_digest_verified": true
+    },
+    {
+      "name": "Manuscript.pdf",
+      "bytes": 314130,
+      "sha256": "7fef1913e593ee379a718b9a88ab5a82301db73a824a2f8bba878608a7420cd3",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-v2-regeneration-20261105-final/Manuscript.pdf",
+      "github_digest_verified": true
+    },
+    {
+      "name": "Research_Figures.pdf",
+      "bytes": 461207,
+      "sha256": "3b8cf0ac9f76dedb79070274acff765c75d0c87c759bc79649fb25151010440c",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-v2-regeneration-20261105-final/Research_Figures.pdf",
+      "github_digest_verified": true
+    },
+    {
+      "name": "Supplement.pdf",
+      "bytes": 298680,
+      "sha256": "8f245a2420c5a467d7496d17fbee4201d50b18dd5e0390ef1ea20b8c1f1d744a",
+      "download_url": "https://github.com/SudoPanda2610/auspicious-investors/releases/download/mahurat-v2-regeneration-20261105-final/Supplement.pdf",
+      "github_digest_verified": true
+    }
+  ],
+  "v2_result_files": 64,
+  "v2_output_files": 384,
+  "zip_members_verified": 448,
+  "workspace_mirrors_match": true,
+  "previous_scientific_files_preserved": 471,
+  "offline_tests_passed": 244,
+  "all_27_retained_data_tables_byte_identical": true,
+  "new_permission_study_status": "UNCOLLECTED; real base-material, finance and English-clarity review approvals absent",
+  "hosted_model_calls": 0,
+  "earlier_v2_handoff_preserved": "mahurat-v2-regeneration-20261105",
+  "scope": "Final V2 results and output archive plus named PDFs; all earlier editions and releases remain preserved."
+}

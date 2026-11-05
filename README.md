@@ -18,6 +18,9 @@ tests pass. The new block-order/graded-permission study has **zero collected
 responses** and remains pending base-material, finance and English-clarity review.
 Its V2 rosters and diagram describe the planned design. See the
 [V2 change report](<V2 outputs/verification/SOURCE_UPDATE.md>).
+The [final V2 review download](https://github.com/SudoPanda2610/auspicious-investors/releases/tag/mahurat-v2-regeneration-20261105-final)
+contains both complete folders and the named PDFs; its
+[publication receipt](research/publication/V2_REGENERATION.md) records every asset hash.
 
 The current [named-author paper](<V2 outputs/Manuscript.pdf>) and
 [supplement](<V2 outputs/Supplement.pdf>) credit **Arnav Panda and
