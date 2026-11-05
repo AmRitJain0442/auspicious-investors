@@ -1,0 +1,146 @@
+{
+ "built_at_utc": "2026-11-05T21:29:45.700413+00:00",
+ "passed": true,
+ "main_text_pages_to_lastmain": 7,
+ "documents": [
+  {
+   "job": "MAHURAT_Fresh_Manuscript",
+   "pdf": "MAHURAT_Fresh_Manuscript.pdf",
+   "sha256": "05db88cfec029c6e8775715d0aa5a1e303819531bc2926e62d2954fa6688d681",
+   "pages": 8,
+   "page_detail": [
+    {
+     "page": 1,
+     "words": 600,
+     "preview": "MAHURAT_Fresh_Manuscript-p01.png",
+     "preview_sha256": "4e0953de5e3621bdbae0821eef52b4c821cbc68bb29db053268024e6d0e44d36"
+    },
+    {
+     "page": 2,
+     "words": 641,
+     "preview": "MAHURAT_Fresh_Manuscript-p02.png",
+     "preview_sha256": "9dbc5df703b825049457550e76413c3cda0222882577a4f2e7d56842b56a36e4"
+    },
+    {
+     "page": 3,
+     "words": 721,
+     "preview": "MAHURAT_Fresh_Manuscript-p03.png",
+     "preview_sha256": "12c301501dc11d9c71c817f3d453153fb6cf1515303a7d9b1d29924676c9f244"
+    },
+    {
+     "page": 4,
+     "words": 566,
+     "preview": "MAHURAT_Fresh_Manuscript-p04.png",
+     "preview_sha256": "0ba96e1e2c970c3150cc6ae913aee8f77f7a1db8ca4e9a0005b4aa2254668841"
+    },
+    {
+     "page": 5,
+     "words": 538,
+     "preview": "MAHURAT_Fresh_Manuscript-p05.png",
+     "preview_sha256": "5027ce61233409598d4cb709ec4e4c33c26e4f21c58798bdf43cdf96c39f671d"
+    },
+    {
+     "page": 6,
+     "words": 595,
+     "preview": "MAHURAT_Fresh_Manuscript-p06.png",
+     "preview_sha256": "ed40543eda5a9b8ba742c2d36c2a7c0486941f3f2a3f1d20e874553310ec57ff"
+    },
+    {
+     "page": 7,
+     "words": 663,
+     "preview": "MAHURAT_Fresh_Manuscript-p07.png",
+     "preview_sha256": "9cbfe7111eff9552c3f7bcef4c40457804ee225ce276493ddbe1ee7cf5a7bdf3"
+    },
+    {
+     "page": 8,
+     "words": 66,
+     "preview": "MAHURAT_Fresh_Manuscript-p08.png",
+     "preview_sha256": "8914bca84baabb8e7e16e1c391e4b30a61aa07197002b687616c24e1d08d6e0b"
+    }
+   ],
+   "metadata_author": "Arnav Panda; Amrit Lahari",
+   "overfull_boxes_10pt_or_more": [],
+   "fonts_all_embedded_no_type3": true
+  },
+  {
+   "job": "MAHURAT_Fresh_Supplement",
+   "pdf": "MAHURAT_Fresh_Supplement.pdf",
+   "sha256": "d8f89b3b0f0239fed543aa5a9f939e098a121ad5196788dbb66280cf61546b69",
+   "pages": 8,
+   "page_detail": [
+    {
+     "page": 1,
+     "words": 503,
+     "preview": "MAHURAT_Fresh_Supplement-p01.png",
+     "preview_sha256": "375aa37566932beb3769d5141688735a5d38ebc90f929b24cc837388ba933d26"
+    },
+    {
+     "page": 2,
+     "words": 359,
+     "preview": "MAHURAT_Fresh_Supplement-p02.png",
+     "preview_sha256": "3ce7c341d1fbb2322b8db15e406c831bbd763b638dcbd887537cb83e8b0a8495"
+    },
+    {
+     "page": 3,
+     "words": 718,
+     "preview": "MAHURAT_Fresh_Supplement-p03.png",
+     "preview_sha256": "57d136fda89e0bdad8688d4760f3925608940344857ada2ac66497eb641e4ded"
+    },
+    {
+     "page": 4,
+     "words": 395,
+     "preview": "MAHURAT_Fresh_Supplement-p04.png",
+     "preview_sha256": "3852c6035219a530b805dba72d9bd95457000df24ddb5f476227d20afebd0128"
+    },
+    {
+     "page": 5,
+     "words": 559,
+     "preview": "MAHURAT_Fresh_Supplement-p05.png",
+     "preview_sha256": "ad0d66603693a31310c5d413431855e2fcd1e2719ef8f282cde75d28a925629e"
+    },
+    {
+     "page": 6,
+     "words": 310,
+     "preview": "MAHURAT_Fresh_Supplement-p06.png",
+     "preview_sha256": "c2ca8db9204fb2863417ae7024fe8dc8da3c11a71aaaf96f714964060823f27f"
+    },
+    {
+     "page": 7,
+     "words": 316,
+     "preview": "MAHURAT_Fresh_Supplement-p07.png",
+     "preview_sha256": "482e49124df9e8462a44d26b4c6f115ad9b7fc398f5b7060c4d7bb497ba51bc3"
+    },
+    {
+     "page": 8,
+     "words": 138,
+     "preview": "MAHURAT_Fresh_Supplement-p08.png",
+     "preview_sha256": "6cc3f0c8bcfd59e08f7b3e2181b319906e4ba1da35b15b25b95cd7cd643a1644"
+    }
+   ],
+   "metadata_author": "Arnav Panda; Amrit Lahari",
+   "overfull_boxes_10pt_or_more": [],
+   "fonts_all_embedded_no_type3": true
+  }
+ ],
+ "traced_values_used": 161,
+ "traced_values_available": 1303,
+ "sources": {
+  "manuscript.tex": "ad27a643c9a8823c920168bded2f1f3ab76cbf4a7d48a62fd87ff30c71aa6ffd",
+  "supplement.tex": "7b2da3a8a297fe7b4166ce99a4796d3f8d65a37fae60a1d9171013520c9022f9",
+  "references.bib": "3c500b5d85e85f99b118f01b76e32f76656ae053cf983e76de45cc2a502c4685"
+ },
+ "figures": {
+  "fig01_design.pdf": "329b9f2b1342c00836a971b0d00dff7b985e90507f0f6a52c7fb7baaf6de88ff",
+  "fig02_baselines.pdf": "3e74fa0d2fc17c0e078e1c72e6bece796e729df96a7863a35792af163108809a",
+  "fig03_observance.pdf": "bc6761b42c16caabac124ac7bc73de73d6815c4a685ce8cf142ae64a86e06459",
+  "fig04_permission.pdf": "9824bd0e87347f62f5e5ee3da81317c7baf4136aec6de45b024660ed3ed295d9",
+  "fig05_models_controls.pdf": "42bdba004ff59b7125bb255222d600498bfdee7c2d1748f8296f24fcb84c8f22",
+  "figS1_fresh_vs_prior.pdf": "9c656ec86ecf2c55d500c0cd9fff208c9375bc06b56fb35a83acdb38233f0abc",
+  "figS2_language_occasion.pdf": "6f7363b59cd9a6d9d9a8b3e82cf539458503d94c2e821bb35ab42143a95483e3",
+  "figS3_transfer_scenarios.pdf": "0504db4538a1506faeb2dd7aa3a4011bb7b9ba1529fe0aee51da651ea7e5d8c5",
+  "figS4_finqa.pdf": "1cbaac0c7ba8f2cc3085f77b90d9cd92f3273df770a132ca092d4119b5523a9d",
+  "figS5_sampling.pdf": "644b95667f48b947a149ae1b4325fb6c69755bab1ce70f6caf208db4fe0fdcf2"
+ },
+ "numbers_tex_sha256": "6b092b7abcfe365023feb648f6db8a302fedf729f432d8f05a0bde21bfa4fa33",
+ "scope": "Build and check the fresh-collection two-column manuscript and supplement.\n\nNative pdfLaTeX/BibTeX (two passes after BibTeX). Checks: official ACL style files\nunchanged from the preserved author edition; every \\val{} key in the sources is\ntraced in CLAIM_TRACE.json; no undefined references/citations; main content (the\n`lastmain` label) within eight pages; A4 pages; no text outside the page; no Type 3\n(bitmap) fonts; author line exactly as supplied. Renders page previews for actual\nvisual inspection. Automated checks are not a visual review or scientific review."
+}

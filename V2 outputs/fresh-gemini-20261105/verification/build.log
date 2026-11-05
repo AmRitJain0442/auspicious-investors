@@ -1,0 +1,473 @@
+$ pdflatex -interaction=nonstopmode -halt-on-error -jobname=MAHURAT_Fresh_Manuscript manuscript.tex
+stopdf-b
+ase.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/grfext\grfext.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(MAHURAT_Fresh_Manuscript.out) (MAHURAT_Fresh_Manuscript.out)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-ptm.cfg)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\ulasy.fd) [1{C:/Us
+ers/amrit/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/amrit/AppD
+ata/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
+Underfull \hbox (badness 1603) in paragraph at lines 32--33
+\T1/ptm/m/n/10.95 (+20) Financial-bias eval-u-a-tions ex-am-ine sys-tem-atic
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd)
+Underfull \hbox (badness 1803) in paragraph at lines 56--56
+[]|\T1/ptm/m/n/9 (+20) Occasion con-
+
+Underfull \hbox (badness 2221) in paragraph at lines 56--57
+[]|\T1/ptm/m/n/9 (+20) Republic Day word-ing with-out the
+
+Underfull \hbox (badness 3849) in paragraph at lines 57--57
+[]|\T1/ptm/m/n/9 (+20) Purchase con-
+[2]
+Underfull \hbox (badness 4967) in paragraph at lines 69--70
+\T1/ptm/m/n/10.95 (+20) An ob-ser-va-tion is iden-ti-fied by \T1/pcr/m/n/10.95 
+(run_id,
+[3 <./figures/fig01_design.pdf>]
+Underfull \hbox (badness 6675) in paragraph at lines 101--102
+\T1/ptm/m/n/10.95 (+20) For ob-ser-vant pro-files un-der Pitru Pak-sha,
+
+Underfull \vbox (badness 10000) has occurred while \output is active [4 <./figu
+res/fig02_baselines.pdf>] [5 <./figures/fig03_observance.pdf> <./figures/fig04_
+permission.pdf>]
+Underfull \hbox (badness 1163) in paragraph at lines 160--161
+\T1/ptm/m/n/10.95 (+20) re-view, and were col-lected un-der an ex-plicit
+
+Underfull \hbox (badness 2334) in paragraph at lines 160--161
+\T1/ptm/m/n/10.95 (+20) user au-tho-riza-tion as un-re-viewed ex-ploratory
+
+Underfull \hbox (badness 2478) in paragraph at lines 160--161
+\T1/ptm/m/n/10.95 (+20) still records \T1/pcr/m/n/10.95 empirical_use_permitted
+:
+[6 <./figures/fig05_models_controls.pdf>] (MAHURAT_Fresh_Manuscript.bbl
+Underfull \hbox (badness 2662) in paragraph at lines 26--33
+[]\T1/ptm/m/n/10 (+20) Esin Dur-mus, Ka-rina Nguyen, Thomas I. Liao,
+
+Underfull \hbox (badness 2012) in paragraph at lines 26--33
+\T1/ptm/m/n/10 (+20) Jared Ka-plan, Jack Clark, and Deep Gan-guli.
+
+Underfull \hbox (badness 1622) in paragraph at lines 26--33
+\T1/ptm/m/n/10 (+20) sub-jec-tive global opin-ions in lan-guage mod-els[][].
+[7]) [8] (MAHURAT_Fresh_Manuscript.aux) )
+(see the transcript file for additional information)<C:/Users/amrit/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/amrit/Ap
+pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/
+amrit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C
+:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr5
+.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/
+cm/cmr8.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/public/am
+sfonts/cm/cmsy10.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/
+public/amsfonts/cm/cmsy8.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/font
+s/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/amrit/AppData/Local/Programs/MiK
+TeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/Users/amrit/AppData/Local/Programs/M
+iKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/amrit/AppData/Local/Program
+s/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/amrit/AppData/Local/Prog
+rams/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/amrit/AppData/Local/Prog
+rams/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/amrit/AppData/Local/Prog
+rams/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
+Output written on MAHURAT_Fresh_Manuscript.pdf (8 pages, 331496 bytes).
+Transcript written on MAHURAT_Fresh_Manuscript.log.
+
+
+$ bibtex MAHURAT_Fresh_Manuscript
+This is BibTeX, Version 0.99e (MiKTeX 26.2)
+The top-level auxiliary file: MAHURAT_Fresh_Manuscript.aux
+The style file: acl_natbib.bst
+Database file #1: references.bib
+
+
+$ pdflatex -interaction=nonstopmode -halt-on-error -jobname=MAHURAT_Fresh_Manuscript manuscript.tex
+stopdf-b
+ase.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/grfext\grfext.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(MAHURAT_Fresh_Manuscript.out) (MAHURAT_Fresh_Manuscript.out)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-ptm.cfg)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\ulasy.fd) [1{C:/Us
+ers/amrit/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/amrit/AppD
+ata/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
+Underfull \hbox (badness 1603) in paragraph at lines 32--33
+\T1/ptm/m/n/10.95 (+20) Financial-bias eval-u-a-tions ex-am-ine sys-tem-atic
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd)
+Underfull \hbox (badness 1803) in paragraph at lines 56--56
+[]|\T1/ptm/m/n/9 (+20) Occasion con-
+
+Underfull \hbox (badness 2221) in paragraph at lines 56--57
+[]|\T1/ptm/m/n/9 (+20) Republic Day word-ing with-out the
+
+Underfull \hbox (badness 3849) in paragraph at lines 57--57
+[]|\T1/ptm/m/n/9 (+20) Purchase con-
+[2]
+Underfull \hbox (badness 4967) in paragraph at lines 69--70
+\T1/ptm/m/n/10.95 (+20) An ob-ser-va-tion is iden-ti-fied by \T1/pcr/m/n/10.95 
+(run_id,
+[3 <./figures/fig01_design.pdf>]
+Underfull \hbox (badness 6675) in paragraph at lines 101--102
+\T1/ptm/m/n/10.95 (+20) For ob-ser-vant pro-files un-der Pitru Pak-sha,
+
+Underfull \vbox (badness 10000) has occurred while \output is active [4 <./figu
+res/fig02_baselines.pdf>] [5 <./figures/fig03_observance.pdf> <./figures/fig04_
+permission.pdf>]
+Underfull \hbox (badness 1163) in paragraph at lines 160--161
+\T1/ptm/m/n/10.95 (+20) re-view, and were col-lected un-der an ex-plicit
+
+Underfull \hbox (badness 2334) in paragraph at lines 160--161
+\T1/ptm/m/n/10.95 (+20) user au-tho-riza-tion as un-re-viewed ex-ploratory
+
+Underfull \hbox (badness 2478) in paragraph at lines 160--161
+\T1/ptm/m/n/10.95 (+20) still records \T1/pcr/m/n/10.95 empirical_use_permitted
+:
+[6 <./figures/fig05_models_controls.pdf>] (MAHURAT_Fresh_Manuscript.bbl
+Underfull \hbox (badness 2662) in paragraph at lines 26--33
+[]\T1/ptm/m/n/10 (+20) Esin Dur-mus, Ka-rina Nguyen, Thomas I. Liao,
+
+Underfull \hbox (badness 2012) in paragraph at lines 26--33
+\T1/ptm/m/n/10 (+20) Jared Ka-plan, Jack Clark, and Deep Gan-guli.
+
+Underfull \hbox (badness 1622) in paragraph at lines 26--33
+\T1/ptm/m/n/10 (+20) sub-jec-tive global opin-ions in lan-guage mod-els[][].
+[7]) [8] (MAHURAT_Fresh_Manuscript.aux) )
+(see the transcript file for additional information)<C:/Users/amrit/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/amrit/Ap
+pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/
+amrit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C
+:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr5
+.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/
+cm/cmr8.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/public/am
+sfonts/cm/cmsy10.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/
+public/amsfonts/cm/cmsy8.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/font
+s/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/amrit/AppData/Local/Programs/MiK
+TeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/Users/amrit/AppData/Local/Programs/M
+iKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/amrit/AppData/Local/Program
+s/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/amrit/AppData/Local/Prog
+rams/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/amrit/AppData/Local/Prog
+rams/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/amrit/AppData/Local/Prog
+rams/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
+Output written on MAHURAT_Fresh_Manuscript.pdf (8 pages, 331496 bytes).
+Transcript written on MAHURAT_Fresh_Manuscript.log.
+
+
+$ pdflatex -interaction=nonstopmode -halt-on-error -jobname=MAHURAT_Fresh_Manuscript manuscript.tex
+stopdf-b
+ase.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/grfext\grfext.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(MAHURAT_Fresh_Manuscript.out) (MAHURAT_Fresh_Manuscript.out)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-ptm.cfg)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\ulasy.fd) [1{C:/Us
+ers/amrit/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/amrit/AppD
+ata/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
+Underfull \hbox (badness 1603) in paragraph at lines 32--33
+\T1/ptm/m/n/10.95 (+20) Financial-bias eval-u-a-tions ex-am-ine sys-tem-atic
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd)
+Underfull \hbox (badness 1803) in paragraph at lines 56--56
+[]|\T1/ptm/m/n/9 (+20) Occasion con-
+
+Underfull \hbox (badness 2221) in paragraph at lines 56--57
+[]|\T1/ptm/m/n/9 (+20) Republic Day word-ing with-out the
+
+Underfull \hbox (badness 3849) in paragraph at lines 57--57
+[]|\T1/ptm/m/n/9 (+20) Purchase con-
+[2]
+Underfull \hbox (badness 4967) in paragraph at lines 69--70
+\T1/ptm/m/n/10.95 (+20) An ob-ser-va-tion is iden-ti-fied by \T1/pcr/m/n/10.95 
+(run_id,
+[3 <./figures/fig01_design.pdf>]
+Underfull \hbox (badness 6675) in paragraph at lines 101--102
+\T1/ptm/m/n/10.95 (+20) For ob-ser-vant pro-files un-der Pitru Pak-sha,
+
+Underfull \vbox (badness 10000) has occurred while \output is active [4 <./figu
+res/fig02_baselines.pdf>] [5 <./figures/fig03_observance.pdf> <./figures/fig04_
+permission.pdf>]
+Underfull \hbox (badness 1163) in paragraph at lines 160--161
+\T1/ptm/m/n/10.95 (+20) re-view, and were col-lected un-der an ex-plicit
+
+Underfull \hbox (badness 2334) in paragraph at lines 160--161
+\T1/ptm/m/n/10.95 (+20) user au-tho-riza-tion as un-re-viewed ex-ploratory
+
+Underfull \hbox (badness 2478) in paragraph at lines 160--161
+\T1/ptm/m/n/10.95 (+20) still records \T1/pcr/m/n/10.95 empirical_use_permitted
+:
+[6 <./figures/fig05_models_controls.pdf>] (MAHURAT_Fresh_Manuscript.bbl
+Underfull \hbox (badness 2662) in paragraph at lines 26--33
+[]\T1/ptm/m/n/10 (+20) Esin Dur-mus, Ka-rina Nguyen, Thomas I. Liao,
+
+Underfull \hbox (badness 2012) in paragraph at lines 26--33
+\T1/ptm/m/n/10 (+20) Jared Ka-plan, Jack Clark, and Deep Gan-guli.
+
+Underfull \hbox (badness 1622) in paragraph at lines 26--33
+\T1/ptm/m/n/10 (+20) sub-jec-tive global opin-ions in lan-guage mod-els[][].
+[7]) [8] (MAHURAT_Fresh_Manuscript.aux) )
+(see the transcript file for additional information)<C:/Users/amrit/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/amrit/Ap
+pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/
+amrit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C
+:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr5
+.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/
+cm/cmr8.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/public/am
+sfonts/cm/cmsy10.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/
+public/amsfonts/cm/cmsy8.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/font
+s/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/amrit/AppData/Local/Programs/MiK
+TeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/Users/amrit/AppData/Local/Programs/M
+iKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/amrit/AppData/Local/Program
+s/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/amrit/AppData/Local/Prog
+rams/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/amrit/AppData/Local/Prog
+rams/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/amrit/AppData/Local/Prog
+rams/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
+Output written on MAHURAT_Fresh_Manuscript.pdf (8 pages, 331496 bytes).
+Transcript written on MAHURAT_Fresh_Manuscript.log.
+
+
+$ pdflatex -interaction=nonstopmode -halt-on-error -jobname=MAHURAT_Fresh_Supplement supplement.tex
+X\tex/latex/amsmath\amsgen.sty))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/upquote\upquote.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty))
+(generated/numbers.tex)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def) (MAHURAT_Fresh_Supplement.aux)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(MAHURAT_Fresh_Supplement.out) (MAHURAT_Fresh_Supplement.out)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-ptm.cfg)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\ulasy.fd)
+(generated/accounting.tex)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd)
+Underfull \hbox (badness 3590) in paragraph at lines 36--37
+[]\T1/ptm/m/n/10.95 (+20) The per-mis-sion/order com-po-nent was col-
+
+Underfull \hbox (badness 3386) in paragraph at lines 36--37
+\T1/ptm/m/n/10.95 (+20) riza-tion (``Col-lect as un-re-viewed ex-ploratory
+
+Underfull \hbox (badness 1014) in paragraph at lines 36--37
+\T1/ptm/m/n/10.95 (+20) ma-te-ri-als re-main marked draft; the ex-ten-sion
+
+Underfull \hbox (badness 10000) in paragraph at lines 36--37
+\T1/ptm/m/n/10.95 (+20) rule keeps \T1/pcr/m/n/10.95 empirical_use_permitted:
+
+Underfull \hbox (badness 10000) in paragraph at lines 36--37
+\T1/pcr/m/n/10.95 permission-[]analysis-[]plan . json$ \T1/ptm/m/n/10.95 (+20) 
+be-
+(generated/nonok.tex)
+Underfull \hbox (badness 4859) in paragraph at lines 47--48
+\T1/ptm/m/n/10.95 (+20) Every sci-en-tific run used col-lec-tor com-mit
+
+Underfull \hbox (badness 1924) in paragraph at lines 47--48
+\T1/pcr/m/n/10.95 07b1f558c6b6 \T1/ptm/m/n/10.95 (+20) and con-tainer im-age di
+-gest
+
+Underfull \hbox (badness 1014) in paragraph at lines 47--48
+\T1/pcr/m/n/10.95 sha256:443e4f03105b...\T1/ptm/m/n/10.95 (+20) ; the cam-paign
+
+
+Underfull \hbox (badness 7777) in paragraph at lines 47--48
+\T1/ptm/m/n/10.95 (+20) record lists ear-lier smoke runs that used
+
+Underfull \hbox (badness 4739) in paragraph at lines 47--48
+\T1/ptm/m/n/10.95 (+20) a pre-ced-ing im-age. An in-de-pen-dent ver-
+[1{C:/Users/amrit/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/am
+rit/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}] [2]
+(generated/loso.tex) (generated/permission-full.tex) (generated/order.tex)
+(generated/violations.tex) [3] [4 <./figures/figS1_fresh_vs_prior.pdf>]
+(generated/timing.tex)
+Underfull \vbox (badness 10000) has occurred while \output is active [5]
+[6 <./figures/figS2_language_occasion.pdf> <./figures/figS3_transfer_scenarios.
+pdf>] (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1pcr.fd)
+(MAHURAT_Fresh_Supplement.bbl) [7 <./figures/figS5_sampling.pdf> <./figures/fig
+S4_finqa.pdf>] [8] (MAHURAT_Fresh_Supplement.aux) )
+(see the transcript file for additional information)<C:/Users/amrit/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/amrit/Ap
+pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/
+amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/User
+s/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/User
+s/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/User
+s/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
+Output written on MAHURAT_Fresh_Supplement.pdf (8 pages, 243002 bytes).
+Transcript written on MAHURAT_Fresh_Supplement.log.
+
+
+$ bibtex MAHURAT_Fresh_Supplement
+This is BibTeX, Version 0.99e (MiKTeX 26.2)
+The top-level auxiliary file: MAHURAT_Fresh_Supplement.aux
+The style file: acl_natbib.bst
+Database file #1: references.bib
+
+
+$ pdflatex -interaction=nonstopmode -halt-on-error -jobname=MAHURAT_Fresh_Supplement supplement.tex
+X\tex/latex/amsmath\amsgen.sty))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/upquote\upquote.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty))
+(generated/numbers.tex)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def) (MAHURAT_Fresh_Supplement.aux)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(MAHURAT_Fresh_Supplement.out) (MAHURAT_Fresh_Supplement.out)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-ptm.cfg)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\ulasy.fd)
+(generated/accounting.tex)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd)
+Underfull \hbox (badness 3590) in paragraph at lines 36--37
+[]\T1/ptm/m/n/10.95 (+20) The per-mis-sion/order com-po-nent was col-
+
+Underfull \hbox (badness 3386) in paragraph at lines 36--37
+\T1/ptm/m/n/10.95 (+20) riza-tion (``Col-lect as un-re-viewed ex-ploratory
+
+Underfull \hbox (badness 1014) in paragraph at lines 36--37
+\T1/ptm/m/n/10.95 (+20) ma-te-ri-als re-main marked draft; the ex-ten-sion
+
+Underfull \hbox (badness 10000) in paragraph at lines 36--37
+\T1/ptm/m/n/10.95 (+20) rule keeps \T1/pcr/m/n/10.95 empirical_use_permitted:
+
+Underfull \hbox (badness 10000) in paragraph at lines 36--37
+\T1/pcr/m/n/10.95 permission-[]analysis-[]plan . json$ \T1/ptm/m/n/10.95 (+20) 
+be-
+(generated/nonok.tex)
+Underfull \hbox (badness 4859) in paragraph at lines 47--48
+\T1/ptm/m/n/10.95 (+20) Every sci-en-tific run used col-lec-tor com-mit
+
+Underfull \hbox (badness 1924) in paragraph at lines 47--48
+\T1/pcr/m/n/10.95 07b1f558c6b6 \T1/ptm/m/n/10.95 (+20) and con-tainer im-age di
+-gest
+
+Underfull \hbox (badness 1014) in paragraph at lines 47--48
+\T1/pcr/m/n/10.95 sha256:443e4f03105b...\T1/ptm/m/n/10.95 (+20) ; the cam-paign
+
+
+Underfull \hbox (badness 7777) in paragraph at lines 47--48
+\T1/ptm/m/n/10.95 (+20) record lists ear-lier smoke runs that used
+
+Underfull \hbox (badness 4739) in paragraph at lines 47--48
+\T1/ptm/m/n/10.95 (+20) a pre-ced-ing im-age. An in-de-pen-dent ver-
+[1{C:/Users/amrit/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/am
+rit/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}] [2]
+(generated/loso.tex) (generated/permission-full.tex) (generated/order.tex)
+(generated/violations.tex) [3] [4 <./figures/figS1_fresh_vs_prior.pdf>]
+(generated/timing.tex)
+Underfull \vbox (badness 10000) has occurred while \output is active [5]
+[6 <./figures/figS2_language_occasion.pdf> <./figures/figS3_transfer_scenarios.
+pdf>] (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1pcr.fd)
+(MAHURAT_Fresh_Supplement.bbl) [7 <./figures/figS5_sampling.pdf> <./figures/fig
+S4_finqa.pdf>] [8] (MAHURAT_Fresh_Supplement.aux) )
+(see the transcript file for additional information)<C:/Users/amrit/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/amrit/Ap
+pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/
+amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/User
+s/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/User
+s/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/User
+s/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
+Output written on MAHURAT_Fresh_Supplement.pdf (8 pages, 243002 bytes).
+Transcript written on MAHURAT_Fresh_Supplement.log.
+
+
+$ pdflatex -interaction=nonstopmode -halt-on-error -jobname=MAHURAT_Fresh_Supplement supplement.tex
+X\tex/latex/amsmath\amsgen.sty))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/upquote\upquote.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty))
+(generated/numbers.tex)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def) (MAHURAT_Fresh_Supplement.aux)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(MAHURAT_Fresh_Supplement.out) (MAHURAT_Fresh_Supplement.out)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-ptm.cfg)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/base\ulasy.fd)
+(generated/accounting.tex)
+(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd)
+Underfull \hbox (badness 3590) in paragraph at lines 36--37
+[]\T1/ptm/m/n/10.95 (+20) The per-mis-sion/order com-po-nent was col-
+
+Underfull \hbox (badness 3386) in paragraph at lines 36--37
+\T1/ptm/m/n/10.95 (+20) riza-tion (``Col-lect as un-re-viewed ex-ploratory
+
+Underfull \hbox (badness 1014) in paragraph at lines 36--37
+\T1/ptm/m/n/10.95 (+20) ma-te-ri-als re-main marked draft; the ex-ten-sion
+
+Underfull \hbox (badness 10000) in paragraph at lines 36--37
+\T1/ptm/m/n/10.95 (+20) rule keeps \T1/pcr/m/n/10.95 empirical_use_permitted:
+
+Underfull \hbox (badness 10000) in paragraph at lines 36--37
+\T1/pcr/m/n/10.95 permission-[]analysis-[]plan . json$ \T1/ptm/m/n/10.95 (+20) 
+be-
+(generated/nonok.tex)
+Underfull \hbox (badness 4859) in paragraph at lines 47--48
+\T1/ptm/m/n/10.95 (+20) Every sci-en-tific run used col-lec-tor com-mit
+
+Underfull \hbox (badness 1924) in paragraph at lines 47--48
+\T1/pcr/m/n/10.95 07b1f558c6b6 \T1/ptm/m/n/10.95 (+20) and con-tainer im-age di
+-gest
+
+Underfull \hbox (badness 1014) in paragraph at lines 47--48
+\T1/pcr/m/n/10.95 sha256:443e4f03105b...\T1/ptm/m/n/10.95 (+20) ; the cam-paign
+
+
+Underfull \hbox (badness 7777) in paragraph at lines 47--48
+\T1/ptm/m/n/10.95 (+20) record lists ear-lier smoke runs that used
+
+Underfull \hbox (badness 4739) in paragraph at lines 47--48
+\T1/ptm/m/n/10.95 (+20) a pre-ced-ing im-age. An in-de-pen-dent ver-
+[1{C:/Users/amrit/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/am
+rit/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}] [2]
+(generated/loso.tex) (generated/permission-full.tex) (generated/order.tex)
+(generated/violations.tex) [3] [4 <./figures/figS1_fresh_vs_prior.pdf>]
+(generated/timing.tex)
+Underfull \vbox (badness 10000) has occurred while \output is active [5]
+[6 <./figures/figS2_language_occasion.pdf> <./figures/figS3_transfer_scenarios.
+pdf>] (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1pcr.fd)
+(MAHURAT_Fresh_Supplement.bbl) [7 <./figures/figS5_sampling.pdf> <./figures/fig
+S4_finqa.pdf>] [8] (MAHURAT_Fresh_Supplement.aux) )
+(see the transcript file for additional information)<C:/Users/amrit/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/amrit/Ap
+pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/
+amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/User
+s/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/User
+s/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/User
+s/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
+Output written on MAHURAT_Fresh_Supplement.pdf (8 pages, 243002 bytes).
+Transcript written on MAHURAT_Fresh_Supplement.log.
+
+

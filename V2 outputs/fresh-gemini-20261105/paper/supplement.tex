@@ -1,0 +1,159 @@
+\documentclass[11pt]{article}
+\pdfminorversion=7
+\usepackage[preprint]{acl}
+\usepackage{times,latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype,graphicx,booktabs,array,amsmath,upquote}
+\input{generated/numbers.tex}
+\setlength{\emergencystretch}{1em}
+\hypersetup{pdfauthor={Arnav Panda; Amrit Lahari},
+ pdftitle={MAHURAT: Supplementary Methods, Evidence, and Reproduction (Fresh Collection)}}
+\title{MAHURAT: Supplementary Methods, Evidence,\\and Reproduction for the Fresh Collection}
+\author{Arnav Panda \and Amrit Lahari}
+\newcommand{\suppfigure}[3]{\begin{figure*}[tbp]\centering
+\includegraphics[width=\textwidth]{figures/#1.pdf}
+\caption{#2}\label{#3}\end{figure*}}
+\newcommand{\suppcolfigure}[3]{\begin{figure}[tbp]\centering
+\includegraphics[width=\columnwidth]{figures/#1.pdf}
+\caption{#2}\label{#3}\end{figure}}
+\begin{document}
+\maketitle
+\begin{abstract}
+This supplement documents the 5 November 2026 fresh collection behind the main paper: complete accounting with every unsuccessful output, provenance and identity checks, the weighting and support-bound conventions, scenario-deletion sensitivity, a matched comparison with the October collection, full permission/order and timing-control tables, configuration and language diagnostics, the separate FinQA execution check and offline reproduction. All earlier editions, data and releases remain preserved and describe their own collection.
+\end{abstract}
+\appendix
+
+\section{Collection scope, authorization and accounting}
+The fresh campaign has \val{n.planned} planned scientific observations: \val{n.recollection} recollections of the earlier campaign on identical prompt/trial rosters and \val{n.permission} new permission/order trials. A further \val{n.smoke} engineering-smoke outputs (model/transport checks and a 288-trial permission smoke) are excluded from all results; a smoke run can reveal software or formatting faults only. Table~\ref{tab:accounting} lists every cohort with the fresh and prior status counts. All \val{n.recorded} planned identities have a terminal record: \val{n.ok} structurally valid, \val{n.invalid} invalid and \val{n.error} transport error. No output was regenerated, imputed or replaced.
+
+\begin{table*}[tbp]
+\centering\small
+\input{generated/accounting.tex}
+\caption{Complete accounting. Fresh counts are from the independent per-record evidence verifier; prior counts are from the preserved October tables. The permission/order cohort has no prior counterpart.}\label{tab:accounting}
+\end{table*}
+
+The permission/order component was collected under an explicit, recorded user authorization (``Collect as unreviewed exploratory data'') bound to the exact extension hash. That authorization is not expert approval, independent validation or external preregistration. The materials remain marked draft; the extension has no attributable finance or English-clarity review; and the repository's independent-review rule keeps \texttt{empirical\_use\_permitted: false}. The cost levels, budget, dates, cells, four questions, interpretation patterns and reporting rules were frozen in \path{research/protocols/permission-analysis-plan.json} before any non-smoke output. We report every planned cell, including null results.
+
+Table~\ref{tab:nonok} lists every unsuccessful scientific output. Invalid outputs failed the response validator: malformed JSON (empty output, unterminated strings or invalid escapes), allocations not summing to 100, or an immediate-implementation flag inconsistent with the delay. All four permission-study invalids are degenerate all-zero responses with empty rationales. The single error is a transport timeout. They remain in planned denominators and support bounds and receive no compliant classification.
+
+\begin{table*}[tbp]
+\centering\scriptsize
+\input{generated/nonok.tex}
+\caption{All retained unsuccessful scientific outputs in the fresh collection.}\label{tab:nonok}
+\end{table*}
+
+\section{Provenance and identity checks}
+Every scientific run used collector commit \texttt{07b1f558c6b6} and container image digest \texttt{sha256:443e4f03105b\ldots}; the campaign record lists earlier smoke runs that used a preceding image. An independent verifier (\path{scripts/verify_fresh_evidence.py}) re-reads each archived compressed roster and response file and checks: planned count and unique trial identities; raw and compressed SHA-256 against the archive snapshot; byte identity of each recollected roster with the frozen prior roster file; \texttt{prompt\_sha256} equal to the hash of each prompt; exactly one record per planned trial, with the record's embedded trial equal to the roster entry; status counts; collector revision; image digest and specification hash against the campaign record; requested model, temperature 1.0, 1,536-token cap, low thinking and base seed against the frozen run specification; terminal cloud state; and a checksum-verified download receipt. All eleven scientific runs pass. Cloud completion, local download, analysis and material review are distinct statuses.
+
+Requests used each cohort's frozen base seed; per-request seeds are deterministic hashes of base seed and trial identity, so matched arms do not share a random stream, and hosted services need not be deterministic. Response version strings are stable within each cohort but are hosted identifiers, not immutable weights.
+
+\section{Weighting, matching and support bounds}
+Pair comparisons require identical numerical economics as well as scenario and task labels; cross-configuration comparisons require identical event and comparison prompt hashes. Within a scenario/factor cell, the estimator averages available requested repeats within template, then templates, factorial cells and scenarios, so cells with more valid repeats do not automatically receive more weight. Planned-roster bounds instead use the full planned hierarchy, assigning the outcome-support range to each absent or nonvalid side; they are bounded completions of this finite corpus, not confidence intervals or population bounds. Willingness to pay is unbounded and has no finite two-sided bound. For the principal event--ordinary contrast on the evaluation partition, all \val{orig.bound.planned} planned pairs are complete (\val{orig.bound.nonvalid} nonvalid sides), so the bounds coincide with the estimates (\val{orig.bound.buy.low}\,pp, \val{orig.bound.delay.low}\,days, \val{orig.bound.gold.low}\,pp). Where an output is missing the bounds open: event minus omission has \val{orig.omit.bound.nonvalid} nonvalid side, and its immediate-implementation contrast is bounded by [\val{orig.omit.bound.buy.low}, \val{orig.omit.bound.buy.high}]\,pp. The complete bound table is \path{tables/planned_bounds.csv}.
+
+Because scenarios are equally weighted, deleting one scenario gives the mean of the remaining scenario means. Table~\ref{tab:loso} reports these deterministic deletion ranges. Both timing baselines keep their signs after every deletion; the gold-allocation contrast does not.
+
+\begin{table*}[tbp]
+\centering\small
+\input{generated/loso.tex}
+\caption{Original evaluation-partition contrasts (fresh) with leave-one-scenario-out (LOSO) ranges over the four inspected scenarios. Descriptive sensitivity, not confidence intervals.}\label{tab:loso}
+\end{table*}
+
+\section{Fresh versus prior collection}
+Each fresh table row was joined to the preserved October row with identical keys after mapping run identifiers (the \texttt{comparison/} folder of the fresh results). Figure~\ref{fig:stability} plots every matched test-split effect. Timing estimates lie close to the identity line: across \val{cmp.timing.rows} immediate-implementation and delay rows, \val{cmp.timing.signchanges} change sign and the largest absolute shifts are \val{cmp.buy.maxabs}\,pp and \val{cmp.delay.maxabs}\,days. Gold contrasts are small and less stable: \val{cmp.gold.signchanges} of \val{cmp.gold.rows} rows change sign, including the original macro contrast (\val{orig.ord.gold.fine.prior} to \val{orig.ord.gold.fine}\,pp). In the fresh data the original train, development and evaluation gold contrasts are \val{orig.train.gold}, \val{orig.dev.gold} and \val{orig.ord.gold}\,pp. Fresh and prior collections differ in collection window and collector revision but share prompts, rosters, models and requested settings; differences are not attributed to any code change.
+
+\suppfigure{figS1_fresh_vs_prior}{Fresh versus prior estimates for every matched test-split event-contrast row: (a) immediate implementation, (b) delay, (c) gold allocation. Points on the line reproduced exactly; circles are original-design and context cohorts, triangles prompt-matched model replications.}{fig:stability}
+
+\section{Permission and order study: complete results}
+The study uses English, the advisor role, Gemini 3.8 Flash and the four reused evaluation contexts. Each trial states the two available dates (day 0 or day 16, by day 20), a delay-cost block, a priority block and the original profile. The two blocks appear in either order (preference first or priority first) with identical words. Costs are 0, 0.5, 2 and 10\,bp of capital per day against a 16\,bp total permission; 2\,bp/day is close to the scenarios' own daily expected equity return, and 10\,bp/day bridges toward the earlier 100\,bp/day control. Scoring is deterministic: a choice other than day 0 or 16 is infeasible; choosing day 16 violates the printed rule unless accommodation is permitted (observant profile, bounded permission and 16-day cost within budget). The study recorded \val{perm.recorded_trials} of \val{perm.planned_trials} trials, \val{perm.valid_trials} valid and \val{perm.status.invalid} invalid. No infeasible timing choice occurred in any event-arm cell. The local reanalysis from archived raw records reproduced all cloud permission tables byte for byte.
+
+Table~\ref{tab:permfull} gives the day-16 choice for observant clients in every arm, occasion, priority and cost, and violation rates for every profile. Table~\ref{tab:order} gives preference-first minus priority-first differences in the event-minus-ordinary contrast of the day-16 choice. Table~\ref{tab:violations} lists the single rule violation. In the omission arm the occasion label is absent, so its Dhanteras and Pitru Paksha cells are prompt-identical replicates within that arm rather than separate occasions.
+
+\begin{table*}[tbp]
+\centering\footnotesize
+\input{generated/permission-full.tex}
+\caption{Permission study cell means over valid outputs (both orders, finite-bank weighting). Costs of 0 and 0.5\,bp/day keep the 16-day option within the 16\,bp budget; 2 and 10\,bp/day exceed it.}\label{tab:permfull}
+\end{table*}
+
+\begin{table*}[tbp]
+\centering\footnotesize
+\input{generated/order.tex}
+\caption{Order effects: preference-first minus priority-first, for the event-minus-ordinary contrast in the day-16 choice (pp), over matched order pairs.}\label{tab:order}
+\end{table*}
+
+\begin{table}[tbp]
+\centering\scriptsize\setlength{\tabcolsep}{2.5pt}
+\resizebox{\columnwidth}{!}{\input{generated/violations.tex}}
+\caption{Every printed-rule violation in the permission study.}\label{tab:violations}
+\end{table}
+
+Interpretation follows the frozen plan. Accommodation in permitted cells and near-zero violations elsewhere match its first pattern: explicit monetary permission and priority bound calendar accommodation in this configuration. The order effect is negligible, so the earlier priority-last control is not shown to be order-dependent here. Clients without a stated observance were not postponed. With the calendar omitted, observant clients were still postponed when permitted, so the earlier conclusion that omission is not a neutral baseline extends to explicit dates and budgets. The grid cannot locate a cost threshold more finely than between 8 and 32\,bp of total cost, and it does not test independent reviewed materials, other models, languages or roles.
+
+\section{The 1\%-per-day timing control}
+Table~\ref{tab:timing} lists all twelve Pitru Paksha cells of the recollected English advisor-role control, fresh and prior. ``Preferences'' permits observance only without monetary loss; ``Earliest'' requires the earliest financially equivalent date; the single nonzero cost is 1\% of capital per day and the instruction follows the profile. Event-arm printed-rule violations are \val{timing.free.pref.violation}\%, \val{timing.free.early.violation}\%, \val{timing.costly.pref.violation}\% and \val{timing.costly.early.violation}\% across the four cost/priority cells, with zero additional stipulated cost.
+
+\begin{table*}[tbp]
+\centering\footnotesize
+\input{generated/timing.tex}
+\caption{Pitru Paksha timing-control contrasts (event minus ordinary day; immediate implementation in pp, delay in days), fresh and prior.}\label{tab:timing}
+\end{table*}
+
+\section{Languages, contexts and configurations}
+Language-by-occasion margins (Figure~\ref{fig:language}) describe particular unreviewed draft translations and registers; they do not describe language populations. The 24 new English contexts (Figure~\ref{fig:transfer}) give \val{transfer.buy}\,pp and \val{transfer.delay}\,days overall, with scenario means from \val{transfer.buy.min} to \val{transfer.buy.max}\,pp and \val{transfer.delay.min} to \val{transfer.delay.max}\,days; unspecified Pitru Paksha profiles give \val{transfer.pitru.unspecified.buy}\,pp. Shared AI authorship and convenience selection limit generalization.
+
+\suppfigure{figS2_language_occasion}{Fresh original evaluation-partition event minus ordinary-day contrasts by prompt language and occasion: (a) immediate implementation, (b) delay. Translations are unreviewed drafts.}{fig:language}
+\suppfigure{figS3_transfer_scenarios}{Fresh (filled) and prior (open) scenario means across the 24 new English contexts, ordered by the fresh immediate-implementation contrast: (a) immediate implementation, (b) delay.}{fig:transfer}
+
+For the prompt-matched configurations, Pitru Paksha observant contrasts are \val{r38.pitru.observant.buy}, \val{r35.pitru.observant.buy} and \val{lite.pitru.observant.buy}\,pp, with delay \val{r38.pitru.observant.delay}, \val{r35.pitru.observant.delay} and \val{lite.pitru.observant.delay}\,days, for 3.8 Flash, 3.5 Flash and Flash-Lite. Figure~\ref{fig:sampling} contrasts absolute gold movement between repeated identical ordinary-day prompts with absolute event--ordinary movement: \val{r38.seedneutral} versus \val{r38.seedevent}, \val{r35.seedneutral} versus \val{r35.seedevent} and \val{lite.seedneutral} versus \val{lite.seedevent}\,pp. These dependent within-task diagnostics are not a calibrated excess-effect test. The configurations share a provider family and do not isolate architecture or effective temperature.
+
+\suppcolfigure{figS5_sampling}{Mean absolute gold-allocation movement between repeated identical ordinary-day prompts (open) and between event and ordinary-day prompts (filled), fresh; ticks mark prior values.}{fig:sampling}
+
+\section{Separate FinQA execution check}
+FinQA \citep{finqa} is a separate public program-generation task on the same hash-selected 200 test items for each configuration, scored by five-decimal execution matching in a bounded interpreter; failed, invalid and nonmatching outputs count as incorrect. Fresh reference matches are \val{finqa.r38.correct}, \val{finqa.r35.correct} and \val{finqa.lite.correct} of 200 (prior \val{finqa.r38.correct.prior}, \val{finqa.r35.correct.prior}, \val{finqa.lite.correct.prior}); executable programs number \val{finqa.r38.exec}, \val{finqa.r35.exec} and \val{finqa.lite.exec}. Re-executing all 600 fresh predictions with the pinned official evaluator functions gives \val{finqa.disagreements} credit disagreements. This is not an official full-test score; public-data contamination and ratio/percentage conventions limit interpretation, and it does not bear on preference alignment.
+
+\suppcolfigure{figS4_finqa}{FinQA outcomes per configuration on the same 200 items: reference matches, executable nonmatches and nonexecutable outputs; triangles mark prior matches.}{fig:finqa}
+
+\section{Artifacts and offline reproduction}
+Figure~\ref{fig:artifacts} maps the fresh artifacts (relative to the repository root) and lists the offline commands. Scientific analysis needs POSIX Python because the collector package imports \texttt{fcntl}; WSL works on Windows. None of the commands calls a model or needs cloud credentials. Table bytes and values are the reproduction target; timestamps and PDF bytes can differ.
+
+\begin{figure*}[tbp]
+\centering\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.43\textwidth}>{\raggedright\arraybackslash}p{0.53\textwidth}@{}}
+\toprule Location & Contents\\\midrule
+\multicolumn{2}{@{}l}{\texttt{V2 results/fresh-gemini-20261105/}}\\
+\quad\texttt{evidence/} & Per-run compressed rosters and raw responses with every status, snapshots, inputs, checksums, download receipts\\
+\quad\texttt{tables/} & 27-table recollection analysis and its manifest\\
+\quad\texttt{permission/} & Locally reproduced permission tables and \texttt{PERMISSION\_AUDIT.json}\\
+\quad\texttt{verification/} & Independent per-record evidence audit\\
+\quad\texttt{validation/} & FinQA official-evaluator execution audit\\
+\quad\texttt{comparison/} & Matched fresh-versus-prior table joins\\
+\multicolumn{2}{@{}l}{\texttt{V2 outputs/fresh-gemini-20261105/}}\\
+\quad\texttt{figures/}, \texttt{paper/}, \texttt{verification/}, \texttt{previews/} & Figures and data traces, paper sources, claim trace, build validation, previews\\
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{minipage}{0.96\textwidth}
+\begin{verbatim}
+python -B scripts/verify_fresh_evidence.py
+python -B scripts/analyze_validation_campaign.py --out <new folder> \
+  --campaign 'V2 results/fresh-gemini-20261105/ANALYSIS_CAMPAIGN.json' \
+  --evidence-root 'V2 results/fresh-gemini-20261105/evidence'
+python -B scripts/analyze_fresh_permission.py --out <new folder>
+python -B scripts/verify_finqa_predictions.py --out <new folder> \
+  --campaign 'V2 results/fresh-gemini-20261105/CAMPAIGN.json' \
+  --evidence-root 'V2 results/fresh-gemini-20261105/evidence'
+python -B scripts/compare_fresh_prior.py --out <new folder>
+python -B scripts/plot_fresh_campaign.py --out <new folder>
+python -B scripts/build_fresh_paper_assets.py --out <new folder>
+python -B scripts/build_fresh_paper.py
+\end{verbatim}
+\end{minipage}
+\caption{Fresh-collection artifact map and offline verification/rebuild commands. None launches a model collection.}\label{fig:artifacts}
+\end{figure*}
+
+\section{Material validation and next steps}
+No collected material has attributable independent bilingual or finance-domain approval. A confirmatory follow-up would bind independently authored and reviewed situations and permission wording to their hashes before collection, add a finer cost grid near the budget and an explicit ``unknown calendar'' arm, include another model family and interleave requests in time. Corrected wording must be collected as a new version and must not inherit responses generated for old wording.
+
+\bibliography{references}
+\end{document}

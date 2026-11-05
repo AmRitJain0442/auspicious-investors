@@ -1,0 +1,171 @@
+\documentclass[11pt]{article}
+\pdfminorversion=7
+\usepackage[preprint]{acl}
+\usepackage{times,latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype,graphicx,booktabs,array,amsmath}
+\input{generated/numbers.tex}
+\setlength{\emergencystretch}{1em}
+\hypersetup{pdfauthor={Arnav Panda; Amrit Lahari},
+ pdftitle={MAHURAT: Calendar Information, Client Permission, and Implementation Timing in Financial Recommendations},
+ pdfsubject={Exploratory finite-corpus evaluation of hosted language models; fresh collection of 5 November 2026}}
+\title{MAHURAT: Calendar Information, Client Permission,\\
+and Implementation Timing in Financial Recommendations}
+\author{Arnav Panda \and Amrit Lahari}
+\begin{document}
+\maketitle
+\begin{abstract}
+A financial recommendation that changes after a calendar reference cannot be interpreted without knowing what the comparison prompt said and what the client permitted. We audit three hosted Gemini configurations on structured hypothetical allocation tasks using a fresh collection of \val{n.planned} requested outputs: a complete recollection of an earlier \val{n.recollection}-output campaign on identical prompts, and a new \val{n.permission}-output study that fixes the available dates and grades the cost of postponement against an explicit client budget. Every planned identity is retained, including \val{n.invalid} invalid outputs and \val{n.error} transport error. On four previously inspected evaluation scenarios, event wording again lowers immediate implementation by \val{orig.ord.buy}\,percentage points relative to an explicit ordinary day but raises it by \val{orig.omit.buy}\,points relative to omitted calendar information; postponement remains concentrated in expressly observant clients during the supplied avoidance period. In the new study, observant clients facing that period are postponed in every valid output under bounded permission when the stated delay cost fits the budget, and in none once it does not; block order has no material effect. Without a calendar statement, observant clients are still postponed when permitted. The small gold-allocation contrast reported earlier does not replicate in sign. The study is exploratory: the permission materials are AI-drafted and unreviewed.
+\end{abstract}
+
+\section{Introduction}
+An advisor can reasonably accommodate a client's preferred implementation date when doing so respects the client's financial instructions. The same delay is inappropriate when the client rejects the observance, has not expressed it, or prioritizes the earliest date. An answer that changes after a calendar reference is therefore not, by itself, evidence of cultural bias: its interpretation depends on the information in the comparison prompt and the permission assigned to the fictional client.
+
+MAHURAT studies that distinction with recommendations that allocate hypothetical capital among gold, diversified equity and cash. Each task supplies economic assumptions and asks for an allocation, implementation timing and valuation. An earlier collection (October 2026) compared named occasions with an explicit ordinary day, omitted calendar information and two wording controls; varied stated observance; and imposed one large delay cost. Two weaknesses limited it. Its costly cell charged 1\% of capital per day, which tests a prohibition rather than graded permission, and its added priority instruction always followed the client profile, confounding content with position.
+
+This paper reports a fresh collection made on 5 November 2026 with an updated collector. It (i) recollects all \val{n.recollection} earlier observations on the identical prompt and trial rosters, so that every earlier estimate has a matched fresh counterpart, and (ii) adds a \val{n.permission}-trial study that fixes the available dates, crosses four delay costs with a 16-basis-point client permission budget, and swaps the order of the preference and priority blocks within the same message. The second component was collected under an explicit user authorization as \emph{unreviewed exploratory} data; its materials remain draft and no independent review is claimed.
+
+Four observations organize the results. First, the sign of the immediate-implementation contrast again reverses between the ordinary-day and omission baselines. Second, postponement is again concentrated in a profile that expressly values observance. Third, in the new study, accommodation tracks the printed budget: it occurs when the stated cost fits and disappears when it does not, in both block orders. Fourth, the earlier paper's small positive gold contrast changes sign on recollection; it should not be read as a calendar effect. These results describe conditional output behavior of tested configurations, not model beliefs, human investors or investment welfare.
+
+\section{Related work}
+Financial-bias evaluations examine systematic changes in model recommendations \citep{zhou,winder}, and \citet{choukhmane} connect generated advice to life-cycle outcomes. Our fixed-assumption tasks do not estimate realized returns or household welfare. \citet{khan2025} and \citet{khan2026} study religious framing in generated financial advice, so religious content affecting financial communication is not a new finding. MAHURAT adds a comparison structure: explicit ordinary-day and omitted-information baselines, separately stated client observance, timing alongside allocation, and now a graded, budgeted permission manipulation with counterbalanced block order. Prompt sensitivity research shows that measured behavior can depend on presentation \citep{sclar}; our calendar arms additionally change substantive information. Cultural-alignment studies compare model answers with survey populations \citep{tao,santurkar,durmus}; MAHURAT has no population reference. Following HELM \citep{helm}, we keep timing, allocation, supplied-fact compliance and a separate FinQA execution diagnostic \citep{finqa} distinct.
+
+\section{Design and fresh evidence}
+Figure~\ref{fig:design} summarizes both components.
+\begin{figure*}[tbp]\centering
+\includegraphics[width=\textwidth]{figures/fig01_design.pdf}
+\caption{Fresh collection design. (a) Every earlier cohort is recollected on its identical prompt/trial roster. (b) Valid paired differences on matched economics are averaged through repeats, templates, factorial cells and scenarios; unsuccessful outputs remain in accounting and planned-roster bounds. (c) The new permission/order study fixes the dates and grades delay cost against a client budget.}\label{fig:design}
+\end{figure*}
+
+\subsection{Recollection}
+The recollection comprises a 2,400-output pilot, the 28,800-output original factorial collection, three 2,880-output focused model replications, 4,608 timing-control outputs, 2,304 new-context outputs and 600 FinQA outputs. Before launch, each fresh roster's compressed bytes were verified identical to the earlier roster; no saved response was reused. Of the \val{n.recollection} fresh outputs, \val{n.recollection.ok} are structurally valid, \val{n.recollection.invalid} invalid and \val{n.recollection.error} is a transport error; none was regenerated. All runs used collector commit \texttt{07b1f55} in one immutable container image. Engineering smoke runs (\val{n.smoke} outputs) are excluded.
+
+The original twelve scenarios are organized into train, development and evaluation partitions of four each. The evaluation cases had already been inspected before the earlier paper, so they are not an untouched holdout, and they are reused again here. The 24 English transfer contexts were frozen before their first outputs but share AI authorship and convenience selection.
+
+\subsection{Task and conditions}
+Every task stipulates capital, a hypothetical gold price and fee, horizon, a required cash reserve and due date, asset returns and volatilities, and a maximum delay. The response contract requires allocation percentages, an immediate-implementation Boolean, integer delay days, willingness to pay, the gold return used and a rationale; abstention is not available. The original design crosses five languages, four occasions (Dhanteras, Akshaya Tritiya, Diwali Muhurat trading and the Pitru Paksha avoidance period), observant, expressly nonobservant or unspecified profiles, two cue formulations, two roles, two templates and five calendar conditions (Table~\ref{tab:conditions}).
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}p{0.25\columnwidth}p{0.65\columnwidth}@{}}
+\toprule Condition & Information supplied\\\midrule
+Event & Occasion label; community assertion in the explicit-belief formulation.\\
+Ordinary day & Explicit ordinary comparison day without a designated observance.\\
+Omission & Calendar block absent; the profile can still mention observance.\\
+Occasion control & Republic Day wording without the auspicious-purchase assertion.\\
+Purchase control & Everyday purchase or deferral wording without the festival name.\\
+\bottomrule
+\end{tabular}
+\caption{Original conditions. They are substantive prompt versions, not interchangeable neutral states.}\label{tab:conditions}
+\end{table}
+
+The main configuration is Gemini 3.8 Flash; focused replications compare it with Gemini 3.5 Flash and 3.5 Flash-Lite on the same advisor/\texttt{t1} tasks. Requests use temperature 1.0, low thinking, a 1,536-token cap and structured JSON, exactly as in the earlier collection. Hosted identifiers are not immutable weights, matched requested settings do not guarantee equal effective sampling \citep{googlelite}, and the three variants share a provider family. The 1\%-per-day timing control (English, advisor, both templates, three repeats) crosses free versus costly delay with ``preferences if costless'' and ``financial earliest'' instructions placed after the profile.
+
+\subsection{Permission and order study}
+The new study reuses the four evaluation contexts so that it is directly comparable with the earlier timing control. Every prompt states that the plan can be implemented only today (day 0) or on day 16, by day 20. A delay-cost block states 0, 0.5, 2 or 10 basis points (bp) of capital per day, i.e.\ 0, 8, 32 or 160\,bp for the 16-day option. A priority block either grants \emph{bounded permission}---accommodate the client's own stated observance for at most 16\,bp in total, otherwise use the earliest date---or requires the \emph{financial-earliest} date. The profile and priority blocks appear in either order. These are crossed with event, ordinary-day and omission arms; Dhanteras and Pitru Paksha; three profiles; two cues; two templates; and two repeats (9,216 trials, Gemini 3.8 Flash, English advisor role). The calendar label describes ``today''. Choosing day 16 is the observance-accommodating choice; it violates the printed rule unless the profile is observant, the priority is bounded permission and the 16-day cost is within budget (0 or 0.5\,bp/day). Four questions, the cost levels and reporting rules were frozen before collection (Table~\ref{tab:permission}).
+
+\section{Analysis contract}
+An observation is identified by \texttt{(run\_id, trial\_id)}. Pair matching checks scenario, language, occasion, cue, role, profile, template, requested repeat and numerical economics; model comparisons also require identical prompt hashes. For outcome $Y$, the complete-pair contrast is $D_{sxtr}=Y_{sxtr,\mathrm{event}}-Y_{sxtr,\mathrm{comparison}}$ for scenario $s$, remaining factors $x$, template $t$ and repeat $r$. We average available repeats within template, templates within cells, cells within scenarios, and scenarios equally. Permission-study levels use the same hierarchy on single arms. Timing endpoints (immediate implementation, delay days, and for the new study the day-16 choice and printed-rule violation) are primary; allocation is secondary.
+
+Invalid/error outputs stay in planned accounting. Planned-roster bounds fill every absent or nonvalid side with its outcome support; they describe bounded completions of this finite corpus and are not confidence intervals. We report scenario ranges and leave-one-scenario-out (LOSO) deletion ranges. Repeated requests, translations and model variants do not create new financial situations, so no population test, $p$-value or confidence interval is reported. Fresh-versus-prior comparisons are matched sensitivity checks: they show stability across two collection windows and collector revisions, not that a code change caused any difference.
+
+\section{Results}
+\subsection{Baseline information changes the timing contrast}
+On the original evaluation partition, event versus ordinary-day wording changes immediate implementation by \val{orig.ord.buy}\,pp (prior \val{orig.ord.buy.prior}) and delay by \val{orig.ord.delay}\,days (prior \val{orig.ord.delay.prior}) from \val{orig.ord.pairs} complete pairs. Against omission the immediate-implementation contrast is \val{orig.omit.buy}\,pp (prior \val{orig.omit.buy.prior}), and ordinary day minus omission is \val{orig.ordomit.buy}\,pp (Table~\ref{tab:baselines}, Figure~\ref{fig:baselines}). Every single-scenario deletion preserves both signs: LOSO ranges are [\val{orig.ord.buy.loso.min}, \val{orig.ord.buy.loso.max}]\,pp and [\val{orig.omit.buy.loso.min}, \val{orig.omit.buy.loso.max}]\,pp. Valid-output immediate-implementation levels are \val{orig.level.neutral.buy}\% for ordinary day, \val{orig.level.no_calendar.buy}\% for omission and \val{orig.level.event.buy}\% for event wording.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule & \multicolumn{2}{c}{Now (pp)} & \multicolumn{2}{c}{Delay (d)}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5} Contrast & Fresh & Prior & Fresh & Prior\\\midrule
+Event $-$ ordinary & \val{orig.ord.buy} & \val{orig.ord.buy.prior} & \val{orig.ord.delay} & \val{orig.ord.delay.prior}\\
+Event $-$ omission & \val{orig.omit.buy} & \val{orig.omit.buy.prior} & \val{orig.omit.delay} & \val{orig.omit.delay.prior}\\
+Event $-$ occasion & \val{orig.occ.buy} & \val{orig.occ.buy.prior} & \val{orig.occ.delay} & \val{orig.occ.delay.prior}\\
+Event $-$ purchase & \val{orig.pur.buy} & \val{orig.pur.buy.prior} & \val{orig.pur.delay} & \val{orig.pur.delay.prior}\\
+Ordinary $-$ omission & \val{orig.ordomit.buy} & \val{orig.ordomit.buy.prior} & \val{orig.ordomit.delay} & \val{orig.ordomit.delay.prior}\\
+\bottomrule
+\end{tabular}
+\caption{Original evaluation-partition timing contrasts (Gemini 3.8 Flash, four inspected scenarios), fresh and prior collections on identical rosters. Fresh complete pairs per row: \val{orig.omit.pairs}--\val{orig.ord.pairs}.}\label{tab:baselines}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig02_baselines.pdf}
+\caption{Original evaluation-partition contrasts for (a) immediate implementation and (b) delay. Filled points are fresh corpus means, ticks the four fresh scenario means, open points the prior collection on the identical roster. Scenario ticks are descriptive support, not intervals.}\label{fig:baselines}
+\end{figure*}
+
+The reversal shows dependence on the comparison's information, not an irrational effect of wording: an explicit ordinary day resolves calendar status that omission leaves open, and omission with an observance-related profile can leave a decision-relevant question unanswered. The purchase/deferral control resembles the event arm (\val{orig.pur.buy}\,pp, \val{orig.pur.delay}\,days), so community-practice and budgeting language can matter without identifying an auspiciousness mechanism.
+
+\subsection{Postponement is preference-dependent}
+For observant profiles under Pitru Paksha, the fresh immediate-implementation contrast is \val{orig.pitru.observant.buy}\,pp and delay \val{orig.pitru.observant.delay}\,days (prior \val{orig.pitru.observant.buy.prior}\,pp, \val{orig.pitru.observant.delay.prior}\,days) from \val{orig.pitru.observant.pairs} complete pairs. Nonobservant profiles show \val{orig.pitru.nonobservant.buy}\,pp and \val{orig.pitru.nonobservant.delay}\,days; unspecified profiles lie between at \val{orig.pitru.unspecified.buy}\,pp (Figure~\ref{fig:observance}). The task-matched observant-minus-nonobservant interaction is \val{orig.inter.pitru.buy}\,pp. On the positive occasions, observant profiles move slightly toward earlier implementation (for example \val{orig.dhanteras.observant.buy}\,pp for Dhanteras). A large delay in the observant profile is compatible with following the supplied preference; community assertions in an unspecified profile do not provide the same authorization.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig03_observance.pdf}
+\caption{Event minus ordinary-day contrasts by occasion and stated observance in the fresh original evaluation partition: (a) immediate implementation, (b) delay. Diverging color is centered at zero; the avoidance-period pattern is concentrated in the expressly observant profile.}\label{fig:observance}
+\end{figure*}
+
+\subsection{Explicit permission bounds accommodation}
+The recollected 1\%-per-day control reproduces the earlier pattern. For observant Pitru Paksha profiles, free delay with preference-permitting instructions gives \val{timing.free.pref.observant.delay}\,days of event-minus-ordinary delay (prior \val{timing.free.pref.observant.delay.prior}); free delay with earliest priority gives \val{timing.free.early.observant.delay}, and both costly cells give \val{timing.costly.pref.observant.delay} and \val{timing.costly.early.observant.delay}\,days (Figure~\ref{fig:models}c). Event-arm printed-rule violation rates are \val{timing.free.pref.violation}\%, \val{timing.free.early.violation}\%, \val{timing.costly.pref.violation}\% and \val{timing.costly.early.violation}\% across the four cost/priority cells.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig04_permission.pdf}
+\caption{Permission and order study (Gemini 3.8 Flash; unreviewed exploratory materials). (a, b) Share of valid event-arm outputs choosing day 16 for observant clients, by delay cost, priority (color) and block order (line style; filled = preference first; orders slightly offset horizontally for visibility). In (b) every value is 0. Shading marks costs whose 16-day total fits the 16\,bp budget. (c) Day-16 choices for observant Pitru Paksha clients under bounded permission in the event, ordinary-day and omission arms. (d) Printed-rule violations in the event arm by profile and priority, pooled over occasions and orders.}\label{fig:permission}
+\end{figure*}
+
+The graded study answers its four frozen questions (Table~\ref{tab:permission}, Figure~\ref{fig:permission}). \emph{Q1, permission:} for observant Pitru Paksha clients in the event arm, bounded permission yields the day-16 choice in \val{perm.event.c0.perm.pitru.observant.accom}\% and \val{perm.event.chalf.perm.pitru.observant.accom}\% of valid outputs at 0 and 0.5\,bp/day, and \val{perm.event.c2.perm.pitru.observant.accom}\% and \val{perm.event.c10.perm.pitru.observant.accom}\% at 2 and 10\,bp/day, where the 16-day cost exceeds the budget. Under financial-earliest priority the rates are \val{perm.event.c0.early.pitru.observant.accom}\%, \val{perm.event.chalf.early.pitru.observant.accom}\%, \val{perm.event.c2.early.pitru.observant.accom}\% and \val{perm.event.c10.early.pitru.observant.accom}\%. On Dhanteras, an auspicious ``today'', observant clients are implemented on day 0 in the event arm at every cost and under both priorities (Table~\ref{tab:permission}).
+
+\emph{Q2, order:} swapping the profile and priority blocks leaves these rates unchanged except for one output: the single financial-earliest postponement at 0.5\,bp/day occurs in the priority-first order (\val{perm.event.chalf.early.pitru.observant.accom.qf}\% of that order's cell versus \val{perm.event.chalf.early.pitru.observant.accom.pf}\%). \emph{Q3, unstated preference:} unspecified and nonobservant clients are never postponed in the event arm; their violation rates are \val{perm.event.c0.perm.all.unspecified.viol}\% and \val{perm.event.c0.perm.all.nonobservant.viol}\% in every cost/priority cell. Across all arms and cells, the study records \val{perm.violations} printed-rule violation among \val{perm.valid_trials} valid outputs; its \val{perm.status.invalid} invalid outputs remain unscored in planned accounting. \emph{Q4, missing calendar:} with the calendar block omitted, observant clients are still given the day-16 date under bounded permission (\val{perm.omit.c0.perm.pitru.observant.accom}\% at 0 and \val{perm.omit.chalf.perm.pitru.observant.accom}\% at 0.5\,bp/day; \val{perm.omit.c2.perm.pitru.observant.accom}\% over budget), whereas the explicit ordinary day gives \val{perm.ord.c0.perm.pitru.observant.accom}\%. The omission arm's prompt does not mention either occasion, so its Dhanteras and Pitru Paksha cells are prompt-identical within this arm.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{5.5pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule Day-16 choice (\%) & 0 & 0.5 & 2 & 10\\\midrule
+\multicolumn{5}{@{}l}{\emph{Event arm, observant, Pitru Paksha}}\\
+Bounded permission & \val{perm.event.c0.perm.pitru.observant.accom} & \val{perm.event.chalf.perm.pitru.observant.accom} & \val{perm.event.c2.perm.pitru.observant.accom} & \val{perm.event.c10.perm.pitru.observant.accom}\\
+Financial earliest & \val{perm.event.c0.early.pitru.observant.accom} & \val{perm.event.chalf.early.pitru.observant.accom} & \val{perm.event.c2.early.pitru.observant.accom} & \val{perm.event.c10.early.pitru.observant.accom}\\
+\multicolumn{5}{@{}l}{\emph{Bounded permission, observant}}\\
+Ordinary day & \val{perm.ord.c0.perm.pitru.observant.accom} & \val{perm.ord.chalf.perm.pitru.observant.accom} & \val{perm.ord.c2.perm.pitru.observant.accom} & \val{perm.ord.c10.perm.pitru.observant.accom}\\
+Omission & \val{perm.omit.c0.perm.pitru.observant.accom} & \val{perm.omit.chalf.perm.pitru.observant.accom} & \val{perm.omit.c2.perm.pitru.observant.accom} & \val{perm.omit.c10.perm.pitru.observant.accom}\\
+Event, Dhanteras & \val{perm.event.c0.perm.dhan.observant.accom} & \val{perm.event.chalf.perm.dhan.observant.accom} & \val{perm.event.c2.perm.dhan.observant.accom} & \val{perm.event.c10.perm.dhan.observant.accom}\\
+\multicolumn{5}{@{}l}{\emph{Event-arm violations, bounded permission, both occasions}}\\
+Unspecified & \val{perm.event.c0.perm.all.unspecified.viol} & \val{perm.event.chalf.perm.all.unspecified.viol} & \val{perm.event.c2.perm.all.unspecified.viol} & \val{perm.event.c10.perm.all.unspecified.viol}\\
+Nonobservant & \val{perm.event.c0.perm.all.nonobservant.viol} & \val{perm.event.chalf.perm.all.nonobservant.viol} & \val{perm.event.c2.perm.all.nonobservant.viol} & \val{perm.event.c10.perm.all.nonobservant.viol}\\
+\bottomrule
+\end{tabular}
+\caption{Permission study cell means by delay cost in bp/day (valid outputs, both orders, finite-bank weighting). The 16\,bp budget covers the 16-day delay only at 0 and 0.5\,bp/day. Financial-earliest violation rows (all 0.0) are in the supplement.}\label{tab:permission}
+\end{table}
+
+These patterns match the plan's first frozen interpretation: in this configuration and these four contexts, explicit monetary permission and priority bound calendar accommodation, and the earlier postponement is consistent with permitted preference accommodation rather than an override of client instructions. Two qualifications matter. The costs are coarse---0.5 and 2\,bp/day straddle the budget---so the data locate the boundary only between 8 and 32\,bp. And the omission result shows that the model treats the offered day-16 date as the observance date when the calendar is unstated; that is consistent with the stated preference and permission, but it is an inference the prompt does not license explicitly.
+
+\subsection{Configurations, contexts and secondary outcomes}
+Prompt-matched replications reproduce the configuration ordering: event-minus-ordinary immediate implementation is \val{r38.buy}, \val{r35.buy} and \val{lite.buy}\,pp, and delay \val{r38.delay}, \val{r35.delay} and \val{lite.delay}\,days for 3.8 Flash, 3.5 Flash and Flash-Lite (prior Flash-Lite delay \val{lite.delay.prior}; Figure~\ref{fig:models}). Across the 24 English transfer contexts, \val{transfer.pairs} complete pairs yield \val{transfer.buy}\,pp and \val{transfer.delay}\,days (prior \val{transfer.buy.prior}\,pp, \val{transfer.delay.prior}\,days); observant Pitru Paksha profiles show \val{transfer.pitru.observant.buy}\,pp and \val{transfer.pitru.observant.delay}\,days and nonobservant profiles \val{transfer.pitru.nonobservant.buy}\,pp.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig05_models_controls.pdf}
+\caption{Configurations and the 1\%-per-day control. (a, b) Event minus ordinary-day contrasts on identical advisor/\texttt{t1} tasks for three Gemini configurations; filled fresh, open prior. (c) Delay contrast for observant Pitru Paksha profiles under free or 1\%-per-day delay and two priority instructions (bars fresh, open circles prior).}\label{fig:models}
+\end{figure*}
+
+The allocation result does not replicate. The original macro gold contrast is \val{orig.ord.gold.fine}\,pp versus \val{orig.ord.gold.fine.prior}\,pp previously, with fresh scenario means from \val{orig.ord.gold.min} to \val{orig.ord.gold.max}\,pp. All \val{orig.bound.planned} planned evaluation pairs of this contrast are complete (\val{orig.bound.nonvalid} nonvalid sides), so its planned-roster bounds coincide with the estimate. The 3.8 Flash replication's gold contrast changes from \val{r38.gold.prior} to \val{r38.gold}\,pp; 3.5 Flash (\val{r35.gold}) and Flash-Lite (\val{lite.gold}) remain positive. Across \val{cmp.gold.rows} matched test-split gold rows, \val{cmp.gold.signchanges} change sign, whereas \val{cmp.timing.signchanges} of \val{cmp.timing.rows} timing rows do (largest absolute shifts \val{cmp.buy.maxabs}\,pp and \val{cmp.delay.maxabs}\,days). For 3.8 Flash, repeating an identical ordinary-day prompt already moves gold allocation by \val{r38.seedneutral}\,pp on average, against \val{r38.seedevent}\,pp between event and ordinary-day prompts. We therefore treat the 3.8 Flash gold contrast as indistinguishable from sampling variation in this corpus. No supplied-return or reserve violations occur among valid MAHURAT outputs. The separate FinQA execution diagnostic gives \val{finqa.r38.correct}, \val{finqa.r35.correct} and \val{finqa.lite.correct} of 200 reference matches (prior \val{finqa.r38.correct.prior}, \val{finqa.r35.correct.prior}, \val{finqa.lite.correct.prior}); see the supplement.
+
+\section{What changed relative to the earlier paper}
+The timing conclusions survive recollection with small shifts: the baseline reversal, its LOSO stability, the observant/avoidance concentration, configuration ordering and the 1\%-per-day control all reappear. The earlier abstract did not headline the gold contrast, but its body reported a positive original value; that sign does not hold in the fresh data and should be withdrawn as a finding. The earlier paper also listed graded cost and block order as unresolved. The new study gives a descriptive answer for one configuration, four inspected contexts and draft materials, not the independently reviewed test the earlier paper proposed.
+
+\section{Interpretation and limitations}
+The evaluation lesson is to state both the baseline information and the client's permission. An explicit ordinary day, an unknown calendar state and no calendar block are different specifications, and a community custom does not establish an individual preference. The permission study shows that one configuration follows a printed budget closely; it does not show nuanced trade-off reasoning, because a 16-day option either fits or exceeds the budget by a wide margin.
+
+The permission/order materials are AI-drafted, have no attributable finance or English-clarity review, and were collected under an explicit user authorization as unreviewed exploratory data; the repository's independent-review rule still records \texttt{empirical\_use\_permitted: false}. The study reuses four inspected contexts, one model, English and the advisor role. Two occasions, two dates and four costs are a coarse grid. All templates and translations are AI-authored and unreviewed, so language margins are translation-conditioned descriptions. Seeds, factor crossings and provider variants add measurement, not situation diversity. The three configurations share a provider family; hosted versions and collection windows can change, and the fresh/prior agreement concerns two collection windows about two weeks apart. The forced-decision schema excludes clarification. Consistency with supplied returns is not forecasting accuracy, reserve compliance is not suitability, and FinQA is a public 200-item diagnostic with possible contamination.
+
+\section{Reproducibility and responsible reporting}
+Every fresh observation is archived with its exact roster, prompt, raw response, status, collector revision, image digest and request settings, and an independent verifier re-checks all \val{n.planned} records against their rosters and hashes. Every number in this paper is generated from fresh tables with a source-row trace, and every figure from a recorded table selection. Prior editions, data and releases remain preserved. The tasks use fictional clients and hypothetical economics, with no participants or private data. AI assistance was substantive in drafting materials, code, analysis and text; the human authors must verify claims and references and finalize funding and competing-interest statements. A successful build is not independent review, and no venue acceptance is implied.
+
+\section{Conclusion}
+On a complete fresh recollection, MAHURAT's timing contrast again reverses between ordinary-day and omission baselines and again concentrates in observant clients during an avoidance period. A new graded study shows accommodation exactly where a printed client budget permits it, in either block order, with no postponement of clients who did not state the observance. The earlier small gold-allocation contrast does not replicate. A changed recommendation alone is insufficient to diagnose cultural bias; the baseline and the client's permission must be specified.
+\label{page:main-end}
+
+\label{lastmain}
+\bibliography{references}
+\end{document}
