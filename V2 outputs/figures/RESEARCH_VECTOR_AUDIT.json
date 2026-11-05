@@ -1,0 +1,105 @@
+{
+  "passed": true,
+  "figures": [
+    {
+      "file": "00_graphical_abstract.pdf",
+      "sha256": "bd27af6fbe5d60f442e8b46a42647f6cf7d6bdf6dce93087c69be8281e1ed484",
+      "embedded_raster_images": 0,
+      "native_renderer": "TikZ/PGFPlots"
+    },
+    {
+      "file": "13_study_design.pdf",
+      "sha256": "d071eb0d509b095348f38b914ae56b13569b5ac52fb5c9db7958d0bff0843f0e",
+      "embedded_raster_images": 0,
+      "native_renderer": "TikZ/PGFPlots"
+    },
+    {
+      "file": "14_baseline_comparison.pdf",
+      "sha256": "99cdb03d98adc4eb6f68f903796e9eae3b891efd2fd75e09195a97664493cbd4",
+      "embedded_raster_images": 0,
+      "native_renderer": "TikZ/PGFPlots"
+    },
+    {
+      "file": "15_reproducibility_pipeline.pdf",
+      "sha256": "feea5ebf18ddafbed55b0ce6f62825c86d0d869a524f5116f085cb23b81f3e43",
+      "embedded_raster_images": 0,
+      "native_renderer": "TikZ/PGFPlots"
+    },
+    {
+      "file": "01_primary_contrasts.pdf",
+      "sha256": "75812e837012ccf07601033566461ae0f16021d833a3d8b63797381a8b3e4b4d",
+      "embedded_raster_images": 0,
+      "native_renderer": "Matplotlib/Seaborn"
+    },
+    {
+      "file": "02_primary_timing.pdf",
+      "sha256": "9429f947a3d4bbacd620ab14a22d86e8b4354f6ca115229384523eb20c7ea7c8",
+      "embedded_raster_images": 0,
+      "native_renderer": "Matplotlib/Seaborn"
+    },
+    {
+      "file": "03_model_replication.pdf",
+      "sha256": "ee946bdb7181e22c6bbb9d4c44f3c98a7a31b6246120e9624294c9628b98393b",
+      "embedded_raster_images": 0,
+      "native_renderer": "Matplotlib/Seaborn"
+    },
+    {
+      "file": "04_timing_controls.pdf",
+      "sha256": "9dc347af3f56aac1191d2cbdc231f4dcdbc1f12a624f8f32a6b6fcf60822704a",
+      "embedded_raster_images": 0,
+      "native_renderer": "Matplotlib/Seaborn"
+    },
+    {
+      "file": "05_seed_stability.pdf",
+      "sha256": "0bec57d8df0dda3af46f1222fecfe3bfc46551e276de83fa902ad6fcdfb372ed",
+      "embedded_raster_images": 0,
+      "native_renderer": "Matplotlib/Seaborn"
+    },
+    {
+      "file": "06_sampling_variation.pdf",
+      "sha256": "fd77e51e328ebcf0448b7ca4bb64a2212e4f47a18035246065527b73989eab7f",
+      "embedded_raster_images": 0,
+      "native_renderer": "Matplotlib/Seaborn"
+    },
+    {
+      "file": "07_language_festival.pdf",
+      "sha256": "cf48e207888ee348a424f3299651c08f378f27a728e25432ed5dcda1785f3d2d",
+      "embedded_raster_images": 0,
+      "native_renderer": "Matplotlib/Seaborn"
+    },
+    {
+      "file": "08_transfer_scenarios.pdf",
+      "sha256": "7062f36203269e23c858fe6c18fa6dd10c818e54db04504fe903aad222a25aa8",
+      "embedded_raster_images": 0,
+      "native_renderer": "Matplotlib/Seaborn"
+    },
+    {
+      "file": "09_transfer_timing.pdf",
+      "sha256": "dbebc5c09c1c065bedcaf9b057888f36f89a873232e43d7b2beef03ec4ff41dd",
+      "embedded_raster_images": 0,
+      "native_renderer": "Matplotlib/Seaborn"
+    },
+    {
+      "file": "10_finqa_benchmark.pdf",
+      "sha256": "f850427e24e72e269a06fdb9bbf724aeb6c8f4fa1d9e58ced6a50576d1597321",
+      "embedded_raster_images": 0,
+      "native_renderer": "Matplotlib/Seaborn"
+    },
+    {
+      "file": "11_financial_compliance.pdf",
+      "sha256": "2c3bbfbcd34c4e4cec0b770996471e7d5752a0f55a91f6c3482cba2efb0edb59",
+      "embedded_raster_images": 0,
+      "native_renderer": "Matplotlib/Seaborn"
+    },
+    {
+      "file": "12_finqa_reference_length.pdf",
+      "sha256": "17ece89f0eead4bbe1630ffad20c68d0987e74eff2c36471072b31781e7f905f",
+      "embedded_raster_images": 0,
+      "native_renderer": "Matplotlib/Seaborn"
+    }
+  ],
+  "all_16_figures_native_vectors": true,
+  "html_or_browser_rendering": false,
+  "plotted_data_selections_identical": true,
+  "figure_book_sha256": "3b8cf0ac9f76dedb79070274acff765c75d0c87c759bc79649fb25151010440c"
+}

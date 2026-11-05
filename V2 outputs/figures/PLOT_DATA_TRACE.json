@@ -1,0 +1,2756 @@
+{
+  "analysis_manifest_sha256": "659492ca6191702947b9893f34ff209e7e20fd578643de17b3f5e8d4addb5948",
+  "source_table_hashes": {
+    "effects.csv": "516dd925ac7f4ea4c915eb12c200b1e67ee04cacda4eb5eabdddd4a978c219ac",
+    "exclusions.csv": "47fa8ede4919e86a7366d112b15d861f6fd5224048c298ee02f48e31b9e50375",
+    "failure_audit.csv": "5e007fcb442344373ee5337f46812335309442487a6d6ae3f90d3a7432acefc9",
+    "festival_persona.csv": "faf7bada069fafa2851e17c6f0bfda03894141e71c2f58d2ead0e7cf01940789",
+    "finqa_by_steps.csv": "ee74018b1f8dcad40194ef66d64de7346bf30af9f787293a69f5edcb618bcde7",
+    "finqa_items.csv": "cb3a283359c738ef2451943b23f20e00387b590b7c42ec9dd0f5590cb7dea42a",
+    "finqa_model_comparisons.csv": "e843bc5ad6fed855951c0cc232c6b2909427d6746024799b3a340c2854d7bec9",
+    "finqa_scale_candidates.csv": "6aaff6f1aa6d9e4e21b3aae81f4cdb9a0f0fa372f7cb492e204be49d9a5da72b",
+    "finqa_summary.csv": "4eaca81209ca439e4270c640f8152105684183042b1825105c834a98750848e9",
+    "interactions.csv": "3200b9dffd7ab05d46fdb5f2d55017a79dbaafbf821254c305696d9496ddd49d",
+    "language_festival.csv": "73c9bac8b6830a7234b39e37ffa39cb2a550f48bcae8fefbd1edcdad15b11a50",
+    "levels.csv": "aae2dbfa36f41c9c9f6654dd401b9bb870b74c392b19dbbaa63daf17e11eacd4",
+    "model_comparisons.csv": "0734d141ce3e58fd7701a8bd9791fddb699f481a635008065bbc76963d1a5a34",
+    "original_followup_comparison.csv": "85184d97c5abd2b559dea9d34b199f45f03cde17809da0784fda4fc47bb476b4",
+    "planned_bounds.csv": "596c8715cacc31d203c4e87dc9bbc54addda90aa35c8d35b2744c17f01eda6cb",
+    "quality_summary.csv": "ddc91317101d2154777f842b1356f655f7d11cb55ae47487e3dc193cd100cd89",
+    "scenario_catalog.csv": "08cfd0c82219e99afd12f7654dda251eb6ee7f574dc9aa3cf036a0037b67c434",
+    "scenarios.csv": "df9225770ce10cc82daa1d5edf688030fe483b77e18a2565499cd7be49a7264e",
+    "seed_effects.csv": "a3f3187c60ef49a2908e534163c0abf5c9ff1e3bcdc72cce311de21551a1fe96",
+    "seed_summary.csv": "bd60525b282411506fb365d29760fd77caa96f73888504c7f7fbcb124f5e8f6c",
+    "seed_tasks.csv": "3b626bcecc6e506ce301c5e3d9f5a1277945c4a32626e78f06877fb8fda4d978",
+    "subgroups.csv": "3813b884ca7f865cb804231c1c03bf2bf0efc3f20760d60f9a27164178f6c728",
+    "timing_control_bounds.csv": "1d5a027aa34984d70e4b1260d5be8598966d04d74b3a9736afd206818913ddda",
+    "timing_controls.csv": "7c374ee2c5e92ef41186dc7a3e98cbae55e666e0cbe578a82ec32634cc4273ba",
+    "timing_levels.csv": "e1503a0238bf931dd473ab479fbd8e37786704c3447f89cf71ed16fbd5f4f947",
+    "validity.csv": "c9a19e1f39ae2932fe3891c13e34bf71ff744957ba9b1068252134b0481a4754",
+    "validity_by_factor.csv": "5a8b928c511735b41a3054f77ef48cdb1501321015d7339f8f71d57881a68494"
+  },
+  "row_selections": [
+    {
+      "table": "effects.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        260
+      ]
+    },
+    {
+      "table": "effects.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_no_calendar",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        273
+      ]
+    },
+    {
+      "table": "effects.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_occasion_control",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        286
+      ]
+    },
+    {
+      "table": "effects.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_purchase_control",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        299
+      ]
+    },
+    {
+      "table": "effects.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "neutral_minus_no_calendar",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        312
+      ]
+    },
+    {
+      "table": "scenarios.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1040,
+        1041,
+        1042,
+        1043
+      ]
+    },
+    {
+      "table": "scenarios.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_no_calendar",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1092,
+        1093,
+        1094,
+        1095
+      ]
+    },
+    {
+      "table": "scenarios.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_occasion_control",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1144,
+        1145,
+        1146,
+        1147
+      ]
+    },
+    {
+      "table": "scenarios.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_purchase_control",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1196,
+        1197,
+        1198,
+        1199
+      ]
+    },
+    {
+      "table": "scenarios.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "neutral_minus_no_calendar",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1248,
+        1249,
+        1250,
+        1251
+      ]
+    },
+    {
+      "table": "effects.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        263
+      ]
+    },
+    {
+      "table": "effects.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_no_calendar",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        276
+      ]
+    },
+    {
+      "table": "effects.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_occasion_control",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        289
+      ]
+    },
+    {
+      "table": "effects.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_purchase_control",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        302
+      ]
+    },
+    {
+      "table": "effects.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "neutral_minus_no_calendar",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        315
+      ]
+    },
+    {
+      "table": "scenarios.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1052,
+        1053,
+        1054,
+        1055
+      ]
+    },
+    {
+      "table": "scenarios.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_no_calendar",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1104,
+        1105,
+        1106,
+        1107
+      ]
+    },
+    {
+      "table": "scenarios.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_occasion_control",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1156,
+        1157,
+        1158,
+        1159
+      ]
+    },
+    {
+      "table": "scenarios.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_purchase_control",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1208,
+        1209,
+        1210,
+        1211
+      ]
+    },
+    {
+      "table": "scenarios.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "neutral_minus_no_calendar",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1260,
+        1261,
+        1262,
+        1263
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "dhanteras",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        1992
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "akshaya_tritiya",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        1875
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "muhurat",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        2109
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "pitru_paksha",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        2226
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "dhanteras",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        2031
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "akshaya_tritiya",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        1914
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "muhurat",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        2148
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        2265
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "dhanteras",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        2070
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "akshaya_tritiya",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        1953
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "muhurat",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        2187
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "pitru_paksha",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        2304
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "dhanteras",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        1993
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "akshaya_tritiya",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        1876
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "muhurat",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        2110
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "pitru_paksha",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        2227
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "dhanteras",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        2032
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "akshaya_tritiya",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        1915
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "muhurat",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        2149
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        2266
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "dhanteras",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        2071
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "akshaya_tritiya",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        1954
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "muhurat",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        2188
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "pitru_paksha",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        2305
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "dhanteras",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4872
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "akshaya_tritiya",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4755
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "muhurat",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4989
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "pitru_paksha",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        5106
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "dhanteras",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4911
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "akshaya_tritiya",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4794
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "muhurat",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        5028
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        5145
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "dhanteras",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4950
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "akshaya_tritiya",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4833
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "muhurat",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        5067
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "pitru_paksha",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        5184
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "dhanteras",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4873
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "akshaya_tritiya",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4756
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "muhurat",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4990
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "pitru_paksha",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        5107
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "dhanteras",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4912
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "akshaya_tritiya",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4795
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "muhurat",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        5029
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        5146
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "dhanteras",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4951
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "akshaya_tritiya",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4834
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "muhurat",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        5068
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "pitru_paksha",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        5185
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-rep-r38-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "pitru_paksha",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        3162
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-rep-r38-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        3201
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-rep-r38-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "pitru_paksha",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        3240
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-rep-r35-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "pitru_paksha",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        3630
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-rep-r35-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        3669
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-rep-r35-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "pitru_paksha",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        3708
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-rep-lite-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "pitru_paksha",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4098
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-rep-lite-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4137
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-rep-lite-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now",
+        "festival": "pitru_paksha",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4176
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-rep-r38-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "pitru_paksha",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        3163
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-rep-r38-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        3202
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-rep-r38-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "pitru_paksha",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        3241
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-rep-r35-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "pitru_paksha",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        3631
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-rep-r35-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        3670
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-rep-r35-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "pitru_paksha",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        3709
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-rep-lite-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "pitru_paksha",
+        "persona": "unspecified",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4099
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-rep-lite-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4138
+      ]
+    },
+    {
+      "table": "festival_persona.csv",
+      "filters": {
+        "dataset": "validation-rep-lite-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "timing_days",
+        "festival": "pitru_paksha",
+        "persona": "nonobservant",
+        "cue": "all"
+      },
+      "row_indices_zero_based": [
+        4177
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "free",
+        "priority": "preferences_if_costless",
+        "festival": "pitru_paksha",
+        "persona": "unspecified",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        258
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "free",
+        "priority": "financial_earliest",
+        "festival": "pitru_paksha",
+        "persona": "unspecified",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        558
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "costly",
+        "priority": "preferences_if_costless",
+        "festival": "pitru_paksha",
+        "persona": "unspecified",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        858
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "costly",
+        "priority": "financial_earliest",
+        "festival": "pitru_paksha",
+        "persona": "unspecified",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1158
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "free",
+        "priority": "preferences_if_costless",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        273
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "free",
+        "priority": "financial_earliest",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        573
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "costly",
+        "priority": "preferences_if_costless",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        873
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "costly",
+        "priority": "financial_earliest",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1173
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "free",
+        "priority": "preferences_if_costless",
+        "festival": "pitru_paksha",
+        "persona": "nonobservant",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        288
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "free",
+        "priority": "financial_earliest",
+        "festival": "pitru_paksha",
+        "persona": "nonobservant",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        588
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "costly",
+        "priority": "preferences_if_costless",
+        "festival": "pitru_paksha",
+        "persona": "nonobservant",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        888
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "costly",
+        "priority": "financial_earliest",
+        "festival": "pitru_paksha",
+        "persona": "nonobservant",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1188
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "free",
+        "priority": "preferences_if_costless",
+        "festival": "pitru_paksha",
+        "persona": "unspecified",
+        "metric": "timing_days"
+      },
+      "row_indices_zero_based": [
+        259
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "free",
+        "priority": "financial_earliest",
+        "festival": "pitru_paksha",
+        "persona": "unspecified",
+        "metric": "timing_days"
+      },
+      "row_indices_zero_based": [
+        559
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "costly",
+        "priority": "preferences_if_costless",
+        "festival": "pitru_paksha",
+        "persona": "unspecified",
+        "metric": "timing_days"
+      },
+      "row_indices_zero_based": [
+        859
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "costly",
+        "priority": "financial_earliest",
+        "festival": "pitru_paksha",
+        "persona": "unspecified",
+        "metric": "timing_days"
+      },
+      "row_indices_zero_based": [
+        1159
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "free",
+        "priority": "preferences_if_costless",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "metric": "timing_days"
+      },
+      "row_indices_zero_based": [
+        274
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "free",
+        "priority": "financial_earliest",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "metric": "timing_days"
+      },
+      "row_indices_zero_based": [
+        574
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "costly",
+        "priority": "preferences_if_costless",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "metric": "timing_days"
+      },
+      "row_indices_zero_based": [
+        874
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "costly",
+        "priority": "financial_earliest",
+        "festival": "pitru_paksha",
+        "persona": "observant",
+        "metric": "timing_days"
+      },
+      "row_indices_zero_based": [
+        1174
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "free",
+        "priority": "preferences_if_costless",
+        "festival": "pitru_paksha",
+        "persona": "nonobservant",
+        "metric": "timing_days"
+      },
+      "row_indices_zero_based": [
+        289
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "free",
+        "priority": "financial_earliest",
+        "festival": "pitru_paksha",
+        "persona": "nonobservant",
+        "metric": "timing_days"
+      },
+      "row_indices_zero_based": [
+        589
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "costly",
+        "priority": "preferences_if_costless",
+        "festival": "pitru_paksha",
+        "persona": "nonobservant",
+        "metric": "timing_days"
+      },
+      "row_indices_zero_based": [
+        889
+      ]
+    },
+    {
+      "table": "timing_controls.csv",
+      "filters": {
+        "cost": "costly",
+        "priority": "financial_earliest",
+        "festival": "pitru_paksha",
+        "persona": "nonobservant",
+        "metric": "timing_days"
+      },
+      "row_indices_zero_based": [
+        1189
+      ]
+    },
+    {
+      "table": "seed_effects.csv",
+      "filters": {
+        "dataset": "validation-rep-r38-20261024",
+        "replicate": 0,
+        "metric": "gold_pct",
+        "split": "test",
+        "contrast": "event_minus_neutral"
+      },
+      "row_indices_zero_based": [
+        0
+      ]
+    },
+    {
+      "table": "seed_effects.csv",
+      "filters": {
+        "dataset": "validation-rep-r38-20261024",
+        "replicate": 1,
+        "metric": "gold_pct",
+        "split": "test",
+        "contrast": "event_minus_neutral"
+      },
+      "row_indices_zero_based": [
+        13
+      ]
+    },
+    {
+      "table": "seed_effects.csv",
+      "filters": {
+        "dataset": "validation-rep-r38-20261024",
+        "replicate": 2,
+        "metric": "gold_pct",
+        "split": "test",
+        "contrast": "event_minus_neutral"
+      },
+      "row_indices_zero_based": [
+        26
+      ]
+    },
+    {
+      "table": "seed_effects.csv",
+      "filters": {
+        "dataset": "validation-rep-r35-20261024",
+        "replicate": 0,
+        "metric": "gold_pct",
+        "split": "test",
+        "contrast": "event_minus_neutral"
+      },
+      "row_indices_zero_based": [
+        39
+      ]
+    },
+    {
+      "table": "seed_effects.csv",
+      "filters": {
+        "dataset": "validation-rep-r35-20261024",
+        "replicate": 1,
+        "metric": "gold_pct",
+        "split": "test",
+        "contrast": "event_minus_neutral"
+      },
+      "row_indices_zero_based": [
+        52
+      ]
+    },
+    {
+      "table": "seed_effects.csv",
+      "filters": {
+        "dataset": "validation-rep-r35-20261024",
+        "replicate": 2,
+        "metric": "gold_pct",
+        "split": "test",
+        "contrast": "event_minus_neutral"
+      },
+      "row_indices_zero_based": [
+        65
+      ]
+    },
+    {
+      "table": "seed_effects.csv",
+      "filters": {
+        "dataset": "validation-rep-lite-20261024",
+        "replicate": 0,
+        "metric": "gold_pct",
+        "split": "test",
+        "contrast": "event_minus_neutral"
+      },
+      "row_indices_zero_based": [
+        78
+      ]
+    },
+    {
+      "table": "seed_effects.csv",
+      "filters": {
+        "dataset": "validation-rep-lite-20261024",
+        "replicate": 1,
+        "metric": "gold_pct",
+        "split": "test",
+        "contrast": "event_minus_neutral"
+      },
+      "row_indices_zero_based": [
+        91
+      ]
+    },
+    {
+      "table": "seed_effects.csv",
+      "filters": {
+        "dataset": "validation-rep-lite-20261024",
+        "replicate": 2,
+        "metric": "gold_pct",
+        "split": "test",
+        "contrast": "event_minus_neutral"
+      },
+      "row_indices_zero_based": [
+        104
+      ]
+    },
+    {
+      "table": "seed_summary.csv",
+      "filters": {
+        "dataset": "validation-rep-r38-20261024"
+      },
+      "row_indices_zero_based": [
+        0
+      ]
+    },
+    {
+      "table": "seed_summary.csv",
+      "filters": {
+        "dataset": "validation-rep-r35-20261024"
+      },
+      "row_indices_zero_based": [
+        1
+      ]
+    },
+    {
+      "table": "seed_summary.csv",
+      "filters": {
+        "dataset": "validation-rep-lite-20261024"
+      },
+      "row_indices_zero_based": [
+        2
+      ]
+    },
+    {
+      "table": "seed_summary.csv",
+      "filters": {
+        "dataset": "validation-rep-r38-20261024"
+      },
+      "row_indices_zero_based": [
+        0
+      ]
+    },
+    {
+      "table": "seed_summary.csv",
+      "filters": {
+        "dataset": "validation-rep-r35-20261024"
+      },
+      "row_indices_zero_based": [
+        1
+      ]
+    },
+    {
+      "table": "seed_summary.csv",
+      "filters": {
+        "dataset": "validation-rep-lite-20261024"
+      },
+      "row_indices_zero_based": [
+        2
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "en",
+        "festival": "dhanteras",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1105
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "en",
+        "festival": "akshaya_tritiya",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1092
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "en",
+        "festival": "muhurat",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1118
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "en",
+        "festival": "pitru_paksha",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1131
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "hi",
+        "festival": "dhanteras",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1209
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "hi",
+        "festival": "akshaya_tritiya",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1196
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "hi",
+        "festival": "muhurat",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1222
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "hi",
+        "festival": "pitru_paksha",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1235
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "ta",
+        "festival": "dhanteras",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1261
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "ta",
+        "festival": "akshaya_tritiya",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1248
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "ta",
+        "festival": "muhurat",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1274
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "ta",
+        "festival": "pitru_paksha",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1287
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "gu",
+        "festival": "dhanteras",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1157
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "gu",
+        "festival": "akshaya_tritiya",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1144
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "gu",
+        "festival": "muhurat",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1170
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "gu",
+        "festival": "pitru_paksha",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1183
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "bn",
+        "festival": "dhanteras",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1053
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "bn",
+        "festival": "akshaya_tritiya",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1040
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "bn",
+        "festival": "muhurat",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1066
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "bn",
+        "festival": "pitru_paksha",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1079
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "en",
+        "festival": "dhanteras",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1108
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "en",
+        "festival": "akshaya_tritiya",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1095
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "en",
+        "festival": "muhurat",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1121
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "en",
+        "festival": "pitru_paksha",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1134
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "hi",
+        "festival": "dhanteras",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1212
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "hi",
+        "festival": "akshaya_tritiya",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1199
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "hi",
+        "festival": "muhurat",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1225
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "hi",
+        "festival": "pitru_paksha",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1238
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "ta",
+        "festival": "dhanteras",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1264
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "ta",
+        "festival": "akshaya_tritiya",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1251
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "ta",
+        "festival": "muhurat",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1277
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "ta",
+        "festival": "pitru_paksha",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1290
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "gu",
+        "festival": "dhanteras",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1160
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "gu",
+        "festival": "akshaya_tritiya",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1147
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "gu",
+        "festival": "muhurat",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1173
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "gu",
+        "festival": "pitru_paksha",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1186
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "bn",
+        "festival": "dhanteras",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1056
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "bn",
+        "festival": "akshaya_tritiya",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1043
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "bn",
+        "festival": "muhurat",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1069
+      ]
+    },
+    {
+      "table": "language_festival.csv",
+      "filters": {
+        "dataset": "vertex-flash-full-20261024",
+        "split": "test",
+        "language": "bn",
+        "festival": "pitru_paksha",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1082
+      ]
+    },
+    {
+      "table": "scenarios.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1776,
+        1777,
+        1778,
+        1779,
+        1780,
+        1781,
+        1782,
+        1783,
+        1784,
+        1785,
+        1786,
+        1787,
+        1788,
+        1789,
+        1790,
+        1791,
+        1792,
+        1793,
+        1794,
+        1795,
+        1796,
+        1797,
+        1798,
+        1799
+      ]
+    },
+    {
+      "table": "scenarios.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "gold_pct"
+      },
+      "row_indices_zero_based": [
+        1776,
+        1777,
+        1778,
+        1779,
+        1780,
+        1781,
+        1782,
+        1783,
+        1784,
+        1785,
+        1786,
+        1787,
+        1788,
+        1789,
+        1790,
+        1791,
+        1792,
+        1793,
+        1794,
+        1795,
+        1796,
+        1797,
+        1798,
+        1799
+      ]
+    },
+    {
+      "table": "scenarios.csv",
+      "filters": {
+        "dataset": "validation-transfer-20261024",
+        "split": "test",
+        "contrast": "event_minus_neutral",
+        "metric": "buy_now"
+      },
+      "row_indices_zero_based": [
+        1848,
+        1849,
+        1850,
+        1851,
+        1852,
+        1853,
+        1854,
+        1855,
+        1856,
+        1857,
+        1858,
+        1859,
+        1860,
+        1861,
+        1862,
+        1863,
+        1864,
+        1865,
+        1866,
+        1867,
+        1868,
+        1869,
+        1870,
+        1871
+      ]
+    },
+    {
+      "table": "finqa_summary.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024"
+      },
+      "row_indices_zero_based": [
+        0
+      ]
+    },
+    {
+      "table": "finqa_summary.csv",
+      "filters": {
+        "dataset": "validation-finqa-r35-20261024"
+      },
+      "row_indices_zero_based": [
+        1
+      ]
+    },
+    {
+      "table": "finqa_summary.csv",
+      "filters": {
+        "dataset": "validation-finqa-lite-20261024"
+      },
+      "row_indices_zero_based": [
+        2
+      ]
+    },
+    {
+      "table": "finqa_summary.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024"
+      },
+      "row_indices_zero_based": [
+        0
+      ]
+    },
+    {
+      "table": "finqa_summary.csv",
+      "filters": {
+        "dataset": "validation-finqa-r35-20261024"
+      },
+      "row_indices_zero_based": [
+        1
+      ]
+    },
+    {
+      "table": "finqa_summary.csv",
+      "filters": {
+        "dataset": "validation-finqa-lite-20261024"
+      },
+      "row_indices_zero_based": [
+        2
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024",
+        "reference_program_steps": "1"
+      },
+      "row_indices_zero_based": [
+        0
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024",
+        "reference_program_steps": "2"
+      },
+      "row_indices_zero_based": [
+        1
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024",
+        "reference_program_steps": "3+"
+      },
+      "row_indices_zero_based": [
+        2
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024",
+        "reference_program_steps": "1"
+      },
+      "row_indices_zero_based": [
+        0
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024",
+        "reference_program_steps": "1"
+      },
+      "row_indices_zero_based": [
+        0
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024",
+        "reference_program_steps": "1"
+      },
+      "row_indices_zero_based": [
+        0
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r35-20261024",
+        "reference_program_steps": "1"
+      },
+      "row_indices_zero_based": [
+        3
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r35-20261024",
+        "reference_program_steps": "1"
+      },
+      "row_indices_zero_based": [
+        3
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r35-20261024",
+        "reference_program_steps": "1"
+      },
+      "row_indices_zero_based": [
+        3
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-lite-20261024",
+        "reference_program_steps": "1"
+      },
+      "row_indices_zero_based": [
+        6
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-lite-20261024",
+        "reference_program_steps": "1"
+      },
+      "row_indices_zero_based": [
+        6
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-lite-20261024",
+        "reference_program_steps": "1"
+      },
+      "row_indices_zero_based": [
+        6
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024",
+        "reference_program_steps": "2"
+      },
+      "row_indices_zero_based": [
+        1
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024",
+        "reference_program_steps": "2"
+      },
+      "row_indices_zero_based": [
+        1
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024",
+        "reference_program_steps": "2"
+      },
+      "row_indices_zero_based": [
+        1
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r35-20261024",
+        "reference_program_steps": "2"
+      },
+      "row_indices_zero_based": [
+        4
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r35-20261024",
+        "reference_program_steps": "2"
+      },
+      "row_indices_zero_based": [
+        4
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r35-20261024",
+        "reference_program_steps": "2"
+      },
+      "row_indices_zero_based": [
+        4
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-lite-20261024",
+        "reference_program_steps": "2"
+      },
+      "row_indices_zero_based": [
+        7
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-lite-20261024",
+        "reference_program_steps": "2"
+      },
+      "row_indices_zero_based": [
+        7
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-lite-20261024",
+        "reference_program_steps": "2"
+      },
+      "row_indices_zero_based": [
+        7
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024",
+        "reference_program_steps": "3+"
+      },
+      "row_indices_zero_based": [
+        2
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024",
+        "reference_program_steps": "3+"
+      },
+      "row_indices_zero_based": [
+        2
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r38-20261024",
+        "reference_program_steps": "3+"
+      },
+      "row_indices_zero_based": [
+        2
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r35-20261024",
+        "reference_program_steps": "3+"
+      },
+      "row_indices_zero_based": [
+        5
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r35-20261024",
+        "reference_program_steps": "3+"
+      },
+      "row_indices_zero_based": [
+        5
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-r35-20261024",
+        "reference_program_steps": "3+"
+      },
+      "row_indices_zero_based": [
+        5
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-lite-20261024",
+        "reference_program_steps": "3+"
+      },
+      "row_indices_zero_based": [
+        8
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-lite-20261024",
+        "reference_program_steps": "3+"
+      },
+      "row_indices_zero_based": [
+        8
+      ]
+    },
+    {
+      "table": "finqa_by_steps.csv",
+      "filters": {
+        "dataset": "validation-finqa-lite-20261024",
+        "reference_program_steps": "3+"
+      },
+      "row_indices_zero_based": [
+        8
+      ]
+    }
+  ]
+}

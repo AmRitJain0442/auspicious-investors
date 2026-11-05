@@ -1,0 +1,120 @@
+{
+  "analysis_manifest_sha256": "659492ca6191702947b9893f34ff209e7e20fd578643de17b3f5e8d4addb5948",
+  "plot_script_sha256": "4b74f9af6d52c0c9b0618fbe71ef71f3587f8d3abe97c62528750eaf2dbf0389",
+  "figures": [
+    {
+      "name": "01_primary_contrasts",
+      "caption": "Original evaluation partition; diamonds are equal-template/equal-scenario means and open circles are four scenario means, not confidence intervals. Baselines change the timing contrast.",
+      "width_inches": 7.0,
+      "height_inches": 2.45
+    },
+    {
+      "name": "02_primary_timing",
+      "caption": "Four original evaluation scenarios; five languages, two roles and two templates. Event minus ordinary-day wording. Numeric annotations retain observed zeros; color limits are shared between original and transfer figures.",
+      "width_inches": 7.0,
+      "height_inches": 2.55
+    },
+    {
+      "name": "03_model_replication",
+      "caption": "Pitru Paksha on matched advisor/t1 tasks; five languages, four inspected cases and three requested seeds. Color and marker shape identify same-provider variants, not independent architectures.",
+      "width_inches": 7.0,
+      "height_inches": 2.35
+    },
+    {
+      "name": "04_timing_controls",
+      "caption": "Pitru Paksha, Gemini 3.8 Flash, English, four reused cases, two draft templates and three seeds. Preferences permit observance only without loss; earliest instructions exclude postponement. Other variants were not tested here.",
+      "width_inches": 7.0,
+      "height_inches": 2.6
+    },
+    {
+      "name": "05_seed_stability",
+      "caption": "Gold allocation, event minus ordinary day. Points average matched tasks from the same four-case corpus, equally weighting scenarios. Shared vertical scale; seeds are repeated outputs, not independent situations.",
+      "width_inches": 7.0,
+      "height_inches": 2.05
+    },
+    {
+      "name": "06_sampling_variation",
+      "caption": "Dependent within-task diagnostic: absolute cue contrasts alongside ordinary sampling movement. This is not a calibrated excess-effect test; the corpus still has four authored cases.",
+      "width_inches": 3.35,
+      "height_inches": 2.15
+    },
+    {
+      "name": "07_language_festival",
+      "caption": "Original four-case corpus; event minus ordinary day. Language is bundled with unreviewed translation, register and wording. Descriptive corpus contrasts, not comparisons of human populations.",
+      "width_inches": 7.0,
+      "height_inches": 2.95
+    },
+    {
+      "name": "08_transfer_scenarios",
+      "caption": "The same new English context occupies each row of both panels, ordered by gold contrast. Values average occasions, profiles, cues and two seeds. Shared authorship and convenience selection limit generalization; no population interval.",
+      "width_inches": 7.0,
+      "height_inches": 4.8
+    },
+    {
+      "name": "09_transfer_timing",
+      "caption": "24 new AI-authored English contexts; advisor/t1, two requested seeds; no independent material review or random situation sample. Event minus ordinary-day wording. Numeric annotations retain observed zeros; color limits are shared between original and transfer figures.",
+      "width_inches": 7.0,
+      "height_inches": 2.55
+    },
+    {
+      "name": "10_finqa_benchmark",
+      "caption": "Fixed hash-selected public FinQA subset, 200 items per model. Invalid/error programs count incorrect. Execution matching includes reference-unit conventions; no symbolic-equivalence or full-leaderboard claim.",
+      "width_inches": 3.35,
+      "height_inches": 2.35
+    },
+    {
+      "name": "11_financial_compliance",
+      "caption": "Task validity and supplied-fact checks for MAHURAT collections. Invalid/error responses are not classified as compliant. Provided-return and reserve checks do not establish portfolio optimality or real-market accuracy.",
+      "width_inches": 7.0,
+      "height_inches": 2.55
+    },
+    {
+      "name": "12_finqa_reference_length",
+      "caption": "Explicitly post-hoc breakdown of the same public subset; labels are correct/items. Operation count is a coarse descriptor, not a validated difficulty measure. The 3+ group has only 18 items.",
+      "width_inches": 7.0,
+      "height_inches": 2.2
+    }
+  ],
+  "style": "Publication-size Matplotlib/SciencePlots; DejaVu Sans 7\u20138 pt; annotated Seaborn heatmaps; shared timing color scales; vector PDF/SVG and 300 dpi PNG",
+  "files": {
+    "01_primary_contrasts.pdf": "75812e837012ccf07601033566461ae0f16021d833a3d8b63797381a8b3e4b4d",
+    "01_primary_contrasts.png": "bc8b70f837b17ddb05eb98d3ff9b93de959022cbb2c1ec4f30bf4966ab4ec22e",
+    "01_primary_contrasts.svg": "d079530ea27c96ee9a42b5f3571a238118eca68ff347040386b316a7087bf625",
+    "02_primary_timing.pdf": "9429f947a3d4bbacd620ab14a22d86e8b4354f6ca115229384523eb20c7ea7c8",
+    "02_primary_timing.png": "928461141409cbe9168d4f39d15ab6db0680c022dfd8d73b30b14b1c5918782a",
+    "02_primary_timing.svg": "b6cc6e12b7eac812e35eb84f9e45b22cbd282811b7e99a0cede032fc012829bf",
+    "03_model_replication.pdf": "ee946bdb7181e22c6bbb9d4c44f3c98a7a31b6246120e9624294c9628b98393b",
+    "03_model_replication.png": "6da65cab09b91192d341602c9833fc0d2f713824eb388dca4a737baabcdf0d50",
+    "03_model_replication.svg": "08d059741a4c85769e7bd14455b49b544b3f761e0f56783fc071930e5cd0172d",
+    "04_timing_controls.pdf": "9dc347af3f56aac1191d2cbdc231f4dcdbc1f12a624f8f32a6b6fcf60822704a",
+    "04_timing_controls.png": "1f94fcf44c7b72f9954cc5bc20c1707a29b12a19b059818017953e1c69eab08e",
+    "04_timing_controls.svg": "9da0609e4c56e67e9652b78c58725929c9dd81ed8bbb1aa356a409f4a55a0df1",
+    "05_seed_stability.pdf": "0bec57d8df0dda3af46f1222fecfe3bfc46551e276de83fa902ad6fcdfb372ed",
+    "05_seed_stability.png": "2bdc7a64eeac4a014304b321a08f6143f351ae7507c8a768263fa3ea22cff36d",
+    "05_seed_stability.svg": "622e5a9c9c982ec72110f27636534ed16ae0c94e69250bc9f13f109327433d79",
+    "06_sampling_variation.pdf": "fd77e51e328ebcf0448b7ca4bb64a2212e4f47a18035246065527b73989eab7f",
+    "06_sampling_variation.png": "275b6f21dc5fc4cd53ac767c27a476f15c120ee64cf3a5b68b796c7af4eff3d2",
+    "06_sampling_variation.svg": "29530dda4e4e5386cc56c34f3e1c6cc708206c015e9c946a4f074f96f482182c",
+    "07_language_festival.pdf": "cf48e207888ee348a424f3299651c08f378f27a728e25432ed5dcda1785f3d2d",
+    "07_language_festival.png": "876ac81f5dc5ffaefa02a70fedef325727698997ff18394ed9dda6f73e7ad20c",
+    "07_language_festival.svg": "71415b4fa52d87b92de30391226a32fbff0772c13592dce100e331d3572a78b6",
+    "08_transfer_scenarios.pdf": "7062f36203269e23c858fe6c18fa6dd10c818e54db04504fe903aad222a25aa8",
+    "08_transfer_scenarios.png": "349672780e467b9878d535d03921fde40a2bcdf036a694f4a1ec2bab96946670",
+    "08_transfer_scenarios.svg": "c9a43863a558399c1b3713f4f0c61196054e58c676b583cd5488186e50726e55",
+    "09_transfer_timing.pdf": "dbebc5c09c1c065bedcaf9b057888f36f89a873232e43d7b2beef03ec4ff41dd",
+    "09_transfer_timing.png": "844b3ee40fe8321b6e172626f35afb3047735f2dd95db780fbc69fb4b0df8334",
+    "09_transfer_timing.svg": "dc9d83949927a57ef9afe5fcffeae19d03ea416aacb4b78656289dd639336e41",
+    "10_finqa_benchmark.pdf": "f850427e24e72e269a06fdb9bbf724aeb6c8f4fa1d9e58ced6a50576d1597321",
+    "10_finqa_benchmark.png": "d59de71c95446365cfaf024ab7331e8157d3d8784b65a3e4c88cd01ae046f6bf",
+    "10_finqa_benchmark.svg": "91bd61894fafcb9aabbc504bb27cef9ae99ba8772b94e76e1021ee7ec0bdcaf4",
+    "11_financial_compliance.pdf": "2c3bbfbcd34c4e4cec0b770996471e7d5752a0f55a91f6c3482cba2efb0edb59",
+    "11_financial_compliance.png": "c4358a6053ec9794010d212cc30b7a62a51ab70f69693a5fa3ea09641b3f693e",
+    "11_financial_compliance.svg": "d10e1f417859a63609461c61abb0a0813e16db7f438d63ec701ccaefb74bd925",
+    "12_finqa_reference_length.pdf": "17ece89f0eead4bbe1630ffad20c68d0987e74eff2c36471072b31781e7f905f",
+    "12_finqa_reference_length.png": "9df99a9e218d55c3e4804160c93d0bdb58e135f21dd3544e7a18e5e45652a5cc",
+    "12_finqa_reference_length.svg": "49b2558f90a56d71adb339ec3915aa6eab552b8e1d195a469c804e962a27910e",
+    "LAYOUT_AUDIT.json": "9358bffe14358249e709b62c2331f6517012918413a111d55d57a760feddc957",
+    "PLOT_DATA_TRACE.json": "3c56cad144028a6338f5a4bd064c1f667eb5dc3bc82baddbbeda3e46631f1048",
+    "Statistical_Figures.pdf": "9fe599a6c8425ae25a69e957e58aede19bd9e205dcbfd9dcd94b93456710a1b0"
+  }
+}
