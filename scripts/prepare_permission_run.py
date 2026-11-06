@@ -103,6 +103,7 @@ def main():
         spec, built, estimate = _spec(args, template, design, smoke, plan_path)
         entry = {"planned_trials": built["trials"], "collection_ready": built["collection_ready"],
                  "unreviewed_exploratory": bool(spec["collection_plan"].get("unreviewed_exploratory_authorization")),
+                 "extension_sha256": built["extension_sha256"], "review_context_sha256": built["review_context_sha256"],
                  "upper_bound_usd": estimate["model_cost_upper_bound_usd"], "allowance_usd": spec["model_budget_usd"]}
         if smoke or built["collection_ready"] or spec["collection_plan"].get("unreviewed_exploratory_authorization"):
             target = ROOT / args.out / run_id / "run.json"
