@@ -209,3 +209,62 @@ planned-roster bounds, condition levels, order effects and `accounting.json`, wh
 `empirical_use_permitted` is true only for an approved, non-smoke collection) next to the standard
 `analysis/`. Prices in `cloud/run-template.json` expire on 31 December 2026; after that the
 worker refuses the specification until the prices are re-verified and updated.
+
+## Boundary-cost add-on (768 trials)
+
+The main permission study tested only costs far from the 16 bp budget (8 bp and 32 bp for the
+16-day option). `examples/permission-boundary.json` with `examples/permission-boundary-extension.json`
+tests 0.9, 1.0 and 1.1 bp/day (14.4, 16.0 and 17.6 bp; 1.0 is exactly at the budget, which "at most"
+permits) for observant clients in Pitru Paksha, event and ordinary-day arms, both cues, templates,
+orders and priorities, two requests. Text, dates and budget are identical to the main study.
+Questions and interpretations are frozen in
+[permission-boundary-plan.json](../research/protocols/permission-boundary-plan.json).
+
+```sh
+python -B scripts/prepare_permission_run.py --run-id boundary-YYYYMMDD --project YOUR_PROJECT \
+  --source-revision COMMIT_IN_IMAGE --image YOUR_IMAGE_DIGEST \
+  --design examples/permission-boundary.json --extension examples/permission-boundary-extension.json \
+  --plan research/protocols/permission-boundary-plan.json
+```
+
+Without reviews it writes only the smoke specification and prints `extension_sha256` and
+`review_context_sha256`. To collect it the same way as the main study, either record reviews
+(`review-permission`) or add `--exploratory-authorization FILE`, where FILE is a new authorization
+record in the format of `research/protocols/fresh-gemini-v2-permission-authorization.json` quoting
+those two hashes. Conservative bound about US$16; actual spend should be well under US$2.
+
+## Held-out checks on the 24 later contexts
+
+The 24 English transfer contexts were frozen before any of their outputs were seen, so they are the
+held-out set. `data/heldout-stimuli.json` is `data/transfer-stimuli.json` plus Hindi, Tamil,
+Gujarati and Bengali translations of the 24 context texts (AI-drafted, pending translator
+verification; drafting notes on uncertain terms are in its `translation_review.drafting_notes`).
+
+| Run | Design | Trials | Purpose |
+|---|---|---|---|
+| `check-<prefix>` | `examples/heldout-smoke.json` | 30 | Engineering smoke, all five languages |
+| `<prefix>-omission` | `examples/heldout-omission.json` | 3,456 | English; adds the no-calendar arm to test the ordinary-day/omission reversal |
+| `<prefix>-languages` | `examples/heldout-languages.json` | 4,320 | Five languages, Pitru Paksha, all profiles and cues: imposed observance for clients without a stated preference |
+
+1. The translator checks the `transfer_*` texts for `hi`, `ta`, `gu` and `bn` (both `t1` and `t2`)
+   in `data/heldout-stimuli.json` and edits them in place if needed. Then record the verification,
+   which binds it to the exact texts (any later edit blocks the languages run again):
+
+   ```sh
+   python -B scripts/prepare_heldout_runs.py record-translation-review \
+     --verified-by "Native-speaker translator (anonymous)"
+   ```
+
+2. Commit, build the image from that commit, then prepare all specifications:
+
+   ```sh
+   python -B scripts/prepare_heldout_runs.py prepare --run-prefix heldout-YYYYMMDD \
+     --project YOUR_PROJECT --source-revision COMMIT_IN_IMAGE --image YOUR_IMAGE_DIGEST
+   ```
+
+   The languages specification is written only after a matching verification; the omission run
+   needs no translation. Conservative bounds are about US$65 (omission) and US$103 (languages).
+3. Run the smoke specification first, then the other two, with the same job settings as above.
+   Questions, interpretations and reporting rules are frozen in
+   [heldout-analysis-plan.json](../research/protocols/heldout-analysis-plan.json); the standard
+   `analysis/` tables answer them.
