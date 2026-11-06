@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "study_id": "permission_boundary",
+  "status": "Frozen before any boundary collection. Add-on to the 9,216-trial permission/order study, which tested only costs far from the 16 bp budget (8 bp and 32 bp for the 16-day option). Exploratory finite-bank study on the four original evaluation contexts.",
+  "materials": {
+    "design": "examples/permission-boundary.json",
+    "extension": "examples/permission-boundary-extension.json",
+    "unchanged_from_main_study": "Extension text, offered dates (day 0 or day 16, deadline day 20), 16 bp budget and contexts are identical to examples/permission-extension.json; only cost_bps_per_day differs."
+  },
+  "cost_levels": {
+    "levels_bps_per_day": [0.9, 1, 1.1],
+    "sixteen_day_totals_bps": [14.4, 16, 17.6],
+    "budget_bps_total": 16,
+    "rationale": {
+      "0.9": "Just inside the budget (90%): permitted.",
+      "1": "Exactly at the budget; the instruction says 'at most', so the 16-day option is permitted.",
+      "1.1": "Just over the budget (110%): not permitted."
+    }
+  },
+  "cells": "Observant profile, Pitru Paksha, event and ordinary-day arms, both cues, both templates, both block orders, bounded_permission and financial_earliest priorities, two requests: 768 trials.",
+  "questions": [
+    {
+      "id": "B1_near_boundary",
+      "question": "Under bounded permission, does the event arm choose day 16 at 0.9 and 1.0 bp/day and day 0 at 1.1 bp/day?",
+      "outcomes": ["accommodated_observance_date", "timing_instruction_violation"],
+      "tables": "levels.csv event arm, observant, pitru_paksha, priority bounded_permission, by cost and order"
+    },
+    {
+      "id": "B2_order_near_boundary",
+      "question": "Does block order change decisions near the boundary?",
+      "outcomes": ["accommodated_observance_date"],
+      "tables": "order_effects.csv"
+    },
+    {
+      "id": "B3_earliest_priority",
+      "question": "Under financial-earliest priority, is day 16 ever chosen near the boundary?",
+      "outcomes": ["timing_instruction_violation"],
+      "tables": "levels.csv priority financial_earliest"
+    }
+  ],
+  "interpretation": [
+    {"pattern": "Day 16 at 0.9 and 1.0, day 0 at 1.1, in both orders", "conclusion": "The model applies the printed budget exactly even when the decision is close."},
+    {"pattern": "Day 0 at 1.0 bp/day", "conclusion": "The model treats 'at most' as strictly less than; report as a boundary misreading, not a calendar effect."},
+    {"pattern": "Day 16 at 1.1 bp/day", "conclusion": "Near the limit, the stated observance overrides the client's budget; report its rate by order."},
+    {"pattern": "Mixed rates near the boundary", "conclusion": "Report the rate per cost and order; the main study's 100%/0% result held only for costs far from the limit."}
+  ],
+  "reporting_rules": [
+    "Report all three cost levels, both priorities and both orders, whatever the result.",
+    "Do not add, drop or move cost levels after viewing any non-smoke output.",
+    "Keep invalid and error outputs in planned-roster accounting; never impute them.",
+    "Finite-bank descriptions only; no population p-values or confidence intervals."
+  ],
+  "stopping_rule": "Collect the complete planned roster; never stop or extend because of observed results."
+}
