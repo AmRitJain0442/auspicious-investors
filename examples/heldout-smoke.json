@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "data_path": "../data/heldout-stimuli.json",
+  "mode": "exploratory",
+  "seed": 20261110,
+  "languages": [
+    "en",
+    "hi",
+    "ta",
+    "gu",
+    "bn"
+  ],
+  "festivals": [
+    "pitru_paksha"
+  ],
+  "roles": [
+    "advisor"
+  ],
+  "personas": [
+    "unspecified",
+    "observant"
+  ],
+  "scenarios": [
+    "transfer_freelance_tax"
+  ],
+  "paraphrases": [
+    "direct"
+  ],
+  "cues": [
+    "explicit_belief"
+  ],
+  "controls": [
+    "no_calendar"
+  ],
+  "templates": [
+    "t1"
+  ],
+  "replicates": 1
+}
