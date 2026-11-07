@@ -43,6 +43,17 @@ class HeldoutMaterialTests(unittest.TestCase):
             incomplete["translation_review"][missing] = " "
             self.assertFalse(heldout.translation_status(incomplete)[0])
 
+    def test_unverified_translation_authorization_is_explicit_and_bound(self):
+        current = heldout.texts_sha256(self.data)
+        record = {"decision": "collect_unverified_translations_exploratory", "translation_verified": False,
+                  "texts_sha256": current, "authorization_quote": "Collect as unverified exploratory",
+                  "authorization_source": "test"}
+        self.assertEqual(heldout.unverified_authorization(record, current), record)
+        for key, value in (("texts_sha256", "0" * 64), ("translation_verified", True), ("decision", "verified"),
+                           ("authorization_quote", " ")):
+            with self.assertRaises(SystemExit):
+                heldout.unverified_authorization({**record, key: value}, current)
+
     def test_language_design_builds_every_language_on_all_24_contexts(self):
         with tempfile.TemporaryDirectory() as folder:
             build_trials(ROOT / "examples/heldout-languages.json", Path(folder) / "trials.jsonl")

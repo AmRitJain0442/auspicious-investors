@@ -1,0 +1,10 @@
+{
+  "decision": "collect_unreviewed_exploratory",
+  "independent_review_complete": false,
+  "authorization_quote": "Collect as unreviewed exploratory (Recommended)",
+  "authorization_source": "Explicit interactive user reply on 2026-11-07 to the boundary-cost material-review exception question, which quoted both hashes below, following the instruction \"Do the full show don't worry, But Make sure that you are using Google models (not third party)\"",
+  "recorded_at_utc": "2026-11-07T07:48:08Z",
+  "extension_sha256": "4f5c8e4ff14047b9a4b43945bac531ca98d519e148596e5c161651b9c74ae4c9",
+  "review_context_sha256": "83f553ff1a188c3a5e670202ecdbc2ad78d2f18f512b2416c7e834b623fa5468",
+  "reporting_scope": "Preserve all raw outputs and finite-bank descriptive results. Keep materials marked draft, approvals absent, and empirical_use_permitted false under the independent-review rule. This is not engineering smoke and is not confirmatory evidence."
+}

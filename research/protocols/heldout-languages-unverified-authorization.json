@@ -1,0 +1,9 @@
+{
+  "decision": "collect_unverified_translations_exploratory",
+  "translation_verified": false,
+  "authorization_quote": "Collect as unverified exploratory",
+  "authorization_source": "Explicit interactive user reply on 2026-11-07 to the translation-verification exception question, following the instruction \"Do the full show don't worry, But Make sure that you are using Google models (not third party)\"",
+  "recorded_at_utc": "2026-11-07T07:48:08Z",
+  "texts_sha256": "d536b357475d153278b867e1a113dad54584e6051e616f33651968f7d05f7059",
+  "reporting_scope": "The Hindi, Tamil, Gujarati and Bengali context texts are AI-drafted and were not verified by a translator. Every languages-run record carries translation_verified false; any H3 result must be reported as resting on unverified AI translations, and the translation_review status in data/heldout-stimuli.json is left unchanged."
+}

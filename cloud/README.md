@@ -263,7 +263,10 @@ verification; drafting notes on uncertain terms are in its `translation_review.d
    ```
 
    The languages specification is written only after a matching verification; the omission run
-   needs no translation. Conservative bounds are about US$65 (omission) and US$103 (languages).
+   needs no translation. Without a verification, `--unverified-translation-authorization FILE`
+   (an explicit user exception quoting the current `texts_sha256`, e.g.
+   `research/protocols/heldout-languages-unverified-authorization.json`) writes it with
+   `translation_verified: false`; such results rest on unverified AI translations. Conservative bounds are about US$65 (omission) and US$103 (languages).
 3. Run the smoke specification first, then the other two, with the same job settings as above.
    Questions, interpretations and reporting rules are frozen in
    [heldout-analysis-plan.json](../research/protocols/heldout-analysis-plan.json); the standard

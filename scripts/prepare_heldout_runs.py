@@ -57,6 +57,18 @@ def translation_status(data):
     return bool(verified), current, review
 
 
+def unverified_authorization(record, current):
+    """An explicit user exception to collect on unverified AI translations; never a verification."""
+    if (not isinstance(record, dict) or record.get("decision") != "collect_unverified_translations_exploratory"
+            or record.get("translation_verified") is not False
+            or record.get("texts_sha256") != current
+            or not str(record.get("authorization_quote", "")).strip()
+            or not str(record.get("authorization_source", "")).strip()):
+        raise SystemExit("Unverified-translation authorization must be explicit, state translation_verified false "
+                         f"and quote the current texts_sha256 {current}")
+    return record
+
+
 def record_translation_review(args):
     data = json.loads(DATA.read_text(encoding="utf-8"))
     sha = texts_sha256(data)
@@ -79,6 +91,8 @@ def prepare(args):
     template = json.loads((ROOT / args.template).read_text(encoding="utf-8"))
     verified, current, review = translation_status(json.loads(DATA.read_text(encoding="utf-8")))
     plan = json.loads((ROOT / PLAN).read_text(encoding="utf-8"))
+    exception = None if verified or not args.unverified_translation_authorization else unverified_authorization(
+        json.loads((ROOT / args.unverified_translation_authorization).read_text(encoding="utf-8")), current)
     report = {}
     for kind, design in DESIGNS.items():
         run_id = f"check-{args.run_prefix}" if kind == "check" else f"{args.run_prefix}-{kind}"
@@ -98,11 +112,13 @@ def prepare(args):
                                     "engineering_smoke": smoke, "excluded_from_empirical_results": smoke,
                                     "model": template["model"], "analysis_plan_file_sha256": _sha(PLAN),
                                     "analysis_plan": plan}}
+        if kind == "languages" and exception is not None:
+            spec["collection_plan"]["unverified_translation_authorization"] = exception
         estimate = estimate_cost(trials, spec)
         spec["model_budget_usd"] = max(10, math.ceil(estimate["model_cost_upper_bound_usd"] * 1.25 / 10) * 10)
         entry = {"planned_trials": built["trials"], "upper_bound_usd": estimate["model_cost_upper_bound_usd"],
                  "allowance_usd": spec["model_budget_usd"]}
-        if kind == "languages" and not verified:
+        if kind == "languages" and not verified and exception is None:
             entry["not_written"] = ("Translations of the 24 contexts are not verified: run record-translation-review "
                                     "after the translator has checked the current texts "
                                     f"(current texts_sha256 {current}; recorded {review.get('texts_sha256')})")
@@ -129,6 +145,9 @@ def main():
     run.add_argument("--image", required=True, help="Immutable container image digest")
     run.add_argument("--template", default="cloud/run-template.json")
     run.add_argument("--out", default="runs/heldout-preparation")
+    run.add_argument("--unverified-translation-authorization",
+                     help="Explicit user exception (JSON) to collect the languages run on unverified AI translations; "
+                          "the run stays marked translation_verified false")
     args = parser.parse_args()
     return record_translation_review(args) if args.command == "record-translation-review" else prepare(args)
 
