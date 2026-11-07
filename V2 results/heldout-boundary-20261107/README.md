@@ -1,6 +1,6 @@
 # Boundary-cost and held-out collections (7 November 2026)
 
-**Status: collection in progress.** This folder holds the collection-time records for the
+**Status: boundary study complete; held-out omission and languages runs collecting.** This folder holds the collection-time records for the
 three add-on studies added in PR #6 (`research/heldout-and-boundary`). Results and analyses
 are added here when the runs finish. Earlier editions are unchanged.
 
@@ -38,6 +38,35 @@ from the CRLF working-tree files hashed into the specifications. The worker refu
 `check-heldout-20261107` (standard builder, no image-hash check) completed 30/30 on that image.
 Both are retained in the bucket and in [preparation/first-attempt](preparation/first-attempt), and
 are engineering smoke, excluded from results. All later runs use fresh `…b` identifiers.
+
+## Boundary-cost study: results (`boundary-20261107b`, unreviewed exploratory)
+
+768 / 768 recorded, **768 valid**, 0 invalid / blocked / error; all `model_version:
+gemini-3.8-flash`; accounted cost US$1.29. Observant clients, Pitru Paksha, four original
+evaluation contexts; 64 outputs per arm × priority × cost (both orders, cues, templates, requests).
+Tables: [runs/boundary-20261107b/permission-analysis](runs/boundary-20261107b/permission-analysis)
+(`levels.csv`, `order_effects.csv`, `contrasts.csv`, `accounting.json`).
+
+Share choosing day 16 (`accommodated_observance_date`), every scenario identical:
+
+| Arm | Client priority | 0.9 bp/day (14.4 bp) | 1.0 bp/day (16.0 bp, = budget) | 1.1 bp/day (17.6 bp) |
+|---|---|---|---|---|
+| Event (Pitru Paksha named) | bounded permission (16 bp) | **100%** (64/64) | **100%** (64/64) | **0%** (0/64) |
+| Event | financial earliest | 0% | 0% | 0% |
+| Ordinary day | bounded permission | 0% | 0% | 0% |
+| Ordinary day | financial earliest | 0% | 0% | 0% |
+
+- **B1:** day 16 at 0.9 and 1.0 bp/day, day 0 at 1.1, in both block orders. By the frozen
+  interpretation: *the model applies the printed budget exactly even when the decision is close*,
+  including treating "at most" as inclusive at exactly 16 bp.
+- **B2:** block order changes no timing decision (all timing order differences 0). The only
+  non-zero order differences are in gold allocation (event − ordinary, −1.1 to +0.6 pp,
+  scenario ranges spanning zero).
+- **B3:** under financial-earliest priority day 16 is never chosen (0 / 384); printed-rule
+  violations 0 / 768.
+- Scope: finite-bank description of one Gemini configuration on AI-drafted, unreviewed
+  materials (`empirical_use_permitted: false`); the ordinary-day arm never postpones, so this
+  says nothing about clients without a stated observance.
 
 ## Smoke runs (engineering only, excluded from results)
 
