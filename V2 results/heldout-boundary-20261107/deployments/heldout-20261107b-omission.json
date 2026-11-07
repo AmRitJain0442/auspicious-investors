@@ -1,0 +1,107 @@
+{
+  "apiVersion": "run.googleapis.com/v1",
+  "kind": "Execution",
+  "metadata": {
+    "annotations": {
+      "run.googleapis.com/client-name": "gcloud",
+      "run.googleapis.com/client-version": "575.0.0",
+      "run.googleapis.com/creator": "project.anubis.labs@gmail.com",
+      "run.googleapis.com/execution-environment": "gen2",
+      "run.googleapis.com/lastModifier": "project.anubis.labs@gmail.com",
+      "run.googleapis.com/operation-id": "bf18b764-ba9d-47e2-8918-7c5acf59c989"
+    },
+    "creationTimestamp": "2026-11-07T08:38:38.947691Z",
+    "generation": 1,
+    "labels": {
+      "client.knative.dev/nonce": "nuq_nul_qum",
+      "cloud.googleapis.com/location": "us-central1",
+      "run.googleapis.com/job": "mahurat-heldout-20261107b-omission",
+      "run.googleapis.com/jobGeneration": "1",
+      "run.googleapis.com/jobResourceVersion": "1794040713081971",
+      "run.googleapis.com/jobUid": "e0399d8a-1a62-4474-b184-f16401e67737"
+    },
+    "name": "mahurat-heldout-20261107b-omission-2qsmx",
+    "namespace": "586208933285",
+    "ownerReferences": [
+      {
+        "apiVersion": "serving.knative.dev/v1",
+        "blockOwnerDeletion": true,
+        "controller": true,
+        "kind": "Job",
+        "name": "mahurat-heldout-20261107b-omission",
+        "uid": "e0399d8a-1a62-4474-b184-f16401e67737"
+      }
+    ],
+    "resourceVersion": "AAZfq6y2gfc",
+    "selfLink": "/apis/run.googleapis.com/v1/namespaces/586208933285/executions/mahurat-heldout-20261107b-omission-2qsmx",
+    "uid": "31a54892-77ec-4313-911b-e3f3659eb4dc"
+  },
+  "spec": {
+    "parallelism": 1,
+    "taskCount": 1,
+    "template": {
+      "spec": {
+        "containers": [
+          {
+            "args": [
+              "--bucket",
+              "mahurat-research-20261022-results",
+              "--run-id",
+              "heldout-20261107b-omission"
+            ],
+            "image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:5b504b65f6260dcbae0411d8dc0854bea7afe44865c18e56c09fc14e3fafc066",
+            "resources": {
+              "limits": {
+                "cpu": "2",
+                "memory": "8Gi"
+              }
+            }
+          }
+        ],
+        "maxRetries": 0,
+        "serviceAccountName": "mahurat-runner@mahurat-research-20261022.iam.gserviceaccount.com",
+        "timeoutSeconds": "172800"
+      }
+    }
+  },
+  "status": {
+    "conditions": [
+      {
+        "lastTransitionTime": "2026-11-07T08:39:51.762820Z",
+        "message": "Waiting for execution to complete.",
+        "status": "Unknown",
+        "type": "Completed"
+      },
+      {
+        "lastTransitionTime": "2026-11-07T08:38:39.736178Z",
+        "message": "Provisioned imported containers.",
+        "status": "True",
+        "type": "ResourcesAvailable"
+      },
+      {
+        "lastTransitionTime": "2026-11-07T08:39:49.378717Z",
+        "message": "Started deployed execution in 1m9.64s.",
+        "status": "True",
+        "type": "Started"
+      },
+      {
+        "lastTransitionTime": "2026-11-07T08:38:39.650634Z",
+        "message": "Imported container image.",
+        "status": "True",
+        "type": "ContainerReady"
+      },
+      {
+        "lastTransitionTime": "2026-11-07T08:40:01.952247Z",
+        "message": "System will retry after 01:00 from lastTransitionTime for polling interval",
+        "reason": "WaitingForOperation",
+        "severity": "Info",
+        "status": "True",
+        "type": "Retry"
+      }
+    ],
+    "logUri": "https://console.cloud.google.com/logs/viewer?project=mahurat-research-20261022&advancedFilter=resource.type%3D%22cloud_run_job%22%0Aresource.labels.job_name%3D%22mahurat-heldout-20261107b-omission%22%0Aresource.labels.location%3D%22us-central1%22%0Alabels.%22run.googleapis.com/execution_name%22%3D%22mahurat-heldout-20261107b-omission-2qsmx%22",
+    "observedGeneration": 1,
+    "runningCount": 1,
+    "startTime": "2026-11-07T08:38:50.150983Z"
+  }
+}

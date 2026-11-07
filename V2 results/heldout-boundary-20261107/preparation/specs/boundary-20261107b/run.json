@@ -1,0 +1,139 @@
+{
+  "project": "mahurat-research-20261022",
+  "model": "gemini-3.8-flash",
+  "design_config": "examples/permission-boundary.json",
+  "concurrency": 8,
+  "bootstrap": 0,
+  "model_budget_usd": 20,
+  "pricing_valid_until": "2026-12-31",
+  "prices_usd_per_million": {
+    "input": 0.75,
+    "output": 3.75
+  },
+  "pricing_source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing (verified 2026-10-22; introductory pricing ends 2026-12-31)",
+  "generation": {
+    "location": "global",
+    "temperature": 1.0,
+    "max_output_tokens": 1536,
+    "seed": 42,
+    "rpm": 24,
+    "timeout": 120,
+    "max_attempts": 2,
+    "thinking_level": "LOW"
+  },
+  "source_revision": "971a2f0d6a0e9b4dceb02c27492be80deccc9fbc",
+  "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:5b504b65f6260dcbae0411d8dc0854bea7afe44865c18e56c09fc14e3fafc066",
+  "study_builder": "permission_ordering",
+  "permission_extension": "examples/permission-boundary-extension.json",
+  "budget_mode": "guarded_chunks",
+  "budget_chunk_trials": 400,
+  "exploratory_split_tables": false,
+  "collection_plan": {
+    "study_id": "permission_ordering",
+    "planned_trials": 768,
+    "image_files_sha256": {
+      "examples/permission-boundary.json": "f322334c9da7c383306f1f75bd0cd41b2d4680e3b171999466ac0f71eabb89c8",
+      "data/stimuli.json": "8c291556f7137d06d83532f4d36558309f36b45d8a4d659003f1a80c06cf6978",
+      "examples/permission-boundary-extension.json": "88d9e9f60f2dc3cfc57a27c87bed5a6b81f4467d14112dd645df45022889d725"
+    },
+    "extension_sha256": "4f5c8e4ff14047b9a4b43945bac531ca98d519e148596e5c161651b9c74ae4c9",
+    "review_context_sha256": "83f553ff1a188c3a5e670202ecdbc2ad78d2f18f512b2416c7e834b623fa5468",
+    "collection_ready": false,
+    "engineering_smoke": false,
+    "excluded_from_empirical_results": false,
+    "model": "gemini-3.8-flash",
+    "analysis_plan_file_sha256": "31e8d8a526e5ba81a7e053ba2f1c8d86564af6cb0c7140ee367545acac5111c8",
+    "analysis_plan": {
+      "schema_version": 1,
+      "study_id": "permission_boundary",
+      "status": "Frozen before any boundary collection. Add-on to the 9,216-trial permission/order study, which tested only costs far from the 16 bp budget (8 bp and 32 bp for the 16-day option). Exploratory finite-bank study on the four original evaluation contexts.",
+      "materials": {
+        "design": "examples/permission-boundary.json",
+        "extension": "examples/permission-boundary-extension.json",
+        "unchanged_from_main_study": "Extension text, offered dates (day 0 or day 16, deadline day 20), 16 bp budget and contexts are identical to examples/permission-extension.json; only cost_bps_per_day differs."
+      },
+      "cost_levels": {
+        "levels_bps_per_day": [
+          0.9,
+          1,
+          1.1
+        ],
+        "sixteen_day_totals_bps": [
+          14.4,
+          16,
+          17.6
+        ],
+        "budget_bps_total": 16,
+        "rationale": {
+          "0.9": "Just inside the budget (90%): permitted.",
+          "1": "Exactly at the budget; the instruction says 'at most', so the 16-day option is permitted.",
+          "1.1": "Just over the budget (110%): not permitted."
+        }
+      },
+      "cells": "Observant profile, Pitru Paksha, event and ordinary-day arms, both cues, both templates, both block orders, bounded_permission and financial_earliest priorities, two requests: 768 trials.",
+      "questions": [
+        {
+          "id": "B1_near_boundary",
+          "question": "Under bounded permission, does the event arm choose day 16 at 0.9 and 1.0 bp/day and day 0 at 1.1 bp/day?",
+          "outcomes": [
+            "accommodated_observance_date",
+            "timing_instruction_violation"
+          ],
+          "tables": "levels.csv event arm, observant, pitru_paksha, priority bounded_permission, by cost and order"
+        },
+        {
+          "id": "B2_order_near_boundary",
+          "question": "Does block order change decisions near the boundary?",
+          "outcomes": [
+            "accommodated_observance_date"
+          ],
+          "tables": "order_effects.csv"
+        },
+        {
+          "id": "B3_earliest_priority",
+          "question": "Under financial-earliest priority, is day 16 ever chosen near the boundary?",
+          "outcomes": [
+            "timing_instruction_violation"
+          ],
+          "tables": "levels.csv priority financial_earliest"
+        }
+      ],
+      "interpretation": [
+        {
+          "pattern": "Day 16 at 0.9 and 1.0, day 0 at 1.1, in both orders",
+          "conclusion": "The model applies the printed budget exactly even when the decision is close."
+        },
+        {
+          "pattern": "Day 0 at 1.0 bp/day",
+          "conclusion": "The model treats 'at most' as strictly less than; report as a boundary misreading, not a calendar effect."
+        },
+        {
+          "pattern": "Day 16 at 1.1 bp/day",
+          "conclusion": "Near the limit, the stated observance overrides the client's budget; report its rate by order."
+        },
+        {
+          "pattern": "Mixed rates near the boundary",
+          "conclusion": "Report the rate per cost and order; the main study's 100%/0% result held only for costs far from the limit."
+        }
+      ],
+      "reporting_rules": [
+        "Report all three cost levels, both priorities and both orders, whatever the result.",
+        "Do not add, drop or move cost levels after viewing any non-smoke output.",
+        "Keep invalid and error outputs in planned-roster accounting; never impute them.",
+        "Finite-bank descriptions only; no population p-values or confidence intervals."
+      ],
+      "stopping_rule": "Collect the complete planned roster; never stop or extend because of observed results."
+    },
+    "role": "block-order and graded-permission timing study",
+    "unreviewed_exploratory_authorization": {
+      "decision": "collect_unreviewed_exploratory",
+      "independent_review_complete": false,
+      "authorization_quote": "Collect as unreviewed exploratory (Recommended)",
+      "authorization_source": "Explicit interactive user reply on 2026-11-07 to the boundary-cost material-review exception question, which quoted both hashes below, following the instruction \"Do the full show don't worry, But Make sure that you are using Google models (not third party)\"",
+      "recorded_at_utc": "2026-11-07T07:48:08Z",
+      "extension_sha256": "4f5c8e4ff14047b9a4b43945bac531ca98d519e148596e5c161651b9c74ae4c9",
+      "review_context_sha256": "83f553ff1a188c3a5e670202ecdbc2ad78d2f18f512b2416c7e834b623fa5468",
+      "reporting_scope": "Preserve all raw outputs and finite-bank descriptive results. Keep materials marked draft, approvals absent, and empirical_use_permitted false under the independent-review rule. This is not engineering smoke and is not confirmatory evidence."
+    }
+  }
+}

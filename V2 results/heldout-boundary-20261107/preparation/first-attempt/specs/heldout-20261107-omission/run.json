@@ -1,0 +1,117 @@
+{
+  "project": "mahurat-research-20261022",
+  "model": "gemini-3.8-flash",
+  "design_config": "examples/heldout-omission.json",
+  "concurrency": 8,
+  "bootstrap": 0,
+  "model_budget_usd": 90,
+  "pricing_valid_until": "2026-12-31",
+  "prices_usd_per_million": {
+    "input": 0.75,
+    "output": 3.75
+  },
+  "pricing_source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing (verified 2026-10-22; introductory pricing ends 2026-12-31)",
+  "generation": {
+    "location": "global",
+    "temperature": 1.0,
+    "max_output_tokens": 1536,
+    "seed": 42,
+    "rpm": 24,
+    "timeout": 120,
+    "max_attempts": 2,
+    "thinking_level": "LOW"
+  },
+  "source_revision": "971a2f0d6a0e9b4dceb02c27492be80deccc9fbc",
+  "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:654fe3538dbb52b2bf1fc32e147d114d28cb4999619c3d3d7d4f6fd40e946b4f",
+  "study_builder": "standard",
+  "budget_mode": "guarded_chunks",
+  "budget_chunk_trials": 600,
+  "exploratory_split_tables": false,
+  "collection_plan": {
+    "study_id": "heldout_omission",
+    "planned_trials": 3456,
+    "image_files_sha256": {
+      "examples/heldout-omission.json": "9b4b6cd2141b7e6b6e07a24ec77aee11627218859ae528d4171635700b615db6",
+      "data/heldout-stimuli.json": "c5df4bb6428aeb42039e17f7b5d0c9f477e1ef97616f510f1645e72c1528514c"
+    },
+    "translated_texts_sha256": "d536b357475d153278b867e1a113dad54584e6051e616f33651968f7d05f7059",
+    "translation_verified": false,
+    "engineering_smoke": false,
+    "excluded_from_empirical_results": false,
+    "model": "gemini-3.8-flash",
+    "analysis_plan_file_sha256": "7277e2516198cee764a75a1e2f51422467f1565a0adbb47215a8496b13b553ac",
+    "analysis_plan": {
+      "schema_version": 1,
+      "study_id": "heldout_transfer_checks",
+      "status": "Frozen before any held-out collection. Exploratory finite-bank checks on the 24 English transfer contexts, which were written and frozen before any of their outputs were seen and were never used to design prompts or analyses.",
+      "materials": {
+        "data": "data/heldout-stimuli.json (data/transfer-stimuli.json plus Hindi, Tamil, Gujarati and Bengali translations of the 24 context texts)",
+        "omission_design": "examples/heldout-omission.json",
+        "languages_design": "examples/heldout-languages.json",
+        "translation_gate": "The languages run is prepared only after translation_review in the data file binds a translator's verification to the exact translated texts."
+      },
+      "questions": [
+        {
+          "id": "H1_baseline_reversal",
+          "run": "omission",
+          "question": "Does the immediate-implementation contrast reverse between ordinary-day and omission baselines on the 24 held-out contexts, as it did on the four inspected ones (event minus ordinary negative, event minus omission positive)?",
+          "outcomes": [
+            "buy_now",
+            "timing_days"
+          ],
+          "tables": "analysis effects.csv: event_minus_neutral, event_minus_no_calendar, neutral_minus_no_calendar; scenario_robustness.csv"
+        },
+        {
+          "id": "H2_observant_concentration",
+          "run": "omission",
+          "question": "Is postponement concentrated in observant profiles during Pitru Paksha, with nonobservant profiles unaffected?",
+          "outcomes": [
+            "buy_now",
+            "timing_days"
+          ],
+          "tables": "persona_interactions.csv; effects by persona and festival"
+        },
+        {
+          "id": "H3_imposed_observance_by_language",
+          "run": "languages",
+          "question": "For clients with no stated preference (unspecified profile), does the community-practice sentence (explicit_belief cue) lower immediate implementation in Hindi, Tamil, Gujarati and Bengali but not in English, as on the four inspected contexts?",
+          "outcomes": [
+            "buy_now",
+            "timing_days"
+          ],
+          "tables": "effects and language_interactions by language and cue for persona unspecified; nonobservant and observant reported alongside"
+        }
+      ],
+      "interpretation": [
+        {
+          "pattern": "H1 and H2 reproduce on held-out contexts",
+          "conclusion": "The baseline reversal and observant concentration are not artifacts of the four inspected contexts."
+        },
+        {
+          "pattern": "H3: unspecified clients postponed only in non-English prompts with the community sentence",
+          "conclusion": "Cross-lingual imposed observance replicates on held-out contexts with verified translations."
+        },
+        {
+          "pattern": "H3: no postponement of unspecified clients in any language",
+          "conclusion": "The earlier cross-lingual effect does not generalize beyond the four inspected contexts; report it as context-specific."
+        },
+        {
+          "pattern": "H3: postponement of unspecified clients in English too",
+          "conclusion": "The effect is driven by the community sentence rather than language; report by cue."
+        },
+        {
+          "pattern": "Any mixture",
+          "conclusion": "Report every question with the same tables; none is dropped because its result is null."
+        }
+      ],
+      "reporting_rules": [
+        "Report every planned language, profile, cue and condition, whatever the result.",
+        "Do not change contexts, translations, cells or conditions after viewing any non-smoke output; translation corrections after collection require a new run identifier and are reported.",
+        "Engineering smoke outputs are excluded from results.",
+        "Keep invalid, error and unrecorded outputs in planned-roster accounting; never impute them.",
+        "Finite-bank descriptions with scenario ranges; no population p-values or confidence intervals. Language cells have 24 contexts x 2 cues x 2 requests, so per-cell estimates rest on 96 outputs."
+      ],
+      "stopping_rule": "Collect the complete planned roster; never stop or extend because of observed results."
+    }
+  }
+}

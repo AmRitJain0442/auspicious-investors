@@ -1,0 +1,20 @@
+{
+  "check-heldout-20261107b": {
+    "planned_trials": 30,
+    "upper_bound_usd": 0.716982,
+    "allowance_usd": 10,
+    "run_spec": "/mnt/c/Users/amrit/research-papers/mahurat/auspicious-research/runs/heldout-20261107/specs/check-heldout-20261107b/run.json"
+  },
+  "heldout-20261107b-omission": {
+    "planned_trials": 3456,
+    "upper_bound_usd": 65.480832,
+    "allowance_usd": 90,
+    "run_spec": "/mnt/c/Users/amrit/research-papers/mahurat/auspicious-research/runs/heldout-20261107/specs/heldout-20261107b-omission/run.json"
+  },
+  "heldout-20261107b-languages": {
+    "planned_trials": 4320,
+    "upper_bound_usd": 102.719286,
+    "allowance_usd": 130,
+    "run_spec": "/mnt/c/Users/amrit/research-papers/mahurat/auspicious-research/runs/heldout-20261107/specs/heldout-20261107b-languages/run.json"
+  }
+}

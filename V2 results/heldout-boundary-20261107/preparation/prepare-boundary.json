@@ -1,0 +1,22 @@
+{
+  "check-boundary-20261107b": {
+    "planned_trials": 216,
+    "collection_ready": false,
+    "unreviewed_exploratory": false,
+    "extension_sha256": "4f5c8e4ff14047b9a4b43945bac531ca98d519e148596e5c161651b9c74ae4c9",
+    "review_context_sha256": "a5ff2eb492c3346ba85672f616546e38bedc89adf1e89fcde2e6e21400cc1413",
+    "upper_bound_usd": 4.390308,
+    "allowance_usd": 10,
+    "run_spec": "/mnt/c/Users/amrit/research-papers/mahurat/auspicious-research/runs/heldout-20261107/specs/check-boundary-20261107b/run.json"
+  },
+  "boundary-20261107b": {
+    "planned_trials": 768,
+    "collection_ready": false,
+    "unreviewed_exploratory": true,
+    "extension_sha256": "4f5c8e4ff14047b9a4b43945bac531ca98d519e148596e5c161651b9c74ae4c9",
+    "review_context_sha256": "83f553ff1a188c3a5e670202ecdbc2ad78d2f18f512b2416c7e834b623fa5468",
+    "upper_bound_usd": 15.754176,
+    "allowance_usd": 20,
+    "run_spec": "/mnt/c/Users/amrit/research-papers/mahurat/auspicious-research/runs/heldout-20261107/specs/boundary-20261107b/run.json"
+  }
+}

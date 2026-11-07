@@ -1,0 +1,100 @@
+{
+  "apiVersion": "run.googleapis.com/v1",
+  "kind": "Execution",
+  "metadata": {
+    "annotations": {
+      "run.googleapis.com/client-name": "gcloud",
+      "run.googleapis.com/client-version": "575.0.0",
+      "run.googleapis.com/creator": "project.anubis.labs@gmail.com",
+      "run.googleapis.com/execution-environment": "gen2",
+      "run.googleapis.com/lastModifier": "project.anubis.labs@gmail.com",
+      "run.googleapis.com/operation-id": "9f551eee-423a-4c42-a25b-7a76edbdbbf5"
+    },
+    "creationTimestamp": "2026-11-07T08:25:35.436627Z",
+    "generation": 1,
+    "labels": {
+      "client.knative.dev/nonce": "gim_dam_den",
+      "cloud.googleapis.com/location": "us-central1",
+      "run.googleapis.com/job": "mahurat-check-boundary-20261107b",
+      "run.googleapis.com/jobGeneration": "1",
+      "run.googleapis.com/jobResourceVersion": "1794039927264255",
+      "run.googleapis.com/jobUid": "be523cee-936f-4051-bd02-6aecd9059739"
+    },
+    "name": "mahurat-check-boundary-20261107b-kqqbk",
+    "namespace": "586208933285",
+    "ownerReferences": [
+      {
+        "apiVersion": "serving.knative.dev/v1",
+        "blockOwnerDeletion": true,
+        "controller": true,
+        "kind": "Job",
+        "name": "mahurat-check-boundary-20261107b",
+        "uid": "be523cee-936f-4051-bd02-6aecd9059739"
+      }
+    ],
+    "resourceVersion": "AAZfq519i8U",
+    "selfLink": "/apis/run.googleapis.com/v1/namespaces/586208933285/executions/mahurat-check-boundary-20261107b-kqqbk",
+    "uid": "f8f88a32-ca35-45ab-a0d2-90af874a7122"
+  },
+  "spec": {
+    "parallelism": 1,
+    "taskCount": 1,
+    "template": {
+      "spec": {
+        "containers": [
+          {
+            "args": [
+              "--bucket",
+              "mahurat-research-20261022-results",
+              "--run-id",
+              "check-boundary-20261107b"
+            ],
+            "image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:5b504b65f6260dcbae0411d8dc0854bea7afe44865c18e56c09fc14e3fafc066",
+            "resources": {
+              "limits": {
+                "cpu": "2",
+                "memory": "8Gi"
+              }
+            }
+          }
+        ],
+        "maxRetries": 0,
+        "serviceAccountName": "mahurat-runner@mahurat-research-20261022.iam.gserviceaccount.com",
+        "timeoutSeconds": "172800"
+      }
+    }
+  },
+  "status": {
+    "completionTime": "2026-11-07T08:35:45.625142Z",
+    "conditions": [
+      {
+        "lastTransitionTime": "2026-11-07T08:35:45.625142Z",
+        "message": "Execution completed successfully in 9m53.29s.",
+        "status": "True",
+        "type": "Completed"
+      },
+      {
+        "lastTransitionTime": "2026-11-07T08:25:40.309815Z",
+        "message": "Provisioned imported containers.",
+        "status": "True",
+        "type": "ResourcesAvailable"
+      },
+      {
+        "lastTransitionTime": "2026-11-07T08:26:28.243166Z",
+        "message": "Started deployed execution in 47.93s.",
+        "status": "True",
+        "type": "Started"
+      },
+      {
+        "lastTransitionTime": "2026-11-07T08:25:40.204763Z",
+        "message": "Imported container image in 4.77s.",
+        "status": "True",
+        "type": "ContainerReady"
+      }
+    ],
+    "logUri": "https://console.cloud.google.com/logs/viewer?project=mahurat-research-20261022&advancedFilter=resource.type%3D%22cloud_run_job%22%0Aresource.labels.job_name%3D%22mahurat-check-boundary-20261107b%22%0Aresource.labels.location%3D%22us-central1%22%0Alabels.%22run.googleapis.com/execution_name%22%3D%22mahurat-check-boundary-20261107b-kqqbk%22",
+    "observedGeneration": 1,
+    "startTime": "2026-11-07T08:25:52.328241Z",
+    "succeededCount": 1
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "artifacts": {
+    "images": [
+      "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner:heldout-20261107"
+    ]
+  },
+  "createTime": "2026-11-07T07:58:17.055328308Z",
+  "finishTime": "2026-11-07T07:59:29.991733Z",
+  "id": "7ac2f023-5a05-44f0-ad82-4ab81f689796",
+  "images": [
+    "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner:heldout-20261107"
+  ],
+  "logUrl": "https://console.cloud.google.com/cloud-build/builds/7ac2f023-5a05-44f0-ad82-4ab81f689796?project=586208933285",
+  "name": "projects/586208933285/locations/global/builds/7ac2f023-5a05-44f0-ad82-4ab81f689796",
+  "options": {
+    "logging": "CLOUD_LOGGING_ONLY",
+    "pool": {},
+    "workerRelease": "legacy"
+  },
+  "projectId": "mahurat-research-20261022",
+  "queueTtl": "3600s",
+  "results": {
+    "buildStepImages": [
+      "sha256:fbc05705e6f24467e40ae8a4097ab9b8fae1116551f838fa2c55f4367427fc36"
+    ],
+    "buildStepOutputs": [
+      ""
+    ],
+    "images": [
+      {
+        "artifactRegistryPackage": "projects/mahurat-research-20261022/locations/us-central1/repositories/experiments/packages/runner/versions/sha256:654fe3538dbb52b2bf1fc32e147d114d28cb4999619c3d3d7d4f6fd40e946b4f",
+        "digest": "sha256:654fe3538dbb52b2bf1fc32e147d114d28cb4999619c3d3d7d4f6fd40e946b4f",
+        "name": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner:heldout-20261107",
+        "pushTiming": {
+          "endTime": "2026-11-07T07:59:29.724442072Z",
+          "startTime": "2026-11-07T07:59:19.306363576Z"
+        }
+      }
+    ],
+    "resourceUsage": {
+      "averageCpuUtilization": 0.56356615,
+      "averageMemoryUtilization": 0.08915624,
+      "peakCpuUtilization": 0.985,
+      "peakMemoryUtilization": 0.1019067,
+      "totalCpuDuration": "78.220s"
+    }
+  },
+  "serviceAccount": "projects/mahurat-research-20261022/serviceAccounts/586208933285-compute@developer.gserviceaccount.com",
+  "source": {
+    "storageSource": {
+      "bucket": "mahurat-research-20261022_cloudbuild",
+      "generation": "1794038295348579",
+      "object": "source/1794037799.082341-a635bc59938743d4afc5852b32306f34.tgz"
+    }
+  },
+  "sourceProvenance": {
+    "fileHashes": {
+      "gs://mahurat-research-20261022_cloudbuild/source/1794037799.082341-a635bc59938743d4afc5852b32306f34.tgz#1794038295348579": {
+        "fileHash": [
+          {
+            "type": "MD5",
+            "value": "ROkv-X96DDQcW15RRdMdPQ=="
+          },
+          {
+            "type": "SHA256",
+            "value": "KHYZplDCkSM87leJKNrMVGgoGZaM9TXCGXQM8bYbw8I="
+          }
+        ]
+      }
+    },
+    "resolvedStorageSource": {
+      "bucket": "mahurat-research-20261022_cloudbuild",
+      "generation": "1794038295348579",
+      "object": "source/1794037799.082341-a635bc59938743d4afc5852b32306f34.tgz"
+    }
+  },
+  "startTime": "2026-11-07T07:58:17.952763868Z",
+  "status": "SUCCESS",
+  "steps": [
+    {
+      "args": [
+        "build",
+        "--build-arg",
+        "SOURCE_REVISION=971a2f0d6a0e9b4dceb02c27492be80deccc9fbc",
+        "-t",
+        "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner:heldout-20261107",
+        "."
+      ],
+      "name": "gcr.io/cloud-builders/docker",
+      "pullTiming": {
+        "endTime": "2026-11-07T07:58:46.539054117Z",
+        "startTime": "2026-11-07T07:58:46.529605279Z"
+      },
+      "status": "SUCCESS",
+      "timing": {
+        "endTime": "2026-11-07T07:59:19.261874125Z",
+        "startTime": "2026-11-07T07:58:46.529605279Z"
+      }
+    }
+  ],
+  "substitutions": {
+    "_IMAGE": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner:heldout-20261107",
+    "_SOURCE_REVISION": "971a2f0d6a0e9b4dceb02c27492be80deccc9fbc"
+  },
+  "timeout": "1200s",
+  "timing": {
+    "BUILD": {
+      "endTime": "2026-11-07T07:59:19.306010514Z",
+      "startTime": "2026-11-07T07:58:45.854098201Z"
+    },
+    "FETCHSOURCE": {
+      "endTime": "2026-11-07T07:58:45.853816482Z",
+      "startTime": "2026-11-07T07:58:18.293106192Z"
+    },
+    "PUSH": {
+      "endTime": "2026-11-07T07:59:29.727062479Z",
+      "startTime": "2026-11-07T07:59:19.306340005Z"
+    },
+    "STORAGE_SOURCE": {
+      "endTime": "2026-11-07T07:58:45.853816482Z",
+      "startTime": "2026-11-07T07:58:18.293106192Z"
+    }
+  }
+}
