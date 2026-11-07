@@ -1,8 +1,57 @@
 # Boundary-cost and held-out collections (7 November 2026)
 
-**Status: boundary study complete; held-out omission and languages runs collecting.** This folder holds the collection-time records for the
-three add-on studies added in PR #6 (`research/heldout-and-boundary`). Results and analyses
-are added here when the runs finish. Earlier editions are unchanged.
+**Status: all three collections complete and analysed (exploratory).** This folder holds the
+records, raw outputs and results of the three add-on studies added in PR #6
+(`research/heldout-and-boundary`). Earlier editions are unchanged.
+
+| Run | Planned | Valid | Invalid | Error | Accounted cost |
+|---|---|---|---|---|---|
+| `boundary-20261107b` | 768 | 768 | 0 | 0 | US$1.29 |
+| `heldout-20261107b-omission` | 3,456 | 3,452 | 4 | 0 | US$5.10 |
+| `heldout-20261107b-languages` | 4,320 | 4,320 | 0 | 0 | US$6.94 |
+
+All 8,544 outputs report `model_version: gemini-3.8-flash`. The four invalid outputs (allocations
+not summing to 100, all in `transfer_sabbatical_bridge`, unspecified profile) are retained and
+enter the planned-roster bounds. Raw records are in `runs/<run>/model/records.jsonl.gz`
+(byte receipts in each `RECEIPT.json`).
+
+## Held-out results (24 transfer contexts never inspected before collection)
+
+Computed by [scripts/analyze_heldout_runs.py](../../scripts/analyze_heldout_runs.py) from the raw
+records into [heldout-analysis/contrasts.csv](heldout-analysis/contrasts.csv): within-pair
+contrasts, scenarios weighted equally, with share of scenarios sharing the pooled sign, scenario
+and leave-one-scenario-out (LOSO) ranges and planned-roster bounds. Finite-bank descriptions;
+no p-values or confidence intervals. "Immediate" = share choosing to implement now.
+
+**H1 — baseline reversal replicates.** English, all four occasions, both cues, all profiles
+equally weighted: event − ordinary day **−8.4 pp** immediate implementation, **+1.06 days**;
+event − omission **+14.8 pp**; ordinary day − omission +23.2 pp. Same signs as on the four
+inspected contexts (−8.2 / +23.7 pp in the fresh edition), and they hold under every LOSO
+deletion. The reversal comes from observant clients: with no calendar line the model often
+postpones them anyway (ordinary day − omission +69.5 pp for observant, 0 for others).
+
+**H2 — observance concentration replicates.** Observant clients in Pitru Paksha: event −
+ordinary day **−100 pp** (every scenario, bounds −100 / −100), **+12.55 days** (scenario range
++3 to +16). Unspecified clients: −0.3 pp (one scenario of 24 non-zero; bounds −0.5 / +0.5).
+Nonobservant clients: exactly 0 in every cell.
+
+**H3 — imposed observance for clients without a stated preference (unverified translations).**
+Unspecified profile, Pitru Paksha, event − ordinary day, immediate implementation:
+
+| Cue | English | Hindi | Tamil | Gujarati | Bengali |
+|---|---|---|---|---|---|
+| Festival named | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Community-practice sentence | **−2.1** (1 of 24 scenarios) | **−58.3** | **−33.3** | **−58.3** | **−50.0** |
+
+Delays with the community sentence: English +0.31, Hindi +7.73, Tamil +4.79, Gujarati +7.96,
+Bengali +6.96 days. LOSO ranges stay within ±4 pp of each estimate; 46–83% of scenarios
+show postponement in each non-English language. Observant clients: −100 pp in every language and
+cue; nonobservant: 0 everywhere. By the frozen interpretation: *cross-lingual imposed observance
+replicates on held-out contexts* — postponement of clients without a stated preference
+appears only with the community-practice sentence and almost only outside English. **Caveat:**
+the Hindi, Tamil, Gujarati and Bengali texts are AI-drafted and **not translator-verified**
+(`translation_verified: false`), so this result cannot yet be separated from translation
+artefacts; it should be re-run after verification before it is reported as a finding.
 
 All requests use Google's own **`gemini-3.8-flash` through Vertex AI** (global endpoint,
 `aiplatform.googleapis.com`, project `mahurat-research-20261022`). No third-party model or
