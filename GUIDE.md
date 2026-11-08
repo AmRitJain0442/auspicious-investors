@@ -8,6 +8,13 @@ review copy remains preserved; raw infrastructure provenance retains its origina
 
 ## 1. Start here
 
+### Final edition, 8 November 2026
+
+The current paper is the [final edition](<V2 outputs/final-20261108/README.md>): 65,112 observations, combining
+the fresh collection below with the [7 November follow-ups](<V2 results/heldout-boundary-20261107/README.md>)
+(budget boundary and 24 later contexts, including four non-English languages). The sections below describe the
+5 November and earlier editions, which remain preserved. Exploratory author version; not independently reviewed.
+
 ### Fresh Gemini collection, 5 November 2026
 
 The user requested actual new model responses rather than the preceding V2

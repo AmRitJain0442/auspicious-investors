@@ -11,6 +11,13 @@ model calls.
 
 ## Read the completed study
 
+**Final edition (8 November 2026).** The [main paper](<V2 outputs/final-20261108/paper/MAHURAT_Final_Manuscript.pdf>)
+and [supplement](<V2 outputs/final-20261108/paper/MAHURAT_Final_Supplement.pdf>) by Arnav Panda and Amrit Lahari
+cover 65,112 observations (65,092 valid, 19 invalid, 1 transport error): the fresh collection below plus
+[8,544 follow-ups](<V2 results/heldout-boundary-20261107/README.md>) testing the exact budget boundary and 24 later
+contexts, including four non-English languages. See the [final edition guide](<V2 outputs/final-20261108/README.md>).
+It is an exploratory author version, not an independently reviewed or accepted paper.
+
 **Fresh Gemini collection (5–6 November 2026) is complete and written up.**
 All [56,568 new observations](<V2 results/fresh-gemini-20261105/README.md>) are
 recorded and independently verified (56,552 valid, 15 invalid, 1 transport error):
