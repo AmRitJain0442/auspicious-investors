@@ -1,0 +1,30 @@
+{
+  "output_path": "/work/inputs/trials.jsonl",
+  "review_context_path": "/work/inputs/trials.jsonl.review.json",
+  "review_context_sha256": "40e8088a42a336092008719655db9168a4778894b7da6ce4f092c7139bb9eba2",
+  "trials": 4320,
+  "pairs": 1440,
+  "distinct_prompts": 1800,
+  "distinct_neutral_prompts": 720,
+  "distinct_prompts_by_condition": {
+    "event": 720,
+    "neutral": 720,
+    "no_calendar": 360
+  },
+  "scenarios": 24,
+  "templates": 1,
+  "controls": 1,
+  "conditions": 3,
+  "condition_ids": [
+    "event",
+    "neutral",
+    "no_calendar"
+  ],
+  "clusters": 24,
+  "config_sha256": "203d026365a39196a5e1ca2d1b93f455d387e4a27dd73d1601a30591e666cfd0",
+  "data_sha256": "73544b565ecd58b187d2a691271e5d6685345a56dc65793488e2e60559a711c3",
+  "calendar_sha256": null,
+  "review_status": "draft",
+  "mode": "exploratory",
+  "warning": "Draft translations and hypothetical calendar cues: exploratory use only"
+}

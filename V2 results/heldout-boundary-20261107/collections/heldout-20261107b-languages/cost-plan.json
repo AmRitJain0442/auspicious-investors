@@ -1,0 +1,10 @@
+{
+  "trials": 4320,
+  "max_attempts_per_trial": 2,
+  "conservative_input_tokens_per_attempt": 35301924,
+  "max_output_tokens_per_attempt": 6635520,
+  "model_cost_upper_bound_usd": 102.719286,
+  "model_budget_usd": 130,
+  "pricing_source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing (verified 2026-10-22; introductory pricing ends 2026-12-31)",
+  "note": "Planning bound at the recorded prices; excludes cloud infrastructure and tax."
+}

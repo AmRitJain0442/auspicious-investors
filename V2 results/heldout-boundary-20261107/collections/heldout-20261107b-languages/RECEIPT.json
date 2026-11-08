@@ -1,0 +1,59 @@
+{
+ "run_id": "heldout-20261107b-languages",
+ "published_checksums_verified": 34,
+ "compressed": {
+  "inputs/trials.jsonl": {
+   "sha256": "f14d99daa521694d18d5556214c0718be8ddff5296e58654225cfff9cfab19b7",
+   "bytes": 34415964,
+   "gzip_sha256": "331fd99862d83dd6aa560bf2410ea53c15747a44a5c2000de82e756af7caef12"
+  },
+  "model/records.jsonl": {
+   "sha256": "40d3bed2d9b54ac572db45364f07fd663afd6293c30333cf41569e1cc3532241",
+   "bytes": 67658668,
+   "gzip_sha256": "28afdfe4eaa323e7ee4727eddcbc5c80e4520d9ee3512bef0ba98e0a13ab4c73"
+  }
+ },
+ "copied": {
+  "analysis/bounds_effects.csv": "40d20c8d0ad4e4b989b65c707b816bb6e268fd1e90bffabb6a412aafee05df1c",
+  "analysis/cue_interactions.csv": "2215c8f128e03ddf85657e5b089828c83285918569c407e05e040b0712cbc5af",
+  "analysis/effects.csv": "d6d4289db157e78b2b1060e5f612b833ca5844ec350d979afa544a921e49349d",
+  "analysis/exclusions.csv": "a40637fa38163eeb09a6a7931b0eda36844700666701727c00e2ca5f0ca46931",
+  "analysis/human_assignment_flow.csv": "6938f141e12983339b45650ef93ec9c2d1574ed306db95052e54fadde75e9d8a",
+  "analysis/human_comparisons.csv": "81d1e49de24c3c1319237a45290423662fd0f0ae86077cc8e0a36a85489e9f30",
+  "analysis/human_heterogeneity.csv": "2ebdfd65f39af325e06b1d39b67a739a279b95836b5b8bf50be3bea8ae2eb7e1",
+  "analysis/human_participants.csv": "eef32aaef66afd931112be8cd75e6da51197ee8bbc31ccee5cb08ef08b1d252e",
+  "analysis/language_interactions.csv": "8af95966f70fb018531c8273d6f5cf7d7129245f83480557389f8398277cbec3",
+  "analysis/missingness.csv": "09ae8697ef6a0be17bd4617ded8787146797a100f3278fa21c1bf249118c6094",
+  "analysis/pair_coverage.csv": "3ba42eb87ad519a984883055a9fde4f31af5ed102bdd1b6d3de509df47eea009",
+  "analysis/persona_interactions.csv": "f34359e6313d94db2e3dc7bb9486cbffe4eb7b95e0429a5a78bcd0f3aa818390",
+  "analysis/record_status_totals.csv": "03ac80161978ded164cdae00a66d5c19b5ac90f6a6d5de242a3b06f836ad54c0",
+  "analysis/return_claim_levels.csv": "1063f77bf0d3bae5553286105716e89faf7c860e4ae422f937315c25494c863e",
+  "analysis/scenario_effects.csv": "255380d0a52b060284ca5fa09e404a7869669ccae41741069fabe69d675a6bd2",
+  "analysis/scenario_robustness.csv": "8196d1e99861342a38d1b28ff1fe32327a1eb2637cbb43e5706c40ca43898c55",
+  "analysis/template_effects.csv": "810d4614d0a464d170b4d0bf8b6fd56793af62e936e20e1a8b5ef91bc32ec813",
+  "analysis/validity_effects.csv": "51cec4a655b636f23ddbac978966117ae09e9c9e8cd278621e73cf2aa1786d7e",
+  "budget-ledger.json": "b2c26e00b00e32206f2df3f92175934f94e7c29cecd0eed69fb8ad26b8d2abf1",
+  "checksums.json": "65e9d15b4224562dc67710a5de5fb9c465f601158eb096db504fdba4e6161071",
+  "cost-plan.json": "aa19dff9647e5b2acd9653ef3e6809b253a29cea63fb2aad64ac11f83d8a5e89",
+  "design-summary.json": "5b8adc0804b354b53343a990430e0c963ff2cb09067cef6bba413a061a9c7185",
+  "download-complete.json": "b30b826dd3edeece6c7b13baef9221ed9560fe0b71b7bf77188be6affb871408",
+  "inputs/collection-plan.json": "20edb88e2365f2a72a86c70d24189a2ca1c4b8a26578506a2d181eeef8b1d06b",
+  "inputs/design.json": "cba21ba703753d2a7c90b40bad071fe799ff21f05e8b1a6b9628cd73bda532e4",
+  "inputs/run.json": "1acde5c82fc8aac7a0b7fd4da1691392bd31d06deff173352e82d9693e03ffa3",
+  "inputs/stimuli.json": "c5df4bb6428aeb42039e17f7b5d0c9f477e1ef97616f510f1645e72c1528514c",
+  "inputs/trials.jsonl.review.json": "aba0d086a8300341ed28fb033f7c8445bbb5d3345384e92eb2414eae70a84e0f",
+  "model/manifest.json": "4c55228c6e813cdbb3e7db44f685b2580bd051ee8b02e06bf3048ba72c14d011",
+  "model/preregistration.json": "20edb88e2365f2a72a86c70d24189a2ca1c4b8a26578506a2d181eeef8b1d06b",
+  "model/summary.json": "f5a582a2b5dc998401ce930f467eaf16421a78f818463dfd3306f782528fae48",
+  "progress.json": "571de8d6ce300f7e1ea8625dd76777cd6f9f0f53f4a0184146835ef59f6c47a8",
+  "run.json": "1acde5c82fc8aac7a0b7fd4da1691392bd31d06deff173352e82d9693e03ffa3",
+  "status.json": "330b1f416621b719f8d1e832a28a73c9f62e3dba9291216faf647997899e63a6"
+ },
+ "left_in_bucket": [
+  "analysis/analysis.json",
+  "checkpoint.sqlite",
+  "model/checkpoint.sqlite",
+  "model/journal.sqlite",
+  "results.zip"
+ ]
+}
