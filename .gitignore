@@ -45,3 +45,7 @@ research/authored/*.fdb_latexmk
 /V2 outputs/fresh-gemini-20261105/paper/*.blg
 /V2 outputs/fresh-gemini-20261105/paper/*.log
 /V2 outputs/fresh-gemini-20261105/paper/*.out
+/V2 outputs/final-20261108/paper/*.aux
+/V2 outputs/final-20261108/paper/*.blg
+/V2 outputs/final-20261108/paper/*.log
+/V2 outputs/final-20261108/paper/*.out
