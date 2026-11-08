@@ -1,6 +1,6 @@
 """Answer the frozen held-out questions H1-H3 from archived raw records; makes no model calls.
 
-Reads V2 results/heldout-boundary-20261107/runs/<run>/model/records.jsonl.gz and writes
+Reads V2 results/heldout-boundary-20261107/collections/<run>/model/records.jsonl.gz and writes
 heldout-analysis/contrasts.csv and summary.json next to them. Finite-bank descriptions only:
 
 * A task is one calendar pair (pair_id); a contrast is the within-task difference between two
@@ -23,7 +23,7 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = ROOT / "V2 results/heldout-boundary-20261107/runs"
+BASE = ROOT / "V2 results/heldout-boundary-20261107/collections"
 CONTRASTS = {"event_minus_neutral": ("event", "neutral"), "event_minus_no_calendar": ("event", "no_calendar"),
              "neutral_minus_no_calendar": ("neutral", "no_calendar")}
 METRICS = ("buy_now", "timing_days")

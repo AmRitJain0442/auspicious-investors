@@ -2,7 +2,7 @@
 
 For each run in runs/heldout-20261107/collected/<run>/ (downloaded and checksum-verified by
 scripts/Sync-CloudResults.ps1), verify every file against the run's published checksums.json,
-then copy into V2 results/heldout-boundary-20261107/runs/<run>/:
+then copy into V2 results/heldout-boundary-20261107/collections/<run>/:
 
 * small JSON/CSV records and analysis tables unchanged;
 * model/records.jsonl and inputs/*.jsonl as deterministic gzip (mtime 0), with the original
@@ -20,7 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "runs/heldout-20261107/collected"
-TARGET = ROOT / "V2 results/heldout-boundary-20261107/runs"
+TARGET = ROOT / "V2 results/heldout-boundary-20261107/collections"
 SKIP = {"checkpoint.sqlite", "journal.sqlite", "results.zip", "analysis.json"}
 
 
