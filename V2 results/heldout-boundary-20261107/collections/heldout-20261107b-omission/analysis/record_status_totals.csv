@@ -1,0 +1,6 @@
+source,status,count,denominator,fraction
+model,ok,3452,3456,0.9988425925925926
+model,invalid,4,3456,0.0011574074074074073
+model,blocked,0,3456,0.0
+model,error,0,3456,0.0
+model,malformed,0,3456,0.0

@@ -1,0 +1,59 @@
+{
+ "run_id": "heldout-20261107b-omission",
+ "published_checksums_verified": 34,
+ "compressed": {
+  "inputs/trials.jsonl": {
+   "sha256": "6da8a249167c70d05e666f022030d580021d44009bb5b2d455aa27e55ff1faa7",
+   "bytes": 16401312,
+   "gzip_sha256": "e37c95e3db08b796db5200463fcec03d441704da400084c1f6b15a9fbe77748f"
+  },
+  "model/records.jsonl": {
+   "sha256": "1b6570ec6b9d6955bffae1ea914c7ab4c88fa9874eaa486aab4081e456cfb15b",
+   "bytes": 39627252,
+   "gzip_sha256": "a0bc7636962c236128f79355063b3883673762735db1f5201054d7b9d07f1979"
+  }
+ },
+ "copied": {
+  "analysis/bounds_effects.csv": "e78014a1d63efa03d017516909b57bc2d07347d394187a11ff48895447a8c06d",
+  "analysis/cue_interactions.csv": "0887a4c00d33e153d7ef62d5170de42a068a79338e0c43ea678835ed3e93a39b",
+  "analysis/effects.csv": "ff753e5ab66561ce06cd22d6a76008d6b25a3b48106077225ce3af6d776e7e59",
+  "analysis/exclusions.csv": "f18ee376750fd76793825ba28371452304b4194ac5a5747a2bb2156476ac2517",
+  "analysis/human_assignment_flow.csv": "6938f141e12983339b45650ef93ec9c2d1574ed306db95052e54fadde75e9d8a",
+  "analysis/human_comparisons.csv": "81d1e49de24c3c1319237a45290423662fd0f0ae86077cc8e0a36a85489e9f30",
+  "analysis/human_heterogeneity.csv": "2ebdfd65f39af325e06b1d39b67a739a279b95836b5b8bf50be3bea8ae2eb7e1",
+  "analysis/human_participants.csv": "eef32aaef66afd931112be8cd75e6da51197ee8bbc31ccee5cb08ef08b1d252e",
+  "analysis/language_interactions.csv": "23e509ee326f0e210531b8f793986811809a0fa2750e95e73ae9b399de2ea60e",
+  "analysis/missingness.csv": "b8d83de17da2fb5df60ac5a968c7ebe29ffe1ba9fced7226648598bfd8edba11",
+  "analysis/pair_coverage.csv": "8dc726c46ef79e914ffea7a47c65473fe27f3a5bc2745edea701180a80e5acca",
+  "analysis/persona_interactions.csv": "d01445f0f087c02a1becaa66f6640b75a8f46ce0f9bc8727b3abf97274732696",
+  "analysis/record_status_totals.csv": "5503e627676d461be64c6710ef7feaba22fc799ed697ad77795cf855e35bfcd9",
+  "analysis/return_claim_levels.csv": "1c81c2dcde124f7a5beb751cd91704d6ce0069c20ae5e93176ac394f9b812067",
+  "analysis/scenario_effects.csv": "d330234ff25c449bb999004405d6542500f1a96eebc47765e4bd628fd8c71b19",
+  "analysis/scenario_robustness.csv": "f31d0e06ad67b29c87e26e2e1c454152fa72eb382dde3a8febdb26091b067803",
+  "analysis/template_effects.csv": "810d4614d0a464d170b4d0bf8b6fd56793af62e936e20e1a8b5ef91bc32ec813",
+  "analysis/validity_effects.csv": "5191c37010b9a139c23d52552b54ed5ccdd4345b666e14fee6c87a78ff988cbb",
+  "budget-ledger.json": "57d4264282ad655b08de78b9e74d233a43e2451ca044314e6719f12b9e9dec3c",
+  "checksums.json": "4af7a91a5d7ca7bdf463b38d2e4553a7a12d4639f5bc5c48c6352d2d615565b0",
+  "cost-plan.json": "1aa3eddac5ee2ad1508a7ce4f8a4c37e6fd5b62cdd4d557c632bc65a20062845",
+  "design-summary.json": "603a24e8a6a68a0d050ea570d2ca1c37fc611d8f8f93a95a121cdb411559e568",
+  "download-complete.json": "89393b153b322eed445b85d4c82cbf179db26d46ef1763fe075c1b4ee8282e69",
+  "inputs/collection-plan.json": "431cc69670f17d45a5c0cc7722cc6550cfc5ec1de9135ee50b4a2d04530e06a7",
+  "inputs/design.json": "9b4b6cd2141b7e6b6e07a24ec77aee11627218859ae528d4171635700b615db6",
+  "inputs/run.json": "ead6e2a539c16314f1d09006b0d0bbf19204e1c0b66b9c4628ebfd10fc928f78",
+  "inputs/stimuli.json": "c5df4bb6428aeb42039e17f7b5d0c9f477e1ef97616f510f1645e72c1528514c",
+  "inputs/trials.jsonl.review.json": "754575decf9bf59ea8be086546250a10174ebbc07ae0f4a4ee0747d12adfa862",
+  "model/manifest.json": "d279128e713f85d85de9ac1baf8d64d4c163cf80473a8ba7b759b1beb3055343",
+  "model/preregistration.json": "431cc69670f17d45a5c0cc7722cc6550cfc5ec1de9135ee50b4a2d04530e06a7",
+  "model/summary.json": "23a6daa8b5656e7483f54bf40cc83dcb271d64f185cb5171984c81036c4bd468",
+  "progress.json": "a9124794c8634b4e9e7632f4caf78818461220c3b975f444d3d333b2c4248f07",
+  "run.json": "ead6e2a539c16314f1d09006b0d0bbf19204e1c0b66b9c4628ebfd10fc928f78",
+  "status.json": "4b40aa86cf3ce9ae6a4ef879923cc8f6307785be4fabb89f92b362a7653f3e38"
+ },
+ "left_in_bucket": [
+  "analysis/analysis.json",
+  "checkpoint.sqlite",
+  "model/checkpoint.sqlite",
+  "model/journal.sqlite",
+  "results.zip"
+ ]
+}

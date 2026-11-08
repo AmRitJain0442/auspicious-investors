@@ -1,0 +1,4 @@
+source,record_index,pair_id,contrast,reason,detail
+model,"441,2390,3068",0c31f8431920d89ff4ebcba4605e3d41e740f6d846db33e66d05c1181400ad1d,event_minus_neutral;neutral_minus_no_calendar,non_ok_pair,
+model,"1633,2076,2338",6d6e59c49bc7b545317bef5213fdef81c6e4ba8df5d21adc739e6f6bf3bfb8f4,event_minus_neutral;neutral_minus_no_calendar,non_ok_pair,
+model,"1959,2737,2998",52cf2bc124bf825960fd4f5578fc14abf9344d562b1e5e40a018197281decbdf,event_minus_neutral;event_minus_no_calendar;neutral_minus_no_calendar,non_ok_pair,
