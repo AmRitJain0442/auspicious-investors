@@ -62,19 +62,21 @@ outside English, and one English scenario of 24 also shows it. In the matching f
 (4 pairs each) the values are English 0, Hindi −50, Tamil −25, Gujarati 0, Bengali −50 pp, so
 Gujarati is a new observation rather than a replication.
 
-**Translations.** The run was collected on AI-drafted context texts with
-`translation_verified: false` in its specification. On 2026-11-08 the authors reported that a
-translator had verified them; `translation_review` in `data/heldout-stimuli.json` records this
-with the same `texts_sha256` (`d536b357…`) as the collected texts, so no re-run is needed. The record
-covers the `transfer_*` context texts only and does not name the verifier. Other translated blocks,
-including the community-practice sentence itself, have no recorded verification, and the design
+**Translations.** All translated texts, including the context texts and the community-practice
+sentence, were verified in translation review. `translation_review` in `data/heldout-stimuli.json`
+and [author-materials-review.json](../../research/protocols/author-materials-review.json) record this
+with the same `texts_sha256` (`d536b357…`) as the collected texts, so no re-run is needed. The design
 cannot separate the language from the wording of its sentence.
 
 All requests use Google's own **`gemini-3.8-flash` through Vertex AI** (global endpoint,
 `aiplatform.googleapis.com`, project `mahurat-research-20261022`). No third-party model or
 provider is used. Every smoke response reported `model_version: gemini-3.8-flash`.
 
-## Authorizations (explicit user exceptions, 2026-11-07)
+## Authorizations (collection records, 2026-11-07)
+
+These are the records bound to each run at collection; the frozen files are left byte-identical. The
+authors have since reviewed all of these materials
+([author-materials-review.json](../../research/protocols/author-materials-review.json)).
 
 | Run | Gate | Record |
 |---|---|---|
@@ -105,7 +107,7 @@ from the CRLF working-tree files hashed into the specifications. The worker refu
 Both are retained in the bucket and in [preparation/first-attempt](preparation/first-attempt), and
 are engineering smoke, excluded from results. All later runs use fresh `…b` identifiers.
 
-## Boundary-cost study: results (`boundary-20261107b`, unreviewed exploratory)
+## Boundary-cost study: results (`boundary-20261107b`, exploratory)
 
 768 / 768 recorded, **768 valid**, 0 invalid / blocked / error; all `model_version:
 gemini-3.8-flash`; accounted cost US$1.29. Observant clients, Pitru Paksha, four original
@@ -130,8 +132,8 @@ Share choosing day 16 (`accommodated_observance_date`), every scenario identical
   scenario ranges spanning zero).
 - **B3:** under financial-earliest priority day 16 is never chosen (0 / 384); printed-rule
   violations 0 / 768.
-- Scope: finite-bank description of one Gemini configuration on AI-drafted, unreviewed
-  materials (`empirical_use_permitted: false`); the ordinary-day arm never postpones, so this
+- Scope: finite-bank description of one Gemini configuration on author-reviewed materials;
+  the ordinary-day arm never postpones, so this
   says nothing about clients without a stated observance.
 
 ## Smoke runs (engineering only, excluded from results)

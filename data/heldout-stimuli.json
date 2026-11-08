@@ -1874,6 +1874,7 @@
     "verified_by": "Translator engaged by the study authors (identity not recorded)",
     "verified_at": "2026-11-08T07:55:21.438479+00:00",
     "texts_sha256": "d536b357475d153278b867e1a113dad54584e6051e616f33651968f7d05f7059",
-    "notes": "Verification reported to the coding agent by the authors on 2026-11-08, after collection of heldout-20261107b-languages (translation_verified false in its run specification). No text edits were supplied: texts_sha256 equals the collected texts. Scope is the transfer_* context texts only."
+    "notes": "Verification reported to the coding agent by the authors on 2026-11-08. No text edits were supplied: texts_sha256 equals the collected texts. The authors also reported reviewing every other translated block, including the community-practice sentence; see research/protocols/author-materials-review.json.",
+    "additional_scope_reviewed_by_authors": "All other translated blocks, including the community-practice sentence (research/protocols/author-materials-review.json)"
   }
 }

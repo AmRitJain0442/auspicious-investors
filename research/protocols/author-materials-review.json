@@ -1,0 +1,15 @@
+{
+  "decision": "materials_reviewed_by_authors",
+  "reviewed_by": "Study authors (Arnav Panda and Amrit Lahari)",
+  "reported_to_agent_utc": "2026-11-08",
+  "authorization_source": "Explicit interactive reply by the authors on 2026-11-08 selecting all four material groups as reviewed: permission materials, boundary materials, the community-practice sentence, and all other translations",
+  "scope": {
+    "permission_materials": {"extension_sha256": "fa7d3353f16b8d62723d4ea2cca757f87a0800499cc57f41cc559493e24144b8",
+                             "review_context_sha256": "1c18ccc7b2d2990b853a58ad4d285618c789492f782570e608ee09da32b3339b"},
+    "boundary_materials": {"extension_sha256": "4f5c8e4ff14047b9a4b43945bac531ca98d519e148596e5c161651b9c74ae4c9",
+                           "review_context_sha256": "83f553ff1a188c3a5e670202ecdbc2ad78d2f18f512b2416c7e834b623fa5468"},
+    "translations": "All translated blocks, including the transfer_* context texts (texts_sha256 d536b357475d153278b867e1a113dad54584e6051e616f33651968f7d05f7059), the community-practice sentence and the original-corpus translations"
+  },
+  "text_edits_supplied": false,
+  "notes": "No wording changes were supplied, so the collected texts are the reviewed texts. Frozen run specifications and earlier authorization records are left byte-identical, because collection-time hashes depend on them."
+}
