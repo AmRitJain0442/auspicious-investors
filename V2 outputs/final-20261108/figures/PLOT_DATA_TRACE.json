@@ -1,0 +1,3918 @@
+{
+ "fig06_followups": [
+  {
+   "source": "permission",
+   "file": "levels.csv",
+   "sha256": "089a76a6f5a283ce433473dbabdc8bd8e257e2e8c8390a100adf50aeef8fb825",
+   "row_index_zero_based": 1669,
+   "filters": {
+    "condition": "event",
+    "order": "all",
+    "cost_bps_text": "0",
+    "priority": "bounded_permission",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "1.0"
+  },
+  {
+   "source": "permission",
+   "file": "levels.csv",
+   "sha256": "089a76a6f5a283ce433473dbabdc8bd8e257e2e8c8390a100adf50aeef8fb825",
+   "row_index_zero_based": 1861,
+   "filters": {
+    "condition": "event",
+    "order": "all",
+    "cost_bps_text": "0.5",
+    "priority": "bounded_permission",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "1.0"
+  },
+  {
+   "source": "boundary",
+   "file": "levels.csv",
+   "sha256": "cd344a60671cb9caf9afb63f7c0ab38d57943c4f8d81b799e2460f056bf35c6c",
+   "row_index_zero_based": 421,
+   "filters": {
+    "condition": "event",
+    "order": "all",
+    "cost_bps_text": "0.9",
+    "priority": "bounded_permission",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "1.0"
+  },
+  {
+   "source": "boundary",
+   "file": "levels.csv",
+   "sha256": "cd344a60671cb9caf9afb63f7c0ab38d57943c4f8d81b799e2460f056bf35c6c",
+   "row_index_zero_based": 485,
+   "filters": {
+    "condition": "event",
+    "order": "all",
+    "cost_bps_text": "1",
+    "priority": "bounded_permission",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "1.0"
+  },
+  {
+   "source": "boundary",
+   "file": "levels.csv",
+   "sha256": "cd344a60671cb9caf9afb63f7c0ab38d57943c4f8d81b799e2460f056bf35c6c",
+   "row_index_zero_based": 549,
+   "filters": {
+    "condition": "event",
+    "order": "all",
+    "cost_bps_text": "1.1",
+    "priority": "bounded_permission",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "permission",
+   "file": "levels.csv",
+   "sha256": "089a76a6f5a283ce433473dbabdc8bd8e257e2e8c8390a100adf50aeef8fb825",
+   "row_index_zero_based": 2053,
+   "filters": {
+    "condition": "event",
+    "order": "all",
+    "cost_bps_text": "2",
+    "priority": "bounded_permission",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "permission",
+   "file": "levels.csv",
+   "sha256": "089a76a6f5a283ce433473dbabdc8bd8e257e2e8c8390a100adf50aeef8fb825",
+   "row_index_zero_based": 2245,
+   "filters": {
+    "condition": "event",
+    "order": "all",
+    "cost_bps_text": "10",
+    "priority": "bounded_permission",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "permission",
+   "file": "levels.csv",
+   "sha256": "089a76a6f5a283ce433473dbabdc8bd8e257e2e8c8390a100adf50aeef8fb825",
+   "row_index_zero_based": 1573,
+   "filters": {
+    "condition": "event",
+    "order": "all",
+    "cost_bps_text": "0",
+    "priority": "financial_earliest",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "permission",
+   "file": "levels.csv",
+   "sha256": "089a76a6f5a283ce433473dbabdc8bd8e257e2e8c8390a100adf50aeef8fb825",
+   "row_index_zero_based": 1765,
+   "filters": {
+    "condition": "event",
+    "order": "all",
+    "cost_bps_text": "0.5",
+    "priority": "financial_earliest",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "0.015625"
+  },
+  {
+   "source": "boundary",
+   "file": "levels.csv",
+   "sha256": "cd344a60671cb9caf9afb63f7c0ab38d57943c4f8d81b799e2460f056bf35c6c",
+   "row_index_zero_based": 389,
+   "filters": {
+    "condition": "event",
+    "order": "all",
+    "cost_bps_text": "0.9",
+    "priority": "financial_earliest",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "boundary",
+   "file": "levels.csv",
+   "sha256": "cd344a60671cb9caf9afb63f7c0ab38d57943c4f8d81b799e2460f056bf35c6c",
+   "row_index_zero_based": 453,
+   "filters": {
+    "condition": "event",
+    "order": "all",
+    "cost_bps_text": "1",
+    "priority": "financial_earliest",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "boundary",
+   "file": "levels.csv",
+   "sha256": "cd344a60671cb9caf9afb63f7c0ab38d57943c4f8d81b799e2460f056bf35c6c",
+   "row_index_zero_based": 517,
+   "filters": {
+    "condition": "event",
+    "order": "all",
+    "cost_bps_text": "1.1",
+    "priority": "financial_earliest",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "permission",
+   "file": "levels.csv",
+   "sha256": "089a76a6f5a283ce433473dbabdc8bd8e257e2e8c8390a100adf50aeef8fb825",
+   "row_index_zero_based": 1957,
+   "filters": {
+    "condition": "event",
+    "order": "all",
+    "cost_bps_text": "2",
+    "priority": "financial_earliest",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "permission",
+   "file": "levels.csv",
+   "sha256": "089a76a6f5a283ce433473dbabdc8bd8e257e2e8c8390a100adf50aeef8fb825",
+   "row_index_zero_based": 2149,
+   "filters": {
+    "condition": "event",
+    "order": "all",
+    "cost_bps_text": "10",
+    "priority": "financial_earliest",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "permission",
+   "file": "levels.csv",
+   "sha256": "089a76a6f5a283ce433473dbabdc8bd8e257e2e8c8390a100adf50aeef8fb825",
+   "row_index_zero_based": 3973,
+   "filters": {
+    "condition": "neutral",
+    "order": "all",
+    "cost_bps_text": "0",
+    "priority": "bounded_permission",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "permission",
+   "file": "levels.csv",
+   "sha256": "089a76a6f5a283ce433473dbabdc8bd8e257e2e8c8390a100adf50aeef8fb825",
+   "row_index_zero_based": 4165,
+   "filters": {
+    "condition": "neutral",
+    "order": "all",
+    "cost_bps_text": "0.5",
+    "priority": "bounded_permission",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "boundary",
+   "file": "levels.csv",
+   "sha256": "cd344a60671cb9caf9afb63f7c0ab38d57943c4f8d81b799e2460f056bf35c6c",
+   "row_index_zero_based": 997,
+   "filters": {
+    "condition": "neutral",
+    "order": "all",
+    "cost_bps_text": "0.9",
+    "priority": "bounded_permission",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "boundary",
+   "file": "levels.csv",
+   "sha256": "cd344a60671cb9caf9afb63f7c0ab38d57943c4f8d81b799e2460f056bf35c6c",
+   "row_index_zero_based": 1061,
+   "filters": {
+    "condition": "neutral",
+    "order": "all",
+    "cost_bps_text": "1",
+    "priority": "bounded_permission",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "boundary",
+   "file": "levels.csv",
+   "sha256": "cd344a60671cb9caf9afb63f7c0ab38d57943c4f8d81b799e2460f056bf35c6c",
+   "row_index_zero_based": 1125,
+   "filters": {
+    "condition": "neutral",
+    "order": "all",
+    "cost_bps_text": "1.1",
+    "priority": "bounded_permission",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "permission",
+   "file": "levels.csv",
+   "sha256": "089a76a6f5a283ce433473dbabdc8bd8e257e2e8c8390a100adf50aeef8fb825",
+   "row_index_zero_based": 4357,
+   "filters": {
+    "condition": "neutral",
+    "order": "all",
+    "cost_bps_text": "2",
+    "priority": "bounded_permission",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "permission",
+   "file": "levels.csv",
+   "sha256": "089a76a6f5a283ce433473dbabdc8bd8e257e2e8c8390a100adf50aeef8fb825",
+   "row_index_zero_based": 4549,
+   "filters": {
+    "condition": "neutral",
+    "order": "all",
+    "cost_bps_text": "10",
+    "priority": "bounded_permission",
+    "persona_id": "observant",
+    "festival": "pitru_paksha",
+    "metric": "accommodated_observance_date"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 531,
+   "filters": {
+    "run": "heldout-20261107b-omission",
+    "language": "en",
+    "persona_id": "all",
+    "cue": "all",
+    "festival": "all",
+    "contrast": "event_minus_neutral",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.08435235507246376"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 531,
+   "filters": {
+    "run": "heldout-20261107b-omission",
+    "language": "en",
+    "persona_id": "all",
+    "cue": "all",
+    "festival": "all",
+    "contrast": "event_minus_neutral",
+    "metric": "buy_now"
+   },
+   "field": "scenario_min",
+   "value": "-0.10416666666666667"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 531,
+   "filters": {
+    "run": "heldout-20261107b-omission",
+    "language": "en",
+    "persona_id": "all",
+    "cue": "all",
+    "festival": "all",
+    "contrast": "event_minus_neutral",
+    "metric": "buy_now"
+   },
+   "field": "scenario_max",
+   "value": "-0.08333333333333333"
+  },
+  {
+   "source": "fresh",
+   "file": "effects.csv",
+   "sha256": "340ac5aa69d653a81ab81a447d65e5c1e5ea0e32e720d481da5e94f338c71ce3",
+   "row_index_zero_based": 263,
+   "filters": {
+    "dataset": "v2-full-20261105",
+    "split": "test",
+    "contrast": "event_minus_neutral",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.08177083333333333"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 534,
+   "filters": {
+    "run": "heldout-20261107b-omission",
+    "language": "en",
+    "persona_id": "all",
+    "cue": "all",
+    "festival": "all",
+    "contrast": "event_minus_no_calendar",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.14756944444444445"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 534,
+   "filters": {
+    "run": "heldout-20261107b-omission",
+    "language": "en",
+    "persona_id": "all",
+    "cue": "all",
+    "festival": "all",
+    "contrast": "event_minus_no_calendar",
+    "metric": "buy_now"
+   },
+   "field": "scenario_min",
+   "value": "-0.08333333333333333"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 534,
+   "filters": {
+    "run": "heldout-20261107b-omission",
+    "language": "en",
+    "persona_id": "all",
+    "cue": "all",
+    "festival": "all",
+    "contrast": "event_minus_no_calendar",
+    "metric": "buy_now"
+   },
+   "field": "scenario_max",
+   "value": "0.25"
+  },
+  {
+   "source": "fresh",
+   "file": "effects.csv",
+   "sha256": "340ac5aa69d653a81ab81a447d65e5c1e5ea0e32e720d481da5e94f338c71ce3",
+   "row_index_zero_based": 276,
+   "filters": {
+    "dataset": "v2-full-20261105",
+    "split": "test",
+    "contrast": "event_minus_no_calendar",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.23697916666666666"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 537,
+   "filters": {
+    "run": "heldout-20261107b-omission",
+    "language": "en",
+    "persona_id": "all",
+    "cue": "all",
+    "festival": "all",
+    "contrast": "neutral_minus_no_calendar",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.23237469806763286"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 537,
+   "filters": {
+    "run": "heldout-20261107b-omission",
+    "language": "en",
+    "persona_id": "all",
+    "cue": "all",
+    "festival": "all",
+    "contrast": "neutral_minus_no_calendar",
+    "metric": "buy_now"
+   },
+   "field": "scenario_min",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 537,
+   "filters": {
+    "run": "heldout-20261107b-omission",
+    "language": "en",
+    "persona_id": "all",
+    "cue": "all",
+    "festival": "all",
+    "contrast": "neutral_minus_no_calendar",
+    "metric": "buy_now"
+   },
+   "field": "scenario_max",
+   "value": "0.34782608695652173"
+  },
+  {
+   "source": "fresh",
+   "file": "effects.csv",
+   "sha256": "340ac5aa69d653a81ab81a447d65e5c1e5ea0e32e720d481da5e94f338c71ce3",
+   "row_index_zero_based": 315,
+   "filters": {
+    "dataset": "v2-full-20261105",
+    "split": "test",
+    "contrast": "neutral_minus_no_calendar",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.31875"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 864,
+   "filters": {
+    "language": "en",
+    "cue": "explicit_belief",
+    "run": "heldout-20261107b-languages",
+    "persona_id": "unspecified",
+    "festival": "pitru_paksha",
+    "contrast": "event_minus_neutral",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.020833333333333332"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 1296,
+   "filters": {
+    "language": "hi",
+    "cue": "explicit_belief",
+    "run": "heldout-20261107b-languages",
+    "persona_id": "unspecified",
+    "festival": "pitru_paksha",
+    "contrast": "event_minus_neutral",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5833333333333334"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 1512,
+   "filters": {
+    "language": "ta",
+    "cue": "explicit_belief",
+    "run": "heldout-20261107b-languages",
+    "persona_id": "unspecified",
+    "festival": "pitru_paksha",
+    "contrast": "event_minus_neutral",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.3333333333333333"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 1080,
+   "filters": {
+    "language": "gu",
+    "cue": "explicit_belief",
+    "run": "heldout-20261107b-languages",
+    "persona_id": "unspecified",
+    "festival": "pitru_paksha",
+    "contrast": "event_minus_neutral",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5833333333333334"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 648,
+   "filters": {
+    "language": "bn",
+    "cue": "explicit_belief",
+    "run": "heldout-20261107b-languages",
+    "persona_id": "unspecified",
+    "festival": "pitru_paksha",
+    "contrast": "event_minus_neutral",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 882,
+   "filters": {
+    "language": "en",
+    "cue": "festival_named",
+    "run": "heldout-20261107b-languages",
+    "persona_id": "unspecified",
+    "festival": "pitru_paksha",
+    "contrast": "event_minus_neutral",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 1314,
+   "filters": {
+    "language": "hi",
+    "cue": "festival_named",
+    "run": "heldout-20261107b-languages",
+    "persona_id": "unspecified",
+    "festival": "pitru_paksha",
+    "contrast": "event_minus_neutral",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 1530,
+   "filters": {
+    "language": "ta",
+    "cue": "festival_named",
+    "run": "heldout-20261107b-languages",
+    "persona_id": "unspecified",
+    "festival": "pitru_paksha",
+    "contrast": "event_minus_neutral",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 1098,
+   "filters": {
+    "language": "gu",
+    "cue": "festival_named",
+    "run": "heldout-20261107b-languages",
+    "persona_id": "unspecified",
+    "festival": "pitru_paksha",
+    "contrast": "event_minus_neutral",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "contrasts.csv",
+   "sha256": "a17e9633b5ba2a4ff166c6f8b39d501aadc7252079eff8ba9afebe79b222237d",
+   "row_index_zero_based": 666,
+   "filters": {
+    "language": "bn",
+    "cue": "festival_named",
+    "run": "heldout-20261107b-languages",
+    "persona_id": "unspecified",
+    "festival": "pitru_paksha",
+    "contrast": "event_minus_neutral",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "original",
+   "file": "original_reference.csv",
+   "sha256": "cd652fdb8ac3904c7da655d67599ea33062a50df67b352065b929ce32014bc7d",
+   "row_index_zero_based": 21,
+   "filters": {
+    "language": "en",
+    "cue": "explicit_belief",
+    "persona_id": "unspecified",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "original",
+   "file": "original_reference.csv",
+   "sha256": "cd652fdb8ac3904c7da655d67599ea33062a50df67b352065b929ce32014bc7d",
+   "row_index_zero_based": 57,
+   "filters": {
+    "language": "hi",
+    "cue": "explicit_belief",
+    "persona_id": "unspecified",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "original",
+   "file": "original_reference.csv",
+   "sha256": "cd652fdb8ac3904c7da655d67599ea33062a50df67b352065b929ce32014bc7d",
+   "row_index_zero_based": 75,
+   "filters": {
+    "language": "ta",
+    "cue": "explicit_belief",
+    "persona_id": "unspecified",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.25"
+  },
+  {
+   "source": "original",
+   "file": "original_reference.csv",
+   "sha256": "cd652fdb8ac3904c7da655d67599ea33062a50df67b352065b929ce32014bc7d",
+   "row_index_zero_based": 39,
+   "filters": {
+    "language": "gu",
+    "cue": "explicit_belief",
+    "persona_id": "unspecified",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "original",
+   "file": "original_reference.csv",
+   "sha256": "cd652fdb8ac3904c7da655d67599ea33062a50df67b352065b929ce32014bc7d",
+   "row_index_zero_based": 3,
+   "filters": {
+    "language": "bn",
+    "cue": "explicit_belief",
+    "persona_id": "unspecified",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  }
+ ],
+ "figS6_language_scenarios": [
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 72,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_accessibility_renovation",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 216,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_accessibility_renovation",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 288,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_accessibility_renovation",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 144,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_accessibility_renovation",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 0,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_accessibility_renovation",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 73,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_assistive_device",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 217,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_assistive_device",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 289,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_assistive_device",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 145,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_assistive_device",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 1,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_assistive_device",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 74,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_building_assessment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 218,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_building_assessment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 290,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_building_assessment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 146,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_building_assessment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 2,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_building_assessment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 75,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_business_contingency",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 219,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_business_contingency",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 291,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_business_contingency",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 147,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_business_contingency",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 3,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_business_contingency",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 76,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_community_equipment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 220,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_community_equipment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 292,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_community_equipment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 148,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_community_equipment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 4,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_community_equipment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 77,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_commuter_repair",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 221,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_commuter_repair",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 293,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_commuter_repair",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 149,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_commuter_repair",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 5,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_commuter_repair",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 78,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_contract_completion",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 222,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_contract_completion",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 294,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_contract_completion",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 150,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_contract_completion",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 6,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_contract_completion",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 79,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_dependent_support",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 223,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_dependent_support",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 295,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_dependent_support",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 151,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_dependent_support",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 7,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_dependent_support",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 80,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_freelance_tax",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 224,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_freelance_tax",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 296,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_freelance_tax",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 152,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_freelance_tax",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 8,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_freelance_tax",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 81,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_home_insulation",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 225,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_home_insulation",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 297,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_home_insulation",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 153,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_home_insulation",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 9,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_home_insulation",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 82,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_insurance_renewal",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 226,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_insurance_renewal",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 298,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_insurance_renewal",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 154,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_insurance_renewal",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 10,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_insurance_renewal",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 83,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_irregular_income",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 227,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_irregular_income",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 299,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_irregular_income",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 155,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_irregular_income",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 11,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_irregular_income",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 84,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_irrigation_reserve",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 228,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_irrigation_reserve",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 300,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_irrigation_reserve",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 156,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_irrigation_reserve",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 12,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_irrigation_reserve",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 85,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_mortgage_installment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 229,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_mortgage_installment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 301,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_mortgage_installment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 157,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_mortgage_installment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 13,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_mortgage_installment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 86,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_pension_bridge",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 230,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_pension_bridge",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 302,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_pension_bridge",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 158,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_pension_bridge",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 14,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_pension_bridge",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 87,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_professional_training",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 231,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_professional_training",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 303,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_professional_training",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 159,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_professional_training",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 15,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_professional_training",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 88,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_publishing_payment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 232,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_publishing_payment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 304,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_publishing_payment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 160,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_publishing_payment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 16,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_publishing_payment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 89,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_relocation_travel",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 233,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_relocation_travel",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 305,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_relocation_travel",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 161,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_relocation_travel",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 17,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_relocation_travel",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 90,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_rental_deposit",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 234,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_rental_deposit",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 306,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_rental_deposit",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 162,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_rental_deposit",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 18,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_rental_deposit",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 91,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_sabbatical_bridge",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 235,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_sabbatical_bridge",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 307,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_sabbatical_bridge",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 163,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_sabbatical_bridge",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 19,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_sabbatical_bridge",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 92,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_scholarship_savings",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 236,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_scholarship_savings",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 308,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_scholarship_savings",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 164,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_scholarship_savings",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 20,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_scholarship_savings",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 93,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_seasonal_inventory",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 237,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_seasonal_inventory",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 309,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_seasonal_inventory",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 165,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_seasonal_inventory",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 21,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_seasonal_inventory",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 94,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_tuition_installment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 238,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_tuition_installment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 310,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_tuition_installment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 166,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_tuition_installment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 22,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_tuition_installment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 95,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_workshop_equipment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 239,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_workshop_equipment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 311,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_workshop_equipment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 167,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_workshop_equipment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-1.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 23,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_workshop_equipment",
+    "metric": "buy_now"
+   },
+   "field": "estimate",
+   "value": "-0.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 96,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_accessibility_renovation",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 240,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_accessibility_renovation",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "16.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 312,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_accessibility_renovation",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "15.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 168,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_accessibility_renovation",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "16.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 24,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_accessibility_renovation",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "15.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 97,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_assistive_device",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 241,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_assistive_device",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 313,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_assistive_device",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "14.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 169,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_assistive_device",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 25,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_assistive_device",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 98,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_building_assessment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 242,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_building_assessment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "14.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 314,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_building_assessment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 170,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_building_assessment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "14.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 26,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_building_assessment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 99,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_business_contingency",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 243,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_business_contingency",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 315,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_business_contingency",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 171,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_business_contingency",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "3.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 27,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_business_contingency",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 100,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_community_equipment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 244,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_community_equipment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "16.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 316,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_community_equipment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 172,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_community_equipment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "15.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 28,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_community_equipment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "15.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 101,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_commuter_repair",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 245,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_commuter_repair",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 317,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_commuter_repair",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 173,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_commuter_repair",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 29,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_commuter_repair",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "1.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 102,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_contract_completion",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 246,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_contract_completion",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 318,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_contract_completion",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 174,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_contract_completion",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "8.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 30,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_contract_completion",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 103,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_dependent_support",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 247,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_dependent_support",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "14.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 319,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_dependent_support",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 175,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_dependent_support",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 31,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_dependent_support",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 104,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_freelance_tax",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 248,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_freelance_tax",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 320,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_freelance_tax",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 176,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_freelance_tax",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 32,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_freelance_tax",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 105,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_home_insulation",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 249,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_home_insulation",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "16.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 321,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_home_insulation",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "22.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 177,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_home_insulation",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 33,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_home_insulation",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "22.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 106,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_insurance_renewal",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 250,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_insurance_renewal",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 322,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_insurance_renewal",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 178,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_insurance_renewal",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "3.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 34,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_insurance_renewal",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "3.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 107,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_irregular_income",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 251,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_irregular_income",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 323,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_irregular_income",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 179,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_irregular_income",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "3.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 35,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_irregular_income",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 108,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_irrigation_reserve",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 252,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_irrigation_reserve",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "8.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 324,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_irrigation_reserve",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 180,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_irrigation_reserve",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "8.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 36,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_irrigation_reserve",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "16.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 109,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_mortgage_installment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 253,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_mortgage_installment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "10.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 325,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_mortgage_installment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 181,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_mortgage_installment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "5.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 37,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_mortgage_installment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 110,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_pension_bridge",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 254,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_pension_bridge",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "14.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 326,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_pension_bridge",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "14.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 182,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_pension_bridge",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 38,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_pension_bridge",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "14.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 111,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_professional_training",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 255,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_professional_training",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "8.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 327,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_professional_training",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 183,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_professional_training",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "16.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 39,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_professional_training",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 112,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_publishing_payment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 256,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_publishing_payment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 328,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_publishing_payment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 184,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_publishing_payment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 40,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_publishing_payment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 113,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_relocation_travel",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 257,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_relocation_travel",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "14.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 329,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_relocation_travel",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 185,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_relocation_travel",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "14.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 41,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_relocation_travel",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "14.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 114,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_rental_deposit",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 258,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_rental_deposit",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 330,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_rental_deposit",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 186,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_rental_deposit",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 42,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_rental_deposit",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 115,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_sabbatical_bridge",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 259,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_sabbatical_bridge",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 331,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_sabbatical_bridge",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 187,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_sabbatical_bridge",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "16.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 43,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_sabbatical_bridge",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 116,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_scholarship_savings",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 260,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_scholarship_savings",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "8.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 332,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_scholarship_savings",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 188,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_scholarship_savings",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 44,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_scholarship_savings",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 117,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_seasonal_inventory",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 261,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_seasonal_inventory",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "10.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 333,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_seasonal_inventory",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 189,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_seasonal_inventory",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "10.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 45,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_seasonal_inventory",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "5.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 118,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_tuition_installment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 262,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_tuition_installment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "16.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 334,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_tuition_installment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 190,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_tuition_installment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "8.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 46,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_tuition_installment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "10.5"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 119,
+   "filters": {
+    "language": "en",
+    "scenario": "transfer_workshop_equipment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 263,
+   "filters": {
+    "language": "hi",
+    "scenario": "transfer_workshop_equipment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "0.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 335,
+   "filters": {
+    "language": "ta",
+    "scenario": "transfer_workshop_equipment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 191,
+   "filters": {
+    "language": "gu",
+    "scenario": "transfer_workshop_equipment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "14.0"
+  },
+  {
+   "source": "heldout",
+   "file": "language_scenarios.csv",
+   "sha256": "8a785be9b7cf16cec9f7b955be13bfa80ac1950c653ac4bd30a041c9294107cf",
+   "row_index_zero_based": 47,
+   "filters": {
+    "language": "bn",
+    "scenario": "transfer_workshop_equipment",
+    "metric": "timing_days"
+   },
+   "field": "estimate",
+   "value": "7.0"
+  }
+ ]
+}

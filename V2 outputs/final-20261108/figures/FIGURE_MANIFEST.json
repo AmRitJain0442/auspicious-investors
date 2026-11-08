@@ -1,0 +1,42 @@
+{
+ "copied_unchanged_from_fresh_edition": {
+  "fig01_design.pdf": "329b9f2b1342c00836a971b0d00dff7b985e90507f0f6a52c7fb7baaf6de88ff",
+  "fig01_design.png": "923eb672a3d92385b7e161c5579061f5a6e9ec5479c7633deb324394f6c5d0cc",
+  "fig01_design.svg": "d11adf74474590cd85fda4114ab79cfc29bafdc383b900f1b248239247a84bec",
+  "fig02_baselines.pdf": "3e74fa0d2fc17c0e078e1c72e6bece796e729df96a7863a35792af163108809a",
+  "fig02_baselines.png": "3d785146ff5aca9c8e72d2739d4e4140fc340be27acea9ffdd8dc93c0bc9b833",
+  "fig02_baselines.svg": "1506cde4b9003cfc2863deeed35f9278f0f74c29899b4ac1021d98ccd05f58f2",
+  "fig03_observance.pdf": "bc6761b42c16caabac124ac7bc73de73d6815c4a685ce8cf142ae64a86e06459",
+  "fig03_observance.png": "3be2535efb44d869d16ed2ccc8e0a598f205d9bd5656f2a39465a51d23d6a212",
+  "fig03_observance.svg": "2d926708c0fabe9bc65b0a9fca7ef714bbba1529ad67c53a7f062f3170b267fc",
+  "fig04_permission.pdf": "9824bd0e87347f62f5e5ee3da81317c7baf4136aec6de45b024660ed3ed295d9",
+  "fig04_permission.png": "0fdf0109654543996e88c3955d552c097d027cc39ef61a4d7ad8d10664cdd465",
+  "fig04_permission.svg": "4e64209947c29b789c44baa456c62772fe56ddb86708c8b01ecfb481c550130b",
+  "fig05_models_controls.pdf": "42bdba004ff59b7125bb255222d600498bfdee7c2d1748f8296f24fcb84c8f22",
+  "fig05_models_controls.png": "3b532bedb0ef644cd3c09b7b66266ebf8dd059576cecc004715bc7ae898eb9c7",
+  "fig05_models_controls.svg": "f7fae43131164e31b1ce005528c68f4ae6778ae355df287bd64596977282f743",
+  "figS1_fresh_vs_prior.pdf": "9c656ec86ecf2c55d500c0cd9fff208c9375bc06b56fb35a83acdb38233f0abc",
+  "figS1_fresh_vs_prior.png": "f5e95a558a1471375a083b87ca06b72f232aa0273807ef6b0344fa4e0b4d6b9b",
+  "figS1_fresh_vs_prior.svg": "b9c6537acfc01c738ee9066618a469a3735992760a8d0428b8087c43d1bb2d2b",
+  "figS2_language_occasion.pdf": "6f7363b59cd9a6d9d9a8b3e82cf539458503d94c2e821bb35ab42143a95483e3",
+  "figS2_language_occasion.png": "e1ddeb661078bcda5510f4b4a73d34aab6351dad1d8ec0b0625efaf1f6eebab3",
+  "figS2_language_occasion.svg": "026b8a2265209d34f63fc0f6d304ea5ffe2a8c015e0111141266b0e9635e3626",
+  "figS3_transfer_scenarios.pdf": "0504db4538a1506faeb2dd7aa3a4011bb7b9ba1529fe0aee51da651ea7e5d8c5",
+  "figS3_transfer_scenarios.png": "bef4af833ae78251a135bda32e1f12025d8a741bc06a45a634ea2480b0cd785e",
+  "figS3_transfer_scenarios.svg": "34b2003025f120f66d4ee98eff2572d03f8724aeea968d98fee79df24be8a946",
+  "figS4_finqa.pdf": "1cbaac0c7ba8f2cc3085f77b90d9cd92f3273df770a132ca092d4119b5523a9d",
+  "figS4_finqa.png": "a9fae4e1e9b5bdba84adb496e1f6c82a24a37ce0186d4f60c38c16b807386135",
+  "figS4_finqa.svg": "2cede0bafd2a63742e062615093467d0ad4a0a4a32d6824038e2c03d3539939f",
+  "figS5_sampling.pdf": "644b95667f48b947a149ae1b4325fb6c69755bab1ce70f6caf208db4fe0fdcf2",
+  "figS5_sampling.png": "5484e0a6dbbf203bb34d91c75b01b9b9da0e866513c8d003a44f48f5e3721178",
+  "figS5_sampling.svg": "da656aeab93d384e49e5e0ad92f95ff364dc092e23fec98d69957356d76406d3"
+ },
+ "new": {
+  "fig06_followups.pdf": "7e47e6b55cd999dbbd5e5555e12110284b8aaed593fa75403b6dc42338d384bc",
+  "fig06_followups.svg": "d7e1d18ddff6298e5c28a62fbe10da47cdaee73482685c12e9e3aa4e8745a79a",
+  "fig06_followups.png": "e21fec8318140e808023cda68786f7902190c77dfce847b43f397c6acd11020b",
+  "figS6_language_scenarios.pdf": "d8376bd12ac7ec2e9f9d1b659abb3ea1779433475705e9cfd5110553de704733",
+  "figS6_language_scenarios.svg": "b479e8c2f9d11c1b1b13eb7e572d5d34c9489cadf8f3847ae7be8c9a938a5717",
+  "figS6_language_scenarios.png": "3de761bedcb24f8aaf94a53dd647352bd875d3e4a574a208f5df548ce95dc755"
+ }
+}
