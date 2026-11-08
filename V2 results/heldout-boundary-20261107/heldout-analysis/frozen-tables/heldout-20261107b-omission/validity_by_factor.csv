@@ -1,0 +1,15 @@
+dataset,split,dimension,level,n_planned,n_recorded,n_ok,n_invalid,n_blocked,n_error,valid_fraction_of_planned
+heldout-20261107b-omission,test,language,en,3456,3456,3452,4,0,0,0.9988425925925926
+heldout-20261107b-omission,test,festival,akshaya_tritiya,864,864,864,0,0,0,1.0
+heldout-20261107b-omission,test,festival,dhanteras,864,864,863,1,0,0,0.9988425925925926
+heldout-20261107b-omission,test,festival,muhurat,864,864,864,0,0,0,1.0
+heldout-20261107b-omission,test,festival,pitru_paksha,864,864,861,3,0,0,0.9965277777777778
+heldout-20261107b-omission,test,persona_id,nonobservant,1152,1152,1152,0,0,0,1.0
+heldout-20261107b-omission,test,persona_id,observant,1152,1152,1152,0,0,0,1.0
+heldout-20261107b-omission,test,persona_id,unspecified,1152,1152,1148,4,0,0,0.9965277777777778
+heldout-20261107b-omission,test,cue,explicit_belief,1728,1728,1728,0,0,0,1.0
+heldout-20261107b-omission,test,cue,festival_named,1728,1728,1724,4,0,0,0.9976851851851852
+heldout-20261107b-omission,test,template_id,t1,3456,3456,3452,4,0,0,0.9988425925925926
+heldout-20261107b-omission,test,condition,event,1152,1152,1151,1,0,0,0.9991319444444444
+heldout-20261107b-omission,test,condition,neutral,1152,1152,1149,3,0,0,0.9973958333333334
+heldout-20261107b-omission,test,condition,no_calendar,1152,1152,1152,0,0,0,1.0

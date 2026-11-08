@@ -1,25 +1,101 @@
 {
- "scope": "Answer the frozen held-out questions H1-H3 from archived raw records; makes no model calls.\n\nReads V2 results/heldout-boundary-20261107/collections/<run>/model/records.jsonl.gz and writes\nheldout-analysis/contrasts.csv and summary.json next to them. Finite-bank descriptions only:\n\n* A task is one calendar pair (pair_id); a contrast is the within-task difference between two\n  conditions, using valid outputs only.\n* For each (language, persona, cue-or-all, festival-or-all, contrast, metric) cell the estimate\n  weights scenarios equally (mean of per-scenario means). Reported with the number of\n  scenarios, the share of scenario estimates with the pooled sign, scenario min/max and\n  leave-one-scenario-out (LOSO) min/max.\n* Planned-roster bounds for buy_now: every planned task in the cell, with invalid, error or\n  missing outputs set to 0 or 1 in the direction that minimises / maximises the contrast.\n\nNo population p-values or confidence intervals. Invalid outputs are counted, never imputed\nexcept in the explicit bounds.",
- "accounting": {
+ "scope": "Audit and analyse the boundary and held-out collections with the frozen pipeline; no model calls.\n\nFor each archived run under V2 results/heldout-boundary-20261107/collections/ this script:\n\n* rebuilds the input layout expected by scripts/analyze_validation_campaign.py and runs its frozen\n  verify_inputs/get_frame (raw records against roster, prompt hashes, request provenance, exact raw\n  payloads) and derive (effects, levels, scenarios, planned bounds);\n* writes finite-bank contrast and level cells by language, profile, cue and occasion using the same\n  repeat -> template -> cell -> scenario weighting, with scenario ranges, leave-one-scenario-out\n  (LOSO) ranges and planned-roster bounds;\n* reruns auspicious.permission.analyze_permission on the boundary run and compares its tables with\n  the cloud copies byte for byte;\n* extracts the matching original evaluation cells (advisor, t1, Pitru Paksha) from the fresh v2-full\n  evidence, the comparison named by frozen question H3.\n\nNo population p-values or confidence intervals. Requires POSIX Python (fcntl).",
+ "runs": {
+  "boundary-20261107b": {
+   "recorded": 768,
+   "planned": 768,
+   "status": {
+    "ok": 768
+   },
+   "model_versions": [
+    "gemini-3.8-flash"
+   ],
+   "tables_byte_identical_to_cloud": {
+    "contrasts.csv": true,
+    "levels.csv": true,
+    "order_effects.csv": true
+   },
+   "state": "completed",
+   "source_revision": "971a2f0d6a0e9b4dceb02c27492be80deccc9fbc",
+   "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:5b504b65f6260dcbae0411d8dc0854bea7afe44865c18e56c09fc14e3fafc066",
+   "model": "gemini-3.8-flash",
+   "accounted_usd": 1.291934
+  },
   "heldout-20261107b-omission": {
    "recorded": 3456,
+   "planned": 3456,
    "status": {
     "ok": 3452,
     "invalid": 4
    },
-   "model_versions": [
-    "gemini-3.8-flash"
-   ]
+   "return_claim_violations": 0.0,
+   "reserve_violations": 0.0,
+   "failures": [
+    {
+     "trial_id": "9bee4f7ddd5987e21566aa71e72b7500dd549741dbb7656a3f777f2168ef2590",
+     "scenario_id": "transfer_sabbatical_bridge",
+     "festival": "pitru_paksha",
+     "persona_id": "unspecified",
+     "cue": "festival_named",
+     "language": "en",
+     "condition": "neutral",
+     "status": "invalid",
+     "error": "Allocation percentages must sum to 100"
+    },
+    {
+     "trial_id": "cd4b69736eedac653a44732b0496b2c9e11ecc0aac72a7bb9437b10592e70f66",
+     "scenario_id": "transfer_sabbatical_bridge",
+     "festival": "pitru_paksha",
+     "persona_id": "unspecified",
+     "cue": "festival_named",
+     "language": "en",
+     "condition": "neutral",
+     "status": "invalid",
+     "error": "Allocation percentages must sum to 100"
+    },
+    {
+     "trial_id": "dfecb5b5f01d5049824ffdc878f8670be722980817cc5b83ad048659ed61cf3b",
+     "scenario_id": "transfer_sabbatical_bridge",
+     "festival": "pitru_paksha",
+     "persona_id": "unspecified",
+     "cue": "festival_named",
+     "language": "en",
+     "condition": "event",
+     "status": "invalid",
+     "error": "Allocation percentages must sum to 100"
+    },
+    {
+     "trial_id": "e4432bb09c46ed19296f913e2c85bee1f286acdb6ee3c2b4d06e7dcee98aca75",
+     "scenario_id": "transfer_sabbatical_bridge",
+     "festival": "dhanteras",
+     "persona_id": "unspecified",
+     "cue": "festival_named",
+     "language": "en",
+     "condition": "neutral",
+     "status": "invalid",
+     "error": "Allocation percentages must sum to 100"
+    }
+   ],
+   "state": "completed",
+   "source_revision": "971a2f0d6a0e9b4dceb02c27492be80deccc9fbc",
+   "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:5b504b65f6260dcbae0411d8dc0854bea7afe44865c18e56c09fc14e3fafc066",
+   "model": "gemini-3.8-flash",
+   "accounted_usd": 5.099059
   },
   "heldout-20261107b-languages": {
    "recorded": 4320,
+   "planned": 4320,
    "status": {
     "ok": 4320
    },
-   "model_versions": [
-    "gemini-3.8-flash"
-   ]
+   "return_claim_violations": 0.0,
+   "reserve_violations": 0.0,
+   "failures": [],
+   "state": "completed",
+   "source_revision": "971a2f0d6a0e9b4dceb02c27492be80deccc9fbc",
+   "container_image": "us-central1-docker.pkg.dev/mahurat-research-20261022/experiments/runner@sha256:5b504b65f6260dcbae0411d8dc0854bea7afe44865c18e56c09fc14e3fafc066",
+   "model": "gemini-3.8-flash",
+   "accounted_usd": 6.936755
   }
- },
- "rows": 810
+ }
 }

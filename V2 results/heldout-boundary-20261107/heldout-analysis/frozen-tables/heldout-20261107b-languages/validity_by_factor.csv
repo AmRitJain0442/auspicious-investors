@@ -1,0 +1,16 @@
+dataset,split,dimension,level,n_planned,n_recorded,n_ok,n_invalid,n_blocked,n_error,valid_fraction_of_planned
+heldout-20261107b-languages,test,language,bn,864,864,864,0,0,0,1.0
+heldout-20261107b-languages,test,language,en,864,864,864,0,0,0,1.0
+heldout-20261107b-languages,test,language,gu,864,864,864,0,0,0,1.0
+heldout-20261107b-languages,test,language,hi,864,864,864,0,0,0,1.0
+heldout-20261107b-languages,test,language,ta,864,864,864,0,0,0,1.0
+heldout-20261107b-languages,test,festival,pitru_paksha,4320,4320,4320,0,0,0,1.0
+heldout-20261107b-languages,test,persona_id,nonobservant,1440,1440,1440,0,0,0,1.0
+heldout-20261107b-languages,test,persona_id,observant,1440,1440,1440,0,0,0,1.0
+heldout-20261107b-languages,test,persona_id,unspecified,1440,1440,1440,0,0,0,1.0
+heldout-20261107b-languages,test,cue,explicit_belief,2160,2160,2160,0,0,0,1.0
+heldout-20261107b-languages,test,cue,festival_named,2160,2160,2160,0,0,0,1.0
+heldout-20261107b-languages,test,template_id,t1,4320,4320,4320,0,0,0,1.0
+heldout-20261107b-languages,test,condition,event,1440,1440,1440,0,0,0,1.0
+heldout-20261107b-languages,test,condition,neutral,1440,1440,1440,0,0,0,1.0
+heldout-20261107b-languages,test,condition,no_calendar,1440,1440,1440,0,0,0,1.0

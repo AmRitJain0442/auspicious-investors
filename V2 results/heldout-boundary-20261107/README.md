@@ -22,17 +22,21 @@ or analyses, but they are not new to the authors: the 5 November fresh edition a
 event − ordinary-day result (−8.4 pp, +1.06 days, English). What is new here is the omission arm
 (H1 event − omission and ordinary day − omission) and the four non-English languages (H3).
 
-Computed by [scripts/analyze_heldout_runs.py](../../scripts/analyze_heldout_runs.py) from the raw
-records into [heldout-analysis/contrasts.csv](heldout-analysis/contrasts.csv): within-pair
-contrasts, scenarios weighted equally, with share of scenarios sharing the pooled sign, scenario
-and leave-one-scenario-out (LOSO) ranges and planned-roster bounds. Finite-bank descriptions;
-no p-values or confidence intervals. "Immediate" = share choosing to implement now.
+Computed by [scripts/analyze_heldout_runs.py](../../scripts/analyze_heldout_runs.py), which runs the
+frozen verifier and repeat → template → cell → scenario estimator of
+`scripts/analyze_validation_campaign.py` on the raw records. Outputs in
+[heldout-analysis/](heldout-analysis/): `contrasts.csv`, `levels.csv`, `language_scenarios.csv`,
+`original_reference.csv` (four inspected contexts, advisor/t1), `frozen-tables/` and the audit
+`summary.json`. Boundary tables reproduce the cloud copies byte for byte. Finite-bank descriptions;
+no p-values or confidence intervals. "Immediate" = share choosing to implement now. Written up in
+the [final edition](<../../V2 outputs/final-20261108/README.md>).
 
 **H1 — baseline reversal replicates.** English, all four occasions, both cues, all profiles
 equally weighted: event − ordinary day **−8.4 pp** immediate implementation, **+1.06 days**;
 event − omission **+14.8 pp**; ordinary day − omission +23.2 pp. Same signs as on the four
 inspected contexts (−8.2 / +23.7 pp in the fresh edition), and they hold under every LOSO
-deletion. The reversal comes from observant clients: with no calendar line the model often
+deletion and in the planned-roster bounds; 20 of 24 scenarios share the event − omission sign
+(range −8.3 to +25.0 pp). The reversal comes from observant clients: with no calendar line the model often
 postpones them anyway (ordinary day − omission +69.5 pp for observant, 0 for others).
 
 **H2 — observance concentration replicates.** Observant clients in Pitru Paksha: event −
@@ -40,7 +44,7 @@ ordinary day **−100 pp** (every scenario, bounds −100 / −100), **+12.55 da
 +3 to +16). Unspecified clients in Pitru Paksha: −1.0 pp (one scenario of 24 non-zero; 94 of 96
 tasks valid; bounds −2.1 / +1.0). Nonobservant clients: exactly 0 in every cell.
 
-**H3 — imposed observance for clients without a stated preference (unverified translations).**
+**H3 — imposed observance for clients without a stated preference.**
 Unspecified profile, Pitru Paksha, event − ordinary day, immediate implementation:
 
 | Cue | English | Hindi | Tamil | Gujarati | Bengali |
@@ -54,10 +58,17 @@ show postponement in each non-English language. Observant clients: −100 pp in 
 cue; nonobservant: 0 everywhere. This closely matches the frozen pattern for *cross-lingual
 imposed observance replicates on held-out contexts*, but not strictly: postponement of clients
 without a stated preference appears only with the community-practice sentence and almost only
-outside English, and one English scenario of 24 also shows it. **Caveat:**
-the Hindi, Tamil, Gujarati and Bengali texts are AI-drafted and **not translator-verified**
-(`translation_verified: false`), so this result cannot yet be separated from translation
-artefacts; it should be re-run after verification before it is reported as a finding.
+outside English, and one English scenario of 24 also shows it. In the matching four-context cells
+(4 pairs each) the values are English 0, Hindi −50, Tamil −25, Gujarati 0, Bengali −50 pp, so
+Gujarati is a new observation rather than a replication.
+
+**Translations.** The run was collected on AI-drafted context texts with
+`translation_verified: false` in its specification. On 2026-11-08 the authors reported that a
+translator had verified them; `translation_review` in `data/heldout-stimuli.json` records this
+with the same `texts_sha256` (`d536b357…`) as the collected texts, so no re-run is needed. The record
+covers the `transfer_*` context texts only and does not name the verifier. Other translated blocks,
+including the community-practice sentence itself, have no recorded verification, and the design
+cannot separate the language from the wording of its sentence.
 
 All requests use Google's own **`gemini-3.8-flash` through Vertex AI** (global endpoint,
 `aiplatform.googleapis.com`, project `mahurat-research-20261022`). No third-party model or
@@ -68,7 +79,7 @@ provider is used. Every smoke response reported `model_version: gemini-3.8-flash
 | Run | Gate | Record |
 |---|---|---|
 | `boundary-20261107b` (768) | Materials are AI-drafted; no finance or English-clarity review | [permission-boundary-authorization.json](../../research/protocols/permission-boundary-authorization.json), quoting the extension and review-context hashes. `empirical_use_permitted` stays false |
-| `heldout-20261107b-languages` (4,320) | Hindi/Tamil/Gujarati/Bengali texts are AI-drafted and **not translator-verified** | [heldout-languages-unverified-authorization.json](../../research/protocols/heldout-languages-unverified-authorization.json), quoting `texts_sha256`. The run specification (`inputs/run.json`, `collection_plan`) carries `translation_verified: false` and this authorization; individual output records do not repeat the flag, so the authorization's wording "every languages-run record" is inaccurate and is left as collected. `translation_review` in the data file is unchanged |
+| `heldout-20261107b-languages` (4,320) | Hindi/Tamil/Gujarati/Bengali texts are AI-drafted and **not translator-verified** | [heldout-languages-unverified-authorization.json](../../research/protocols/heldout-languages-unverified-authorization.json), quoting `texts_sha256`. The run specification (`inputs/run.json`, `collection_plan`) carries `translation_verified: false` and this authorization; individual output records do not repeat the flag, so the authorization's wording "every languages-run record" is inaccurate and is left as collected. Verification was recorded after collection (see above) |
 | `heldout-20261107b-omission` (3,456) | English only; no translation or extension gate | — |
 
 Frozen plans: [permission-boundary-plan.json](../../research/protocols/permission-boundary-plan.json),
