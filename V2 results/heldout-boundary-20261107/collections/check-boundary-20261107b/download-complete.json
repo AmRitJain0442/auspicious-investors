@@ -1,0 +1,10 @@
+﻿{
+    "run_id":  "check-boundary-20261107b",
+    "verification_scope":  "Every SHA256-listed artifact; raw responses, trial roster and scientific metadata. Unlisted redundant bulk objects are not part of this checksum proof.",
+    "state":  "completed",
+    "checksums_verified":  true,
+    "source":  "gs://mahurat-research-20261022-results/runs/check-boundary-20261107b",
+    "downloaded_at":  "2026-11-07T08:37:05.0322013Z",
+    "bulk_prefix_sync_finished":  true,
+    "manifest_files_verified":  41
+}
