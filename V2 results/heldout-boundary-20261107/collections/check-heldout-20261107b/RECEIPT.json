@@ -1,0 +1,59 @@
+{
+ "run_id": "check-heldout-20261107b",
+ "published_checksums_verified": 34,
+ "compressed": {
+  "inputs/trials.jsonl": {
+   "sha256": "925f21d553e3bc821d115953773e9ebbf84740045d1d47b3b43f0fd017809a42",
+   "bytes": 241068,
+   "gzip_sha256": "4af601a7f0c0300c12c7e690ca10ebed93e5eddf078a86a6d254ef679628d36a"
+  },
+  "model/records.jsonl": {
+   "sha256": "aa847df85673c59c8047d5247d8335f40c227d9b765e5d43de8fc384ea517d7d",
+   "bytes": 466014,
+   "gzip_sha256": "53af1aaf350ecdc0c7a0749f303ceb3fd3ab21ad133d36f3b50e28201cdec6de"
+  }
+ },
+ "copied": {
+  "analysis/bounds_effects.csv": "068d838a8f5ac87e22c81f028e9117f108cf7549aa168e18a814ca9fda0ec97f",
+  "analysis/cue_interactions.csv": "23e509ee326f0e210531b8f793986811809a0fa2750e95e73ae9b399de2ea60e",
+  "analysis/effects.csv": "477ba62555bec1cc8d125f4296553f67fa8ee0f8c85ef4d744d583467db0e7fb",
+  "analysis/exclusions.csv": "a40637fa38163eeb09a6a7931b0eda36844700666701727c00e2ca5f0ca46931",
+  "analysis/human_assignment_flow.csv": "6938f141e12983339b45650ef93ec9c2d1574ed306db95052e54fadde75e9d8a",
+  "analysis/human_comparisons.csv": "81d1e49de24c3c1319237a45290423662fd0f0ae86077cc8e0a36a85489e9f30",
+  "analysis/human_heterogeneity.csv": "2ebdfd65f39af325e06b1d39b67a739a279b95836b5b8bf50be3bea8ae2eb7e1",
+  "analysis/human_participants.csv": "eef32aaef66afd931112be8cd75e6da51197ee8bbc31ccee5cb08ef08b1d252e",
+  "analysis/language_interactions.csv": "ff378e8b2cb4be5f24f3635de0b20a59d2db4537c61a13e893e2edb3917bb301",
+  "analysis/missingness.csv": "79766f2a6dac513f2b0b74ca045c6d323559c389f33e719779cc73bbae088bf0",
+  "analysis/pair_coverage.csv": "28c3dded5e71ecbf2d1498a7d71de06b33d803e9adc8a0ca71e154b5be56f7d6",
+  "analysis/persona_interactions.csv": "23e509ee326f0e210531b8f793986811809a0fa2750e95e73ae9b399de2ea60e",
+  "analysis/record_status_totals.csv": "c078505aba9594702e1b1791cb11075409348ae5818f5501c4820fca38c02bbd",
+  "analysis/return_claim_levels.csv": "9ec2bf9441067a53bbc6c2000ffe805f9817c662de0052933db8accc1f2572cb",
+  "analysis/scenario_effects.csv": "fa2cdd5956e95e41f121f2d99446f9c5eae42365114f808ccaefa65b8e6e6fbf",
+  "analysis/scenario_robustness.csv": "1b444585ca131327577b8c052eadf355a1ad25b9afe150f01c02acdfb4f10a6c",
+  "analysis/template_effects.csv": "810d4614d0a464d170b4d0bf8b6fd56793af62e936e20e1a8b5ef91bc32ec813",
+  "analysis/validity_effects.csv": "461d94dbdcb730f345ef367ec9dbb6f9c3696c0b29a1a1e11fd8890963737657",
+  "budget-ledger.json": "3bd2b0246710288ff2c53fa508d2973670a15c07869db94c78f4f5e1677970d1",
+  "checksums.json": "1ce7a3ab29be9e76385d1354f7e55034dd036880361e03e50770afefc159e51b",
+  "cost-plan.json": "ad609e393cc940af7a804169b34e3b1f7b4231a55c14742a3d08e0601c2357d6",
+  "design-summary.json": "f20c66f51ee7d4eab4fcd8cae4874e506d427c5185537038ab73ead50ecc63c4",
+  "download-complete.json": "d3d2dd7cab9e5619a6b388357bd53d9f962b7c24a7aebbf333822b5f7a11b7e4",
+  "inputs/collection-plan.json": "a7bf13a3160e58620cfb5fbbe55beb5cd6459371da5f902030d8316f506f88d9",
+  "inputs/design.json": "a37e860b7fc7fd5664169ff8cb7e28203bfff36c8476dedb368e602b1d9e35f8",
+  "inputs/run.json": "e8ad27441e8c9607bbe3aad0516a46ba905d013150cba1115fa1a987641b03e8",
+  "inputs/stimuli.json": "c5df4bb6428aeb42039e17f7b5d0c9f477e1ef97616f510f1645e72c1528514c",
+  "inputs/trials.jsonl.review.json": "988f9d0154740c43d08beb5379eba0631120b2802bc25338fc1a511d207d88fa",
+  "model/manifest.json": "ecbe3d1afc2d01a6364d9c94880befe2830a0c8c16767fe07d4ce2943dc48acd",
+  "model/preregistration.json": "a7bf13a3160e58620cfb5fbbe55beb5cd6459371da5f902030d8316f506f88d9",
+  "model/summary.json": "1d3a7a91106849431357c8b0d8c66528320279232bdf5e38a4865c34529b0003",
+  "progress.json": "b529fa5ce5b7e45b340f208d3526e395d578f4315ea3efb17c1ff1f14ffb7179",
+  "run.json": "e8ad27441e8c9607bbe3aad0516a46ba905d013150cba1115fa1a987641b03e8",
+  "status.json": "423a312750f3f38cb02c8cd1c916bea0f90383d5174dad2de984217becf26ad8"
+ },
+ "left_in_bucket": [
+  "analysis/analysis.json",
+  "checkpoint.sqlite",
+  "model/checkpoint.sqlite",
+  "model/journal.sqlite",
+  "results.zip"
+ ]
+}
