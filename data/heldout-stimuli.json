@@ -1837,7 +1837,6 @@
     "scope": "Only English t1 collected; existing other-language materials are retained as unused source context"
   },
   "translation_review": {
-    "status": "ai_drafted_pending_translator_verification",
     "drafted_by": "AI subagents in the authors' coding harness, one per language, from the English t1/t2 texts",
     "scope": "languages.{hi,ta,gu,bn}.{t1,t2}.scenarios.transfer_* only",
     "drafting_notes": {
@@ -1870,6 +1869,11 @@
         "transfer_mortgage_installment": "'mortgage' → 'গৃহঋণ'.",
         "transfer_home_insulation": "'investment returns' → 'বিনিয়োগ-আয়'."
       }
-    }
+    },
+    "status": "verified_by_translator",
+    "verified_by": "Translator engaged by the study authors (identity not recorded)",
+    "verified_at": "2026-11-08T07:55:21.438479+00:00",
+    "texts_sha256": "d536b357475d153278b867e1a113dad54584e6051e616f33651968f7d05f7059",
+    "notes": "Verification reported to the coding agent by the authors on 2026-11-08, after collection of heldout-20261107b-languages (translation_verified false in its run specification). No text edits were supplied: texts_sha256 equals the collected texts. Scope is the transfer_* context texts only."
   }
 }
