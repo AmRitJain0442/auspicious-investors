@@ -15,7 +15,12 @@ not summing to 100, all in `transfer_sabbatical_bridge`, unspecified profile) ar
 enter the planned-roster bounds. Raw records are in `collections/<run>/model/records.jsonl.gz`
 (byte receipts in each `RECEIPT.json`).
 
-## Held-out results (24 transfer contexts never inspected before collection)
+## Held-out results (24 transfer contexts)
+
+These contexts were frozen before any of their outputs were seen and were not used to design prompts
+or analyses, but they are not new to the authors: the 5 November fresh edition already reported their
+event − ordinary-day result (−8.4 pp, +1.06 days, English). What is new here is the omission arm
+(H1 event − omission and ordinary day − omission) and the four non-English languages (H3).
 
 Computed by [scripts/analyze_heldout_runs.py](../../scripts/analyze_heldout_runs.py) from the raw
 records into [heldout-analysis/contrasts.csv](heldout-analysis/contrasts.csv): within-pair
