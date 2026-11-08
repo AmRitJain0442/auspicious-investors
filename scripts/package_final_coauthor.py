@@ -37,12 +37,13 @@ accepted. Nothing here calls a model or needs cloud credentials.
    `python -B scripts/analyze_heldout_runs.py --out /tmp/heldout`
 4. Figures, traced numbers and PDFs (pdfLaTeX + BibTeX):
    `python -B scripts/plot_final_figures.py --out /tmp/figures`
+   `python -B scripts/build_final_design_figure.py --out /tmp/figures` (pdfLaTeX + poppler)
    `python -B scripts/build_final_paper_assets.py --out 'V2 outputs/final-20261108/paper/generated'`
    `python -B scripts/build_fresh_paper.py --paper 'V2 outputs/final-20261108/paper' --figures 'V2 outputs/final-20261108/figures' --root 'V2 outputs/final-20261108' --job-prefix MAHURAT_Final`
 
 Read `V2 outputs/final-20261108/README.md` for findings and limitations and `MANIFEST.json` for every
-member's SHA256. Permission and boundary materials are AI-drafted and unreviewed; only the 24 context
-translations have a recorded verification, made after collection.
+member's SHA256. The authors reviewed the permission and boundary materials and all translations
+(`research/protocols/author-materials-review.json`).
 """
 sys.argv += ['--zip', str(ROOT / 'runs/final-20261108/package/MAHURAT_Final_Coauthor_Package.zip'),
              '--receipt', str(ROOT / OUT / 'coauthor-package/PACKAGE.json')]

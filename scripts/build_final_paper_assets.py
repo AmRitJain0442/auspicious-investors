@@ -31,7 +31,7 @@ CUES = {'named': 'festival_named', 'belief': 'explicit_belief'}
 COSTS = {'c09': '0.9', 'c10': '1', 'c11': '1.1'}
 PRIORITY = {'perm': 'bounded_permission', 'early': 'financial_earliest'}
 RUN_KEY = {BOUNDARY: 'bd', OMIT: 'ho', LANGS: 'hl'}
-RUN_NAME = {BOUNDARY: 'Boundary cost (unreviewed exploratory)', OMIT: '24 contexts, omission arm (English)',
+RUN_NAME = {BOUNDARY: 'Boundary cost', OMIT: '24 contexts, omission arm (English)',
             LANGS: '24 contexts, five languages'}
 
 

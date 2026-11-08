@@ -191,14 +191,10 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     copied = {}
     for path in sorted(FRESH_FIG.glob('*')):
-        if path.is_file() and path.suffix in ('.pdf', '.svg', '.png'):
+        # fig01_design has a final-edition footer; scripts/build_final_design_figure.py builds it.
+        if path.is_file() and path.suffix in ('.pdf', '.svg', '.png') and not path.name.startswith('fig01_design'):
             shutil.copy2(path, out / path.name)
             copied[path.name] = sha(path)
-    source = out / 'source'
-    source.mkdir(exist_ok=True)
-    for path in (FRESH_FIG / 'source').glob('fig01_design*'):
-        if path.is_file() and path.suffix == '.tex':
-            shutil.copy2(path, source / path.name)
     pfc.style()
     exported, traces = [], {}
     fig_followups(out, exported, traces)
