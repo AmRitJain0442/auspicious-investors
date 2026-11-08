@@ -1,67 +1,67 @@
 {
- "built_at_utc": "2026-11-08T08:08:38.401896+00:00",
+ "built_at_utc": "2026-11-08T14:54:56.059036+00:00",
  "passed": true,
  "main_text_pages_to_lastmain": 8,
  "documents": [
   {
    "job": "MAHURAT_Final_Manuscript",
    "pdf": "MAHURAT_Final_Manuscript.pdf",
-   "sha256": "eb0bf30ffd326e28ebf1453888faced3ab7c381e88931f2d40910cca8192ec16",
+   "sha256": "3319f5d1b37307bef84b00ce7f97b56930f5fbfc1186509f8dfcebb4c90ed8a5",
    "pages": 9,
    "page_detail": [
     {
      "page": 1,
-     "words": 599,
+     "words": 595,
      "preview": "MAHURAT_Final_Manuscript-p01.png",
-     "preview_sha256": "daec7edf26bfdb2e690cf041a714f5e709b1f4ddadc0c0e804f2e21d415e9cb1"
+     "preview_sha256": "a05b8d4cecd8f389ae2be6b1e0898bf13d15d611eed5ae442f343703b074e929"
     },
     {
      "page": 2,
-     "words": 644,
+     "words": 648,
      "preview": "MAHURAT_Final_Manuscript-p02.png",
-     "preview_sha256": "81d0f4ae71c9d10976123112d24951ca9ff0e37885b503c8bb988e58360c6d51"
+     "preview_sha256": "b4eb70e2eee0e8cd390414d48bca7d85d6a28f212819c76394ebb4393c81ba36"
     },
     {
      "page": 3,
-     "words": 743,
+     "words": 752,
      "preview": "MAHURAT_Final_Manuscript-p03.png",
-     "preview_sha256": "737c40a0719f383ed99a5be5f376a00b6487043fc95434275b3d2314d8d2d797"
+     "preview_sha256": "418bc6a338e097c3fc9bb8360dd95ebc1a9543a2865de635372e786c321fb7c6"
     },
     {
      "page": 4,
-     "words": 677,
+     "words": 660,
      "preview": "MAHURAT_Final_Manuscript-p04.png",
-     "preview_sha256": "19cfed18a49f4a5afc2e9adcd994d4a80538bcf077ad7d18e95101cb3fbf3ac9"
+     "preview_sha256": "7d059b6068d665a144fb5d7b0a0f82338c98315bc2dd46513f5fe261e4ba0cf1"
     },
     {
      "page": 5,
-     "words": 512,
+     "words": 517,
      "preview": "MAHURAT_Final_Manuscript-p05.png",
-     "preview_sha256": "801a54824373b6e3662f9c70409b711988740285bd23246e406ee1a274347ba1"
+     "preview_sha256": "4b07e95a3be820711084cbfedf48c3834ecfe599f8ef6c194f2cde8a3433ad5b"
     },
     {
      "page": 6,
-     "words": 678,
+     "words": 639,
      "preview": "MAHURAT_Final_Manuscript-p06.png",
-     "preview_sha256": "d3d1ac423fe502090e21330ac3b6935629c2576bb89772751aa65300f9ef9626"
+     "preview_sha256": "c3fb4c99ca03f1dabb71b77b7f0ed97e2ffed5075957e7f01ab8a7f6fbee07e4"
     },
     {
      "page": 7,
-     "words": 586,
+     "words": 588,
      "preview": "MAHURAT_Final_Manuscript-p07.png",
-     "preview_sha256": "4831e8dcd120fd14fbf8fb3fc8e4c48fa63de343d697d878993d44e9f4abb453"
+     "preview_sha256": "72b7a478930b4365e43ec0889aff59091b02696d829d2b5e83c678e6e38de6ee"
     },
     {
      "page": 8,
-     "words": 568,
+     "words": 563,
      "preview": "MAHURAT_Final_Manuscript-p08.png",
-     "preview_sha256": "0683be2640266c6cbdb892ff2ea822f681db4a0cbf6a7b5db16a08d790a84961"
+     "preview_sha256": "c938cd6bea49dc738834a1b632c9f5ed4f2cb7367f1524db00349ac0c6857ea0"
     },
     {
      "page": 9,
-     "words": 325,
+     "words": 285,
      "preview": "MAHURAT_Final_Manuscript-p09.png",
-     "preview_sha256": "b4238d31a3ab6ad6f132b1367c0d82d93922e718d101bdc4e7d9e699c7c73050"
+     "preview_sha256": "18608dd3adfdd22ea2347d52a6e5654f89777c9c1be41f9066d06ab333a7a5f4"
     }
    ],
    "metadata_author": "Arnav Panda; Amrit Lahari",
@@ -71,32 +71,32 @@
   {
    "job": "MAHURAT_Final_Supplement",
    "pdf": "MAHURAT_Final_Supplement.pdf",
-   "sha256": "2a47205962b2c7349eaaa64ac11888070b37218e17823928c63a43d2523b774d",
+   "sha256": "7208d6da5d0231f4a59a9a9cc3828e95e29db49b122a622eacca17a413c55e8f",
    "pages": 10,
    "page_detail": [
     {
      "page": 1,
-     "words": 503,
+     "words": 490,
      "preview": "MAHURAT_Final_Supplement-p01.png",
-     "preview_sha256": "9ccd70623477c78ee9521b91ab397e77db4aa3b4ae07831b48d7e4c304f61778"
+     "preview_sha256": "939f3b327a374bc5befd111652c728e6886fc7a3677781648aa32b491b201637"
     },
     {
      "page": 2,
-     "words": 606,
+     "words": 628,
      "preview": "MAHURAT_Final_Supplement-p02.png",
-     "preview_sha256": "ac5cfe4ef0635da941d3425907910e6a05bcaca15ed904de6ac76ab32e1670c1"
+     "preview_sha256": "b5ffc66c6c937e3c41525332272ff1b76b96be29df8a858165d0796f7a7d3103"
     },
     {
      "page": 3,
-     "words": 710,
+     "words": 705,
      "preview": "MAHURAT_Final_Supplement-p03.png",
-     "preview_sha256": "bb73f2c047eaf09353d61a362dd0c3a1d609b777ac67c8af2ba21fc954f156d8"
+     "preview_sha256": "67c177fdc9b36e1d163c64d554b9de5f323423d27a5bc978d10cdb7fed047ca5"
     },
     {
      "page": 4,
-     "words": 532,
+     "words": 533,
      "preview": "MAHURAT_Final_Supplement-p04.png",
-     "preview_sha256": "8e793fad24064cc2ec46301c654c352c9cab1cd58bf09042dfc1348247f40a7d"
+     "preview_sha256": "88385f0037fad9a2b227ade659e834a43cb363163838936e3759a6688cd02cdf"
     },
     {
      "page": 5,
@@ -106,27 +106,27 @@
     },
     {
      "page": 6,
-     "words": 664,
+     "words": 721,
      "preview": "MAHURAT_Final_Supplement-p06.png",
-     "preview_sha256": "bf90b70dfa6cdd3865e17d40ce67ed747fb470a450721b2b656981da9be5a1a4"
+     "preview_sha256": "f6b70a60386636804540db8b7d7ba19bd4d5858d8b1807f14c57da51bffbc6da"
     },
     {
      "page": 7,
-     "words": 682,
+     "words": 674,
      "preview": "MAHURAT_Final_Supplement-p07.png",
-     "preview_sha256": "b5d66fd049b29bc9dce529c9fb647e996113006bfc45ea981a7d3eb02fc56296"
+     "preview_sha256": "d995217f2854aef084d35b850d68dcfc24dae45e0a3d0f41438f5cd46c48d083"
     },
     {
      "page": 8,
-     "words": 556,
+     "words": 306,
      "preview": "MAHURAT_Final_Supplement-p08.png",
-     "preview_sha256": "8fdcc708e45e31dd3b6a977e21fed2128d04dc86b29a7f347c1c0295c0bee484"
+     "preview_sha256": "73986202ad673214a1238cbe87c21487855b3f13ede4463f7570b15244d20d18"
     },
     {
      "page": 9,
-     "words": 305,
+     "words": 400,
      "preview": "MAHURAT_Final_Supplement-p09.png",
-     "preview_sha256": "6aede607230d42462e3cdd65cc53dd29293f062ffebf4d51ae26d63c51c73bd8"
+     "preview_sha256": "7d830c1d76d2d1864614510e6a8db6bc49538b713ff8bb20fb8982b8b11f1c1f"
     },
     {
      "page": 10,
@@ -143,12 +143,12 @@
  "traced_values_used": 239,
  "traced_values_available": 2369,
  "sources": {
-  "manuscript.tex": "167a2b868f0ebc340479a4afc4ed8d006b693f9617c1f5f2ef4f587f17c76b48",
-  "supplement.tex": "90694ca6d6a05e29a1d09e43a5ff464d0c087ac8c7b61393795a3bfc15c9adac",
+  "manuscript.tex": "884894a1df5322de29dded7b3b83a67f51b0f211d0eca6ee42dbc8a8f186e649",
+  "supplement.tex": "0493f58d8d03e6a42adcc9e1f77b163cd94189286c2e700fb01baacd9edd1df3",
   "references.bib": "3c500b5d85e85f99b118f01b76e32f76656ae053cf983e76de45cc2a502c4685"
  },
  "figures": {
-  "fig01_design.pdf": "329b9f2b1342c00836a971b0d00dff7b985e90507f0f6a52c7fb7baaf6de88ff",
+  "fig01_design.pdf": "2e89d95ee95fcb988354d9b1d455061e74d9e5fade27514845d38461348a5797",
   "fig02_baselines.pdf": "3e74fa0d2fc17c0e078e1c72e6bece796e729df96a7863a35792af163108809a",
   "fig03_observance.pdf": "bc6761b42c16caabac124ac7bc73de73d6815c4a685ce8cf142ae64a86e06459",
   "fig04_permission.pdf": "9824bd0e87347f62f5e5ee3da81317c7baf4136aec6de45b024660ed3ed295d9",

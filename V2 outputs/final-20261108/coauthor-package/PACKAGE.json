@@ -1,10 +1,10 @@
 {
  "archive": "MAHURAT_Final_Coauthor_Package.zip",
- "bytes": 200145548,
- "sha256": "bbb6e19a9979caaae69c9168db7f0b93bc46184ff3a715042ddbac174fce6eef",
- "members": 877,
- "payload_files": 875,
- "built_at_utc": "2026-11-08T08:10:34.355069+00:00",
+ "bytes": 200064983,
+ "sha256": "e6ad45aff31e660232ea5b97b92df7d86251201abde35cd63ece14ad43d6ef31",
+ "members": 879,
+ "payload_files": 877,
+ "built_at_utc": "2026-11-08T14:56:54.936944+00:00",
  "verified_member_hashes": true,
  "excluded": "per-run cloud analyses (derived, 477 MB); LaTeX aux/log; bytecode",
  "authors": [

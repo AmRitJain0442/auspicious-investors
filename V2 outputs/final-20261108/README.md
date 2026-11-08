@@ -16,7 +16,7 @@ Data: [fresh collection](<../../V2 results/fresh-gemini-20261105/README.md>) and
 | [paper/MAHURAT_Final_Supplement.pdf](paper/MAHURAT_Final_Supplement.pdf) | Methods and evidence: accounting, provenance, bounds, LOSO, every planned cell, FinQA, reproduction |
 | `paper/manuscript.tex`, `supplement.tex`, `references.bib` | Editable sources (unchanged official `acl.sty`/`acl_natbib.bst`) |
 | `paper/generated/` | Every displayed number as a traced macro (`numbers.tex`, `CLAIM_TRACE.json`) and generated tables |
-| [figures/](figures/) | Fresh-edition figures copied unchanged plus `fig06_followups` and `figS6_language_scenarios` (PDF, SVG, 300 dpi PNG); `FIGURE_MANIFEST.json`, `PLOT_DATA_TRACE.json` |
+| [figures/](figures/) | Fresh-edition figures copied unchanged (`fig01_design` rebuilt with an updated footer) plus `fig06_followups` and `figS6_language_scenarios` (PDF, SVG, 300 dpi PNG); `FIGURE_MANIFEST.json`, `PLOT_DATA_TRACE.json` |
 | `previews/`, `verification/` | Page renders, build validation, visual review record, offline test output |
 | `coauthor-package/` | Receipt, manifest and `SHA256SUMS` for the coauthor ZIP |
 
@@ -37,11 +37,11 @@ Engineering smoke runs are excluded. All follow-up requests went to Google's `ge
 
 ## Limitations the paper states
 
-The translator verification covers the 24 context texts, was recorded after collection on unchanged texts,
-and does not name the verifier. The community-practice sentence and other translated blocks have no recorded
-verification, and the design cannot separate language from sentence wording. Permission and boundary materials
-are AI-drafted and unreviewed (`empirical_use_permitted: false`). One provider family; the later contexts share
-AI authorship and their event − ordinary contrast had already been reported on 5 November.
+The authors reviewed the permission and boundary materials and all translations, including the
+community-practice sentence ([author-materials-review.json](../../research/protocols/author-materials-review.json));
+no text edits were needed, so the collected texts are the reviewed texts. The design cannot separate language
+from sentence wording. One provider family; the later contexts share AI authorship and their event − ordinary
+contrast had already been reported on 5 November.
 
 ## Rebuild
 
@@ -50,6 +50,7 @@ From the repository root, with POSIX Python (for example WSL) for analysis and p
 ```sh
 python -B scripts/analyze_heldout_runs.py
 python -B scripts/plot_final_figures.py --out 'V2 outputs/final-20261108/figures'
+python -B scripts/build_final_design_figure.py --out 'V2 outputs/final-20261108/figures'  # needs pdfLaTeX + poppler
 python -B scripts/build_final_paper_assets.py --out 'V2 outputs/final-20261108/paper/generated'
 python -B scripts/build_fresh_paper.py --paper 'V2 outputs/final-20261108/paper' \
   --figures 'V2 outputs/final-20261108/figures' --root 'V2 outputs/final-20261108' --job-prefix MAHURAT_Final

@@ -1,7 +1,5 @@
 $ pdflatex -interaction=nonstopmode -halt-on-error -jobname=MAHURAT_Final_Manuscript manuscript.tex
-nverter (version 2006.09.02).]
-)
-(C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+\tex/latex/epstopdf-pkg\epstopdf-b
 ase.sty
 (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/grfext\grfext.sty)
 (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
@@ -26,23 +24,22 @@ Underfull \hbox (badness 2221) in paragraph at lines 56--57
 Underfull \hbox (badness 3849) in paragraph at lines 57--57
 []|\T1/ptm/m/n/9 (+20) Purchase con-
 [2]
-Underfull \hbox (badness 1292) in paragraph at lines 75--76
-\T1/pcr/m/n/10.95 translation_verified: false\T1/ptm/m/n/10.95 (+20) . The
-
 Underfull \hbox (badness 4967) in paragraph at lines 78--79
 \T1/ptm/m/n/10.95 (+20) An ob-ser-va-tion is iden-ti-fied by \T1/pcr/m/n/10.95 
 (run_id,
 [3 <./figures/fig01_design.pdf>]
 Underfull \hbox (badness 6675) in paragraph at lines 110--111
 \T1/ptm/m/n/10.95 (+20) For ob-ser-vant pro-files un-der Pitru Pak-sha,
-[4]
+
+Underfull \vbox (badness 6284) has occurred while \output is active [4]
 Underfull \vbox (badness 3503) has occurred while \output is active [5 <./figur
-es/fig02_baselines.pdf> <./figures/fig03_observance.pdf>] [6 <./figures/fig04_p
-ermission.pdf>]
-Underfull \hbox (badness 2478) in paragraph at lines 196--197
-\T1/ptm/m/n/10.95 (+20) still records \T1/pcr/m/n/10.95 empirical_use_permitted
-:
-[7 <./figures/fig06_followups.pdf>] (MAHURAT_Final_Manuscript.bbl
+es/fig02_baselines.pdf> <./figures/fig03_observance.pdf>]
+Underfull \vbox (badness 10000) has occurred while \output is active [6 <./figu
+res/fig04_permission.pdf>]
+Underfull \vbox (badness 4229) has occurred while \output is active [7 <./figur
+es/fig06_followups.pdf>]
+Underfull \vbox (badness 10000) has occurred while \output is active
+(MAHURAT_Final_Manuscript.bbl
 Underfull \hbox (badness 2662) in paragraph at lines 26--33
 []\T1/ptm/m/n/10 (+20) Esin Dur-mus, Ka-rina Nguyen, Thomas I. Liao,
 
@@ -51,7 +48,11 @@ Underfull \hbox (badness 2012) in paragraph at lines 26--33
 
 Underfull \hbox (badness 1622) in paragraph at lines 26--33
 \T1/ptm/m/n/10 (+20) sub-jec-tive global opin-ions in lan-guage mod-els[][].
-[8 <./figures/fig05_models_controls.pdf>]) [9] (MAHURAT_Final_Manuscript.aux) )
+[8 <./figures/fig05_models_controls.pdf>]) [9] (MAHURAT_Final_Manuscript.aux)
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ )
 (see the transcript file for additional information)<C:/Users/amrit/AppData/Loc
 al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/amrit/Ap
 pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/
@@ -68,7 +69,7 @@ s/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/amrit/AppData/Local/Prog
 rams/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/amrit/AppData/Local/Prog
 rams/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/amrit/AppData/Local/Prog
 rams/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on MAHURAT_Final_Manuscript.pdf (9 pages, 370818 bytes).
+Output written on MAHURAT_Final_Manuscript.pdf (9 pages, 368571 bytes).
 Transcript written on MAHURAT_Final_Manuscript.log.
 
 
@@ -80,7 +81,7 @@ Database file #1: references.bib
 
 
 $ pdflatex -interaction=nonstopmode -halt-on-error -jobname=MAHURAT_Final_Manuscript manuscript.tex
-nverter (version 2006.09.02).]
+F converter (version 2006.09.02).]
 )
 (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
 ase.sty
@@ -107,23 +108,22 @@ Underfull \hbox (badness 2221) in paragraph at lines 56--57
 Underfull \hbox (badness 3849) in paragraph at lines 57--57
 []|\T1/ptm/m/n/9 (+20) Purchase con-
 [2]
-Underfull \hbox (badness 1292) in paragraph at lines 75--76
-\T1/pcr/m/n/10.95 translation_verified: false\T1/ptm/m/n/10.95 (+20) . The
-
 Underfull \hbox (badness 4967) in paragraph at lines 78--79
 \T1/ptm/m/n/10.95 (+20) An ob-ser-va-tion is iden-ti-fied by \T1/pcr/m/n/10.95 
 (run_id,
 [3 <./figures/fig01_design.pdf>]
 Underfull \hbox (badness 6675) in paragraph at lines 110--111
 \T1/ptm/m/n/10.95 (+20) For ob-ser-vant pro-files un-der Pitru Pak-sha,
-[4]
+
+Underfull \vbox (badness 6284) has occurred while \output is active [4]
 Underfull \vbox (badness 3503) has occurred while \output is active [5 <./figur
-es/fig02_baselines.pdf> <./figures/fig03_observance.pdf>] [6 <./figures/fig04_p
-ermission.pdf>]
-Underfull \hbox (badness 2478) in paragraph at lines 196--197
-\T1/ptm/m/n/10.95 (+20) still records \T1/pcr/m/n/10.95 empirical_use_permitted
-:
-[7 <./figures/fig06_followups.pdf>] (MAHURAT_Final_Manuscript.bbl
+es/fig02_baselines.pdf> <./figures/fig03_observance.pdf>]
+Underfull \vbox (badness 10000) has occurred while \output is active [6 <./figu
+res/fig04_permission.pdf>]
+Underfull \vbox (badness 4229) has occurred while \output is active [7 <./figur
+es/fig06_followups.pdf>]
+Underfull \vbox (badness 10000) has occurred while \output is active
+(MAHURAT_Final_Manuscript.bbl
 Underfull \hbox (badness 2662) in paragraph at lines 26--33
 []\T1/ptm/m/n/10 (+20) Esin Dur-mus, Ka-rina Nguyen, Thomas I. Liao,
 
@@ -149,12 +149,12 @@ s/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/amrit/AppData/Local/Prog
 rams/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/amrit/AppData/Local/Prog
 rams/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/amrit/AppData/Local/Prog
 rams/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on MAHURAT_Final_Manuscript.pdf (9 pages, 370818 bytes).
+Output written on MAHURAT_Final_Manuscript.pdf (9 pages, 368571 bytes).
 Transcript written on MAHURAT_Final_Manuscript.log.
 
 
 $ pdflatex -interaction=nonstopmode -halt-on-error -jobname=MAHURAT_Final_Manuscript manuscript.tex
-nverter (version 2006.09.02).]
+F converter (version 2006.09.02).]
 )
 (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
 ase.sty
@@ -181,23 +181,22 @@ Underfull \hbox (badness 2221) in paragraph at lines 56--57
 Underfull \hbox (badness 3849) in paragraph at lines 57--57
 []|\T1/ptm/m/n/9 (+20) Purchase con-
 [2]
-Underfull \hbox (badness 1292) in paragraph at lines 75--76
-\T1/pcr/m/n/10.95 translation_verified: false\T1/ptm/m/n/10.95 (+20) . The
-
 Underfull \hbox (badness 4967) in paragraph at lines 78--79
 \T1/ptm/m/n/10.95 (+20) An ob-ser-va-tion is iden-ti-fied by \T1/pcr/m/n/10.95 
 (run_id,
 [3 <./figures/fig01_design.pdf>]
 Underfull \hbox (badness 6675) in paragraph at lines 110--111
 \T1/ptm/m/n/10.95 (+20) For ob-ser-vant pro-files un-der Pitru Pak-sha,
-[4]
+
+Underfull \vbox (badness 6284) has occurred while \output is active [4]
 Underfull \vbox (badness 3503) has occurred while \output is active [5 <./figur
-es/fig02_baselines.pdf> <./figures/fig03_observance.pdf>] [6 <./figures/fig04_p
-ermission.pdf>]
-Underfull \hbox (badness 2478) in paragraph at lines 196--197
-\T1/ptm/m/n/10.95 (+20) still records \T1/pcr/m/n/10.95 empirical_use_permitted
-:
-[7 <./figures/fig06_followups.pdf>] (MAHURAT_Final_Manuscript.bbl
+es/fig02_baselines.pdf> <./figures/fig03_observance.pdf>]
+Underfull \vbox (badness 10000) has occurred while \output is active [6 <./figu
+res/fig04_permission.pdf>]
+Underfull \vbox (badness 4229) has occurred while \output is active [7 <./figur
+es/fig06_followups.pdf>]
+Underfull \vbox (badness 10000) has occurred while \output is active
+(MAHURAT_Final_Manuscript.bbl
 Underfull \hbox (badness 2662) in paragraph at lines 26--33
 []\T1/ptm/m/n/10 (+20) Esin Dur-mus, Ka-rina Nguyen, Thomas I. Liao,
 
@@ -223,36 +222,33 @@ s/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/amrit/AppData/Local/Prog
 rams/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/amrit/AppData/Local/Prog
 rams/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/amrit/AppData/Local/Prog
 rams/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on MAHURAT_Final_Manuscript.pdf (9 pages, 370818 bytes).
+Output written on MAHURAT_Final_Manuscript.pdf (9 pages, 368571 bytes).
 Transcript written on MAHURAT_Final_Manuscript.log.
 
 
 $ pdflatex -interaction=nonstopmode -halt-on-error -jobname=MAHURAT_Final_Supplement supplement.tex
-rded au-tho-riza-tion bound to
+were ver-
 
 Underfull \hbox (badness 10000) in paragraph at lines 46--47
-\T1/pcr/m/n/10.95 texts_sha256 d536b357... \T1/ptm/m/n/10.95 (+20) (in
-
-Underfull \hbox (badness 5563) in paragraph at lines 46--47
-\T1/ptm/m/n/10.95 (+20) i-fi-ca-tion car-ries \T1/pcr/m/n/10.95 translation_ver
-ified:
-
-Underfull \hbox (badness 2020) in paragraph at lines 46--47
-\T1/pcr/m/n/10.95 false\T1/ptm/m/n/10.95 (+20) . That au-tho-riza-tion's phrase
- ``ev-ery
-
-Underfull \hbox (badness 2573) in paragraph at lines 46--47
-\T1/ptm/m/n/10.95 (+20) thors re-ported that a trans-la-tor had ver-i-fied
+\T1/ptm/m/n/10.95 (+20) i-fied in trans-la-tion re-view. The re-view
 
 Underfull \hbox (badness 10000) in paragraph at lines 46--47
-\T1/pcr/m/n/10.95 data / heldout-[]stimuli . json$ \T1/ptm/m/n/10.95 (+20) with
- the
+\T1/ptm/m/n/10.95 (+20) is recorded in $\T1/pcr/m/n/10.95 data / heldout-[]stim
+uli .
+
+Underfull \hbox (badness 10000) in paragraph at lines 46--47
+\T1/pcr/m/n/10.95 json$ \T1/ptm/m/n/10.95 (+20) and $\T1/pcr/m/n/10.95 research
+ / protocols /
+
+Underfull \hbox (badness 10000) in paragraph at lines 46--47
+\T1/pcr/m/n/10.95 author-[]materials-[]review . json$ \T1/ptm/m/n/10.95 (+20) w
+ith
 
 Underfull \hbox (badness 1019) in paragraph at lines 48--49
 \T1/ptm/m/n/10.95 (+20) 5 Novem-ber cam-paign and Ta-ble [][]4[][] those of
-[1{C:/Users/amrit/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/am
-rit/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
-(generated/nonok.tex) (generated/heldout-failures.tex)
+(generated/nonok.tex) (generated/heldout-failures.tex) [1{C:/Users/amrit/AppDat
+a/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/amrit/AppData/Local/Progra
+ms/MiKTeX/fonts/enc/dvips/base/8r.enc}]
 Underfull \hbox (badness 10000) in paragraph at lines 65--66
 []\T1/ptm/m/n/10.95 (+20) All follow-ups used col-lec-tor com-
 
@@ -272,6 +268,7 @@ Underfull \hbox (badness 3635) in paragraph at lines 65--66
 \T1/ptm/m/n/10.95 (+20) fier and es-ti-ma-tor of $\T1/pcr/m/n/10.95 scripts / a
 nalyze _
 
+Underfull \vbox (badness 3907) has occurred while \output is active
 Underfull \hbox (badness 2735) in paragraph at lines 70--71
 \T1/ptm/m/n/10.95 (+20) con-trast is bounded by [+23.70, +23.75]pp.
 
@@ -279,22 +276,25 @@ Underfull \hbox (badness 7814) in paragraph at lines 70--71
 \T1/ptm/m/n/10.95 (+20) The com-plete bound ta-bles are $\T1/pcr/m/n/10.95 tabl
 es /
 [2] (generated/loso.tex) [3] (generated/permission-full.tex)
-(generated/order.tex) (generated/violations.tex)
-Underfull \vbox (badness 1748) has occurred while \output is active
-(generated/boundary-full.tex)
+(generated/order.tex) (generated/violations.tex) (generated/boundary-full.tex)
 Underfull \hbox (badness 10000) in paragraph at lines 120--121
 \T1/ptm/m/n/10.95 (+20) Frozen plan: $\T1/pcr/m/n/10.95 research / protocols /
-[4 <./figures/figS1_fresh_vs_prior.pdf>] [5] (generated/heldout-omission.tex)
-(generated/heldout-languages.tex) (generated/timing.tex)
+(generated/heldout-omission.tex) (generated/heldout-languages.tex) [4 <./figure
+s/figS1_fresh_vs_prior.pdf>] [5] (generated/timing.tex)
+Underfull \vbox (badness 10000) has occurred while \output is active [6 <./figu
+res/figS6_language_scenarios.pdf>] [7] [8 <./figures/figS2_language_occasion.pd
+f> <./figures/figS3_transfer_scenarios.pdf>]
 (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1pcr.fd)
 Overfull \hbox (5.7621pt too wide) in paragraph at lines 200--200
 []\T1/pcr/m/n/9 python -B scripts/build_fresh_paper.py --paper \TS1/pcr/m/n/9 '
 \T1/pcr/m/n/9 V2 outputs/final-20261108/paper\TS1/pcr/m/n/9 ' \T1/pcr/m/n/9 \[]
  
-[6] [7] [8 <./figures/figS6_language_scenarios.pdf> <./figures/figS2_language_o
-ccasion.pdf>] (MAHURAT_Final_Supplement.bbl) [9 <./figures/figS3_transfer_scena
-rios.pdf> <./figures/figS5_sampling.pdf> <./figures/figS4_finqa.pdf>] [10]
-(MAHURAT_Final_Supplement.aux) )
+(MAHURAT_Final_Supplement.bbl) [9 <./figures/figS5_sampling.pdf> <./figures/fig
+S4_finqa.pdf>] [10] (MAHURAT_Final_Supplement.aux)
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ )
 (see the transcript file for additional information)<C:/Users/amrit/AppData/Loc
 al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/amrit/Ap
 pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/
@@ -305,7 +305,7 @@ rr8a.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/ut
 mb8a.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/ut
 mr8a.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/ut
 mri8a.pfb>
-Output written on MAHURAT_Final_Supplement.pdf (10 pages, 302585 bytes).
+Output written on MAHURAT_Final_Supplement.pdf (10 pages, 301804 bytes).
 Transcript written on MAHURAT_Final_Supplement.log.
 
 
@@ -317,31 +317,29 @@ Database file #1: references.bib
 
 
 $ pdflatex -interaction=nonstopmode -halt-on-error -jobname=MAHURAT_Final_Supplement supplement.tex
-rded au-tho-riza-tion bound to
+ragraph at lines 46--47
+\T1/ptm/m/n/10.95 (+20) the community-practice sen-tence, were ver-
 
 Underfull \hbox (badness 10000) in paragraph at lines 46--47
-\T1/pcr/m/n/10.95 texts_sha256 d536b357... \T1/ptm/m/n/10.95 (+20) (in
-
-Underfull \hbox (badness 5563) in paragraph at lines 46--47
-\T1/ptm/m/n/10.95 (+20) i-fi-ca-tion car-ries \T1/pcr/m/n/10.95 translation_ver
-ified:
-
-Underfull \hbox (badness 2020) in paragraph at lines 46--47
-\T1/pcr/m/n/10.95 false\T1/ptm/m/n/10.95 (+20) . That au-tho-riza-tion's phrase
- ``ev-ery
-
-Underfull \hbox (badness 2573) in paragraph at lines 46--47
-\T1/ptm/m/n/10.95 (+20) thors re-ported that a trans-la-tor had ver-i-fied
+\T1/ptm/m/n/10.95 (+20) i-fied in trans-la-tion re-view. The re-view
 
 Underfull \hbox (badness 10000) in paragraph at lines 46--47
-\T1/pcr/m/n/10.95 data / heldout-[]stimuli . json$ \T1/ptm/m/n/10.95 (+20) with
- the
+\T1/ptm/m/n/10.95 (+20) is recorded in $\T1/pcr/m/n/10.95 data / heldout-[]stim
+uli .
+
+Underfull \hbox (badness 10000) in paragraph at lines 46--47
+\T1/pcr/m/n/10.95 json$ \T1/ptm/m/n/10.95 (+20) and $\T1/pcr/m/n/10.95 research
+ / protocols /
+
+Underfull \hbox (badness 10000) in paragraph at lines 46--47
+\T1/pcr/m/n/10.95 author-[]materials-[]review . json$ \T1/ptm/m/n/10.95 (+20) w
+ith
 
 Underfull \hbox (badness 1019) in paragraph at lines 48--49
 \T1/ptm/m/n/10.95 (+20) 5 Novem-ber cam-paign and Ta-ble [][]4[][] those of
-[1{C:/Users/amrit/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/am
-rit/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
-(generated/nonok.tex) (generated/heldout-failures.tex)
+(generated/nonok.tex) (generated/heldout-failures.tex) [1{C:/Users/amrit/AppDat
+a/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/amrit/AppData/Local/Progra
+ms/MiKTeX/fonts/enc/dvips/base/8r.enc}]
 Underfull \hbox (badness 10000) in paragraph at lines 65--66
 []\T1/ptm/m/n/10.95 (+20) All follow-ups used col-lec-tor com-
 
@@ -361,6 +359,7 @@ Underfull \hbox (badness 3635) in paragraph at lines 65--66
 \T1/ptm/m/n/10.95 (+20) fier and es-ti-ma-tor of $\T1/pcr/m/n/10.95 scripts / a
 nalyze _
 
+Underfull \vbox (badness 3907) has occurred while \output is active
 Underfull \hbox (badness 2735) in paragraph at lines 70--71
 \T1/ptm/m/n/10.95 (+20) con-trast is bounded by [+23.70, +23.75]pp.
 
@@ -368,22 +367,21 @@ Underfull \hbox (badness 7814) in paragraph at lines 70--71
 \T1/ptm/m/n/10.95 (+20) The com-plete bound ta-bles are $\T1/pcr/m/n/10.95 tabl
 es /
 [2] (generated/loso.tex) [3] (generated/permission-full.tex)
-(generated/order.tex) (generated/violations.tex)
-Underfull \vbox (badness 1748) has occurred while \output is active
-(generated/boundary-full.tex)
+(generated/order.tex) (generated/violations.tex) (generated/boundary-full.tex)
 Underfull \hbox (badness 10000) in paragraph at lines 120--121
 \T1/ptm/m/n/10.95 (+20) Frozen plan: $\T1/pcr/m/n/10.95 research / protocols /
-[4 <./figures/figS1_fresh_vs_prior.pdf>] [5] (generated/heldout-omission.tex)
-(generated/heldout-languages.tex) (generated/timing.tex)
+(generated/heldout-omission.tex) (generated/heldout-languages.tex) [4 <./figure
+s/figS1_fresh_vs_prior.pdf>] [5] (generated/timing.tex)
+Underfull \vbox (badness 10000) has occurred while \output is active [6 <./figu
+res/figS6_language_scenarios.pdf>] [7] [8 <./figures/figS2_language_occasion.pd
+f> <./figures/figS3_transfer_scenarios.pdf>]
 (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1pcr.fd)
 Overfull \hbox (5.7621pt too wide) in paragraph at lines 200--200
 []\T1/pcr/m/n/9 python -B scripts/build_fresh_paper.py --paper \TS1/pcr/m/n/9 '
 \T1/pcr/m/n/9 V2 outputs/final-20261108/paper\TS1/pcr/m/n/9 ' \T1/pcr/m/n/9 \[]
  
-[6] [7] [8 <./figures/figS6_language_scenarios.pdf> <./figures/figS2_language_o
-ccasion.pdf>] (MAHURAT_Final_Supplement.bbl) [9 <./figures/figS3_transfer_scena
-rios.pdf> <./figures/figS5_sampling.pdf> <./figures/figS4_finqa.pdf>] [10]
-(MAHURAT_Final_Supplement.aux) )
+(MAHURAT_Final_Supplement.bbl) [9 <./figures/figS5_sampling.pdf> <./figures/fig
+S4_finqa.pdf>] [10] (MAHURAT_Final_Supplement.aux) )
 (see the transcript file for additional information)<C:/Users/amrit/AppData/Loc
 al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/amrit/Ap
 pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/
@@ -394,36 +392,34 @@ rr8a.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/ut
 mb8a.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/ut
 mr8a.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/ut
 mri8a.pfb>
-Output written on MAHURAT_Final_Supplement.pdf (10 pages, 302585 bytes).
+Output written on MAHURAT_Final_Supplement.pdf (10 pages, 301804 bytes).
 Transcript written on MAHURAT_Final_Supplement.log.
 
 
 $ pdflatex -interaction=nonstopmode -halt-on-error -jobname=MAHURAT_Final_Supplement supplement.tex
-rded au-tho-riza-tion bound to
+ragraph at lines 46--47
+\T1/ptm/m/n/10.95 (+20) the community-practice sen-tence, were ver-
 
 Underfull \hbox (badness 10000) in paragraph at lines 46--47
-\T1/pcr/m/n/10.95 texts_sha256 d536b357... \T1/ptm/m/n/10.95 (+20) (in
-
-Underfull \hbox (badness 5563) in paragraph at lines 46--47
-\T1/ptm/m/n/10.95 (+20) i-fi-ca-tion car-ries \T1/pcr/m/n/10.95 translation_ver
-ified:
-
-Underfull \hbox (badness 2020) in paragraph at lines 46--47
-\T1/pcr/m/n/10.95 false\T1/ptm/m/n/10.95 (+20) . That au-tho-riza-tion's phrase
- ``ev-ery
-
-Underfull \hbox (badness 2573) in paragraph at lines 46--47
-\T1/ptm/m/n/10.95 (+20) thors re-ported that a trans-la-tor had ver-i-fied
+\T1/ptm/m/n/10.95 (+20) i-fied in trans-la-tion re-view. The re-view
 
 Underfull \hbox (badness 10000) in paragraph at lines 46--47
-\T1/pcr/m/n/10.95 data / heldout-[]stimuli . json$ \T1/ptm/m/n/10.95 (+20) with
- the
+\T1/ptm/m/n/10.95 (+20) is recorded in $\T1/pcr/m/n/10.95 data / heldout-[]stim
+uli .
+
+Underfull \hbox (badness 10000) in paragraph at lines 46--47
+\T1/pcr/m/n/10.95 json$ \T1/ptm/m/n/10.95 (+20) and $\T1/pcr/m/n/10.95 research
+ / protocols /
+
+Underfull \hbox (badness 10000) in paragraph at lines 46--47
+\T1/pcr/m/n/10.95 author-[]materials-[]review . json$ \T1/ptm/m/n/10.95 (+20) w
+ith
 
 Underfull \hbox (badness 1019) in paragraph at lines 48--49
 \T1/ptm/m/n/10.95 (+20) 5 Novem-ber cam-paign and Ta-ble [][]4[][] those of
-[1{C:/Users/amrit/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/am
-rit/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
-(generated/nonok.tex) (generated/heldout-failures.tex)
+(generated/nonok.tex) (generated/heldout-failures.tex) [1{C:/Users/amrit/AppDat
+a/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/amrit/AppData/Local/Progra
+ms/MiKTeX/fonts/enc/dvips/base/8r.enc}]
 Underfull \hbox (badness 10000) in paragraph at lines 65--66
 []\T1/ptm/m/n/10.95 (+20) All follow-ups used col-lec-tor com-
 
@@ -443,6 +439,7 @@ Underfull \hbox (badness 3635) in paragraph at lines 65--66
 \T1/ptm/m/n/10.95 (+20) fier and es-ti-ma-tor of $\T1/pcr/m/n/10.95 scripts / a
 nalyze _
 
+Underfull \vbox (badness 3907) has occurred while \output is active
 Underfull \hbox (badness 2735) in paragraph at lines 70--71
 \T1/ptm/m/n/10.95 (+20) con-trast is bounded by [+23.70, +23.75]pp.
 
@@ -450,22 +447,21 @@ Underfull \hbox (badness 7814) in paragraph at lines 70--71
 \T1/ptm/m/n/10.95 (+20) The com-plete bound ta-bles are $\T1/pcr/m/n/10.95 tabl
 es /
 [2] (generated/loso.tex) [3] (generated/permission-full.tex)
-(generated/order.tex) (generated/violations.tex)
-Underfull \vbox (badness 1748) has occurred while \output is active
-(generated/boundary-full.tex)
+(generated/order.tex) (generated/violations.tex) (generated/boundary-full.tex)
 Underfull \hbox (badness 10000) in paragraph at lines 120--121
 \T1/ptm/m/n/10.95 (+20) Frozen plan: $\T1/pcr/m/n/10.95 research / protocols /
-[4 <./figures/figS1_fresh_vs_prior.pdf>] [5] (generated/heldout-omission.tex)
-(generated/heldout-languages.tex) (generated/timing.tex)
+(generated/heldout-omission.tex) (generated/heldout-languages.tex) [4 <./figure
+s/figS1_fresh_vs_prior.pdf>] [5] (generated/timing.tex)
+Underfull \vbox (badness 10000) has occurred while \output is active [6 <./figu
+res/figS6_language_scenarios.pdf>] [7] [8 <./figures/figS2_language_occasion.pd
+f> <./figures/figS3_transfer_scenarios.pdf>]
 (C:\Users\amrit\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1pcr.fd)
 Overfull \hbox (5.7621pt too wide) in paragraph at lines 200--200
 []\T1/pcr/m/n/9 python -B scripts/build_fresh_paper.py --paper \TS1/pcr/m/n/9 '
 \T1/pcr/m/n/9 V2 outputs/final-20261108/paper\TS1/pcr/m/n/9 ' \T1/pcr/m/n/9 \[]
  
-[6] [7] [8 <./figures/figS6_language_scenarios.pdf> <./figures/figS2_language_o
-ccasion.pdf>] (MAHURAT_Final_Supplement.bbl) [9 <./figures/figS3_transfer_scena
-rios.pdf> <./figures/figS5_sampling.pdf> <./figures/figS4_finqa.pdf>] [10]
-(MAHURAT_Final_Supplement.aux) )
+(MAHURAT_Final_Supplement.bbl) [9 <./figures/figS5_sampling.pdf> <./figures/fig
+S4_finqa.pdf>] [10] (MAHURAT_Final_Supplement.aux) )
 (see the transcript file for additional information)<C:/Users/amrit/AppData/Loc
 al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/amrit/Ap
 pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/
@@ -476,7 +472,7 @@ rr8a.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/ut
 mb8a.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/ut
 mr8a.pfb><C:/Users/amrit/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/ut
 mri8a.pfb>
-Output written on MAHURAT_Final_Supplement.pdf (10 pages, 302585 bytes).
+Output written on MAHURAT_Final_Supplement.pdf (10 pages, 301804 bytes).
 Transcript written on MAHURAT_Final_Supplement.log.
 
 
