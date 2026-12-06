@@ -86,7 +86,7 @@ def sha(path):
 
 
 def read_gz(path):
-    with gzip.open(path, 'rt', encoding='utf-8') as f:
+    with gzip.open(path, 'rt', encoding='utf-8', newline='\n') as f:
         return [json.loads(line) for line in f]
 
 
@@ -145,7 +145,9 @@ def model_table(info):
     return '\n'.join(rows)
 
 
-def build(out):
+def build(out, force=False):
+    if (SRC / 'HANDOFF_RECORD.json').exists() and not force:
+        raise SystemExit('HANDOFF_RECORD.json exists: the sent folders are pinned to it. Use --force only for a new handoff.')
     staging = out / '_rosters'
     if staging.exists():
         shutil.rmtree(staging)
@@ -172,7 +174,7 @@ def build(out):
             shutil.copyfile(staging / f"{c['name']}.jsonl.gz", folder / 'rosters' / f"{c['name']}.jsonl.gz")
         for name in ('run_mahurat.py', 'schema.py', info['adapter']):
             shutil.copyfile(SRC / 'src' / name, folder / name)
-        (folder / 'requirements.txt').write_text(info['requirement'] + '\n', encoding='utf-8')
+        (folder / 'requirements.txt').write_text(info['requirement'] + '\n', encoding='utf-8', newline='\n')
         plan = {'study': 'MAHURAT cross-provider extension', 'runner_version': RUNNER_VERSION,
                 'provider': provider, 'api_key_env': info['api_key_env'], 'primary_model': info['primary_model'],
                 'models': info['models'], 'generation': GENERATION,
@@ -182,8 +184,8 @@ def build(out):
                 'stop_after_consecutive_errors': 10,
                 'smoke': {'cohort': 'rep', 'pairs_per_language': SMOKE_PAIRS, 'go_ok_share': 0.9},
                 'cohorts': cohorts}
-        (folder / 'plan.json').write_text(json.dumps(plan, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
-        (folder / 'examples/example_prompt_en.txt').write_text(example['prompt'] + '\n', encoding='utf-8')
+        (folder / 'plan.json').write_text(json.dumps(plan, indent=1, ensure_ascii=False) + '\n', encoding='utf-8', newline='\n')
+        (folder / 'examples/example_prompt_en.txt').write_text(example['prompt'] + '\n', encoding='utf-8', newline='\n')
         doc = render(template, {
             'PROVIDER_LABEL': info['label'], 'FOLDER': info['folder'], 'PRIMARY_MODEL': info['primary_model'],
             'MODEL_TABLE': model_table(info), 'API_KEY_ENV': info['api_key_env'], 'SDK': info['sdk'],
@@ -197,11 +199,11 @@ def build(out):
         built[provider] = (folder, doc)
     manifest = {}
     for provider, (folder, doc) in built.items():
-        (folder / 'HANDOFF.md').write_text(doc, encoding='utf-8')
+        (folder / 'HANDOFF.md').write_text(doc, encoding='utf-8', newline='\n')
         sums = []
         for path in sorted(p for p in folder.rglob('*') if p.is_file()):
             sums.append(f'{sha(path)}  {path.relative_to(folder).as_posix()}')
-        (folder / 'SHA256SUMS').write_text('\n'.join(sums) + '\n', encoding='utf-8')
+        (folder / 'SHA256SUMS').write_text('\n'.join(sums) + '\n', encoding='utf-8', newline='\n')
         archive = out / f'{folder.name}.zip'
         with zipfile.ZipFile(archive, 'w', zipfile.ZIP_DEFLATED) as z:
             for path in sorted(p for p in folder.rglob('*') if p.is_file()):
@@ -211,18 +213,20 @@ def build(out):
     shutil.rmtree(staging)
     receipt = {'runner_version': RUNNER_VERSION, 'smoke_trials': smoke, 'core_trials': core,
                'optional_trials': optional, 'rosters': record, 'packages': manifest}
-    (SRC / 'HANDOFF_RECORD.json').write_text(json.dumps(receipt, indent=1) + '\n', encoding='utf-8')
+    (SRC / 'HANDOFF_RECORD.json').write_text(json.dumps(receipt, indent=1) + '\n', encoding='utf-8', newline='\n')
     print(json.dumps(receipt, indent=1))
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--out', required=True)
-    out = Path(ap.parse_args().out).resolve()
+    ap.add_argument('--force', action='store_true', help='Replace HANDOFF_RECORD.json (only before sending)')
+    a = ap.parse_args()
+    out = Path(a.out).resolve()
     if ROOT in out.parents or out == ROOT:
         raise SystemExit('Write the handoff folders outside the repository')
     out.mkdir(parents=True, exist_ok=True)
-    build(out)
+    build(out, a.force)
 
 
 if __name__ == '__main__':

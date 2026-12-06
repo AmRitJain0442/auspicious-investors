@@ -43,14 +43,17 @@ def write_gz(path, rows):
     path.write_bytes(buffer.getvalue())
 
 
-def gemini_permission_collection(source):
-    """The permission collection block of the Gemini run on the same roster (analysis metadata only)."""
-    folder = ROOT / Path(source).parent
-    for candidate in (folder / 'records.jsonl.gz', folder.parent / 'model/records.jsonl.gz'):
-        if candidate.exists():
-            with gzip.open(candidate, 'rt', encoding='utf-8') as f:
-                return json.loads(f.readline()).get('collection', {}).get('permission_collection')
-    return None
+def parse_lines(raw):
+    """Parse JSONL as the runner does: a line cut off by a crash is skipped (that trial was re-run)."""
+    rows, torn = [], 0
+    for line in raw.decode('utf-8').splitlines():
+        if not line.strip():
+            continue
+        try:
+            rows.append(json.loads(line))
+        except json.JSONDecodeError:
+            torn += 1
+    return rows, torn
 
 
 def ingest(zip_path, out):
@@ -76,13 +79,24 @@ def ingest(zip_path, out):
         raw = z.read(f'{base}/{cohort}/records.jsonl')
         if sha_bytes(raw) != info['records_sha256']:
             raise SystemExit(f'{cohort}: records file does not match MANIFEST')
-        returned = [json.loads(line) for line in raw.decode('utf-8').splitlines() if line.strip()]
+        returned, torn = parse_lines(raw)
         trials = read_gz(ROOT / source['source'])
         roster = {t['trial_id']: t for t in trials}
         seen = Counter(r['trial_id'] for r in returned)
-        if set(seen) != set(roster) or any(v != 1 for v in seen.values()):
-            raise SystemExit(f'{cohort}: not exactly one record per planned trial')
-        mode = gemini_permission_collection(source['source'])
+        if any(v != 1 for v in seen.values()) or not set(seen) <= set(roster):
+            raise SystemExit(f'{cohort}: duplicate or unplanned records')
+        missing = set(roster) - set(seen)
+        if missing:
+            # Allowed only for prompts that never got an answer: keep their last error as the terminal record.
+            if 'errors_sha256' not in info:
+                raise SystemExit(f'{cohort}: {len(missing)} planned trials have no record')
+            errors_raw = z.read(f'{base}/{cohort}/errors.jsonl')
+            if sha_bytes(errors_raw) != info['errors_sha256']:
+                raise SystemExit(f'{cohort}: errors file does not match MANIFEST')
+            last_error = {r['trial_id']: r for r in parse_lines(errors_raw)[0]}
+            if not missing <= set(last_error):
+                raise SystemExit(f'{cohort}: planned trials missing without any error record')
+            returned += [last_error[t] for t in sorted(missing)]
         rows, versions = [], Counter()
         for r in returned:
             trial = roster[r['trial_id']]
@@ -104,8 +118,6 @@ def ingest(zip_path, out):
                 'started_at': result.get('started_at'), 'elapsed_seconds': result.get('elapsed_seconds')}
             collection = {'cross_provider': {'runner_version': r['runner_version'], 'zip': zip_path.name,
                                              'plan_sha256': manifest['plan_sha256']}}
-            if mode is not None:
-                collection['permission_collection'] = mode
             rows.append({'trial': trial, 'result': study_result, 'collection': collection})
         folder = target / cohort
         folder.mkdir(parents=True)
@@ -114,7 +126,8 @@ def ingest(zip_path, out):
         review = (ROOT / source['source']).with_name('trials.jsonl.review.json')
         if review.exists():  # review context the permission analysis reads next to its roster
             shutil.copyfile(review, folder / 'trials.jsonl.review.json')
-        report['cohorts'][cohort] = {'trials': len(rows), 'statuses': dict(Counter(x['result']['status'] for x in rows)),
+        report['cohorts'][cohort] = {'trials': len(rows), 'unreadable_lines_skipped': torn,
+                                     'statuses': dict(Counter(x['result']['status'] for x in rows)),
                                      'model_versions': dict(versions), 'source_roster': source['source']}
     (target / 'INGEST.json').write_text(json.dumps(report, indent=1) + '\n', encoding='utf-8')
     print(json.dumps(report, indent=1))

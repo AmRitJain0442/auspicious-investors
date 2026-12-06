@@ -229,6 +229,8 @@ def collect(model, cohort, trials, out_dir, *, concurrency, rpm, max_usd, label)
     client = module.make_client()
     out_dir.mkdir(parents=True, exist_ok=True)
     path = out_dir / "records.jsonl"
+    # Only answered trials (ok / invalid / blocked) are final. A trial that never got an answer
+    # after all attempts goes to errors.jsonl and is tried again on the next run.
     done = {r["trial_id"] for r in read_records(path)}
     todo = [t for t in trials if t["trial_id"] not in done]
     for t in todo:
@@ -242,7 +244,8 @@ def collect(model, cohort, trials, out_dir, *, concurrency, rpm, max_usd, label)
         raise SystemExit(f"Budget already reached (US${budget_used:.2f} of {max_usd}); nothing sent")
     gate, lock = RateGate(rpm), threading.Lock()
     counts, consecutive_errors, stop = Counter(), 0, None
-    with open(path, "a", encoding="utf-8") as sink, ThreadPoolExecutor(max_workers=concurrency) as pool:
+    with open(path, "a", encoding="utf-8") as sink, open(out_dir / "errors.jsonl", "a", encoding="utf-8") as errors, \
+            ThreadPoolExecutor(max_workers=concurrency) as pool:
         pending, queue = set(), iter(todo)
         while True:
             while stop is None and len(pending) < concurrency:
@@ -264,10 +267,11 @@ def collect(model, cohort, trials, out_dir, *, concurrency, rpm, max_usd, label)
                 trial = future.trial
                 record = {"trial_id": trial["trial_id"], "cohort": cohort, "prompt_sha256": trial["prompt_sha256"],
                           "runner_version": RUNNER_VERSION, "result": result}
+                target = errors if result["status"] == "error" else sink
                 with lock:
-                    sink.write(json.dumps(record, ensure_ascii=False) + "\n")
-                    sink.flush()
-                    os.fsync(sink.fileno())
+                    target.write(json.dumps(record, ensure_ascii=False) + "\n")
+                    target.flush()
+                    os.fsync(target.fileno())
                 counts[result["status"]] += 1
                 budget_used += record_cost(record, model)
                 consecutive_errors = consecutive_errors + 1 if result["status"] == "error" else 0
@@ -374,19 +378,23 @@ def cmd_run(args):
 def cohort_state(model, cohort):
     trials = load_roster(cohort["name"])
     ids = {t["trial_id"] for t in trials}
-    records = read_records(model_dir(model) / cohort["name"] / "records.jsonl")
+    folder = model_dir(model) / cohort["name"]
+    records = read_records(folder / "records.jsonl")
     seen = Counter(r["trial_id"] for r in records)
-    return trials, ids, records, seen
+    unanswered = {r["trial_id"] for r in read_records(folder / "errors.jsonl")} - set(seen)
+    return trials, ids, records, seen, unanswered
 
 
 def cmd_status(args):
     print(f"Model {args.model}; estimated spend so far US${spent(args.model):.2f}")
     for cohort in PLAN["cohorts"]:
-        trials, ids, records, seen = cohort_state(args.model, cohort)
+        trials, ids, records, seen, unanswered = cohort_state(args.model, cohort)
         statuses = Counter(r["result"]["status"] for r in records)
-        state = "complete" if set(seen) == ids else ("not started" if not records else "in progress")
+        state = ("complete" if set(seen) == ids else
+                 "not started" if not records and not unanswered else "in progress")
         dup = sum(1 for v in seen.values() if v > 1)
         print(f"  {cohort['name']:<10} {len(set(seen) & ids):>6}/{len(ids):<6} {state:<12} {dict(statuses)}"
+              + (f"  unanswered after retries: {len(unanswered)} (re-run to retry)" if unanswered else "")
               + (f"  DUPLICATES: {dup}" if dup else ""))
 
 
@@ -396,19 +404,29 @@ def cmd_package(args):
                 "plan_sha256": sha256_file(HERE / "plan.json"), "packaged_at": now(), "cohorts": {}}
     files = []
     for cohort in PLAN["cohorts"]:
-        trials, ids, records, seen = cohort_state(args.model, cohort)
-        if not records:
+        trials, ids, records, seen, unanswered = cohort_state(args.model, cohort)
+        if not records and not unanswered:
             continue
-        if set(seen) != ids or any(v > 1 for v in seen.values()):
-            raise SystemExit(f"Cohort {cohort['name']} is incomplete or has duplicates; finish it (re-run the same "
-                             "run command) or delete its folder before packaging.")
+        missing = ids - set(seen)
+        if any(v > 1 for v in seen.values()):
+            raise SystemExit(f"Cohort {cohort['name']} has duplicate records; stop and tell the authors.")
+        if missing and not (args.allow_unanswered and missing <= unanswered):
+            raise SystemExit(f"Cohort {cohort['name']} is incomplete ({len(missing)} trials without an answer); "
+                             "re-run the same run command. If some prompts still get no answer after several "
+                             "re-runs on different days, package with --allow-unanswered and tell the authors.")
         path = base / cohort["name"] / "records.jsonl"
-        manifest["cohorts"][cohort["name"]] = {
+        entry = {
             "trials": len(ids), "statuses": dict(Counter(r["result"]["status"] for r in records)),
+            "unanswered_after_retries": len(missing),
             "model_versions": dict(Counter(r["result"].get("model_version") for r in records)),
             "roster_sha256": cohort["roster_sha256"], "records_sha256": sha256_file(path),
-            "first_started_at": min(r["result"]["started_at"] for r in records),
-            "last_finished_at": max(r["result"]["finished_at"] for r in records)}
+            "first_started_at": min((r["result"]["started_at"] for r in records), default=None),
+            "last_finished_at": max((r["result"]["finished_at"] for r in records), default=None)}
+        errors = base / cohort["name"] / "errors.jsonl"
+        if errors.exists():
+            entry["errors_sha256"] = sha256_file(errors)
+            files.append(errors)
+        manifest["cohorts"][cohort["name"]] = entry
         files.append(path)
     smoke = base / "_smoke" / "records.jsonl"
     if smoke.exists():
@@ -443,6 +461,9 @@ def main():
             p.add_argument("--rpm", type=int, default=PLAN["default_rpm"])
         if name == "run":
             p.add_argument("--cohort", required=True)
+        if name == "package":
+            p.add_argument("--allow-unanswered", action="store_true",
+                           help="Package cohorts whose only gaps are prompts that never got an answer")
     args = ap.parse_args()
     if getattr(args, "model", None) and args.model not in PLAN["models"]:
         raise SystemExit(f"Model {args.model} is not in plan.json; allowed: {list(PLAN['models'])}")

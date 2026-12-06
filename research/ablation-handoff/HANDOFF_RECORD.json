@@ -72,16 +72,16 @@
   "anthropic": {
    "folder": "MAHURAT_Handoff_Claude",
    "zip": "MAHURAT_Handoff_Claude.zip",
-   "zip_sha256": "92ad12b3796c45128c80c78aff05e001c742a2ab75aeca35a94730609068e319",
-   "zip_bytes": 11000416,
-   "plan_sha256": "1fffe546c37f59af2079ec35eff925101ae5da91599fe93fb1fcab543fabe36a"
+   "zip_sha256": "4bc2e7d6424510e263ce687043773da08a9f537b29370f5fa92c8a9bbfff595e",
+   "zip_bytes": 11001083,
+   "plan_sha256": "404d187a97e5d09cedbd85a4de1a10fe91c22e11f72aa6608c227f4d3884341b"
   },
   "openai": {
    "folder": "MAHURAT_Handoff_OpenAI",
    "zip": "MAHURAT_Handoff_OpenAI.zip",
-   "zip_sha256": "5387e225c7045eb672a9d00d76b8ab0b68c99ebf44c328ce2891477d0729b3d2",
-   "zip_bytes": 11000509,
-   "plan_sha256": "1de27fe591150966c2ba6f1377726ee03beaed98f4abeaa27328640ee96ca03b"
+   "zip_sha256": "f5c99137f449ad7b5d8224ed00e82a3bc82341012d3f7c1b462763633651050d",
+   "zip_bytes": 11001172,
+   "plan_sha256": "91046ac01fc6366b30bc1096aa09522f6a1e4dfe15ac6fd76bb6148b071549d5"
   }
  }
 }

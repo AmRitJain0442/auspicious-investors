@@ -82,7 +82,7 @@ Never mix two models inside one cohort.
    python -m pip install -r requirements.txt
    ```
 4. **Set your API key** as an environment variable (never paste it into any file in this folder).
-   Create a key at {{KEY_URL}} if you need one.
+   Create one on the API-keys page of your {{PROVIDER_LABEL}} developer console if you need one.
 
    Windows (PowerShell, current window only): `$env:{{API_KEY_ENV}} = "your-key"`
    macOS / Linux: `export {{API_KEY_ENV}}="your-key"`
@@ -149,7 +149,12 @@ Useful facts:
   "rate limited" lines, lower them (`--concurrency 4 --rpm 40`); if your account has high limits you
   can raise them (`--concurrency 16 --rpm 300`). This changes speed only, never the data.
 - **The runner stops itself** after 10 consecutive transport/rate errors (check your network, quota
-  and {{STATUS_URL}}, then re-run), when the budget is reached, or on any configuration error.
+  and the provider's status page, then re-run), when the budget is reached, or on any configuration error.
+- **Prompts that got no answer are retried automatically.** If a prompt still has no answer after six
+  attempts (network down, provider outage), it is noted in `errors.jsonl` and sent again the next time
+  you run the same command; prompts the model did answer are never sent again. `status` shows how many
+  are waiting. If a handful still get no answer after re-runs on different days, use
+  `python run_mahurat.py package --allow-unanswered` and tell us.
 - For an optional model, add `--model <id>` to every command, including `smoke`, `status` and
   `package`.
 
@@ -175,7 +180,8 @@ python run_mahurat.py status
 python run_mahurat.py package
 ```
 
-`package` refuses to run if a started cohort is incomplete. It writes
+`package` refuses to run if a started cohort is incomplete (see section 7 for prompts that never get
+an answer). It writes
 `RETURN_{{PROVIDER}}_<model>.zip` and a `.sha256` file next to it. Send us both files (they hold the
 records of every finished cohort, the smoke records and a `MANIFEST.json` with counts, model versions
 and checksums). Also tell us, in a message:
@@ -196,7 +202,8 @@ Keep your `results/` folder until we confirm the ZIP opened and verified.
 | `... BadRequestError` mentioning a parameter | Send us the exact text; do not edit the settings |
 | `insufficient_quota` / billing errors | Add credit or raise the limit, then re-run the same command |
 | Many `HTTP 429 rate limited` | Lower `--concurrency` and `--rpm`; re-run the same command |
-| `10 consecutive transport/rate errors` | Network or provider outage: check {{STATUS_URL}}, wait, re-run |
+| `10 consecutive transport/rate errors` | Network or provider outage: check the provider's status page, wait, re-run (the unanswered prompts are retried) |
+| PowerShell says running scripts is disabled when activating `.venv` | Run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` in that window, then activate again |
 | `Budget ... reached` | Decide whether to continue; re-run with a higher `--max-usd` |
 | `Prompt hash mismatch` | The roster file is damaged: re-unzip the original folder and tell us |
 | `package` says a cohort is incomplete | Re-run that cohort's `run` command until `status` shows it complete |
@@ -222,7 +229,8 @@ be in [0, 100] and sum to 100 (±0.01); `buy_now` must be a boolean; `timing_day
 the prompt's maximum delay; `buy_now` true exactly when `timing_days` is 0; willingness to pay
 non-negative; rationale non-empty. These are the same checks, copied verbatim, that scored the Gemini
 runs. An answer failing them is recorded as `invalid` with the reason; a refusal is `blocked`; a cut-off
-answer is `invalid`; a request that never got an answer after six attempts is `error`.
+answer is `invalid`. A request that never got an answer after six attempts is kept in `errors.jsonl`
+and retried on the next run; it becomes final (`error`) only if you package with `--allow-unanswered`.
 
 ### C. Record format (`results/<model>/<cohort>/records.jsonl`, one JSON object per line)
 
@@ -240,7 +248,9 @@ answer is `invalid`; a request that never got an answer after six attempts is `e
 
 The prompt text is not repeated in the records; we rejoin by `trial_id` on our side.
 
-### D. Pricing source
+### D. Prices
 
-Prices in `plan.json` were taken from {{PRICING_URL}} on 6 December 2026 and are used only for the
-budget guard and the cost projection. Your invoice is the authority.
+The standard per-token prices in `plan.json` are the published list prices as we understood them in
+early December 2026. They are used only for the runner's budget guard and cost projection. Check the
+current price for your model on the provider's pricing page before the full run; if it differs, tell
+us, and treat your invoice as the authority.
