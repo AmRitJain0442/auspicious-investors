@@ -82,6 +82,13 @@
    "zip_sha256": "f5c99137f449ad7b5d8224ed00e82a3bc82341012d3f7c1b462763633651050d",
    "zip_bytes": 11001172,
    "plan_sha256": "91046ac01fc6366b30bc1096aa09522f6a1e4dfe15ac6fd76bb6148b071549d5"
+  },
+  "sarvam": {
+   "folder": "MAHURAT_Handoff_GLM_Sarvam",
+   "zip": "MAHURAT_Handoff_GLM_Sarvam.zip",
+   "zip_sha256": "cb1d4bf57b47810b9da6571265a8af6bf3d341ecee32b0dcc4c681b3f74de3fd",
+   "zip_bytes": 11001543,
+   "plan_sha256": "2b292bb4bdc1d8c826b47a0a92dc858842fd41ee52be8a7ec81236bae0396da9"
   }
  }
 }

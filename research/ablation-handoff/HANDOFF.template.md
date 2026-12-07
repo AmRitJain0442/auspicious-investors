@@ -127,7 +127,7 @@ Smoke answers are kept separately (`results/<model>/_smoke/`) and are not part o
 
 ## 7. The full run
 
-Run each cohort in order. The default budget stop is US$400 per model across everything you run
+Run each cohort in order. The default budget stop is US${{MAX_USD}} per model across everything you run
 with that model (smoke included); raise or lower it with `--max-usd`.
 
 ```sh
@@ -145,7 +145,7 @@ Useful facts:
 - **Resuming is automatic.** If the run stops (Ctrl+C, crash, laptop sleep, budget stop), run the
   same command again: trials that already have a record are skipped.
 - **Progress** is printed every 50 answers. `python run_mahurat.py status` shows every cohort.
-- **Speed.** Defaults are 8 parallel requests and at most 120 requests per minute. If you see many
+- **Speed.** Defaults are {{CONCURRENCY}} parallel requests and at most {{RPM}} requests per minute. If you see many
   "rate limited" lines, lower them (`--concurrency 4 --rpm 40`); if your account has high limits you
   can raise them (`--concurrency 16 --rpm 300`). This changes speed only, never the data.
 - **The runner stops itself** after 10 consecutive transport/rate errors (check your network, quota

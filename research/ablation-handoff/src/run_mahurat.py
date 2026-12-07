@@ -119,6 +119,8 @@ def provider():
         import provider_claude as module
     elif PLAN["provider"] == "openai":
         import provider_openai as module
+    elif PLAN["provider"] == "sarvam":
+        import provider_sarvam as module
     else:
         raise SystemExit("Unknown provider in plan.json")
     return module

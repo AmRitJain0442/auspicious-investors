@@ -1,4 +1,4 @@
-"""Build the two self-contained cross-provider handoff folders (Claude and OpenAI).
+"""Build the self-contained cross-provider handoff folders (Claude, OpenAI, GLM on Sarvam).
 
 Each folder carries slim rosters (trial_id, prompt, prompt hash, pair, language, max delay) taken
 byte-for-byte from the frozen Gemini rosters, a standalone runner, a frozen plan.json and HANDOFF.md.
@@ -75,7 +75,28 @@ PROVIDERS = {
         'pricing_url': 'https://developers.openai.com/api/docs/pricing',
         'status_url': 'https://status.openai.com',
     },
+    'sarvam': {
+        'folder': 'MAHURAT_Handoff_GLM_Sarvam', 'label': 'Sarvam Token Factory (GLM)', 'adapter': 'provider_sarvam.py',
+        'sdk': 'openai', 'requirement': 'openai>=2.0', 'api_key_env': 'SARVAM_API_KEY',
+        'primary_model': 'glm5.3-flash',
+        # Sarvam bills in rupees: Rs 13.5 / Rs 45 per 1M tokens + 18% GST, at Rs 94 per US$ (pricing page).
+        'models': {
+            'glm5.3-flash': {'role': 'primary (Rs 13.5 / Rs 45 per 1M + 18% GST)',
+                             'usd_per_million_input': round(13.5 * 1.18 / 94, 4),
+                             'usd_per_million_output': round(45 * 1.18 / 94, 4)},
+        },
+        'effort_note': ('GLM-5.3 Flash on Sarvam always thinks (reasoning cannot be switched off); `reasoning_effort = '
+                        '"low"` is its lowest setting and the closest match to the low thinking used in the Gemini runs. '
+                        'Sampling is left at the API default.'),
+        'key_url': 'https://dashboard.sarvam.ai',
+        'pricing_url': 'https://www.sarvam.ai/token-factory/pricing',
+        'status_url': 'https://www.sarvam.ai',
+        # Pay-as-you-go accounts allow 50 requests per minute.
+        'defaults': {'concurrency': 16, 'rpm': 45, 'max_usd': 35},
+        'runner_version': 'mahurat-ablation-runner 1.1 (2026-12-07)',
+    },
 }
+DEFAULTS = {'concurrency': 8, 'rpm': 120, 'max_usd': 400}
 
 SMOKE_PAIRS = 5  # complete pairs per language in the smoke test
 GENERATION = {'max_output_tokens': 4096, 'effort': 'low', 'max_attempts': 6}
@@ -145,9 +166,16 @@ def model_table(info):
     return '\n'.join(rows)
 
 
-def build(out, force=False):
-    if (SRC / 'HANDOFF_RECORD.json').exists() and not force:
-        raise SystemExit('HANDOFF_RECORD.json exists: the sent folders are pinned to it. Use --force only for a new handoff.')
+def build(out, force=False, only=None):
+    existing = None
+    if (SRC / 'HANDOFF_RECORD.json').exists():
+        existing = json.loads((SRC / 'HANDOFF_RECORD.json').read_text(encoding='utf-8'))
+        if only:
+            clash = [p for p in only if p in existing['packages']]
+            if clash and not force:
+                raise SystemExit(f'{clash} already in HANDOFF_RECORD.json; use --force to rebuild them')
+        elif not force:
+            raise SystemExit('HANDOFF_RECORD.json exists: the sent folders are pinned to it. Use --force only for a new handoff.')
     staging = out / '_rosters'
     if staging.exists():
         shutil.rmtree(staging)
@@ -164,7 +192,11 @@ def build(out, force=False):
                 for p in sorted(pairs, key=lambda p: hashlib.sha256(p.encode()).hexdigest())[:SMOKE_PAIRS])
     template = (SRC / 'HANDOFF.template.md').read_text(encoding='utf-8')
     built = {}
+    if only and existing:
+        assert json.loads(json.dumps(record)) == existing['rosters'], 'rosters differ from the ones already sent'
     for provider, info in PROVIDERS.items():
+        if only and provider not in only:
+            continue
         folder = out / info['folder']
         if folder.exists():
             shutil.rmtree(folder)
@@ -175,12 +207,13 @@ def build(out, force=False):
         for name in ('run_mahurat.py', 'schema.py', info['adapter']):
             shutil.copyfile(SRC / 'src' / name, folder / name)
         (folder / 'requirements.txt').write_text(info['requirement'] + '\n', encoding='utf-8', newline='\n')
-        plan = {'study': 'MAHURAT cross-provider extension', 'runner_version': RUNNER_VERSION,
+        d = info.get('defaults', DEFAULTS)
+        plan = {'study': 'MAHURAT cross-provider extension', 'runner_version': info.get('runner_version', RUNNER_VERSION),
                 'provider': provider, 'api_key_env': info['api_key_env'], 'primary_model': info['primary_model'],
                 'models': info['models'], 'generation': GENERATION,
                 'request_shape': 'one user message containing the roster prompt verbatim; no system message; '
                                  'JSON-schema structured output (schema.py)',
-                'default_concurrency': 8, 'default_rpm': 120, 'default_max_usd': 400,
+                'default_concurrency': d['concurrency'], 'default_rpm': d['rpm'], 'default_max_usd': d['max_usd'],
                 'stop_after_consecutive_errors': 10,
                 'smoke': {'cohort': 'rep', 'pairs_per_language': SMOKE_PAIRS, 'go_ok_share': 0.9},
                 'cohorts': cohorts}
@@ -194,7 +227,7 @@ def build(out, force=False):
             'CORE_TRIALS': f'{core:,}', 'OPTIONAL_TRIALS': f'{optional:,}', 'ALL_TRIALS': f'{core + optional:,}',
             'MAX_TOKENS': GENERATION['max_output_tokens'], 'EFFORT': GENERATION['effort'],
             'PROVIDER': provider, 'ADAPTER': info['adapter'],
-            'SMOKE_TRIALS': smoke,
+            'SMOKE_TRIALS': smoke, 'MAX_USD': d['max_usd'], 'CONCURRENCY': d['concurrency'], 'RPM': d['rpm'],
         })
         built[provider] = (folder, doc)
     manifest = {}
@@ -211,8 +244,12 @@ def build(out, force=False):
         manifest[provider] = {'folder': folder.name, 'zip': archive.name, 'zip_sha256': sha(archive),
                               'zip_bytes': archive.stat().st_size, 'plan_sha256': sha(folder / 'plan.json')}
     shutil.rmtree(staging)
-    receipt = {'runner_version': RUNNER_VERSION, 'smoke_trials': smoke, 'core_trials': core,
-               'optional_trials': optional, 'rosters': record, 'packages': manifest}
+    if only and existing:
+        receipt = existing
+        receipt['packages'].update(manifest)
+    else:
+        receipt = {'runner_version': RUNNER_VERSION, 'smoke_trials': smoke, 'core_trials': core,
+                   'optional_trials': optional, 'rosters': record, 'packages': manifest}
     (SRC / 'HANDOFF_RECORD.json').write_text(json.dumps(receipt, indent=1) + '\n', encoding='utf-8', newline='\n')
     print(json.dumps(receipt, indent=1))
 
@@ -221,12 +258,14 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--out', required=True)
     ap.add_argument('--force', action='store_true', help='Replace HANDOFF_RECORD.json (only before sending)')
+    ap.add_argument('--only', nargs='+', choices=sorted(PROVIDERS),
+                    help='Build only these providers and add them to the existing record')
     a = ap.parse_args()
     out = Path(a.out).resolve()
     if ROOT in out.parents or out == ROOT:
         raise SystemExit('Write the handoff folders outside the repository')
     out.mkdir(parents=True, exist_ok=True)
-    build(out, a.force)
+    build(out, a.force, a.only)
 
 
 if __name__ == '__main__':
