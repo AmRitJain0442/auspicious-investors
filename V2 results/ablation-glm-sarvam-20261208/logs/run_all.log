@@ -1,0 +1,221 @@
+===== boundary  start 2026-12-08T10:47:26 =====
+boundary: 768 already recorded, 0 to request with glm5.3-flash
+===== boundary  done  2026-12-08T10:47:30 =====
+===== languages  start 2026-12-08T10:47:30 =====
+languages: 4320 already recorded, 0 to request with glm5.3-flash
+===== languages  done  2026-12-08T10:47:34 =====
+===== rep  start 2026-12-08T10:47:34 =====
+rep: 2880 already recorded, 0 to request with glm5.3-flash
+===== rep  done  2026-12-08T10:47:38 =====
+===== omission  start 2026-12-08T10:47:38 =====
+omission: 3456 already recorded, 0 to request with glm5.3-flash
+===== omission  done  2026-12-08T10:47:41 =====
+===== permission  start 2026-12-08T10:47:41 =====
+permission: 6649 already recorded, 2567 to request with glm5.3-flash
+  50/2567  {'ok': 50}  ~US$10.27 so far
+  100/2567  {'ok': 100}  ~US$10.29 so far
+  150/2567  {'ok': 150}  ~US$10.31 so far
+  200/2567  {'ok': 200}  ~US$10.33 so far
+  250/2567  {'ok': 250}  ~US$10.34 so far
+  300/2567  {'ok': 300}  ~US$10.36 so far
+  350/2567  {'ok': 350}  ~US$10.38 so far
+  400/2567  {'ok': 400}  ~US$10.40 so far
+  450/2567  {'ok': 450}  ~US$10.42 so far
+  500/2567  {'ok': 500}  ~US$10.44 so far
+  550/2567  {'ok': 550}  ~US$10.46 so far
+  600/2567  {'ok': 600}  ~US$10.48 so far
+  650/2567  {'ok': 650}  ~US$10.49 so far
+  700/2567  {'ok': 700}  ~US$10.51 so far
+  750/2567  {'ok': 749, 'invalid': 1}  ~US$10.53 so far
+  800/2567  {'ok': 799, 'invalid': 1}  ~US$10.55 so far
+  850/2567  {'ok': 849, 'invalid': 1}  ~US$10.57 so far
+  900/2567  {'ok': 899, 'invalid': 1}  ~US$10.59 so far
+  950/2567  {'ok': 949, 'invalid': 1}  ~US$10.60 so far
+  1000/2567  {'ok': 999, 'invalid': 1}  ~US$10.62 so far
+  1050/2567  {'ok': 1049, 'invalid': 1}  ~US$10.64 so far
+  1100/2567  {'ok': 1099, 'invalid': 1}  ~US$10.66 so far
+  1150/2567  {'ok': 1149, 'invalid': 1}  ~US$10.68 so far
+  1200/2567  {'ok': 1199, 'invalid': 1}  ~US$10.70 so far
+  1250/2567  {'ok': 1248, 'invalid': 2}  ~US$10.71 so far
+  1300/2567  {'ok': 1298, 'invalid': 2}  ~US$10.73 so far
+  1350/2567  {'ok': 1346, 'invalid': 4}  ~US$10.75 so far
+  1400/2567  {'ok': 1395, 'invalid': 5}  ~US$10.77 so far
+  1450/2567  {'ok': 1444, 'invalid': 6}  ~US$10.79 so far
+  1500/2567  {'ok': 1494, 'invalid': 6}  ~US$10.81 so far
+  1550/2567  {'ok': 1544, 'invalid': 6}  ~US$10.83 so far
+  1600/2567  {'ok': 1594, 'invalid': 6}  ~US$10.84 so far
+  1650/2567  {'ok': 1644, 'invalid': 6}  ~US$10.86 so far
+  1700/2567  {'ok': 1694, 'invalid': 6}  ~US$10.88 so far
+  1750/2567  {'ok': 1744, 'invalid': 6}  ~US$10.90 so far
+  1800/2567  {'ok': 1794, 'invalid': 6}  ~US$10.92 so far
+  1850/2567  {'ok': 1844, 'invalid': 6}  ~US$10.94 so far
+  1900/2567  {'ok': 1894, 'invalid': 6}  ~US$10.96 so far
+  1950/2567  {'ok': 1944, 'invalid': 6}  ~US$10.98 so far
+  2000/2567  {'ok': 1994, 'invalid': 6}  ~US$10.99 so far
+  2050/2567  {'ok': 2044, 'invalid': 6}  ~US$11.01 so far
+  2100/2567  {'ok': 2094, 'invalid': 6}  ~US$11.03 so far
+  2150/2567  {'ok': 2144, 'invalid': 6}  ~US$11.05 so far
+  2200/2567  {'ok': 2193, 'invalid': 7}  ~US$11.07 so far
+  2250/2567  {'ok': 2243, 'invalid': 7}  ~US$11.09 so far
+  2300/2567  {'ok': 2293, 'invalid': 7}  ~US$11.11 so far
+  2350/2567  {'ok': 2343, 'invalid': 7}  ~US$11.12 so far
+  2400/2567  {'ok': 2393, 'invalid': 7}  ~US$11.14 so far
+  2450/2567  {'ok': 2443, 'invalid': 7}  ~US$11.16 so far
+  2500/2567  {'ok': 2493, 'invalid': 7}  ~US$11.18 so far
+  2550/2567  {'ok': 2543, 'invalid': 7}  ~US$11.20 so far
+permission: finished this pass {'ok': 2560, 'invalid': 7}; estimated spend for glm5.3-flash: US$11.21
+===== permission  done  2026-12-08T12:25:43 =====
+===== timing  start 2026-12-08T12:25:43 =====
+timing: 0 already recorded, 4608 to request with glm5.3-flash
+  50/4608  {'ok': 50}  ~US$11.22 so far
+  100/4608  {'ok': 100}  ~US$11.24 so far
+  150/4608  {'ok': 148, 'invalid': 2}  ~US$11.26 so far
+  200/4608  {'ok': 198, 'invalid': 2}  ~US$11.27 so far
+  250/4608  {'ok': 248, 'invalid': 2}  ~US$11.29 so far
+  300/4608  {'ok': 298, 'invalid': 2}  ~US$11.31 so far
+  350/4608  {'ok': 348, 'invalid': 2}  ~US$11.33 so far
+  400/4608  {'ok': 398, 'invalid': 2}  ~US$11.34 so far
+  450/4608  {'ok': 448, 'invalid': 2}  ~US$11.36 so far
+  500/4608  {'ok': 498, 'invalid': 2}  ~US$11.38 so far
+  550/4608  {'ok': 548, 'invalid': 2}  ~US$11.39 so far
+  600/4608  {'ok': 597, 'invalid': 3}  ~US$11.41 so far
+  650/4608  {'ok': 646, 'invalid': 4}  ~US$11.43 so far
+  700/4608  {'ok': 696, 'invalid': 4}  ~US$11.45 so far
+  750/4608  {'ok': 746, 'invalid': 4}  ~US$11.46 so far
+  800/4608  {'ok': 796, 'invalid': 4}  ~US$11.48 so far
+  850/4608  {'ok': 846, 'invalid': 4}  ~US$11.50 so far
+  900/4608  {'ok': 896, 'invalid': 4}  ~US$11.52 so far
+  950/4608  {'ok': 946, 'invalid': 4}  ~US$11.53 so far
+  1000/4608  {'ok': 996, 'invalid': 4}  ~US$11.55 so far
+  1050/4608  {'ok': 1045, 'invalid': 5}  ~US$11.57 so far
+  1100/4608  {'ok': 1094, 'invalid': 6}  ~US$11.59 so far
+  1150/4608  {'ok': 1144, 'invalid': 6}  ~US$11.60 so far
+  1200/4608  {'ok': 1194, 'invalid': 6}  ~US$11.62 so far
+  1250/4608  {'ok': 1244, 'invalid': 6}  ~US$11.64 so far
+  1300/4608  {'ok': 1294, 'invalid': 6}  ~US$11.65 so far
+  1350/4608  {'ok': 1344, 'invalid': 6}  ~US$11.67 so far
+  1400/4608  {'ok': 1394, 'invalid': 6}  ~US$11.69 so far
+  1450/4608  {'ok': 1443, 'invalid': 7}  ~US$11.70 so far
+  1500/4608  {'ok': 1493, 'invalid': 7}  ~US$11.72 so far
+  1550/4608  {'ok': 1543, 'invalid': 7}  ~US$11.74 so far
+  1600/4608  {'ok': 1593, 'invalid': 7}  ~US$11.76 so far
+  1650/4608  {'ok': 1641, 'invalid': 9}  ~US$11.77 so far
+  1700/4608  {'ok': 1691, 'invalid': 9}  ~US$11.79 so far
+  1750/4608  {'ok': 1741, 'invalid': 9}  ~US$11.81 so far
+  1800/4608  {'ok': 1791, 'invalid': 9}  ~US$11.82 so far
+  1850/4608  {'ok': 1841, 'invalid': 9}  ~US$11.84 so far
+  1900/4608  {'ok': 1891, 'invalid': 9}  ~US$11.86 so far
+  1950/4608  {'ok': 1941, 'invalid': 9}  ~US$11.88 so far
+  2000/4608  {'ok': 1990, 'invalid': 10}  ~US$11.89 so far
+  2050/4608  {'ok': 2040, 'invalid': 10}  ~US$11.91 so far
+  2100/4608  {'ok': 2090, 'invalid': 10}  ~US$11.93 so far
+  2150/4608  {'ok': 2140, 'invalid': 10}  ~US$11.95 so far
+  2200/4608  {'ok': 2190, 'invalid': 10}  ~US$11.96 so far
+  2250/4608  {'ok': 2240, 'invalid': 10}  ~US$11.98 so far
+  2300/4608  {'ok': 2290, 'invalid': 10}  ~US$12.00 so far
+  2350/4608  {'ok': 2339, 'invalid': 11}  ~US$12.01 so far
+  2400/4608  {'ok': 2389, 'invalid': 11}  ~US$12.03 so far
+  2450/4608  {'ok': 2439, 'invalid': 11}  ~US$12.05 so far
+  2500/4608  {'ok': 2489, 'invalid': 11}  ~US$12.06 so far
+  2550/4608  {'ok': 2538, 'invalid': 12}  ~US$12.08 so far
+  2600/4608  {'ok': 2588, 'invalid': 12}  ~US$12.10 so far
+  2650/4608  {'ok': 2638, 'invalid': 12}  ~US$12.12 so far
+  2700/4608  {'ok': 2688, 'invalid': 12}  ~US$12.13 so far
+  2750/4608  {'ok': 2738, 'invalid': 12}  ~US$12.15 so far
+  2800/4608  {'ok': 2788, 'invalid': 12}  ~US$12.17 so far
+  2850/4608  {'ok': 2836, 'invalid': 14}  ~US$12.18 so far
+  2900/4608  {'ok': 2885, 'invalid': 15}  ~US$12.20 so far
+  2950/4608  {'ok': 2935, 'invalid': 15}  ~US$12.22 so far
+  3000/4608  {'ok': 2985, 'invalid': 15}  ~US$12.24 so far
+  3050/4608  {'ok': 3035, 'invalid': 15}  ~US$12.25 so far
+  3100/4608  {'ok': 3085, 'invalid': 15}  ~US$12.27 so far
+  3150/4608  {'ok': 3135, 'invalid': 15}  ~US$12.29 so far
+  3200/4608  {'ok': 3185, 'invalid': 15}  ~US$12.30 so far
+  3250/4608  {'ok': 3235, 'invalid': 15}  ~US$12.32 so far
+  3300/4608  {'ok': 3285, 'invalid': 15}  ~US$12.34 so far
+  3350/4608  {'ok': 3335, 'invalid': 15}  ~US$12.36 so far
+  3400/4608  {'ok': 3384, 'invalid': 16}  ~US$12.37 so far
+  3450/4608  {'ok': 3434, 'invalid': 16}  ~US$12.39 so far
+  3500/4608  {'ok': 3484, 'invalid': 16}  ~US$12.41 so far
+  3550/4608  {'ok': 3534, 'invalid': 16}  ~US$12.43 so far
+  3600/4608  {'ok': 3584, 'invalid': 16}  ~US$12.44 so far
+  3650/4608  {'ok': 3634, 'invalid': 16}  ~US$12.46 so far
+  3700/4608  {'ok': 3684, 'invalid': 16}  ~US$12.48 so far
+  3750/4608  {'ok': 3733, 'invalid': 17}  ~US$12.49 so far
+  3800/4608  {'ok': 3782, 'invalid': 18}  ~US$12.51 so far
+  3850/4608  {'ok': 3832, 'invalid': 18}  ~US$12.53 so far
+  3900/4608  {'ok': 3881, 'invalid': 19}  ~US$12.55 so far
+  3950/4608  {'ok': 3931, 'invalid': 19}  ~US$12.56 so far
+  4000/4608  {'ok': 3980, 'invalid': 20}  ~US$12.58 so far
+  4050/4608  {'ok': 4030, 'invalid': 20}  ~US$12.60 so far
+  4100/4608  {'ok': 4079, 'invalid': 21}  ~US$12.62 so far
+  4150/4608  {'ok': 4128, 'invalid': 22}  ~US$12.63 so far
+  4200/4608  {'ok': 4177, 'invalid': 23}  ~US$12.65 so far
+  4250/4608  {'ok': 4227, 'invalid': 23}  ~US$12.67 so far
+  4300/4608  {'ok': 4277, 'invalid': 23}  ~US$12.68 so far
+  4350/4608  {'ok': 4327, 'invalid': 23}  ~US$12.70 so far
+  4400/4608  {'ok': 4377, 'invalid': 23}  ~US$12.72 so far
+  4450/4608  {'ok': 4427, 'invalid': 23}  ~US$12.73 so far
+  4500/4608  {'ok': 4477, 'invalid': 23}  ~US$12.75 so far
+  4550/4608  {'ok': 4527, 'invalid': 23}  ~US$12.77 so far
+  4600/4608  {'ok': 4577, 'invalid': 23}  ~US$12.79 so far
+timing: finished this pass {'ok': 4585, 'invalid': 23}; estimated spend for glm5.3-flash: US$12.79
+===== timing  done  2026-12-08T14:08:15 =====
+===== transfer  start 2026-12-08T14:08:15 =====
+transfer: 0 already recorded, 2304 to request with glm5.3-flash
+  50/2304  {'ok': 50}  ~US$12.80 so far
+  100/2304  {'ok': 100}  ~US$12.82 so far
+  150/2304  {'ok': 150}  ~US$12.83 so far
+  200/2304  {'ok': 199, 'invalid': 1}  ~US$12.85 so far
+  250/2304  {'ok': 249, 'invalid': 1}  ~US$12.87 so far
+  300/2304  {'ok': 298, 'invalid': 2}  ~US$12.88 so far
+  350/2304  {'ok': 348, 'invalid': 2}  ~US$12.90 so far
+  400/2304  {'ok': 397, 'invalid': 3}  ~US$12.91 so far
+  450/2304  {'ok': 447, 'invalid': 3}  ~US$12.93 so far
+  500/2304  {'ok': 495, 'invalid': 5}  ~US$12.95 so far
+  550/2304  {'ok': 544, 'invalid': 6}  ~US$12.96 so far
+  600/2304  {'ok': 594, 'invalid': 6}  ~US$12.98 so far
+  650/2304  {'ok': 643, 'invalid': 7}  ~US$12.99 so far
+  700/2304  {'ok': 693, 'invalid': 7}  ~US$13.01 so far
+  750/2304  {'ok': 742, 'invalid': 8}  ~US$13.02 so far
+  800/2304  {'ok': 786, 'invalid': 14}  ~US$13.04 so far
+  850/2304  {'ok': 825, 'invalid': 25}  ~US$13.08 so far
+  900/2304  {'ok': 875, 'invalid': 25}  ~US$13.10 so far
+  950/2304  {'ok': 924, 'invalid': 26}  ~US$13.11 so far
+  1000/2304  {'ok': 974, 'invalid': 26}  ~US$13.13 so far
+  1050/2304  {'ok': 1024, 'invalid': 26}  ~US$13.15 so far
+  1100/2304  {'ok': 1074, 'invalid': 26}  ~US$13.16 so far
+  1150/2304  {'ok': 1123, 'invalid': 27}  ~US$13.18 so far
+  1200/2304  {'ok': 1173, 'invalid': 27}  ~US$13.19 so far
+  1250/2304  {'ok': 1223, 'invalid': 27}  ~US$13.21 so far
+  1300/2304  {'ok': 1273, 'invalid': 27}  ~US$13.22 so far
+  1350/2304  {'ok': 1323, 'invalid': 27}  ~US$13.24 so far
+  1400/2304  {'ok': 1372, 'invalid': 28}  ~US$13.26 so far
+  1450/2304  {'ok': 1422, 'invalid': 28}  ~US$13.27 so far
+  1500/2304  {'ok': 1472, 'invalid': 28}  ~US$13.29 so far
+  1550/2304  {'ok': 1522, 'invalid': 28}  ~US$13.30 so far
+  1600/2304  {'ok': 1572, 'invalid': 28}  ~US$13.32 so far
+  1650/2304  {'ok': 1622, 'invalid': 28}  ~US$13.33 so far
+  1700/2304  {'ok': 1671, 'invalid': 29}  ~US$13.35 so far
+  1750/2304  {'ok': 1720, 'invalid': 30}  ~US$13.37 so far
+  1800/2304  {'ok': 1770, 'invalid': 30}  ~US$13.38 so far
+  1850/2304  {'ok': 1820, 'invalid': 30}  ~US$13.40 so far
+  1900/2304  {'ok': 1870, 'invalid': 30}  ~US$13.41 so far
+  1950/2304  {'ok': 1920, 'invalid': 30}  ~US$13.43 so far
+  2000/2304  {'ok': 1970, 'invalid': 30}  ~US$13.45 so far
+  2050/2304  {'ok': 2020, 'invalid': 30}  ~US$13.46 so far
+  2100/2304  {'ok': 2070, 'invalid': 30}  ~US$13.48 so far
+  2150/2304  {'ok': 2120, 'invalid': 30}  ~US$13.49 so far
+  2200/2304  {'ok': 2170, 'invalid': 30}  ~US$13.51 so far
+  2250/2304  {'ok': 2220, 'invalid': 30}  ~US$13.52 so far
+  2300/2304  {'ok': 2270, 'invalid': 30}  ~US$13.54 so far
+transfer: finished this pass {'ok': 2274, 'invalid': 30}; estimated spend for glm5.3-flash: US$13.54
+===== transfer  done  2026-12-08T15:01:42 =====
+Model glm5.3-flash; estimated spend so far US$13.54
+  boundary      768/768    complete     {'ok': 763, 'invalid': 5}
+  languages    4320/4320   complete     {'ok': 4284, 'invalid': 36}
+  rep          2880/2880   complete     {'ok': 2850, 'invalid': 30}
+  omission     3456/3456   complete     {'ok': 3425, 'invalid': 31}
+  permission   9216/9216   complete     {'ok': 9181, 'invalid': 35}
+  timing       4608/4608   complete     {'ok': 4585, 'invalid': 23}
+  transfer     2304/2304   complete     {'ok': 2274, 'invalid': 30}

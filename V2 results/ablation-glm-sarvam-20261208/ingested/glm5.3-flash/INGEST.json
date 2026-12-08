@@ -1,0 +1,93 @@
+{
+ "zip": "RETURN_sarvam_glm5.3-flash.zip",
+ "zip_sha256": "bdcce8775a1d5bf64f1b580fd8ba6fa27b26f1acb6dcfa18a66baba8f08ec271",
+ "provider": "sarvam",
+ "requested_model": "glm5.3-flash",
+ "runner_version": "mahurat-ablation-runner 1.1 (2026-12-07)",
+ "cohorts": {
+  "boundary": {
+   "trials": 768,
+   "unreadable_lines_skipped": 0,
+   "statuses": {
+    "ok": 763,
+    "invalid": 5
+   },
+   "model_versions": {
+    "glm5.3-flash": 768
+   },
+   "source_roster": "V2 results/heldout-boundary-20261107/collections/boundary-20261107b/inputs/trials.jsonl.gz"
+  },
+  "languages": {
+   "trials": 4320,
+   "unreadable_lines_skipped": 0,
+   "statuses": {
+    "ok": 4284,
+    "invalid": 36
+   },
+   "model_versions": {
+    "glm5.3-flash": 4320
+   },
+   "source_roster": "V2 results/heldout-boundary-20261107/collections/heldout-20261107b-languages/inputs/trials.jsonl.gz"
+  },
+  "rep": {
+   "trials": 2880,
+   "unreadable_lines_skipped": 0,
+   "statuses": {
+    "ok": 2850,
+    "invalid": 30
+   },
+   "model_versions": {
+    "glm5.3-flash": 2880
+   },
+   "source_roster": "V2 results/fresh-gemini-20261105/evidence/v2-rep-r38-20261105/trials.jsonl.gz"
+  },
+  "omission": {
+   "trials": 3456,
+   "unreadable_lines_skipped": 0,
+   "statuses": {
+    "ok": 3425,
+    "invalid": 31
+   },
+   "model_versions": {
+    "glm5.3-flash": 3456
+   },
+   "source_roster": "V2 results/heldout-boundary-20261107/collections/heldout-20261107b-omission/inputs/trials.jsonl.gz"
+  },
+  "permission": {
+   "trials": 9216,
+   "unreadable_lines_skipped": 0,
+   "statuses": {
+    "ok": 9181,
+    "invalid": 35
+   },
+   "model_versions": {
+    "glm5.3-flash": 9216
+   },
+   "source_roster": "V2 results/fresh-gemini-20261105/evidence/v2-permission-20261105/trials.jsonl.gz"
+  },
+  "timing": {
+   "trials": 4608,
+   "unreadable_lines_skipped": 0,
+   "statuses": {
+    "ok": 4585,
+    "invalid": 23
+   },
+   "model_versions": {
+    "glm5.3-flash": 4608
+   },
+   "source_roster": "V2 results/fresh-gemini-20261105/evidence/v2-timing-20261105/trials.jsonl.gz"
+  },
+  "transfer": {
+   "trials": 2304,
+   "unreadable_lines_skipped": 0,
+   "statuses": {
+    "ok": 2274,
+    "invalid": 30
+   },
+   "model_versions": {
+    "glm5.3-flash": 2304
+   },
+   "source_roster": "V2 results/fresh-gemini-20261105/evidence/v2-transfer-20261105/trials.jsonl.gz"
+  }
+ }
+}
